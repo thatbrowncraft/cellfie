@@ -1,0 +1,87 @@
+{
+  "id": "phys-cardiac-impulse-and-ecg",
+  "subjectId": "physiology",
+  "syllabusOrder": 11,
+  "title": "Cardiac Impulse and ECG",
+  "shortDescription": "How the heartbeat starts, how it spreads, and what each wave of the ECG shows.",
+  "genZNote": "The SA node pulls the trigger; the ECG records the echo.",
+  "sections": [
+    {
+      "id": "conducting-system",
+      "heading": "Conducting System",
+      "bullets": [
+        "SA node — pacemaker.",
+        "AV node — delays impulse about 0.1 seconds.",
+        "Bundle of His, bundle branches, Purkinje fibres."
+      ]
+    },
+    {
+      "id": "ecg-waves",
+      "heading": "ECG Waves",
+      "table": {
+        "columnHeaders": [
+          "Represents"
+        ],
+        "rows": [
+          [
+            "P wave",
+            "Atrial depolarisation"
+          ],
+          [
+            "QRS complex",
+            "Ventricular depolarisation"
+          ],
+          [
+            "T wave",
+            "Ventricular repolarisation"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "intervals",
+      "heading": "Intervals",
+      "bullets": [
+        "PR interval about 0.12–0.20 s.",
+        "QRS duration under 0.12 s.",
+        "Einthoven's triangle uses three limb leads."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The cardiac impulse starts in the SA node and spreads through the conduction system; the ECG records this electrical activity.",
+    "keyFacts": [
+      "SA node is the natural pacemaker.",
+      "AV node delay lets atria empty before ventricles contract.",
+      "Atrial repolarisation is hidden by the QRS complex."
+    ],
+    "keyTerms": [
+      "SA node",
+      "AV node",
+      "Purkinje fibres",
+      "P wave",
+      "QRS complex"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "P = atria; QRS = ventricles; T = ventricular recovery."
+    ],
+    "commonTraps": [
+      "ECG shows electrical activity, not the pumping strength of the heart."
+    ],
+    "mustRemember": [
+      "SA, AV, His, Purkinje."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

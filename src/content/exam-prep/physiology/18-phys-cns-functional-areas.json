@@ -1,0 +1,66 @@
+{
+  "id": "phys-cns-functional-areas",
+  "subjectId": "physiology",
+  "syllabusOrder": 18,
+  "title": "Functions of Cerebral Cortex, Cerebellum, Thalamus, Hypothalamus and Spinal Cord",
+  "shortDescription": "What each major part of the central nervous system does.",
+  "genZNote": "The brain is a team: cortex thinks, cerebellum coordinates, thalamus relays, hypothalamus regulates.",
+  "sections": [
+    {
+      "id": "cerebral-cortex",
+      "heading": "Cerebral Cortex",
+      "bullets": [
+        "Frontal lobe — voluntary movement, speech (Broca's area), planning.",
+        "Parietal lobe — somatic sensation.",
+        "Temporal lobe — hearing, memory.",
+        "Occipital lobe — vision."
+      ]
+    },
+    {
+      "id": "other-regions",
+      "heading": "Other Regions",
+      "bullets": [
+        "Cerebellum — balance, posture and coordination.",
+        "Thalamus — relay station for sensory information.",
+        "Hypothalamus — temperature, hunger, thirst, hormones, sleep-wake cycle.",
+        "Spinal cord — reflexes and conduction of impulses."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The CNS regions have specialised functions that together control movement, sensation and homeostasis.",
+    "keyFacts": [
+      "Hypothalamus is the main centre for temperature regulation.",
+      "Cerebellum does not start movement; it fine-tunes it.",
+      "Thalamus relays all senses except smell."
+    ],
+    "keyTerms": [
+      "Cerebral cortex",
+      "Thalamus",
+      "Hypothalamus",
+      "Cerebellum",
+      "Broca's area"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Hypothalamus controls the pituitary."
+    ],
+    "commonTraps": [
+      "Cerebellum coordinates movement; it does not initiate it."
+    ],
+    "mustRemember": [
+      "Cortex thinks, cerebellum coordinates, thalamus relays, hypothalamus regulates."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

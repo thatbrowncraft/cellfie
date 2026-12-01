@@ -1,0 +1,94 @@
+{
+  "id": "phys-transport-of-oxygen-and-carbon-dioxide",
+  "subjectId": "physiology",
+  "syllabusOrder": 20,
+  "title": "Transport of Oxygen and Carbon Dioxide",
+  "shortDescription": "How blood carries oxygen and carbon dioxide and what shifts the dissociation curve.",
+  "genZNote": "Haemoglobin hauls oxygen; bicarbonate hauls most of the carbon dioxide.",
+  "sections": [
+    {
+      "id": "oxygen-transport",
+      "heading": "Oxygen Transport",
+      "bullets": [
+        "About 97% bound to haemoglobin; about 3% dissolved.",
+        "Each Hb molecule carries up to four O2 molecules.",
+        "The oxygen–haemoglobin dissociation curve is sigmoid."
+      ]
+    },
+    {
+      "id": "shifts-of-the-curve",
+      "heading": "Shifts of the Curve",
+      "bullets": [
+        "Right shift (easier unloading): high CO2, high H+ (Bohr effect), high temperature, high 2,3-BPG.",
+        "Left shift: opposite changes, fetal haemoglobin and carbon monoxide."
+      ]
+    },
+    {
+      "id": "carbon-dioxide-transport",
+      "heading": "Carbon Dioxide Transport",
+      "table": {
+        "columnHeaders": [
+          "Share"
+        ],
+        "rows": [
+          [
+            "As bicarbonate (carbonic anhydrase in red cells)",
+            "About 70%"
+          ],
+          [
+            "As carbamino-haemoglobin",
+            "About 23%"
+          ],
+          [
+            "Dissolved in plasma",
+            "About 7%"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "related-effects",
+      "heading": "Related Effects",
+      "bullets": [
+        "Chloride shift keeps red cells electrically balanced.",
+        "Haldane effect: deoxygenated blood carries more CO2.",
+        "Carbon monoxide binds Hb about 200 times more strongly than oxygen."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Gas transport is the carriage of O2 mainly by haemoglobin and CO2 mainly as bicarbonate.",
+    "keyFacts": [
+      "Bohr effect is a right shift caused by CO2 and H+.",
+      "Carbonic anhydrase speeds CO2 + H2O ⇌ H2CO3."
+    ],
+    "keyTerms": [
+      "Oxyhaemoglobin",
+      "Bohr effect",
+      "Carbonic anhydrase",
+      "Chloride shift",
+      "Haldane effect"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Most CO2 travels as bicarbonate."
+    ],
+    "commonTraps": [
+      "Right shift means lower affinity and more oxygen release to tissues."
+    ],
+    "mustRemember": [
+      "97% Hb for O2; 70% bicarbonate for CO2."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

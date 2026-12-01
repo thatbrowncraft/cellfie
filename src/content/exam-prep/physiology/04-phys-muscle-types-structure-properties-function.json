@@ -1,0 +1,113 @@
+{
+  "id": "phys-muscle-types-structure-properties-function",
+  "subjectId": "physiology",
+  "syllabusOrder": 4,
+  "title": "Muscle Physiology: Types, Structure, Properties and Function",
+  "shortDescription": "How skeletal, cardiac and smooth muscle differ, and how a skeletal muscle contracts.",
+  "genZNote": "Muscles pull — and the sliding-filament story explains exactly how.",
+  "sections": [
+    {
+      "id": "three-types",
+      "heading": "Three Types",
+      "table": {
+        "columnHeaders": [
+          "Skeletal",
+          "Cardiac",
+          "Smooth"
+        ],
+        "rows": [
+          [
+            "Appearance",
+            "Striated",
+            "Striated, branched",
+            "Non-striated"
+          ],
+          [
+            "Control",
+            "Voluntary",
+            "Involuntary",
+            "Involuntary"
+          ],
+          [
+            "Nuclei",
+            "Many, peripheral",
+            "One, central",
+            "One, central"
+          ],
+          [
+            "Special feature",
+            "Motor units",
+            "Intercalated discs",
+            "Lines hollow organs and vessels"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "structure-of-skeletal-muscle",
+      "heading": "Structure of Skeletal Muscle",
+      "bullets": [
+        "Muscle fibres contain myofibrils made of actin (thin) and myosin (thick) filaments.",
+        "Sarcomere is the unit between two Z lines.",
+        "Sarcoplasmic reticulum stores calcium; T-tubules carry the impulse inward."
+      ]
+    },
+    {
+      "id": "mechanism-of-contraction",
+      "heading": "Mechanism of Contraction",
+      "bullets": [
+        "Nerve impulse releases acetylcholine at the neuromuscular junction.",
+        "Muscle action potential releases Ca2+ from the sarcoplasmic reticulum.",
+        "Ca2+ binds troponin, exposing actin sites; myosin heads form cross-bridges and pull actin (sliding filament theory).",
+        "ATP is needed for detachment and relaxation; loss of ATP causes rigor mortis."
+      ]
+    },
+    {
+      "id": "properties",
+      "heading": "Properties",
+      "bullets": [
+        "Excitability, contractility, extensibility and elasticity.",
+        "All-or-none law, summation and tetanus; fatigue after prolonged activity.",
+        "Isotonic contraction changes length; isometric contraction changes tension.",
+        "Motor unit = one motor neuron plus the fibres it supplies."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Muscle physiology explains how muscle tissue generates force through actin–myosin interaction triggered by calcium.",
+    "keyFacts": [
+      "Troponin binds calcium; tropomyosin blocks actin at rest.",
+      "Rigor mortis occurs because ATP is lost and cross-bridges cannot detach.",
+      "Smooth muscle has no sarcomeres or troponin."
+    ],
+    "keyTerms": [
+      "Sarcomere",
+      "Actin",
+      "Myosin",
+      "Troponin",
+      "Motor unit",
+      "Tetanus"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Calcium triggers contraction; ATP allows relaxation."
+    ],
+    "commonTraps": [
+      "ATP is needed to release the myosin head, not only to pull."
+    ],
+    "mustRemember": [
+      "Impulse, ACh, calcium, cross-bridge, slide."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

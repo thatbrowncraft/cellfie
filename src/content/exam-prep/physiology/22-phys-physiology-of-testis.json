@@ -1,0 +1,69 @@
+{
+  "id": "phys-physiology-of-testis",
+  "subjectId": "physiology",
+  "syllabusOrder": 22,
+  "title": "Physiology of the Testis",
+  "shortDescription": "Sperm production, hormones and temperature control of the testis.",
+  "genZNote": "The testis is a sperm factory and a hormone factory in one bag.",
+  "sections": [
+    {
+      "id": "two-functions",
+      "heading": "Two Functions",
+      "bullets": [
+        "Spermatogenesis in seminiferous tubules (takes about 74 days).",
+        "Testosterone secretion from Leydig cells."
+      ]
+    },
+    {
+      "id": "cells-and-hormones",
+      "heading": "Cells and Hormones",
+      "bullets": [
+        "Sertoli cells support developing sperm; stimulated by FSH.",
+        "Leydig cells respond to LH.",
+        "Inhibin from Sertoli cells suppresses FSH."
+      ]
+    },
+    {
+      "id": "temperature",
+      "heading": "Temperature",
+      "bullets": [
+        "Testes are kept 2–3 °C below body temperature in the scrotum."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The testis produces sperm and testosterone under FSH and LH control.",
+    "keyFacts": [
+      "LH acts on Leydig cells; FSH acts on Sertoli cells.",
+      "Spermatogenesis needs a lower temperature than the body core."
+    ],
+    "keyTerms": [
+      "Spermatogenesis",
+      "Sertoli cell",
+      "Leydig cell",
+      "Inhibin",
+      "Testosterone"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Leydig cells make testosterone; Sertoli cells nourish sperm."
+    ],
+    "commonTraps": [
+      "Do not mix up Sertoli (support, FSH) and Leydig (testosterone, LH)."
+    ],
+    "mustRemember": [
+      "LH → Leydig → testosterone; FSH → Sertoli → sperm."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "phys-sensation",
+  "subjectId": "physiology",
+  "syllabusOrder": 8,
+  "title": "Sensation",
+  "shortDescription": "Somatic sensations and the pathways that carry them to the brain.",
+  "genZNote": "Touch, pain, temperature, position — each one takes its own route to the brain.",
+  "sections": [
+    {
+      "id": "modalities",
+      "heading": "Modalities",
+      "bullets": [
+        "Touch, pressure and vibration.",
+        "Pain and temperature.",
+        "Proprioception (position and movement)."
+      ]
+    },
+    {
+      "id": "pathways",
+      "heading": "Pathways",
+      "table": {
+        "columnHeaders": [
+          "Carries"
+        ],
+        "rows": [
+          [
+            "Dorsal column – medial lemniscus",
+            "Fine touch, vibration, proprioception"
+          ],
+          [
+            "Spinothalamic tract",
+            "Pain, temperature, crude touch"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cortex-and-pain",
+      "heading": "Cortex and Pain",
+      "bullets": [
+        "Primary somatosensory cortex lies in the postcentral gyrus.",
+        "Referred pain is felt away from the actual site of the problem."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Sensation is the awareness of stimuli detected by receptors, relayed through ascending tracts to the cerebral cortex.",
+    "keyFacts": [
+      "Dorsal column pathway crosses in the medulla.",
+      "Spinothalamic tract crosses in the spinal cord.",
+      "Somatosensory cortex is the postcentral gyrus."
+    ],
+    "keyTerms": [
+      "Spinothalamic tract",
+      "Dorsal column",
+      "Proprioception",
+      "Referred pain",
+      "Somatosensory cortex"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Pain and temperature travel in the spinothalamic tract."
+    ],
+    "commonTraps": [
+      "Postcentral gyrus is sensory; precentral gyrus is motor."
+    ],
+    "mustRemember": [
+      "Fine touch dorsal column; pain spinothalamic."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

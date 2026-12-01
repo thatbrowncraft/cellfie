@@ -1,0 +1,96 @@
+{
+  "id": "phys-reflexes-and-reflex-arc",
+  "subjectId": "physiology",
+  "syllabusOrder": 6,
+  "title": "Reflexes and the Reflex Arc",
+  "shortDescription": "Components of a reflex arc, types of reflexes and their properties.",
+  "genZNote": "Reflexes act before the brain even finds out.",
+  "sections": [
+    {
+      "id": "reflex-arc",
+      "heading": "Reflex Arc",
+      "bullets": [
+        "Receptor → afferent neuron → centre (spinal cord) → efferent neuron → effector.",
+        "A monosynaptic arc has one synapse (knee jerk); polysynaptic has more (withdrawal reflex)."
+      ]
+    },
+    {
+      "id": "types",
+      "heading": "Types",
+      "table": {
+        "columnHeaders": [
+          "Example"
+        ],
+        "rows": [
+          [
+            "Stretch (deep) reflex",
+            "Knee jerk, ankle jerk"
+          ],
+          [
+            "Withdrawal (flexor) reflex",
+            "Pulling hand from a hot object"
+          ],
+          [
+            "Superficial reflex",
+            "Plantar, abdominal reflex"
+          ],
+          [
+            "Inverse stretch",
+            "Golgi tendon organ reflex"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "properties",
+      "heading": "Properties",
+      "bullets": [
+        "Needs an adequate stimulus; response is stereotyped.",
+        "Irradiation, after-discharge and fatigability occur in polysynaptic reflexes.",
+        "Reciprocal inhibition relaxes the antagonist muscle."
+      ]
+    },
+    {
+      "id": "clinical-note",
+      "heading": "Clinical Note",
+      "bullets": [
+        "Babinski sign (upward great toe) in adults suggests an upper motor neuron lesion."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "A reflex is an involuntary, rapid, stereotyped response to a stimulus mediated through a reflex arc.",
+    "keyFacts": [
+      "The knee jerk is the simplest monosynaptic reflex.",
+      "The muscle spindle senses stretch; the Golgi tendon organ senses tension."
+    ],
+    "keyTerms": [
+      "Reflex arc",
+      "Monosynaptic",
+      "Stretch reflex",
+      "Reciprocal inhibition",
+      "Babinski sign"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Knee jerk = monosynaptic; withdrawal = polysynaptic."
+    ],
+    "commonTraps": [
+      "Muscle spindle (length) and Golgi tendon organ (tension) are different receptors."
+    ],
+    "mustRemember": [
+      "Receptor, afferent, centre, efferent, effector."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

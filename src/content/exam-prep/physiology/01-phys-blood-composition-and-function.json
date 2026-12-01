@@ -1,0 +1,93 @@
+{
+  "id": "phys-blood-composition-and-function",
+  "subjectId": "physiology",
+  "syllabusOrder": 1,
+  "title": "Composition and Function of Blood",
+  "shortDescription": "Plasma, formed elements and the jobs blood does — transport, defence and regulation.",
+  "genZNote": "Blood is a liquid organ: 55% plasma, 45% cells, 100% busy.",
+  "sections": [
+    {
+      "id": "composition",
+      "heading": "Composition",
+      "table": {
+        "columnHeaders": [
+          "Share / role"
+        ],
+        "rows": [
+          [
+            "Plasma",
+            "About 55%; around 90% water with proteins, salts, nutrients"
+          ],
+          [
+            "Red blood cells",
+            "Carry oxygen (haemoglobin)"
+          ],
+          [
+            "White blood cells",
+            "Defence"
+          ],
+          [
+            "Platelets",
+            "Clotting"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "plasma-proteins",
+      "heading": "Plasma Proteins",
+      "bullets": [
+        "Albumin — maintains osmotic pressure.",
+        "Globulins — immunity and transport.",
+        "Fibrinogen — clotting factor."
+      ]
+    },
+    {
+      "id": "functions",
+      "heading": "Functions",
+      "bullets": [
+        "Transport of gases, nutrients, wastes and hormones.",
+        "Defence against infection.",
+        "Regulation of pH, temperature and fluid balance.",
+        "Haemostasis (stopping bleeding)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Blood is a fluid connective tissue made of plasma and formed elements that transports substances and protects the body.",
+    "keyFacts": [
+      "Adult blood volume is about 5 litres.",
+      "Normal blood pH is 7.35–7.45.",
+      "Serum is plasma without clotting factors such as fibrinogen."
+    ],
+    "keyTerms": [
+      "Plasma",
+      "Haematocrit",
+      "Albumin",
+      "Fibrinogen",
+      "Serum"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Albumin is the most abundant plasma protein.",
+      "Serum = plasma minus fibrinogen and other clotting factors."
+    ],
+    "commonTraps": [
+      "Plasma and serum are not the same fluid."
+    ],
+    "mustRemember": [
+      "Plasma 55%, cells 45%; pH 7.35–7.45."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "phys-heart-rate-and-coronary-circulation",
+  "subjectId": "physiology",
+  "syllabusOrder": 12,
+  "title": "Heart Rate and Coronary Circulation",
+  "shortDescription": "Normal heart rate, its nervous control and the blood supply of the heart muscle.",
+  "genZNote": "The heart feeds itself first through two tiny arteries.",
+  "sections": [
+    {
+      "id": "heart-rate",
+      "heading": "Heart Rate",
+      "bullets": [
+        "Normal resting rate 60–100 beats per minute.",
+        "Tachycardia above 100; bradycardia below 60.",
+        "Sympathetic stimulation raises rate; vagal stimulation lowers it."
+      ]
+    },
+    {
+      "id": "coronary-circulation",
+      "heading": "Coronary Circulation",
+      "bullets": [
+        "Right and left coronary arteries arise from the aorta.",
+        "Most left coronary flow occurs during diastole.",
+        "Venous blood drains via the coronary sinus into the right atrium."
+      ]
+    },
+    {
+      "id": "clinical-links",
+      "heading": "Clinical Links",
+      "bullets": [
+        "Angina — chest pain due to inadequate coronary flow.",
+        "Myocardial infarction — death of heart muscle."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Heart rate is the number of beats per minute, and coronary circulation is the blood supply of the myocardium.",
+    "keyFacts": [
+      "Coronary flow is about 5% of cardiac output.",
+      "Vagus slows the heart; sympathetic speeds it up."
+    ],
+    "keyTerms": [
+      "Tachycardia",
+      "Bradycardia",
+      "Coronary artery",
+      "Coronary sinus",
+      "Angina"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Coronary sinus opens into the right atrium."
+    ],
+    "commonTraps": [
+      "Coronary arteries fill in diastole, not in systole."
+    ],
+    "mustRemember": [
+      "Heart rate 60–100; coronary flow in diastole."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "phys-receptors",
+  "subjectId": "physiology",
+  "syllabusOrder": 7,
+  "title": "Receptors",
+  "shortDescription": "Sensory receptors — types, properties and how a stimulus becomes a nerve signal.",
+  "genZNote": "Receptors are the body's sensors: each one listens for a specific kind of change.",
+  "sections": [
+    {
+      "id": "classification-by-stimulus",
+      "heading": "Classification by Stimulus",
+      "bullets": [
+        "Mechanoreceptors — touch, pressure, stretch.",
+        "Thermoreceptors — temperature.",
+        "Nociceptors — pain.",
+        "Chemoreceptors — chemicals (O2, CO2, taste, smell).",
+        "Photoreceptors — light."
+      ]
+    },
+    {
+      "id": "classification-by-location",
+      "heading": "Classification by Location",
+      "bullets": [
+        "Exteroceptors, interoceptors and proprioceptors."
+      ]
+    },
+    {
+      "id": "properties",
+      "heading": "Properties",
+      "bullets": [
+        "Specificity to one type of stimulus.",
+        "Generator potential converts stimulus to a signal.",
+        "Adaptation — reduced response to constant stimulus."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "A receptor is a specialised structure that detects a stimulus and converts it into a nerve impulse.",
+    "keyFacts": [
+      "Pacinian corpuscles adapt rapidly.",
+      "Pain receptors adapt very little.",
+      "Proprioceptors sense position of body parts."
+    ],
+    "keyTerms": [
+      "Mechanoreceptor",
+      "Nociceptor",
+      "Adaptation",
+      "Generator potential",
+      "Proprioceptor"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Nociceptors show minimal adaptation."
+    ],
+    "commonTraps": [
+      "Interoceptors sense internal state; exteroceptors sense the outside."
+    ],
+    "mustRemember": [
+      "Stimulus, receptor, generator potential, impulse."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

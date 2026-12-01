@@ -1,0 +1,94 @@
+{
+  "id": "phys-kidney-function-and-formation-of-urine",
+  "subjectId": "physiology",
+  "syllabusOrder": 13,
+  "title": "Kidney Function and Formation of Urine",
+  "shortDescription": "Nephron processes: filtration, reabsorption, secretion, concentration of urine and kidney hormones.",
+  "genZNote": "The kidney filters 180 litres a day and gives back all but about 1.5 — here's how.",
+  "sections": [
+    {
+      "id": "functions-of-the-kidney",
+      "heading": "Functions of the Kidney",
+      "bullets": [
+        "Excretion of wastes, regulation of water, electrolytes and pH, blood pressure control (renin), erythropoietin and vitamin D activation."
+      ]
+    },
+    {
+      "id": "glomerular-filtration",
+      "heading": "Glomerular Filtration",
+      "bullets": [
+        "GFR about 125 mL/min (about 180 L/day).",
+        "Filtration barrier: capillary endothelium, basement membrane and podocytes.",
+        "Proteins and cells normally do not cross."
+      ]
+    },
+    {
+      "id": "tubular-processes",
+      "heading": "Tubular Processes",
+      "table": {
+        "columnHeaders": [
+          "Main action"
+        ],
+        "rows": [
+          [
+            "Proximal tubule",
+            "Reabsorbs about 65% of filtrate, all glucose and amino acids"
+          ],
+          [
+            "Loop of Henle",
+            "Countercurrent multiplier creates a concentrated medulla"
+          ],
+          [
+            "Distal tubule and collecting duct",
+            "Fine control by aldosterone and ADH; secretion of H+ and K+"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "urine",
+      "heading": "Urine",
+      "bullets": [
+        "Volume about 1–1.5 L/day; mostly water with urea, creatinine and salts.",
+        "Renal threshold for glucose is about 180 mg/dL — above it glucose appears in urine."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Urine is formed by glomerular filtration, tubular reabsorption and tubular secretion in the nephron.",
+    "keyFacts": [
+      "ADH increases water reabsorption in the collecting duct.",
+      "Aldosterone increases sodium reabsorption and potassium secretion.",
+      "Juxtaglomerular cells secrete renin."
+    ],
+    "keyTerms": [
+      "GFR",
+      "Nephron",
+      "Countercurrent mechanism",
+      "ADH",
+      "Aldosterone",
+      "Renal threshold"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "GFR about 125 mL/min; glucose threshold about 180 mg/dL."
+    ],
+    "commonTraps": [
+      "Filtration is not selective; reabsorption is."
+    ],
+    "mustRemember": [
+      "Filter, reabsorb, secrete, concentrate."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

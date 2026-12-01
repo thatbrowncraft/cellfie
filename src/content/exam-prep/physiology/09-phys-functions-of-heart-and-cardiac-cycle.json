@@ -1,0 +1,112 @@
+{
+  "id": "phys-functions-of-heart-and-cardiac-cycle",
+  "subjectId": "physiology",
+  "syllabusOrder": 9,
+  "title": "Functions of the Heart and the Cardiac Cycle",
+  "shortDescription": "Events of one heartbeat, heart sounds and the numbers behind cardiac output.",
+  "genZNote": "One beat, seven phases, two sounds: lub-dub decoded.",
+  "sections": [
+    {
+      "id": "functions",
+      "heading": "Functions",
+      "bullets": [
+        "Pumps blood to lungs (pulmonary circulation) and body (systemic circulation).",
+        "Maintains blood pressure and delivery of oxygen and nutrients."
+      ]
+    },
+    {
+      "id": "cardiac-cycle-at-75-beats-min-0-8-s",
+      "heading": "Cardiac Cycle (at 75 beats/min = 0.8 s)",
+      "bullets": [
+        "Atrial systole.",
+        "Isovolumetric contraction (all valves closed).",
+        "Ejection (rapid, then reduced).",
+        "Isovolumetric relaxation.",
+        "Rapid and then slow ventricular filling."
+      ]
+    },
+    {
+      "id": "heart-sounds",
+      "heading": "Heart Sounds",
+      "bullets": [
+        "First sound (lub): closure of the AV valves, start of ventricular systole.",
+        "Second sound (dup): closure of the aortic and pulmonary valves, start of diastole."
+      ]
+    },
+    {
+      "id": "key-values",
+      "heading": "Key Values",
+      "table": {
+        "columnHeaders": [
+          "Approx. value"
+        ],
+        "rows": [
+          [
+            "Stroke volume",
+            "70 mL"
+          ],
+          [
+            "End-diastolic volume",
+            "120–130 mL"
+          ],
+          [
+            "End-systolic volume",
+            "50–60 mL"
+          ],
+          [
+            "Ejection fraction",
+            "55–65%"
+          ],
+          [
+            "Cardiac output = SV × HR",
+            "About 5 L/min"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "frank-starling-law",
+      "heading": "Frank–Starling Law",
+      "bullets": [
+        "Greater filling of the ventricle gives a stronger contraction, up to a limit."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The cardiac cycle is the sequence of electrical and mechanical events in one heartbeat.",
+    "keyFacts": [
+      "Ventricular filling is mostly passive.",
+      "Cardiac output is about 5 L/min at rest.",
+      "Ejection fraction is stroke volume divided by end-diastolic volume."
+    ],
+    "keyTerms": [
+      "Systole",
+      "Diastole",
+      "Stroke volume",
+      "Cardiac output",
+      "Ejection fraction",
+      "Frank–Starling law"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "S1 = AV valves close; S2 = semilunar valves close."
+    ],
+    "commonTraps": [
+      "Systole is contraction, diastole is relaxation — not the reverse."
+    ],
+    "mustRemember": [
+      "CO = SV × HR; S1 AV, S2 semilunar."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

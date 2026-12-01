@@ -1,0 +1,64 @@
+{
+  "id": "phys-puberty",
+  "subjectId": "physiology",
+  "syllabusOrder": 21,
+  "title": "Puberty",
+  "shortDescription": "Hormonal changes that bring on sexual maturity in boys and girls.",
+  "genZNote": "Puberty is the hormone remix of growing up.",
+  "sections": [
+    {
+      "id": "hormonal-trigger",
+      "heading": "Hormonal Trigger",
+      "bullets": [
+        "Hypothalamus increases GnRH pulses.",
+        "Pituitary releases FSH and LH.",
+        "Gonads produce testosterone or oestrogen."
+      ]
+    },
+    {
+      "id": "changes",
+      "heading": "Changes",
+      "bullets": [
+        "Boys: testicular growth, deep voice, facial hair, sperm production.",
+        "Girls: breast development, menarche, widening of hips.",
+        "Growth spurt in both sexes."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Puberty is the period when the reproductive system matures under gonadotrophin control.",
+    "keyFacts": [
+      "Menarche is the first menstrual period.",
+      "GnRH stimulates FSH and LH release.",
+      "Testosterone drives male secondary sexual characters."
+    ],
+    "keyTerms": [
+      "GnRH",
+      "FSH",
+      "LH",
+      "Menarche",
+      "Secondary sexual characters"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Hypothalamus → pituitary → gonads."
+    ],
+    "commonTraps": [
+      "Puberty onset varies; there is no single exact age."
+    ],
+    "mustRemember": [
+      "GnRH, FSH/LH, sex steroids."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

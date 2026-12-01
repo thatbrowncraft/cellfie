@@ -1,0 +1,107 @@
+{
+  "id": "phys-respiration-mechanism-and-lung-volumes",
+  "subjectId": "physiology",
+  "syllabusOrder": 19,
+  "title": "Mechanism and Regulation of Respiration, Lung Volumes and Tests",
+  "shortDescription": "Breathing mechanics, control of breathing and spirometry values.",
+  "genZNote": "Breathing is a pressure game — and spirometry keeps the score.",
+  "sections": [
+    {
+      "id": "mechanism",
+      "heading": "Mechanism",
+      "bullets": [
+        "Inspiration: diaphragm and external intercostals contract; chest enlarges, pressure falls.",
+        "Expiration at rest is passive recoil.",
+        "Intrapleural pressure stays negative."
+      ]
+    },
+    {
+      "id": "regulation",
+      "heading": "Regulation",
+      "bullets": [
+        "Medullary respiratory centres set the rhythm.",
+        "Pneumotaxic and apneustic centres in the pons modulate it.",
+        "CO2 and H+ via central chemoreceptors; low O2 via carotid and aortic bodies."
+      ]
+    },
+    {
+      "id": "lung-volumes",
+      "heading": "Lung Volumes",
+      "table": {
+        "columnHeaders": [
+          "Approx. volume"
+        ],
+        "rows": [
+          [
+            "Tidal volume (TV)",
+            "500 mL"
+          ],
+          [
+            "Inspiratory reserve volume (IRV)",
+            "About 3000 mL"
+          ],
+          [
+            "Expiratory reserve volume (ERV)",
+            "About 1100 mL"
+          ],
+          [
+            "Residual volume (RV)",
+            "About 1200 mL"
+          ],
+          [
+            "Vital capacity (VC = TV + IRV + ERV)",
+            "About 4600 mL"
+          ],
+          [
+            "Total lung capacity (TLC)",
+            "About 5800 mL"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tests",
+      "heading": "Tests",
+      "bullets": [
+        "Spirometry measures volumes and flow.",
+        "FEV1/FVC ratio is reduced in obstructive disease."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Respiration is regulated by brain centres and chemoreceptors; lung volumes are measured by spirometry.",
+    "keyFacts": [
+      "Residual volume cannot be measured by simple spirometry.",
+      "Vital capacity = TV + IRV + ERV.",
+      "CO2 is the main chemical drive for breathing."
+    ],
+    "keyTerms": [
+      "Tidal volume",
+      "Vital capacity",
+      "Residual volume",
+      "Spirometer",
+      "FEV1"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Normal TV is 500 mL; VC about 4.6 L."
+    ],
+    "commonTraps": [
+      "Spirometry cannot measure residual volume or TLC directly."
+    ],
+    "mustRemember": [
+      "TV 500, VC 4600, RV 1200, TLC 5800 (approximate)."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

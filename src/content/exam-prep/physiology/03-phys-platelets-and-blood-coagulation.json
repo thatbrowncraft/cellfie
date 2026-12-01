@@ -1,0 +1,73 @@
+{
+  "id": "phys-platelets-and-blood-coagulation",
+  "subjectId": "physiology",
+  "syllabusOrder": 3,
+  "title": "Platelets and Blood Coagulation",
+  "shortDescription": "How platelets and clotting factors stop bleeding — platelet plug, cascade and fibrin clot.",
+  "genZNote": "A cut is a three-step emergency: spasm, plug, clot.",
+  "sections": [
+    {
+      "id": "platelets",
+      "heading": "Platelets",
+      "bullets": [
+        "Small cell fragments from megakaryocytes.",
+        "Count about 1.5–4 lakh per microlitre; lifespan 7–10 days.",
+        "Form the platelet plug at injured vessels."
+      ]
+    },
+    {
+      "id": "steps-of-haemostasis",
+      "heading": "Steps of Haemostasis",
+      "bullets": [
+        "Vascular spasm.",
+        "Platelet plug formation.",
+        "Coagulation — fibrin clot formation."
+      ]
+    },
+    {
+      "id": "coagulation-cascade",
+      "heading": "Coagulation Cascade",
+      "bullets": [
+        "Intrinsic and extrinsic pathways converge on factor X.",
+        "Prothrombin becomes thrombin; thrombin converts fibrinogen to fibrin.",
+        "Calcium and vitamin K are needed (vitamin K for factors II, VII, IX, X)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Haemostasis is the process by which platelets and clotting factors seal an injured blood vessel.",
+    "keyFacts": [
+      "Haemophilia A is factor VIII deficiency; haemophilia B is factor IX deficiency.",
+      "Heparin is a natural anticoagulant.",
+      "Platelets are called thrombocytes."
+    ],
+    "keyTerms": [
+      "Thrombocyte",
+      "Megakaryocyte",
+      "Thrombin",
+      "Fibrin",
+      "Vitamin K"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Vitamin K-dependent factors: II, VII, IX, X."
+    ],
+    "commonTraps": [
+      "Platelets are cell fragments, not whole cells."
+    ],
+    "mustRemember": [
+      "Spasm, plug, clot."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

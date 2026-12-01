@@ -1,0 +1,100 @@
+{
+  "id": "phys-neuron-and-action-potential",
+  "subjectId": "physiology",
+  "syllabusOrder": 5,
+  "title": "Neuron and Action Potential",
+  "shortDescription": "Parts and types of neurons, resting potential, the action potential and how impulses travel.",
+  "genZNote": "A neuron is a wire that fires only when the voltage crosses the line.",
+  "sections": [
+    {
+      "id": "neuron-structure",
+      "heading": "Neuron Structure",
+      "bullets": [
+        "Cell body (soma), dendrites (receive), axon (conducts), axon terminals (release transmitter).",
+        "Myelin sheath is formed by Schwann cells in the PNS and oligodendrocytes in the CNS.",
+        "Types: unipolar, bipolar, multipolar."
+      ]
+    },
+    {
+      "id": "resting-membrane-potential",
+      "heading": "Resting Membrane Potential",
+      "bullets": [
+        "About −70 mV in neurons.",
+        "Maintained by K+ leak channels and the Na+/K+ pump (3 Na+ out, 2 K+ in)."
+      ]
+    },
+    {
+      "id": "action-potential",
+      "heading": "Action Potential",
+      "table": {
+        "columnHeaders": [
+          "Event"
+        ],
+        "rows": [
+          [
+            "Depolarisation",
+            "Threshold (about −55 mV) opens Na+ channels; Na+ rushes in"
+          ],
+          [
+            "Repolarisation",
+            "Na+ channels close; K+ leaves the cell"
+          ],
+          [
+            "Hyperpolarisation",
+            "Brief overshoot below resting level"
+          ],
+          [
+            "Refractory period",
+            "Absolute: no new impulse; relative: needs stronger stimulus"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conduction-and-synapse",
+      "heading": "Conduction and Synapse",
+      "bullets": [
+        "Action potentials obey the all-or-none law.",
+        "Myelinated fibres conduct by saltatory conduction (jumping between nodes of Ranvier) — faster.",
+        "At the synapse, neurotransmitter release is triggered by Ca2+ entry."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The action potential is a rapid, self-propagating change in membrane potential that carries nerve impulses.",
+    "keyFacts": [
+      "Na+ influx causes depolarisation; K+ efflux causes repolarisation.",
+      "Saltatory conduction is faster and saves energy.",
+      "Larger and myelinated fibres conduct faster."
+    ],
+    "keyTerms": [
+      "Resting potential",
+      "Threshold",
+      "Depolarisation",
+      "Node of Ranvier",
+      "Synapse",
+      "Refractory period"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Resting potential is about −70 mV; threshold about −55 mV."
+    ],
+    "commonTraps": [
+      "Do not mix up Na+ (depolarisation) and K+ (repolarisation)."
+    ],
+    "mustRemember": [
+      "Rest, threshold, Na in, K out, recover."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

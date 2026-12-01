@@ -1,0 +1,101 @@
+{
+  "id": "phys-structure-of-eye-and-formation-of-image",
+  "subjectId": "physiology",
+  "syllabusOrder": 16,
+  "title": "Structure of the Eye and Formation of Image",
+  "shortDescription": "Optics of the eye, accommodation, retinal photoreceptors and common refractive errors.",
+  "genZNote": "The eye is a camera that focuses on the retina — and fixes its own focus.",
+  "sections": [
+    {
+      "id": "image-formation",
+      "heading": "Image Formation",
+      "bullets": [
+        "Light is refracted mainly by the cornea, then by the lens.",
+        "A real, inverted, diminished image forms on the retina; the brain corrects the orientation."
+      ]
+    },
+    {
+      "id": "accommodation",
+      "heading": "Accommodation",
+      "bullets": [
+        "For near vision the ciliary muscle contracts, suspensory ligaments relax, the lens becomes thicker and pupils constrict."
+      ]
+    },
+    {
+      "id": "photoreceptors",
+      "heading": "Photoreceptors",
+      "bullets": [
+        "Rods — dim light and peripheral vision; contain rhodopsin (needs vitamin A).",
+        "Cones — colour and sharp central vision; concentrated at the fovea."
+      ]
+    },
+    {
+      "id": "refractive-errors",
+      "heading": "Refractive Errors",
+      "table": {
+        "columnHeaders": [
+          "Defect",
+          "Correction"
+        ],
+        "rows": [
+          [
+            "Myopia",
+            "Image in front of retina",
+            "Concave lens"
+          ],
+          [
+            "Hypermetropia",
+            "Image behind retina",
+            "Convex lens"
+          ],
+          [
+            "Astigmatism",
+            "Uneven corneal curvature",
+            "Cylindrical lens"
+          ],
+          [
+            "Presbyopia",
+            "Loss of accommodation with age",
+            "Convex (reading) lens"
+          ]
+        ]
+      }
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The eye focuses light on the retina where photoreceptors convert it into nerve signals.",
+    "keyFacts": [
+      "Cornea provides most of the eye's refraction.",
+      "Vitamin A deficiency causes night blindness.",
+      "Fovea has only cones and gives the sharpest vision."
+    ],
+    "keyTerms": [
+      "Accommodation",
+      "Rhodopsin",
+      "Fovea",
+      "Myopia",
+      "Presbyopia"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Myopia: concave lens; hypermetropia: convex lens."
+    ],
+    "commonTraps": [
+      "The lens fine-tunes focus, but the cornea does most of the bending."
+    ],
+    "mustRemember": [
+      "Cornea, lens, retina, rods and cones."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

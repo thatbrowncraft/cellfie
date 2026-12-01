@@ -1,0 +1,101 @@
+{
+  "id": "phys-rbc-and-wbc",
+  "subjectId": "physiology",
+  "syllabusOrder": 2,
+  "title": "RBC and WBC: Morphology, Function, Fate and Development",
+  "shortDescription": "Red cells and white cells — shape, numbers, functions, lifespan and how they are made.",
+  "genZNote": "Red cells carry the oxygen; white cells carry the grudge against germs.",
+  "sections": [
+    {
+      "id": "red-blood-cells",
+      "heading": "Red Blood Cells",
+      "bullets": [
+        "Biconcave, non-nucleated discs with haemoglobin.",
+        "Count about 4.5–5.5 million per microlitre.",
+        "Made in red bone marrow (erythropoiesis) under erythropoietin.",
+        "Lifespan about 120 days; destroyed by macrophages in spleen and liver."
+      ]
+    },
+    {
+      "id": "white-blood-cells",
+      "heading": "White Blood Cells",
+      "table": {
+        "columnHeaders": [
+          "Approx. %",
+          "Main role"
+        ],
+        "rows": [
+          [
+            "Neutrophil",
+            "40–70",
+            "Phagocytosis of bacteria"
+          ],
+          [
+            "Lymphocyte",
+            "20–40",
+            "Immunity (B and T cells)"
+          ],
+          [
+            "Monocyte",
+            "2–8",
+            "Becomes macrophage"
+          ],
+          [
+            "Eosinophil",
+            "1–4",
+            "Allergy and parasites"
+          ],
+          [
+            "Basophil",
+            "<1",
+            "Heparin and histamine release"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "development",
+      "heading": "Development",
+      "bullets": [
+        "Haemopoietic stem cells give myeloid and lymphoid lines.",
+        "Total WBC count is about 4,000–11,000 per microlitre."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "RBCs carry oxygen and WBCs defend the body; both arise from bone-marrow stem cells and have defined lifespans.",
+    "keyFacts": [
+      "RBC lifespan is about 120 days.",
+      "Neutrophils are the commonest WBC.",
+      "Erythropoietin is produced mainly by the kidney."
+    ],
+    "keyTerms": [
+      "Erythropoiesis",
+      "Erythropoietin",
+      "Neutrophil",
+      "Lymphocyte",
+      "Macrophage"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Order of abundance: Neutrophils, Lymphocytes, Monocytes, Eosinophils, Basophils."
+    ],
+    "commonTraps": [
+      "RBCs lack a nucleus, but WBCs have one."
+    ],
+    "mustRemember": [
+      "120 days for RBC; 4,000–11,000 per µL for WBC."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

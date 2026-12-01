@@ -1,0 +1,79 @@
+{
+  "id": "phys-blood-pressure",
+  "subjectId": "physiology",
+  "syllabusOrder": 10,
+  "title": "Blood Pressure",
+  "shortDescription": "Definition, normal values, determinants, regulation and measurement of arterial blood pressure.",
+  "genZNote": "Blood pressure is flow times resistance — everything else is regulation.",
+  "sections": [
+    {
+      "id": "definitions-and-values",
+      "heading": "Definitions and Values",
+      "bullets": [
+        "Systolic about 120 mmHg; diastolic about 80 mmHg.",
+        "Pulse pressure = systolic − diastolic (about 40 mmHg).",
+        "Mean arterial pressure ≈ diastolic + one-third of pulse pressure."
+      ]
+    },
+    {
+      "id": "determinants",
+      "heading": "Determinants",
+      "bullets": [
+        "Cardiac output, peripheral resistance, blood volume, blood viscosity and elasticity of arteries.",
+        "Arterioles are the main site of resistance."
+      ]
+    },
+    {
+      "id": "regulation",
+      "heading": "Regulation",
+      "bullets": [
+        "Short term: baroreceptors in the carotid sinus and aortic arch, chemoreceptors.",
+        "Long term: renin–angiotensin–aldosterone system, ADH and kidney control of fluid volume."
+      ]
+    },
+    {
+      "id": "measurement",
+      "heading": "Measurement",
+      "bullets": [
+        "Sphygmomanometer with a stethoscope (auscultatory method).",
+        "Korotkoff sounds: first sound = systolic; disappearance = diastolic.",
+        "Hypertension is generally defined as 140/90 mmHg or above."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Blood pressure is the lateral force exerted by blood on the arterial wall, controlled by nervous and hormonal mechanisms.",
+    "keyFacts": [
+      "Peripheral resistance mainly raises diastolic pressure.",
+      "Baroreceptors respond to a rise in pressure by slowing the heart."
+    ],
+    "keyTerms": [
+      "Systolic pressure",
+      "Diastolic pressure",
+      "Pulse pressure",
+      "Baroreceptor",
+      "Korotkoff sounds"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "MAP = DP + ⅓ PP."
+    ],
+    "commonTraps": [
+      "Carotid sinus is sensory via glossopharyngeal nerve; aortic arch via vagus."
+    ],
+    "mustRemember": [
+      "120/80, MAP, baroreceptors, RAAS."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

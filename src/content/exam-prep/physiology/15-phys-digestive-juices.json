@@ -1,0 +1,91 @@
+{
+  "id": "phys-digestive-juices",
+  "subjectId": "physiology",
+  "syllabusOrder": 15,
+  "title": "Digestive Juices and Their Functions",
+  "shortDescription": "Saliva, gastric, pancreatic, intestinal juice and bile — what each contains and does.",
+  "genZNote": "Five fluids, five jobs: wet, acidify, neutralise, finish, emulsify.",
+  "sections": [
+    {
+      "id": "overview",
+      "heading": "Overview",
+      "table": {
+        "columnHeaders": [
+          "Key contents",
+          "Main role"
+        ],
+        "rows": [
+          [
+            "Saliva",
+            "Amylase, mucin, lysozyme",
+            "Starch digestion begins; lubrication"
+          ],
+          [
+            "Gastric juice",
+            "HCl, pepsinogen, intrinsic factor, mucus",
+            "Protein digestion starts; kills microbes"
+          ],
+          [
+            "Pancreatic juice",
+            "Bicarbonate, amylase, lipase, trypsinogen",
+            "Neutralises acid; digests all food groups"
+          ],
+          [
+            "Intestinal juice",
+            "Enterokinase, peptidases, disaccharidases",
+            "Final digestion"
+          ],
+          [
+            "Bile",
+            "Bile salts, bilirubin, cholesterol",
+            "Emulsifies fats (no enzymes)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "controls",
+      "heading": "Controls",
+      "bullets": [
+        "Secretin and CCK stimulate pancreatic and bile flow.",
+        "Gastrin stimulates gastric acid."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Digestive juices are secretions containing enzymes, acid, alkali or salts that break down food.",
+    "keyFacts": [
+      "Salivary amylase is also called ptyalin.",
+      "Parietal cells secrete HCl and intrinsic factor.",
+      "Bile has no digestive enzymes."
+    ],
+    "keyTerms": [
+      "Amylase",
+      "Pepsinogen",
+      "Intrinsic factor",
+      "Bile salts",
+      "Enterokinase"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Intrinsic factor is needed for vitamin B12 absorption."
+    ],
+    "commonTraps": [
+      "Bile emulsifies fats; it does not digest them chemically."
+    ],
+    "mustRemember": [
+      "Saliva, gastric, pancreatic, intestinal, bile."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

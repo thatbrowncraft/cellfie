@@ -1,0 +1,74 @@
+{
+  "id": "phys-physiology-of-hearing",
+  "subjectId": "physiology",
+  "syllabusOrder": 17,
+  "title": "Physiology of Hearing",
+  "shortDescription": "How sound travels from the ear canal to the auditory cortex and how hearing is tested.",
+  "genZNote": "Air vibrations to fluid waves to nerve signals — the ear is a three-stage translator.",
+  "sections": [
+    {
+      "id": "pathway-of-sound",
+      "heading": "Pathway of Sound",
+      "bullets": [
+        "Pinna and external auditory meatus → tympanic membrane → malleus, incus, stapes.",
+        "Stapes pushes on the oval window → perilymph waves in the cochlea.",
+        "Basilar membrane vibrates; hair cells of the organ of Corti are stimulated.",
+        "Cochlear nerve (VIII) → brainstem → auditory cortex in the temporal lobe."
+      ]
+    },
+    {
+      "id": "key-points",
+      "heading": "Key Points",
+      "bullets": [
+        "Ossicles amplify sound and match air to fluid impedance.",
+        "Human hearing range is about 20–20,000 Hz.",
+        "High frequencies stimulate the base of the cochlea; low frequencies the apex.",
+        "Eustachian tube equalises middle-ear pressure."
+      ]
+    },
+    {
+      "id": "hearing-loss-and-tests",
+      "heading": "Hearing Loss and Tests",
+      "bullets": [
+        "Conductive loss — outer or middle ear; sensorineural loss — cochlea or nerve.",
+        "Rinne and Weber tuning-fork tests distinguish the types."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Hearing is the conversion of sound waves into nerve impulses by the outer, middle and inner ear.",
+    "keyFacts": [
+      "Organ of Corti contains the auditory receptor hair cells.",
+      "Primary auditory cortex lies in the temporal lobe."
+    ],
+    "keyTerms": [
+      "Ossicles",
+      "Cochlea",
+      "Organ of Corti",
+      "Basilar membrane",
+      "Rinne test",
+      "Weber test"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Base of cochlea = high pitch; apex = low pitch."
+    ],
+    "commonTraps": [
+      "Hearing uses the cochlea; balance uses the semicircular canals and vestibule."
+    ],
+    "mustRemember": [
+      "Canal, drum, ossicles, oval window, cochlea, nerve."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}

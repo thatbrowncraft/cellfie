@@ -1,0 +1,71 @@
+{
+  "id": "phys-micturition",
+  "subjectId": "physiology",
+  "syllabusOrder": 14,
+  "title": "Micturition",
+  "shortDescription": "The reflex of urination — bladder filling, nerve control and emptying.",
+  "genZNote": "A reflex with a veto: your brain decides when to let it happen.",
+  "sections": [
+    {
+      "id": "storage",
+      "heading": "Storage",
+      "bullets": [
+        "Sympathetic (hypogastric nerve) relaxes the detrusor and tightens the internal sphincter.",
+        "Bladder fills with only a small rise in pressure."
+      ]
+    },
+    {
+      "id": "emptying",
+      "heading": "Emptying",
+      "bullets": [
+        "Stretch receptors send signals to sacral cord (S2–S4).",
+        "Parasympathetic pelvic nerves contract the detrusor.",
+        "Internal sphincter opens; external sphincter relaxes under voluntary control (pudendal nerve)."
+      ]
+    },
+    {
+      "id": "control",
+      "heading": "Control",
+      "bullets": [
+        "Pontine micturition centre coordinates the reflex.",
+        "Bladder capacity about 400–600 mL."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Micturition is the reflex emptying of the urinary bladder, controlled by spinal reflex and higher centres.",
+    "keyFacts": [
+      "Detrusor is the bladder smooth muscle.",
+      "External sphincter is under voluntary control.",
+      "Spinal centre is S2–S4."
+    ],
+    "keyTerms": [
+      "Detrusor",
+      "Pelvic nerve",
+      "Pudendal nerve",
+      "Internal sphincter",
+      "Micturition reflex"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Pudendal nerve supplies the external urethral sphincter."
+    ],
+    "commonTraps": [
+      "Internal sphincter is involuntary; external sphincter is voluntary."
+    ],
+    "mustRemember": [
+      "Stretch, sacral reflex, detrusor contracts, sphincters relax."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Guyton and Hall Textbook of Medical Physiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Sembulingam's Essentials of Medical Physiology",
+      "kind": "educational"
+    }
+  ]
+}
