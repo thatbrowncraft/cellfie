@@ -39,6 +39,11 @@ export type ExamSubjectId =
   | 'human-anatomy'
   | 'healthcare-quality-accreditation'
   | 'food-safety-food-technology'
+  | 'physiology'
+  | 'biochemistry'
+  | 'pharmacology'
+  | 'pathology'
+  | 'microbiology'
 
 export interface ExamSubject {
   id: ExamSubjectId

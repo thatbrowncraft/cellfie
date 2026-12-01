@@ -104,6 +104,22 @@ const foodSafetyFoodTechnologyModules = import.meta.glob<{ default: unknown }>(
   { eager: true }
 )
 
+const physiologyModules = import.meta.glob<{ default: unknown }>('/src/content/exam-prep/physiology/*.json', {
+  eager: true
+})
+const biochemistryModules = import.meta.glob<{ default: unknown }>('/src/content/exam-prep/biochemistry/*.json', {
+  eager: true
+})
+const pharmacologyModules = import.meta.glob<{ default: unknown }>('/src/content/exam-prep/pharmacology/*.json', {
+  eager: true
+})
+const pathologyModules = import.meta.glob<{ default: unknown }>('/src/content/exam-prep/pathology/*.json', {
+  eager: true
+})
+const microbiologyModules = import.meta.glob<{ default: unknown }>('/src/content/exam-prep/microbiology/*.json', {
+  eager: true
+})
+
 export const CONSTITUTION_TOPICS: ExamTopic[] = loadTopics(constitutionModules, 'constitution-of-india')
 export const QUANTITATIVE_APTITUDE_TOPICS: ExamTopic[] = loadTopics(
   quantitativeAptitudeModules,
@@ -131,6 +147,12 @@ export const FOOD_SAFETY_FOOD_TECHNOLOGY_TOPICS: ExamTopic[] = loadTopics(
   'food-safety-food-technology'
 )
 
+export const PHYSIOLOGY_TOPICS: ExamTopic[] = loadTopics(physiologyModules, 'physiology')
+export const BIOCHEMISTRY_TOPICS: ExamTopic[] = loadTopics(biochemistryModules, 'biochemistry')
+export const PHARMACOLOGY_TOPICS: ExamTopic[] = loadTopics(pharmacologyModules, 'pharmacology')
+export const PATHOLOGY_TOPICS: ExamTopic[] = loadTopics(pathologyModules, 'pathology')
+export const MICROBIOLOGY_TOPICS: ExamTopic[] = loadTopics(microbiologyModules, 'microbiology')
+
 const SUBJECT_TOPICS: Record<ExamSubjectId, ExamTopic[]> = {
   'constitution-of-india': CONSTITUTION_TOPICS,
   'quantitative-aptitude': QUANTITATIVE_APTITUDE_TOPICS,
@@ -142,7 +164,12 @@ const SUBJECT_TOPICS: Record<ExamSubjectId, ExamTopic[]> = {
   iso: ISO_TOPICS,
   'human-anatomy': HUMAN_ANATOMY_TOPICS,
   'healthcare-quality-accreditation': HEALTHCARE_QUALITY_ACCREDITATION_TOPICS,
-  'food-safety-food-technology': FOOD_SAFETY_FOOD_TECHNOLOGY_TOPICS
+  'food-safety-food-technology': FOOD_SAFETY_FOOD_TECHNOLOGY_TOPICS,
+  physiology: PHYSIOLOGY_TOPICS,
+  biochemistry: BIOCHEMISTRY_TOPICS,
+  pharmacology: PHARMACOLOGY_TOPICS,
+  pathology: PATHOLOGY_TOPICS,
+  microbiology: MICROBIOLOGY_TOPICS
 }
 
 const SUBJECT_TOPICS_BY_ID: Record<ExamSubjectId, Map<string, ExamTopic>> = Object.fromEntries(

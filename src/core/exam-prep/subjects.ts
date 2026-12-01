@@ -105,6 +105,46 @@ export const EXAM_SUBJECTS: ExamSubject[] = [
       'Food laws and FSSAI to dairy science and processing technology \u2014 the full technical syllabus in ten units, with tables, exam facts and MCQs for every topic.',
     genZNote: 'From the label on your chips to the law behind it \u2014 this is the whole farm-to-fork story, no cap, and every unit is exam-ready.',
     icon: 'ForkKnife'
+  },
+  {
+    id: 'physiology',
+    title: 'Physiology',
+    shortDescription:
+      'Blood, heart, nerves, digestion, respiration and reproduction \u2014 how the body actually works, taught as short topics with quick revision and exam focus.',
+    genZNote: "Anatomy is the map. Physiology is the traffic \u2014 and the reason anything moves.",
+    icon: 'Heartbeat'
+  },
+  {
+    id: 'biochemistry',
+    title: 'Biochemistry',
+    shortDescription:
+      'Clinical enzymes, glucose tests, function tests and body-fluid chemistry \u2014 the lab-bench side of the body\u2019s chemistry, broken into study-sized topics.',
+    genZNote: "Every report number is a chemical story. This is you learning to read it.",
+    icon: 'Flask'
+  },
+  {
+    id: 'pharmacology',
+    title: 'Pharmacology',
+    shortDescription:
+      'General pharmacology to experimental techniques \u2014 drug actions, classes, uses and lab methods, organised unit by unit with exam facts for each topic.',
+    genZNote: "Drugs are just keys. Learn which locks they fit and the questions answer themselves.",
+    icon: 'Pill'
+  },
+  {
+    id: 'pathology',
+    title: 'Pathology',
+    shortDescription:
+      'Blood tests, urine and stool checks, tissue processing, staining and cytology \u2014 hands-on techniques explained step by step with exam focus.',
+    genZNote: "Behind every diagnosis is a slide somebody prepared properly. Now that somebody is you.",
+    icon: 'Microscope'
+  },
+  {
+    id: 'microbiology',
+    title: 'Microbiology',
+    shortDescription:
+      'Bacteria, viruses, fungi, parasites and the immune system \u2014 organised into units with quick revision and the traps exams love to set.',
+    genZNote: "Tiny things, big marks \u2014 know the culprit, the clue and the culture.",
+    icon: 'Bug'
   }
 ]
 
