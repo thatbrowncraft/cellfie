@@ -24,7 +24,7 @@ interface TopicGroupDef {
 }
 
 const HUMAN_ANATOMY_GROUPS: TopicGroupDef[] = [
-  { label: 'Foundations', topicIds: ['anatomy-overview', 'anatomical-terminology'] },
+  { label: 'Foundations', topicIds: ['anatomy-overview', 'anatomical-terminology', 'branches-of-anatomy', 'introduction-to-tissues'] },
   {
     label: 'Body Systems',
     topicIds: [
@@ -45,6 +45,17 @@ const HUMAN_ANATOMY_GROUPS: TopicGroupDef[] = [
     label: 'Organs & Senses',
     topicIds: ['major-internal-organs', 'eye', 'ear', 'nose-olfactory-system', 'tongue-taste']
   },
+  { label: 'Skeleton & Joints in Detail', topicIds: ['bones-number-type-classification', 'bone-identification-side-determination', 'joints-classification-and-types'] },
+  { label: 'Muscles & Abdomen', topicIds: ['muscle-groups-study', 'disposition-of-viscera-in-abdomen', 'peritoneal-cavity-introduction', 'abdominal-quadrants-and-regions'] },
+  { label: 'Blood Vessels', topicIds: ['arterial-and-venous-system-of-the-body'] },
+  { label: 'X-Ray Identification', topicIds: ['xray-upper-limb', 'xray-lower-limb', 'xray-thorax', 'xray-abdomen', 'xray-head-and-neck'] },
+  { label: 'Histology Techniques', topicIds: ['histology-introduction', 'general-features-of-cell', 'collection-of-tissue', 'microtomes-and-sectioning', 'slide-identification', 'various-stains-and-methods', 'histology-instruments', 'types-of-microscopes-and-maintenance'] },
+  { label: 'Embalming', topicIds: ['embalming-introduction', 'pre-embalming-assessment-of-body', 'embalming-methods-and-techniques', 'embalming-in-various-diseases', 'embalming-errors-and-complications', 'factors-affecting-embalming', 'preservation-of-embalmed-body', 'dead-body-donation-and-importance', 'embalming-records'] },
+  { label: 'Museum', topicIds: ['museum-collection-of-specimens', 'museum-solutions-and-methods', 'museum-mounting-of-specimens', 'museum-instruments-and-jars', 'museum-division-and-arrangement-of-specimens', 'museum-labelling-catalogue-and-visit', 'museum-planning-and-arrangement'] },
+  { label: 'Articulation of Skeleton', topicIds: ['articulation-arrangement-and-maintenance-of-bones', 'articulation-of-bones-to-form-skeleton', 'bone-store'] },
+  { label: 'Mummification & Maceration', topicIds: ['mummification-need-and-historical-aspects', 'methods-of-mummification', 'methods-of-maceration'] },
+  { label: 'Medico-Legal & Genetic Work', topicIds: ['medicolegal-correspondence-and-record-work', 'identification-of-age-sex-species-and-race', 'genetic-lab-maintenance-cleanliness-sterilization'] },
+  { label: 'Dissection Hall Management', topicIds: ['dissection-hall-cleanliness', 'preservation-of-viscera', 'disposal-of-decomposed-bodies', 'dissection-instruments'] },
   { label: 'Final Revision', topicIds: ['human-anatomy-quick-revision'] }
 ]
 
@@ -131,6 +142,185 @@ const FOOD_SAFETY_GROUPS: TopicGroupDef[] = [
   },
 ]
 
+const PHYSIOLOGY_GROUPS: TopicGroupDef[] = [
+  {
+    label: 'Unit 01 \u00b7 Blood',
+    topicIds: ['phys-blood-composition-and-function', 'phys-rbc-and-wbc', 'phys-platelets-and-blood-coagulation']
+  },
+  {
+    label: 'Unit 02 \u00b7 Muscles & Nerve Physiology',
+    topicIds: ['phys-muscle-types-structure-properties-function', 'phys-neuron-and-action-potential', 'phys-reflexes-and-reflex-arc', 'phys-receptors', 'phys-sensation']
+  },
+  {
+    label: 'Unit 03 \u00b7 Cardiovascular System',
+    topicIds: ['phys-functions-of-heart-and-cardiac-cycle', 'phys-blood-pressure', 'phys-cardiac-impulse-and-ecg', 'phys-heart-rate-and-coronary-circulation']
+  },
+  {
+    label: 'Unit 04 \u00b7 Excretory System',
+    topicIds: ['phys-kidney-function-and-formation-of-urine', 'phys-micturition']
+  },
+  {
+    label: 'Unit 05 \u00b7 Digestive System',
+    topicIds: ['phys-digestive-juices']
+  },
+  {
+    label: 'Unit 06 \u00b7 Special Senses',
+    topicIds: ['phys-structure-of-eye-and-formation-of-image', 'phys-physiology-of-hearing']
+  },
+  {
+    label: 'Unit 07 \u00b7 Central Nervous System',
+    topicIds: ['phys-cns-functional-areas']
+  },
+  {
+    label: 'Unit 08 \u00b7 Respiratory System',
+    topicIds: ['phys-respiration-mechanism-and-lung-volumes', 'phys-transport-of-oxygen-and-carbon-dioxide']
+  },
+  {
+    label: 'Unit 09 \u00b7 Reproductive System',
+    topicIds: ['phys-puberty', 'phys-physiology-of-testis']
+  },
+]
+
+const BIOCHEMISTRY_GROUPS: TopicGroupDef[] = [
+  {
+    label: 'Unit 01 \u00b7 Clinical Laboratory Practice',
+    topicIds: ['bioc-functioning-of-clinical-laboratory', 'bioc-duty-of-laboratory-technician']
+  },
+  {
+    label: 'Unit 02 \u00b7 Instruments & Analysis',
+    topicIds: ['bioc-flame-photometer', 'bioc-blood-gas-analysis']
+  },
+  {
+    label: 'Unit 03 \u00b7 Clinical Enzymology',
+    topicIds: ['bioc-clinical-enzymology', 'bioc-serum-amylase', 'bioc-acid-phosphatase']
+  },
+  {
+    label: 'Unit 04 \u00b7 Diabetes & Glucose Tests',
+    topicIds: ['bioc-diabetes-glucose-tolerance-tests', 'bioc-estimation-of-blood-sugar']
+  },
+  {
+    label: 'Unit 05 \u00b7 Tests for Carbohydrates & Proteins',
+    topicIds: ['bioc-tests-for-carbohydrates', 'bioc-tests-for-proteins']
+  },
+  {
+    label: 'Unit 06 \u00b7 Function Tests',
+    topicIds: ['bioc-thyroid-function-tests', 'bioc-pancreatic-function-tests', 'bioc-cardiac-function-tests']
+  },
+  {
+    label: 'Unit 07 \u00b7 Body Fluids & Gastric Analysis',
+    topicIds: ['bioc-chemistry-of-cerebrospinal-fluid', 'bioc-gastric-juice-and-titration']
+  },
+  {
+    label: 'Unit 08 \u00b7 Biochemical Estimations',
+    topicIds: ['bioc-total-protein-albumin-ag-ratio', 'bioc-uric-acid-estimation', 'bioc-iron-and-total-iron-binding-capacity', 'bioc-urea-clearance']
+  },
+]
+
+const PHARMACOLOGY_GROUPS: TopicGroupDef[] = [
+  {
+    label: 'Unit 01 \u00b7 General Pharmacology',
+    topicIds: ['pharm-introduction-sources-mechanism', 'pharm-pharmacokinetics', 'pharm-routes-of-drug-administration', 'pharm-determinants-and-r-curve', 'pharm-adverse-drug-reactions']
+  },
+  {
+    label: 'Unit 02 \u00b7 Autonomic Nervous System (ANS)',
+    topicIds: ['pharm-introduction-to-ans', 'pharm-cholinergic-and-anticholinergic-drugs', 'pharm-adrenergic-and-adrenergic-blocking-drugs', 'pharm-skeletal-muscle-relaxants']
+  },
+  {
+    label: 'Unit 03 \u00b7 Central Nervous System (CNS)',
+    topicIds: ['pharm-general-and-local-anaesthetics', 'pharm-pre-anaesthetic-medication', 'pharm-sedatives-and-hypnotics', 'pharm-narcotic-and-non-narcotic-analgesics', 'pharm-anticonvulsants-and-antiepileptic-drugs', 'pharm-antidepressants-stimulants-tranquilizers']
+  },
+  {
+    label: 'Unit 04 \u00b7 Cardiovascular System (CVS)',
+    topicIds: ['pharm-hypertension-angina-chf-anaemia-drugs', 'pharm-diuretics-and-antidiuretics', 'pharm-coagulants-anticoagulants-parenteral-fluids']
+  },
+  {
+    label: 'Unit 05 \u00b7 Dispensing Pharmacy',
+    topicIds: ['pharm-adr-reporting', 'pharm-essential-medicines', 'pharm-communication-with-patients', 'pharm-ors-powder', 'pharm-dosage-formulations']
+  },
+  {
+    label: 'Unit 06 \u00b7 Gastrointestinal Tract (GIT)',
+    topicIds: ['pharm-gastrointestinal-drugs', 'pharm-antiemetics']
+  },
+  {
+    label: 'Unit 07 \u00b7 Respiratory System (RS)',
+    topicIds: ['pharm-respiratory-drugs']
+  },
+  {
+    label: 'Unit 08 \u00b7 Uterus',
+    topicIds: ['pharm-uterine-stimulants-and-relaxants']
+  },
+  {
+    label: 'Unit 09 \u00b7 Endocrine System',
+    topicIds: ['pharm-drugs-modifying-endocrine-system', 'pharm-thyroid-disorders-and-diabetes-drugs', 'pharm-adrenocorticoids-and-sex-hormones']
+  },
+  {
+    label: 'Unit 10 \u00b7 Chemotherapy, Vaccines & Sera',
+    topicIds: ['pharm-principles-of-chemotherapy', 'pharm-classification-of-antimicrobial-drugs', 'pharm-vaccines-and-sera']
+  },
+  {
+    label: 'Unit 11 \u00b7 Experimental Pharmacology',
+    topicIds: ['pharm-intro-experimental-pharmacology', 'pharm-in-vivo-and-in-vitro-experiments', 'pharm-physiological-salt-solutions', 'pharm-effects-of-drugs-on-eye', 'pharm-study-of-analgesics-in-animals', 'pharm-drugs-on-bp-respiration-organ-volume', 'pharm-perfused-heart-and-isolated-rabbit-ileum', 'pharm-isolated-rat-phrenic-nerve-diaphragm', 'pharm-bioassay-of-histamine-and-acetylcholine', 'pharm-effect-of-drugs-on-uterus', 'pharm-evaluation-of-analgesics-in-human-volunteers', 'pharm-anticholinergics-and-salivary-volume']
+  },
+  {
+    label: 'Unit 12 \u00b7 Laboratory Technique',
+    topicIds: ['pharm-common-laboratory-techniques', 'pharm-fundamental-laboratory-operations', 'pharm-laboratory-animals-and-maintenance', 'pharm-measurement-and-preservation-of-drugs', 'pharm-glassware-stock-registers', 'pharm-preservation-of-drugs-in-fluids']
+  },
+]
+
+const PATHOLOGY_GROUPS: TopicGroupDef[] = [
+  {
+    label: 'Unit 01 \u00b7 Laboratory Basics',
+    topicIds: ['path-cleansing-of-glassware']
+  },
+  {
+    label: 'Unit 02 \u00b7 Basic Haematological Techniques',
+    topicIds: ['path-estimation-of-haemoglobin', 'path-bone-marrow-smears', 'path-reticulocyte-count', 'path-platelet-count', 'path-preparation-of-le-cells', 'path-sickling-test', 'path-leishmans-stain', 'path-bleeding-time-and-clotting-time', 'path-rbc-fragility-test', 'path-factors-in-repair-of-wounds']
+  },
+  {
+    label: 'Unit 03 \u00b7 Examination of Urine',
+    topicIds: ['path-urobilinogen-testing', 'path-specific-gravity-of-urine', 'path-bile-salts-and-bile-pigments-in-urine', 'path-benedicts-quantitative-reagent', 'path-estimation-of-proteins-in-urine']
+  },
+  {
+    label: 'Unit 04 \u00b7 Examination of Stool',
+    topicIds: ['path-occult-blood-in-stool']
+  },
+  {
+    label: 'Unit 05 \u00b7 Basic Histopathologic Techniques',
+    topicIds: ['path-block-marking', 'path-frozen-section', 'path-dehydrating-and-clearing-agents', 'path-van-gieson-and-masson-trichrome', 'path-knives-for-block-cutting', 'path-mounting-media-in-histopathology']
+  },
+  {
+    label: 'Unit 06 \u00b7 Basic Techniques in Cytology',
+    topicIds: ['path-collection-of-cytology-materials', 'path-pap-staining', 'path-methods-of-preparation-of-cytology-smears', 'path-museum-cutting-and-glass-frame']
+  },
+  {
+    label: 'Unit 07 \u00b7 Autopsy',
+    topicIds: ['path-preservation-of-tissue-from-autopsy']
+  },
+]
+
+const MICROBIOLOGY_GROUPS: TopicGroupDef[] = [
+  {
+    label: 'Unit 01 \u00b7 General Microbiology',
+    topicIds: ['micro-microscopic-and-living-agents-of-disease', 'micro-morphology-of-bacteria', 'micro-albert-field-and-giemsa-stains', 'micro-normal-flora']
+  },
+  {
+    label: 'Unit 02 \u00b7 Immunology',
+    topicIds: ['micro-immunoglobulins', 'micro-immune-system-hypersensitivity-immunity']
+  },
+  {
+    label: 'Unit 03 \u00b7 Bacteriology',
+    topicIds: ['micro-gram-positive-cocci', 'micro-gram-negative-cocci-neisseria', 'micro-gram-positive-bacilli-clostridia-diphtheria', 'micro-enterobacteriaceae', 'micro-vibrio-and-pseudomonas', 'micro-mycobacterium', 'micro-spirochaetes-mycoplasma-chlamydia-rickettsiae-actinomycetes', 'micro-yersinia-brucella-bordetella-haemophilus', 'micro-anaerobic-bacteria-and-anaerobiosis']
+  },
+  {
+    label: 'Unit 04 \u00b7 Mycology & Virology',
+    topicIds: ['micro-clinically-important-fungi', 'micro-virus-general-properties-and-classification', 'micro-hiv-hepatitis-polio-dengue-arboviruses', 'micro-miscellaneous-viruses']
+  },
+  {
+    label: 'Unit 05 \u00b7 Parasitology',
+    topicIds: ['micro-protozoa-amoeba-and-flagellates', 'micro-malaria-and-sporozoa', 'micro-helminthology']
+  },
+]
+
 /**
  * Any subject whose landing page should group its topics under labelled
  * sections (instead of one flat syllabus-order grid) gets an entry here.
@@ -141,7 +331,12 @@ const FOOD_SAFETY_GROUPS: TopicGroupDef[] = [
 const TOPIC_GROUPS_BY_SUBJECT: Partial<Record<ExamSubjectId, TopicGroupDef[]>> = {
   'human-anatomy': HUMAN_ANATOMY_GROUPS,
   'healthcare-quality-accreditation': HEALTHCARE_ACCREDITATION_GROUPS,
-  'food-safety-food-technology': FOOD_SAFETY_GROUPS
+  'food-safety-food-technology': FOOD_SAFETY_GROUPS,
+  physiology: PHYSIOLOGY_GROUPS,
+  biochemistry: BIOCHEMISTRY_GROUPS,
+  pharmacology: PHARMACOLOGY_GROUPS,
+  pathology: PATHOLOGY_GROUPS,
+  microbiology: MICROBIOLOGY_GROUPS
 }
 
 /**
@@ -151,7 +346,14 @@ const TOPIC_GROUPS_BY_SUBJECT: Partial<Record<ExamSubjectId, TopicGroupDef[]>> =
  * cards. Opt-in, so Human Anatomy and Healthcare Quality & Accreditation
  * keep their existing grouped layout.
  */
-const CHAPTER_NAV_SUBJECTS: ReadonlySet<ExamSubjectId> = new Set<ExamSubjectId>(['food-safety-food-technology'])
+const CHAPTER_NAV_SUBJECTS: ReadonlySet<ExamSubjectId> = new Set<ExamSubjectId>([
+  'food-safety-food-technology',
+  'physiology',
+  'biochemistry',
+  'pharmacology',
+  'pathology',
+  'microbiology'
+])
 
 /** Splits "Unit 01 \u00b7 Title" into its caption ("Unit 01") and title. */
 function splitUnitLabel(label: string): { caption: string; title: string } {
@@ -371,7 +573,7 @@ export function ExamPrepSubjectPage() {
             <TopicCard
               key={topic.id}
               topic={topic}
-              label={`${i + 1}. Syllabus topic`}
+              label={`${i + 1}. ${subject.id === 'food-safety-food-technology' ? 'Syllabus topic' : 'Topic'}`}
               onClick={() => navigate(`/exam-prep/${subject.id}/${topic.id}`)}
             />
           ))}
