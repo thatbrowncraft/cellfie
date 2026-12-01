@@ -1,0 +1,95 @@
+{
+  "id": "types-of-microscopes-and-maintenance",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 42,
+  "title": "Types of Microscopes and Their Maintenance",
+  "shortDescription": "Light, phase-contrast, fluorescence, dark-field, polarising and electron microscopes, plus daily care rules.",
+  "genZNote": "Different questions, different microscopes — and all of them hate dust and fingerprints.",
+  "sections": [
+    {
+      "id": "types",
+      "heading": "Types",
+      "table": {
+        "columnHeaders": [
+          "Use"
+        ],
+        "rows": [
+          [
+            "Bright-field (compound)",
+            "Routine stained sections"
+          ],
+          [
+            "Dark-field",
+            "Unstained live organisms such as spirochaetes"
+          ],
+          [
+            "Phase-contrast",
+            "Live unstained cells"
+          ],
+          [
+            "Fluorescence",
+            "Fluorophore-labelled targets"
+          ],
+          [
+            "Polarising",
+            "Birefringent structures such as amyloid with Congo red"
+          ],
+          [
+            "Electron (TEM/SEM)",
+            "Ultrastructure at very high resolution"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "maintenance",
+      "heading": "Maintenance",
+      "bullets": [
+        "Clean lenses only with lens paper and lens cleaner.",
+        "Wipe oil-immersion objective after use.",
+        "Lower the stage, turn the light down and cover the microscope after use.",
+        "Carry with two hands; store in a dust-free, dry place."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Microscopes magnify small structures; different types suit different specimens and each needs regular care.",
+    "keyFacts": [
+      "Compound microscope total magnification = objective × eyepiece.",
+      "Electron microscopes give far higher resolution than light microscopes.",
+      "Oil immersion uses the 100× objective."
+    ],
+    "keyTerms": [
+      "Compound microscope",
+      "Phase-contrast",
+      "Fluorescence",
+      "Electron microscope",
+      "Oil immersion"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Dark-field is used for spirochaetes."
+    ],
+    "commonTraps": [
+      "Never use tissue or cloth on lenses; use lens paper only."
+    ],
+    "mustRemember": [
+      "Right microscope, clean lens, covered after use."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

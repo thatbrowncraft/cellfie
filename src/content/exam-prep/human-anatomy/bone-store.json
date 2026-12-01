@@ -1,0 +1,64 @@
+{
+  "id": "bone-store",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 61,
+  "title": "Bone Store",
+  "shortDescription": "Organising the bone store for teaching and practicals.",
+  "genZNote": "The bone store is the library of the anatomy department.",
+  "sections": [
+    {
+      "id": "organisation",
+      "heading": "Organisation",
+      "bullets": [
+        "Shelves labelled by region and bone type.",
+        "Right and left sets stored separately.",
+        "Complete bone sets for practical exams."
+      ]
+    },
+    {
+      "id": "care",
+      "heading": "Care",
+      "bullets": [
+        "Dry, ventilated room with pest control.",
+        "Regular inventory check and cleaning."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The bone store is a structured storage area for bones used in teaching.",
+    "keyFacts": [
+      "Inventory records prevent loss.",
+      "Dry storage prevents mould."
+    ],
+    "keyTerms": [
+      "Bone set",
+      "Inventory",
+      "Pest control"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Maintain complete sets."
+    ],
+    "commonTraps": [
+      "Damp rooms damage bone."
+    ],
+    "mustRemember": [
+      "Label, shelf, count, protect."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

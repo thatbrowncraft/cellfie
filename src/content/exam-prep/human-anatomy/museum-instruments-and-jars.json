@@ -1,0 +1,66 @@
+{
+  "id": "museum-instruments-and-jars",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 55,
+  "title": "Museum: Instruments and Jars",
+  "shortDescription": "Tools and containers used in museum work.",
+  "genZNote": "The right jar makes the specimen the star.",
+  "sections": [
+    {
+      "id": "instruments",
+      "heading": "Instruments",
+      "bullets": [
+        "Scalpels, forceps and scissors for trimming.",
+        "Needles and thread for fixing the specimen.",
+        "Measuring jars and funnels for fluids."
+      ]
+    },
+    {
+      "id": "jars",
+      "heading": "Jars",
+      "bullets": [
+        "Clear glass or acrylic jars with tight lids.",
+        "Size chosen to fit the specimen with room for fluid.",
+        "Glass plates or frames to hold specimens in place."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Museum instruments and jars are the tools and containers needed to prepare and store specimens.",
+    "keyFacts": [
+      "Clear containers allow viewing from all sides.",
+      "Lids must be airtight."
+    ],
+    "keyTerms": [
+      "Jar",
+      "Glass plate",
+      "Forceps",
+      "Scalpel"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Use transparent, airtight containers."
+    ],
+    "commonTraps": [
+      "Metal supports can react with fluids — use inert materials."
+    ],
+    "mustRemember": [
+      "Instrument for preparing, jar for keeping."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "factors-affecting-embalming",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 48,
+  "title": "Factors Affecting Embalming",
+  "shortDescription": "Body, fluid and technique factors that decide how well embalming works.",
+  "genZNote": "The same fluid can behave differently depending on who it's meeting.",
+  "sections": [
+    {
+      "id": "body-factors",
+      "heading": "Body Factors",
+      "bullets": [
+        "Time since death and degree of decomposition.",
+        "Body weight and fat content.",
+        "Vascular patency and clots.",
+        "Presence of disease or oedema."
+      ]
+    },
+    {
+      "id": "fluid-and-technique-factors",
+      "heading": "Fluid and Technique Factors",
+      "bullets": [
+        "Fluid strength (index) and volume.",
+        "Injection pressure and rate.",
+        "Temperature and cannulation site."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Embalming quality depends on the state of the body, the fluid used and how it is delivered.",
+    "keyFacts": [
+      "Early embalming gives better results.",
+      "Higher pressure is not always better — it can damage vessels."
+    ],
+    "keyTerms": [
+      "Fluid index",
+      "Vascular patency",
+      "Decomposition",
+      "Pressure"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Time since death is a key factor."
+    ],
+    "commonTraps": [
+      "Never increase pressure suddenly — vessels may rupture."
+    ],
+    "mustRemember": [
+      "Body, fluid, technique."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

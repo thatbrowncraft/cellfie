@@ -1,0 +1,65 @@
+{
+  "id": "genetic-lab-maintenance-cleanliness-sterilization",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 67,
+  "title": "Basic Techniques in Genetic Work: Lab Maintenance, Cleanliness, Fumigation and Sterilization",
+  "shortDescription": "Keeping a genetics laboratory clean and contamination-free.",
+  "genZNote": "One stray DNA fragment can ruin a whole experiment.",
+  "sections": [
+    {
+      "id": "maintenance-and-cleanliness",
+      "heading": "Maintenance and Cleanliness",
+      "bullets": [
+        "Clean benches daily with disinfectant.",
+        "Separate areas for pre- and post-amplification work.",
+        "Dedicated pipettes and consumables."
+      ]
+    },
+    {
+      "id": "fumigation-and-sterilization",
+      "heading": "Fumigation and Sterilization",
+      "bullets": [
+        "Fumigate rooms periodically.",
+        "Sterilize glassware and tools by autoclave or hot-air oven.",
+        "UV light for decontamination of work areas."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Genetic lab maintenance is the set of cleaning, fumigation and sterilization routines that prevent contamination.",
+    "keyFacts": [
+      "Contamination is the main source of error in genetic work.",
+      "Separate work areas prevent carry-over."
+    ],
+    "keyTerms": [
+      "Fumigation",
+      "Sterilization",
+      "UV decontamination"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Clean regularly; separate pre- and post-PCR areas."
+    ],
+    "commonTraps": [
+      "Neglecting cleaning leads to false results."
+    ],
+    "mustRemember": [
+      "Clean, fumigate, sterilize, separate."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

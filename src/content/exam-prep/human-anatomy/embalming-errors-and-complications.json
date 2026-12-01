@@ -1,0 +1,70 @@
+{
+  "id": "embalming-errors-and-complications",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 47,
+  "title": "Embalming Errors and Complications",
+  "shortDescription": "What goes wrong in embalming and how to recognise it.",
+  "genZNote": "If tissues look patchy, grey or mouldy, the embalming told on itself.",
+  "sections": [
+    {
+      "id": "common-problems",
+      "heading": "Common Problems",
+      "bullets": [
+        "Poor distribution (blocked vessels or clots).",
+        "Under-embalming — decomposition continues.",
+        "Over-embalming — hard, dry tissues.",
+        "Discolouration and 'formalin gray'.",
+        "Fluid leakage and swelling.",
+        "Mould and skin slippage."
+      ]
+    },
+    {
+      "id": "prevention",
+      "heading": "Prevention",
+      "bullets": [
+        "Correct fluid index, pressure and rate.",
+        "Check body condition before starting.",
+        "Store properly after embalming."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Embalming errors are technical faults that lead to poor preservation or damaged tissue.",
+    "keyFacts": [
+      "Clots can block perfusion.",
+      "Over-embalming makes tissue hard and brittle.",
+      "Mould is prevented with phenol or thymol and proper storage."
+    ],
+    "keyTerms": [
+      "Under-embalming",
+      "Over-embalming",
+      "Discolouration",
+      "Mould"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Poor perfusion is the commonest fault."
+    ],
+    "commonTraps": [
+      "Mould is a storage problem as much as an embalming fault."
+    ],
+    "mustRemember": [
+      "Right strength, right pressure, right storage."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "microtomes-and-sectioning",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 38,
+  "title": "Microtomes and Sectioning",
+  "shortDescription": "Types of microtome, how sections are cut, floated and picked up on slides.",
+  "genZNote": "Cutting a slice thinner than a hair — that's what a microtome does for a living.",
+  "sections": [
+    {
+      "id": "types-of-microtome",
+      "heading": "Types of Microtome",
+      "bullets": [
+        "Rotary microtome — most common for paraffin sections.",
+        "Sliding (sledge) microtome — for large or hard blocks.",
+        "Freezing microtome / cryostat — for frozen sections.",
+        "Ultramicrotome — for electron microscopy."
+      ]
+    },
+    {
+      "id": "sectioning-steps",
+      "heading": "Sectioning Steps",
+      "bullets": [
+        "Trim the block, set the knife angle and section thickness (3–5 micrometres).",
+        "Cut ribbons of sections.",
+        "Float on a warm water bath (about 45–50 °C) to flatten.",
+        "Pick up on a clean slide and dry."
+      ]
+    },
+    {
+      "id": "care-of-the-microtome",
+      "heading": "Care of the Microtome",
+      "bullets": [
+        "Keep blades sharp and replace worn ones.",
+        "Clean wax debris and lock the handwheel when idle."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "A microtome is an instrument that cuts very thin, uniform tissue sections for microscopy.",
+    "keyFacts": [
+      "Rotary microtomes produce ribbons of paraffin sections.",
+      "A cryostat cuts frozen sections quickly.",
+      "Floating bath removes wrinkles from sections."
+    ],
+    "keyTerms": [
+      "Microtome",
+      "Ribbon",
+      "Cryostat",
+      "Section thickness",
+      "Water bath"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Paraffin sections 3–5 µm; frozen sections cut in a cryostat."
+    ],
+    "commonTraps": [
+      "Ultramicrotome is for electron microscopy, not routine histology."
+    ],
+    "mustRemember": [
+      "Block, blade angle, thickness, ribbon, float, pick up."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

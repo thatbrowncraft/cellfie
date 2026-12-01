@@ -1,0 +1,97 @@
+{
+  "id": "various-stains-and-methods",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 40,
+  "title": "Various Stains and Methods",
+  "shortDescription": "Special stains and what each one highlights in tissue.",
+  "genZNote": "H&E tells you the plot; special stains reveal the secret characters.",
+  "sections": [
+    {
+      "id": "stain-chemistry",
+      "heading": "Stain Chemistry",
+      "bullets": [
+        "Haematoxylin is a basic dye — stains acidic (basophilic) nuclei blue-purple.",
+        "Eosin is an acidic dye — stains basic (acidophilic) cytoplasm pink."
+      ]
+    },
+    {
+      "id": "special-stains",
+      "heading": "Special Stains",
+      "table": {
+        "columnHeaders": [
+          "Demonstrates"
+        ],
+        "rows": [
+          [
+            "PAS",
+            "Glycogen, mucin, basement membranes"
+          ],
+          [
+            "Reticulin (silver)",
+            "Reticular fibres"
+          ],
+          [
+            "Perls' Prussian blue",
+            "Haemosiderin (iron)"
+          ],
+          [
+            "Congo red",
+            "Amyloid"
+          ],
+          [
+            "Oil Red O / Sudan",
+            "Fat (needs frozen sections)"
+          ],
+          [
+            "Verhoeff's",
+            "Elastic fibres"
+          ],
+          [
+            "Alcian blue",
+            "Acid mucins"
+          ]
+        ]
+      }
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Stains are dyes that give colour contrast to otherwise transparent tissue, with special stains targeting specific components.",
+    "keyFacts": [
+      "H&E is the routine stain.",
+      "PAS stains glycogen magenta.",
+      "Perls' stain demonstrates iron."
+    ],
+    "keyTerms": [
+      "Basophilic",
+      "Acidophilic",
+      "PAS",
+      "Perls' stain",
+      "Congo red"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Congo red = amyloid; Perls' = iron."
+    ],
+    "commonTraps": [
+      "Basophilic structures are acidic and bind the basic dye haematoxylin — the names are about the dye, not the structure."
+    ],
+    "mustRemember": [
+      "Hematoxylin blue nuclei; eosin pink cytoplasm."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "embalming-in-various-diseases",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 46,
+  "title": "Embalming in Various Diseases",
+  "shortDescription": "How embalming is adapted for oedema, jaundice, infections and other conditions.",
+  "genZNote": "Different bodies, different recipes — and the same safety rules.",
+  "sections": [
+    {
+      "id": "adjustments",
+      "heading": "Adjustments",
+      "bullets": [
+        "Oedema — stronger fluid and drainage to avoid dilution.",
+        "Jaundice — special pre-injection to limit staining.",
+        "Infectious cases (e.g. TB, hepatitis, HIV) — strict precautions and thorough disinfection.",
+        "Decomposed bodies — more fluid and hypodermic treatment."
+      ]
+    },
+    {
+      "id": "safety",
+      "heading": "Safety",
+      "bullets": [
+        "Gloves, gown, mask, eye protection and safe sharps disposal."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Disease-specific embalming adjusts fluid strength and technique to the condition of the body.",
+    "keyFacts": [
+      "Oedema dilutes fluid, so a stronger mixture is used.",
+      "Infection control is vital to prevent staff exposure."
+    ],
+    "keyTerms": [
+      "Oedema",
+      "Jaundice",
+      "Disinfection",
+      "Universal precautions"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Strength and volume are adjusted for oedematous bodies."
+    ],
+    "commonTraps": [
+      "Standard fluid strength does not suit every body."
+    ],
+    "mustRemember": [
+      "Assess disease first, then adjust fluid and precautions."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

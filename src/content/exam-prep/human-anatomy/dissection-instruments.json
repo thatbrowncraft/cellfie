@@ -1,0 +1,66 @@
+{
+  "id": "dissection-instruments",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 71,
+  "title": "Dissection Hall Management: Dissection Instruments",
+  "shortDescription": "Common instruments used in dissection and their care.",
+  "genZNote": "A blunt scalpel is a dangerous scalpel.",
+  "sections": [
+    {
+      "id": "instruments",
+      "heading": "Instruments",
+      "bullets": [
+        "Scalpel and blades.",
+        "Toothed and non-toothed forceps.",
+        "Scissors, probes and blunt hooks.",
+        "Bone saw and chisel."
+      ]
+    },
+    {
+      "id": "care",
+      "heading": "Care",
+      "bullets": [
+        "Clean after use, dry and store safely.",
+        "Dispose of used blades in sharps containers."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Dissection instruments are the tools used to expose and study body structures.",
+    "keyFacts": [
+      "Sharps need a puncture-proof container.",
+      "Clean instruments last longer."
+    ],
+    "keyTerms": [
+      "Scalpel",
+      "Forceps",
+      "Probe",
+      "Sharps container"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Dispose blades safely."
+    ],
+    "commonTraps": [
+      "Never recap or hand over a blade by the edge."
+    ],
+    "mustRemember": [
+      "Cut, hold, probe — then clean and store."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

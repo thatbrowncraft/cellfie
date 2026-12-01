@@ -1,0 +1,108 @@
+{
+  "id": "joints-classification-and-types",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 24,
+  "title": "Joints: Classification and Types",
+  "shortDescription": "Fibrous, cartilaginous and synovial joints, their subtypes and where you find them.",
+  "genZNote": "Joints decide how much the body can bend, twist and wiggle.",
+  "sections": [
+    {
+      "id": "structural-classification",
+      "heading": "Structural Classification",
+      "bullets": [
+        "Fibrous — sutures (skull), syndesmosis (tibiofibular), gomphosis (tooth in socket).",
+        "Cartilaginous — primary (synchondrosis, e.g. epiphyseal plate) and secondary (symphysis, e.g. pubic symphysis, intervertebral disc).",
+        "Synovial — has a joint cavity filled with synovial fluid."
+      ]
+    },
+    {
+      "id": "types-of-synovial-joint",
+      "heading": "Types of Synovial Joint",
+      "table": {
+        "columnHeaders": [
+          "Movement",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Plane (gliding)",
+            "Gliding",
+            "Intercarpal joints"
+          ],
+          [
+            "Hinge",
+            "Flexion and extension",
+            "Elbow, knee, ankle"
+          ],
+          [
+            "Pivot",
+            "Rotation",
+            "Atlanto-axial, superior radio-ulnar"
+          ],
+          [
+            "Condylar (ellipsoid)",
+            "Two axes, no rotation",
+            "Wrist (radiocarpal)"
+          ],
+          [
+            "Saddle",
+            "Two axes with some rotation",
+            "First carpometacarpal (thumb)"
+          ],
+          [
+            "Ball and socket",
+            "All movements",
+            "Shoulder, hip"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "functional-classification",
+      "heading": "Functional Classification",
+      "bullets": [
+        "Synarthrosis — immovable.",
+        "Amphiarthrosis — slightly movable.",
+        "Diarthrosis — freely movable (synovial)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "A joint, or articulation, is the site where two or more bones meet; joints are classified by structure and by movement.",
+    "keyFacts": [
+      "Synovial joints have a capsule, synovial membrane, fluid and articular cartilage.",
+      "Shoulder and hip are ball-and-socket joints.",
+      "Skull sutures are fibrous and immovable in adults."
+    ],
+    "keyTerms": [
+      "Synovial joint",
+      "Suture",
+      "Symphysis",
+      "Synchondrosis",
+      "Hinge joint",
+      "Ball and socket joint"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Thumb carpometacarpal = saddle joint.",
+      "Intervertebral disc joint = secondary cartilaginous."
+    ],
+    "commonTraps": [
+      "Synovial = freely movable; cartilaginous and fibrous are limited or fixed."
+    ],
+    "mustRemember": [
+      "Fibrous, cartilaginous, synovial — then match movement to the six synovial types."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "xray-abdomen",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 33,
+  "title": "X-Ray Identification: Abdomen",
+  "shortDescription": "Reading a plain abdominal film — bones, gas pattern, soft-tissue outlines and calcifications.",
+  "genZNote": "The plain belly film is mostly gas, bone and a few shadows that give the game away.",
+  "sections": [
+    {
+      "id": "what-a-plain-film-shows",
+      "heading": "What a Plain Film Shows",
+      "bullets": [
+        "Bones: lower ribs, lumbar vertebrae, pelvis.",
+        "Gas pattern in stomach and bowel.",
+        "Outlines of liver, kidneys and psoas muscles.",
+        "Calcified stones in kidney or gallbladder."
+      ]
+    },
+    {
+      "id": "views",
+      "heading": "Views",
+      "bullets": [
+        "Supine AP film — standard.",
+        "Erect film — shows air-fluid levels and free air under the diaphragm."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Abdominal X-ray identification means locating bones, gas shadows and soft-tissue outlines on a plain film.",
+    "keyFacts": [
+      "Free air under the diaphragm suggests a perforated hollow viscus.",
+      "Kidney stones are often radio-opaque.",
+      "Psoas shadows are seen on either side of the lumbar spine."
+    ],
+    "keyTerms": [
+      "Plain film",
+      "Air-fluid level",
+      "Psoas shadow",
+      "Radio-opaque stone"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Erect film shows free gas under the diaphragm.",
+      "Renal calculi are commonly radio-opaque."
+    ],
+    "commonTraps": [
+      "Gas shadows are normal; only abnormal patterns matter."
+    ],
+    "mustRemember": [
+      "Bones, gas, outlines, calcifications."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

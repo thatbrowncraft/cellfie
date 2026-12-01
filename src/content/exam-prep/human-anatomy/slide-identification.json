@@ -1,0 +1,78 @@
+{
+  "id": "slide-identification",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 39,
+  "title": "Slide Identification",
+  "shortDescription": "Labelling slides and recognising common histology slides by their key features.",
+  "genZNote": "Every slide has a name tag — and a face you should learn to recognise.",
+  "sections": [
+    {
+      "id": "labelling-a-slide",
+      "heading": "Labelling a Slide",
+      "bullets": [
+        "Use frosted end for pencil or printed label.",
+        "Mark specimen number, block and date.",
+        "Keep records matching slide and block numbers."
+      ]
+    },
+    {
+      "id": "recognising-common-slides",
+      "heading": "Recognising Common Slides",
+      "bullets": [
+        "Liver — hepatic lobules and portal triads.",
+        "Kidney — glomeruli and tubules in cortex.",
+        "Small intestine — villi and crypts.",
+        "Skin — keratinised stratified squamous epidermis.",
+        "Lung — thin-walled alveoli.",
+        "Cerebellum — layered cortex with Purkinje cells."
+      ]
+    },
+    {
+      "id": "steps-for-identification",
+      "heading": "Steps for Identification",
+      "bullets": [
+        "Scan at low power, then increase magnification, noting layers and cell types."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Slide identification means labelling slides properly and recognising a tissue from its characteristic architecture.",
+    "keyFacts": [
+      "Always begin identification at low magnification.",
+      "Villi indicate the small intestine.",
+      "Glomeruli indicate the kidney cortex."
+    ],
+    "keyTerms": [
+      "Frosted slide",
+      "Villi",
+      "Glomerulus",
+      "Purkinje cell",
+      "Low power"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Hepatic lobules with portal triads = liver."
+    ],
+    "commonTraps": [
+      "Do not jump to high power first — you will miss the architecture."
+    ],
+    "mustRemember": [
+      "Scan low, identify pattern, then confirm at high power."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

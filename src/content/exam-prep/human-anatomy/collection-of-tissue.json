@@ -1,0 +1,68 @@
+{
+  "id": "collection-of-tissue",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 37,
+  "title": "Collection of Tissue",
+  "shortDescription": "How tissue samples are obtained for histology and why handling in the first minutes matters.",
+  "genZNote": "Garbage in, garbage out: a badly collected tissue cannot be rescued by great staining.",
+  "sections": [
+    {
+      "id": "sources-of-tissue",
+      "heading": "Sources of Tissue",
+      "bullets": [
+        "Biopsy — a small sample from a living patient.",
+        "Surgical specimen — larger resected tissue.",
+        "Autopsy tissue — taken after death."
+      ]
+    },
+    {
+      "id": "handling-rules",
+      "heading": "Handling Rules",
+      "bullets": [
+        "Place in fixative promptly to stop autolysis.",
+        "Use enough fixative — about 10–20 times the tissue volume.",
+        "Label the container with identity details before leaving the table.",
+        "Handle gently — avoid crushing or drying."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Tissue collection is taking a representative sample and getting it into fixative quickly and correctly labelled.",
+    "keyFacts": [
+      "10% neutral buffered formalin is the routine fixative.",
+      "Delay in fixation causes autolysis.",
+      "Specimen volume should be much smaller than fixative volume."
+    ],
+    "keyTerms": [
+      "Biopsy",
+      "Autolysis",
+      "Fixative",
+      "Neutral buffered formalin"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Fixative volume should be 10–20 times that of the specimen."
+    ],
+    "commonTraps": [
+      "Do not squeeze tissue with forceps — it causes crush artefact."
+    ],
+    "mustRemember": [
+      "Right fixative, right volume, right label, right now."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

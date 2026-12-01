@@ -1,0 +1,67 @@
+{
+  "id": "xray-lower-limb",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 31,
+  "title": "X-Ray Identification: Lower Limb",
+  "shortDescription": "Spotting pelvis, femur, knee, leg and foot bones on a lower-limb radiograph.",
+  "genZNote": "Big bone on top, two bones below, a lot of tiny bones at the end — that's the leg film.",
+  "sections": [
+    {
+      "id": "regions-and-bones",
+      "heading": "Regions and Bones",
+      "bullets": [
+        "Pelvis and hip: hip bone, head and neck of femur.",
+        "Thigh: femur (longest bone).",
+        "Knee: femoral condyles, tibial plateau, patella (lateral view).",
+        "Leg: tibia (medial, stout) and fibula (lateral, slender).",
+        "Foot: 7 tarsals (talus, calcaneus...), 5 metatarsals, 14 phalanges."
+      ]
+    },
+    {
+      "id": "common-findings",
+      "heading": "Common Findings",
+      "bullets": [
+        "Fracture of the neck of the femur in the elderly.",
+        "Calcaneus is the largest tarsal bone.",
+        "Patella is a sesamoid bone seen in the lateral knee view."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Lower-limb X-ray identification means recognising each bone and joint of the hip to the foot on the film.",
+    "keyFacts": [
+      "Foot has 26 bones (7 + 5 + 14).",
+      "Talus articulates with tibia and fibula at the ankle.",
+      "Fibula is thin and does not bear much body weight."
+    ],
+    "keyTerms": [
+      "Neck of femur",
+      "Tibial plateau",
+      "Calcaneus",
+      "Talus",
+      "Patella"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Neck of femur fracture is common in elderly osteoporotic patients.",
+      "Tibia is the main weight-bearing bone of the leg."
+    ],
+    "commonTraps": [
+      "Fibula is lateral; tibia is medial."
+    ],
+    "mustRemember": [
+      "Femur, patella, tibia, fibula, tarsals — top to bottom."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

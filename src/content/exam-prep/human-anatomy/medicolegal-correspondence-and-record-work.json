@@ -1,0 +1,63 @@
+{
+  "id": "medicolegal-correspondence-and-record-work",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 65,
+  "title": "Medico-Legal Examination: Correspondence and Record Work",
+  "shortDescription": "Documentation and correspondence for medico-legal specimens.",
+  "genZNote": "In medico-legal work, the paperwork is as important as the specimen.",
+  "sections": [
+    {
+      "id": "correspondence",
+      "heading": "Correspondence",
+      "bullets": [
+        "Letters from police or courts requesting examination.",
+        "Replies stating findings clearly and factually."
+      ]
+    },
+    {
+      "id": "record-work",
+      "heading": "Record Work",
+      "bullets": [
+        "Register of specimens received and returned.",
+        "Chain of custody and dated signatures."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Correspondence and record work document medico-legal specimens and keep a proper chain of custody.",
+    "keyFacts": [
+      "Accurate records protect legal validity.",
+      "Specimens must be traceable at every step."
+    ],
+    "keyTerms": [
+      "Chain of custody",
+      "Register",
+      "Correspondence"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Document every transfer of a specimen."
+    ],
+    "commonTraps": [
+      "Incomplete records can weaken legal evidence."
+    ],
+    "mustRemember": [
+      "Record, label, sign, date."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

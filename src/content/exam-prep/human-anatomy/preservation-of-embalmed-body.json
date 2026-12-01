@@ -1,0 +1,65 @@
+{
+  "id": "preservation-of-embalmed-body",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 49,
+  "title": "Preservation of the Embalmed Body",
+  "shortDescription": "Storing embalmed bodies safely for long-term teaching use.",
+  "genZNote": "Embalming is only half the job; storage keeps the other half.",
+  "sections": [
+    {
+      "id": "storage-methods",
+      "heading": "Storage Methods",
+      "bullets": [
+        "Cold-room storage in covered trays.",
+        "Tank storage in preservative fluid such as dilute formalin with phenol and glycerine.",
+        "Wrapping with fluid-soaked cloth to prevent drying."
+      ]
+    },
+    {
+      "id": "care",
+      "heading": "Care",
+      "bullets": [
+        "Check periodically for mould, drying and leakage.",
+        "Keep records of each body's storage and use."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Preservation of embalmed bodies is the ongoing storage and care that keeps them usable over time.",
+    "keyFacts": [
+      "Drying and mould are the main long-term enemies.",
+      "Cold storage slows microbial growth."
+    ],
+    "keyTerms": [
+      "Tank storage",
+      "Cold room",
+      "Mould",
+      "Desiccation"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Keep tissues moist and covered."
+    ],
+    "commonTraps": [
+      "Do not allow bodies to dry — they become brittle and unusable."
+    ],
+    "mustRemember": [
+      "Cold, moist, covered, checked."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

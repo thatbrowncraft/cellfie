@@ -1,0 +1,65 @@
+{
+  "id": "xray-head-and-neck",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 34,
+  "title": "X-Ray Identification: Head and Neck",
+  "shortDescription": "Recognising skull views, sinuses and cervical vertebrae on head and neck radiographs.",
+  "genZNote": "Skull film = bone vault, sinuses, sella and a stack of seven neck vertebrae.",
+  "sections": [
+    {
+      "id": "skull-views-and-features",
+      "heading": "Skull Views and Features",
+      "bullets": [
+        "Lateral view: vault, sella turcica, frontal and sphenoid sinuses, mastoid air cells.",
+        "AP view: frontal bone, orbits, nasal cavity, maxillary sinuses.",
+        "Mandible and facial bones are best seen on dedicated views."
+      ]
+    },
+    {
+      "id": "cervical-spine",
+      "heading": "Cervical Spine",
+      "bullets": [
+        "Seven cervical vertebrae (C1–C7).",
+        "Atlas (C1) has no body; axis (C2) has the dens (odontoid process).",
+        "Normal lordotic curve is seen in the lateral view."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Head and neck X-ray identification is naming skull features, sinuses and cervical vertebrae on lateral and AP views.",
+    "keyFacts": [
+      "Sella turcica houses the pituitary gland.",
+      "Atlas supports the skull; axis has the dens.",
+      "Paranasal sinuses appear as air-filled dark spaces."
+    ],
+    "keyTerms": [
+      "Sella turcica",
+      "Mastoid air cells",
+      "Atlas",
+      "Axis",
+      "Dens"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "C1 = atlas; C2 = axis with the dens.",
+      "Pituitary sits in the sella turcica."
+    ],
+    "commonTraps": [
+      "Atlas has no body and no spinous process of the usual type."
+    ],
+    "mustRemember": [
+      "Lateral skull: sella, sinuses, mastoid; neck: C1–C7."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

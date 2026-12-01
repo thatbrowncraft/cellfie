@@ -1,0 +1,66 @@
+{
+  "id": "embalming-records",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 51,
+  "title": "Embalming Records",
+  "shortDescription": "What a good embalming record contains and why it matters.",
+  "genZNote": "If it isn't written down, it didn't happen — especially in embalming.",
+  "sections": [
+    {
+      "id": "details-recorded",
+      "heading": "Details Recorded",
+      "bullets": [
+        "Identity or accession number, date and time.",
+        "Condition of body and special problems.",
+        "Fluid used, strength, volume, injection site.",
+        "Embalmer's name and remarks.",
+        "Donor consent reference."
+      ]
+    },
+    {
+      "id": "why-records-matter",
+      "heading": "Why Records Matter",
+      "bullets": [
+        "Traceability and legal safety.",
+        "Quality review and troubleshooting of past cases."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Embalming records document who was embalmed, how, when and with what.",
+    "keyFacts": [
+      "Each body gets a unique number.",
+      "Records link the body to consent papers."
+    ],
+    "keyTerms": [
+      "Accession number",
+      "Record register",
+      "Traceability"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Records support legal and academic accountability."
+    ],
+    "commonTraps": [
+      "Missing records can invalidate use of a specimen."
+    ],
+    "mustRemember": [
+      "Number, date, fluid, site, embalmer, remarks."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

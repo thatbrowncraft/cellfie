@@ -1,0 +1,72 @@
+{
+  "id": "identification-of-age-sex-species-and-race",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 66,
+  "title": "Identification of Age, Sex, Species and Race",
+  "shortDescription": "How skeletal remains are used to estimate age, sex, species and race.",
+  "genZNote": "Bones keep a biography — you just have to read it.",
+  "sections": [
+    {
+      "id": "age",
+      "heading": "Age",
+      "bullets": [
+        "Ossification centres and epiphyseal fusion in young people.",
+        "Degenerative changes and suture closure in adults."
+      ]
+    },
+    {
+      "id": "sex",
+      "heading": "Sex",
+      "bullets": [
+        "Pelvis is the best indicator (female pelvis is wider with a larger pelvic outlet).",
+        "Skull and long-bone size also help."
+      ]
+    },
+    {
+      "id": "species-and-race",
+      "heading": "Species and Race",
+      "bullets": [
+        "Species differences in skull, teeth and limb bones.",
+        "Race features seen in skull and facial bones."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Identification is estimating age, sex, species and race from bones and teeth.",
+    "keyFacts": [
+      "Pelvis is the most reliable bone for sex determination.",
+      "Epiphyseal fusion helps estimate age in the young."
+    ],
+    "keyTerms": [
+      "Epiphyseal fusion",
+      "Pelvic outlet",
+      "Species",
+      "Ossification"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Pelvis is the best bone for sex."
+    ],
+    "commonTraps": [
+      "Race estimation is probabilistic, not exact."
+    ],
+    "mustRemember": [
+      "Age: fusion; sex: pelvis; species: teeth and skull."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

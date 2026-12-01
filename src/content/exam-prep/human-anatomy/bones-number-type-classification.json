@@ -1,0 +1,107 @@
+{
+  "id": "bones-number-type-classification",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 22,
+  "title": "Bones: Number, Type and Classification",
+  "shortDescription": "How many bones, how they are grouped, and how bones are classified by shape and development.",
+  "genZNote": "206 bones, five shapes — the counting questions write themselves.",
+  "sections": [
+    {
+      "id": "number-of-bones",
+      "heading": "Number of Bones",
+      "table": {
+        "columnHeaders": [
+          "Count"
+        ],
+        "rows": [
+          [
+            "Skull (8 cranial + 14 facial)",
+            "22"
+          ],
+          [
+            "Hyoid",
+            "1"
+          ],
+          [
+            "Ear ossicles",
+            "6"
+          ],
+          [
+            "Vertebral column",
+            "26"
+          ],
+          [
+            "Sternum and ribs",
+            "1 + 24"
+          ],
+          [
+            "Axial skeleton total",
+            "80"
+          ],
+          [
+            "Appendicular skeleton total",
+            "126"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "classification-by-shape",
+      "heading": "Classification by Shape",
+      "bullets": [
+        "Long bones — humerus, femur (shaft and two ends).",
+        "Short bones — carpals, tarsals.",
+        "Flat bones — skull vault, sternum, scapula, ribs.",
+        "Irregular bones — vertebrae, hip bone.",
+        "Sesamoid bones — patella, embedded in tendons.",
+        "Pneumatic bones — contain air spaces (maxilla, frontal)."
+      ]
+    },
+    {
+      "id": "other-ways-to-classify",
+      "heading": "Other Ways to Classify",
+      "bullets": [
+        "By development: membranous (flat skull bones) vs cartilaginous (most long bones).",
+        "By structure: compact (dense outer) vs cancellous/spongy (inner)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The adult human skeleton has 206 bones, classified by region, shape, development and structure.",
+    "keyFacts": [
+      "Adult skeleton = 206 bones; axial 80, appendicular 126.",
+      "Patella is the largest sesamoid bone.",
+      "Femur is the longest bone; stapes is the smallest."
+    ],
+    "keyTerms": [
+      "Axial skeleton",
+      "Appendicular skeleton",
+      "Sesamoid bone",
+      "Pneumatic bone",
+      "Compact bone",
+      "Cancellous bone"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Upper limbs 64 and lower limbs 62 bones (both sides).",
+      "Skull = 8 cranial + 14 facial."
+    ],
+    "commonTraps": [
+      "Hyoid and ear ossicles belong to the axial skeleton."
+    ],
+    "mustRemember": [
+      "80 + 126 = 206."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

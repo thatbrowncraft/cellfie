@@ -1,0 +1,64 @@
+{
+  "id": "articulation-arrangement-and-maintenance-of-bones",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 59,
+  "title": "Articulation of Skeleton: Arrangement and Maintenance of Bones",
+  "shortDescription": "Sorting, side determination and storing bones in the cadaveric lab.",
+  "genZNote": "Before you build a skeleton, you must sort the bones.",
+  "sections": [
+    {
+      "id": "arrangement",
+      "heading": "Arrangement",
+      "bullets": [
+        "Sort by region and bone type.",
+        "Identify the side of each bone (right or left).",
+        "Group into labelled trays or boxes."
+      ]
+    },
+    {
+      "id": "maintenance",
+      "heading": "Maintenance",
+      "bullets": [
+        "Keep bones clean, dry and free of fat.",
+        "Avoid damp storage that causes mould or flaking."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Arrangement and maintenance of bones is sorting, identifying and storing bones so they can be articulated.",
+    "keyFacts": [
+      "Side determination is the first step.",
+      "Clean, degreased bones last longer."
+    ],
+    "keyTerms": [
+      "Side determination",
+      "Degreasing",
+      "Bone tray"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Identify side before articulation."
+    ],
+    "commonTraps": [
+      "Mixed-up sides produce a distorted skeleton."
+    ],
+    "mustRemember": [
+      "Sort, identify side, store dry."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

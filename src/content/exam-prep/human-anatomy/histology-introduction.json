@@ -1,0 +1,67 @@
+{
+  "id": "histology-introduction",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 35,
+  "title": "Introduction to Histology",
+  "shortDescription": "What histology studies, why tissues need preparation, and the basic route from tissue to slide.",
+  "genZNote": "Histology is anatomy at 400x — the story of how a piece of tissue becomes a slide.",
+  "sections": [
+    {
+      "id": "what-histology-is",
+      "heading": "What Histology Is",
+      "bullets": [
+        "Histology is the microscopic study of tissues (also called microscopic anatomy).",
+        "It links structure to function and is the base of pathology.",
+        "Tissues are thin, stained and transparent enough for light to pass through."
+      ]
+    },
+    {
+      "id": "from-tissue-to-slide",
+      "heading": "From Tissue to Slide",
+      "bullets": [
+        "Collection → fixation → processing → embedding → sectioning → staining → mounting.",
+        "Each step preserves structure and makes it visible."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Histology is the study of the microscopic structure of tissues.",
+    "keyFacts": [
+      "Routine sections are cut at about 3–5 micrometres.",
+      "Fixation prevents autolysis and putrefaction.",
+      "Haematoxylin and eosin (H&E) is the routine stain."
+    ],
+    "keyTerms": [
+      "Histology",
+      "Fixation",
+      "Section",
+      "Autolysis",
+      "H&E"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Histology = tissues; cytology = cells."
+    ],
+    "commonTraps": [
+      "Histology is not the same as pathology; pathology studies diseased tissue."
+    ],
+    "mustRemember": [
+      "Collect, fix, process, embed, section, stain, mount."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

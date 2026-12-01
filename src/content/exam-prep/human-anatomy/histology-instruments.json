@@ -1,0 +1,69 @@
+{
+  "id": "histology-instruments",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 41,
+  "title": "Instruments Used in Histology",
+  "shortDescription": "Equipment of the histology section, from tissue processors to staining jars.",
+  "genZNote": "A histology bench is a small factory with a tissue-conveyor at its heart.",
+  "sections": [
+    {
+      "id": "main-equipment",
+      "heading": "Main Equipment",
+      "bullets": [
+        "Automatic tissue processor — dehydrates, clears and infiltrates with wax.",
+        "Embedding station and moulds.",
+        "Rotary microtome and knives or blades.",
+        "Floating-out water bath and hot plate.",
+        "Staining jars or automatic stainer.",
+        "Cryostat for frozen sections.",
+        "Hot-air oven for drying and wax melting."
+      ]
+    },
+    {
+      "id": "small-items",
+      "heading": "Small Items",
+      "bullets": [
+        "Forceps, scalpels, slides and coverslips, Coplin jars, slide racks."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Histology instruments are the machines and tools used to process, cut, stain and mount tissue sections.",
+    "keyFacts": [
+      "Automatic processors run overnight in routine labs.",
+      "Water bath temperature is just below wax melting point.",
+      "Cryostat is a microtome in a refrigerated chamber."
+    ],
+    "keyTerms": [
+      "Tissue processor",
+      "Embedding centre",
+      "Cryostat",
+      "Coplin jar"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Processor: dehydrate → clear → wax infiltrate."
+    ],
+    "commonTraps": [
+      "Water bath is for floating sections; it is not the wax oven."
+    ],
+    "mustRemember": [
+      "Process, embed, cut, float, stain, mount."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

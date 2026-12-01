@@ -1,0 +1,74 @@
+{
+  "id": "xray-upper-limb",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 30,
+  "title": "X-Ray Identification: Upper Limb",
+  "shortDescription": "Reading an upper-limb radiograph — shoulder, arm, elbow, forearm, wrist and hand bones and how to tell the region apart.",
+  "genZNote": "Bone is white, air is black — now find the humerus.",
+  "sections": [
+    {
+      "id": "basics-of-reading-radiographs",
+      "heading": "Basics of Reading Radiographs",
+      "bullets": [
+        "Dense bone is radio-opaque (white); air is radiolucent (black); soft tissue is grey.",
+        "Name the view (AP or lateral), then the region, then the bones."
+      ]
+    },
+    {
+      "id": "bones-to-identify",
+      "heading": "Bones to Identify",
+      "bullets": [
+        "Shoulder: clavicle, scapula, head of humerus.",
+        "Arm: humerus.",
+        "Forearm: radius (lateral) and ulna (medial).",
+        "Wrist: 8 carpal bones. Hand: 5 metacarpals, 14 phalanges."
+      ]
+    },
+    {
+      "id": "common-radiological-findings",
+      "heading": "Common Radiological Findings",
+      "bullets": [
+        "Colles' fracture — distal radius.",
+        "Scaphoid is the most commonly fractured carpal bone.",
+        "Clavicle fracture often at the junction of middle and lateral thirds."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Upper-limb X-ray identification means recognising each bone and joint from its shape and position on the film.",
+    "keyFacts": [
+      "Hand has 27 bones: 8 carpals, 5 metacarpals, 14 phalanges.",
+      "Thumb has two phalanges; other fingers have three.",
+      "Radius is lateral in anatomical position."
+    ],
+    "keyTerms": [
+      "Radiograph",
+      "Radio-opaque",
+      "Carpal bones",
+      "Colles' fracture",
+      "Scaphoid"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Carpal bones: scaphoid, lunate, triquetral, pisiform, trapezium, trapezoid, capitate, hamate.",
+      "Scaphoid is the most commonly fractured carpal."
+    ],
+    "commonTraps": [
+      "Radius is on the thumb side; ulna on the little-finger side."
+    ],
+    "mustRemember": [
+      "Identify the view, then the region, then the bones."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

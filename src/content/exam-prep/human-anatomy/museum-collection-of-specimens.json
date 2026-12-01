@@ -1,0 +1,65 @@
+{
+  "id": "museum-collection-of-specimens",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 52,
+  "title": "Museum: Collection of Specimens",
+  "shortDescription": "Sources of museum specimens and how they are chosen and handled.",
+  "genZNote": "A museum starts with a good specimen — and good handling at the start.",
+  "sections": [
+    {
+      "id": "sources",
+      "heading": "Sources",
+      "bullets": [
+        "Dissected parts from the dissection hall.",
+        "Autopsy and surgical specimens.",
+        "Skeletal material and models."
+      ]
+    },
+    {
+      "id": "selection-and-handling",
+      "heading": "Selection and Handling",
+      "bullets": [
+        "Choose specimens with clear teaching value.",
+        "Wash, trim and fix before further treatment.",
+        "Record origin and details."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Collection of specimens is obtaining and preparing material that is worth preserving in the museum.",
+    "keyFacts": [
+      "Selection depends on teaching value.",
+      "Fixation comes before mounting."
+    ],
+    "keyTerms": [
+      "Specimen",
+      "Fixation",
+      "Teaching value"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Fresh specimens give the best preparations."
+    ],
+    "commonTraps": [
+      "A poor specimen cannot be improved by good mounting."
+    ],
+    "mustRemember": [
+      "Collect, wash, fix, record."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

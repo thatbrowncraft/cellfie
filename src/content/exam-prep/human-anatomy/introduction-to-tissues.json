@@ -1,0 +1,98 @@
+{
+  "id": "introduction-to-tissues",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 21,
+  "title": "Introduction to Tissues",
+  "shortDescription": "Epithelial, connective, muscular and nervous tissue — the four basic tissues and their main subtypes.",
+  "genZNote": "Every organ is just four tissues in different outfits.",
+  "sections": [
+    {
+      "id": "the-four-basic-tissues",
+      "heading": "The Four Basic Tissues",
+      "table": {
+        "columnHeaders": [
+          "Epithelial",
+          "Connective",
+          "Muscular",
+          "Nervous"
+        ],
+        "rows": [
+          [
+            "Main role",
+            "Covering, lining, glands",
+            "Support, binding, storage, transport",
+            "Contraction and movement",
+            "Conduction of impulses"
+          ],
+          [
+            "Examples",
+            "Skin epidermis, gut lining",
+            "Bone, cartilage, blood, fat",
+            "Skeletal, cardiac, smooth muscle",
+            "Neurons and neuroglia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "types-of-epithelium",
+      "heading": "Types of Epithelium",
+      "bullets": [
+        "Simple squamous — flat; lines blood vessels and alveoli.",
+        "Simple cuboidal — kidney tubules, glands.",
+        "Simple columnar — stomach and intestine lining.",
+        "Stratified squamous — skin, oesophagus; resists wear.",
+        "Pseudostratified ciliated columnar — trachea.",
+        "Transitional — urinary bladder; stretches."
+      ]
+    },
+    {
+      "id": "types-of-connective-tissue",
+      "heading": "Types of Connective Tissue",
+      "bullets": [
+        "Loose (areolar) and adipose tissue.",
+        "Dense regular (tendons, ligaments) and dense irregular (dermis).",
+        "Cartilage — hyaline, elastic, fibrocartilage.",
+        "Bone and blood are specialised connective tissues."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Tissues are groups of similar cells with a common function; the body has four basic types.",
+    "keyFacts": [
+      "Epithelium lies on a basement membrane and has no blood vessels.",
+      "Connective tissue cells sit in an abundant extracellular matrix.",
+      "Hyaline cartilage is the commonest cartilage.",
+      "Transitional epithelium is found in the urinary tract."
+    ],
+    "keyTerms": [
+      "Epithelium",
+      "Connective tissue",
+      "Matrix",
+      "Basement membrane",
+      "Hyaline cartilage"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Four basic tissues: epithelial, connective, muscular, nervous.",
+      "Blood is a connective tissue."
+    ],
+    "commonTraps": [
+      "Blood and bone are connective tissues, not separate fifth types."
+    ],
+    "mustRemember": [
+      "Epithelium is avascular; it is nourished by diffusion from underlying tissue."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

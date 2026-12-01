@@ -1,0 +1,65 @@
+{
+  "id": "museum-division-and-arrangement-of-specimens",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 56,
+  "title": "Museum: Division and Arrangement of Specimens",
+  "shortDescription": "How specimens are grouped into sections and arranged logically.",
+  "genZNote": "A museum is a library of specimens — it needs a catalogue system.",
+  "sections": [
+    {
+      "id": "division",
+      "heading": "Division",
+      "bullets": [
+        "By system (skeletal, digestive, nervous...).",
+        "By region (head, thorax, abdomen, limbs).",
+        "By type: wet, dry, bone and models."
+      ]
+    },
+    {
+      "id": "arrangement",
+      "heading": "Arrangement",
+      "bullets": [
+        "Place related specimens together in shelves or cases.",
+        "Keep wet specimens away from direct light.",
+        "Maintain clear aisles and labels."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Division and arrangement is the logical grouping and placement of specimens for easy study.",
+    "keyFacts": [
+      "Systematic grouping aids learning.",
+      "Light fades colour in wet specimens."
+    ],
+    "keyTerms": [
+      "Wet specimen",
+      "Dry specimen",
+      "Gallery"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Group by system or region."
+    ],
+    "commonTraps": [
+      "Direct sunlight damages colour of wet specimens."
+    ],
+    "mustRemember": [
+      "Group, place, label."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

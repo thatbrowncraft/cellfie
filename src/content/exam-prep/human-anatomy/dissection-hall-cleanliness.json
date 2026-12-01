@@ -1,0 +1,63 @@
+{
+  "id": "dissection-hall-cleanliness",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 68,
+  "title": "Dissection Hall Management: Cleanliness",
+  "shortDescription": "Cleaning tanks, tables and floors in the dissection hall.",
+  "genZNote": "A clean dissection hall is a safe dissection hall.",
+  "sections": [
+    {
+      "id": "daily-cleaning",
+      "heading": "Daily Cleaning",
+      "bullets": [
+        "Wash tables and floors with disinfectant.",
+        "Clean tanks and drain fluids regularly.",
+        "Remove waste promptly."
+      ]
+    },
+    {
+      "id": "ventilation",
+      "heading": "Ventilation",
+      "bullets": [
+        "Good airflow reduces formalin fumes."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Dissection hall cleanliness is the routine cleaning of tanks, tables and floors to keep the hall safe.",
+    "keyFacts": [
+      "Fumes need ventilation.",
+      "Daily cleaning prevents odour and infection."
+    ],
+    "keyTerms": [
+      "Disinfectant",
+      "Ventilation",
+      "Tank"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Clean, ventilate, dispose waste."
+    ],
+    "commonTraps": [
+      "Poor ventilation raises exposure to formalin."
+    ],
+    "mustRemember": [
+      "Tanks, tables, floors, air."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

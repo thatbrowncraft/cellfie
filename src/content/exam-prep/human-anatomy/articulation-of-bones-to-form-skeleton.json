@@ -1,0 +1,64 @@
+{
+  "id": "articulation-of-bones-to-form-skeleton",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 60,
+  "title": "Articulation of Bones to Form a Skeleton",
+  "shortDescription": "How loose bones are joined into a mounted skeleton.",
+  "genZNote": "Articulation: giving loose bones a second life as a skeleton.",
+  "sections": [
+    {
+      "id": "steps",
+      "heading": "Steps",
+      "bullets": [
+        "Arrange bones in anatomical order.",
+        "Join using wires, screws, rods and springs where joints exist.",
+        "Mount on a stand with the skull and vertebral column aligned.",
+        "Check posture and movement."
+      ]
+    },
+    {
+      "id": "types",
+      "heading": "Types",
+      "bullets": [
+        "Articulated (movable joints) and disarticulated (separate bones)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Articulation is the assembly of individual bones into a mounted skeleton using wires and fixtures.",
+    "keyFacts": [
+      "Wires and screws replace ligaments.",
+      "Stand supports the skeleton upright."
+    ],
+    "keyTerms": [
+      "Articulated skeleton",
+      "Disarticulated skeleton",
+      "Wire"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Articulated skeletons keep joints movable."
+    ],
+    "commonTraps": [
+      "Wrong alignment makes the skeleton unstable."
+    ],
+    "mustRemember": [
+      "Order, join, mount, check."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

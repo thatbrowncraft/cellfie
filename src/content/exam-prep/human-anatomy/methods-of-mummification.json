@@ -1,0 +1,64 @@
+{
+  "id": "methods-of-mummification",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 63,
+  "title": "Methods of Mummification",
+  "shortDescription": "Main steps and methods of artificial and natural mummification.",
+  "genZNote": "Dry it out, wrap it up, keep it safe.",
+  "sections": [
+    {
+      "id": "artificial-method-egyptian",
+      "heading": "Artificial Method (Egyptian)",
+      "bullets": [
+        "Remove brain and viscera.",
+        "Dry the body with natron.",
+        "Treat with oils and resins.",
+        "Wrap in linen."
+      ]
+    },
+    {
+      "id": "natural-method",
+      "heading": "Natural Method",
+      "bullets": [
+        "Very dry, hot or cold conditions dehydrate the body."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Mummification methods preserve bodies by dehydration and chemical treatment.",
+    "keyFacts": [
+      "Removal of viscera and natron drying are the key steps.",
+      "Linen wrapping protects the body."
+    ],
+    "keyTerms": [
+      "Natron",
+      "Resin",
+      "Linen wrapping"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Dehydration is the core principle."
+    ],
+    "commonTraps": [
+      "Mummification is not the same as modern formalin embalming."
+    ],
+    "mustRemember": [
+      "Remove organs, dry, treat, wrap."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

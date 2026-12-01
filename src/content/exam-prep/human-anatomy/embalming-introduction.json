@@ -1,0 +1,69 @@
+{
+  "id": "embalming-introduction",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 43,
+  "title": "Embalming: Introduction",
+  "shortDescription": "What embalming is, why anatomy departments do it, and the usual fluid components.",
+  "genZNote": "Embalming is a pause button on decay — long enough for generations of students to learn.",
+  "sections": [
+    {
+      "id": "purpose",
+      "heading": "Purpose",
+      "bullets": [
+        "Temporary preservation of the body against decomposition.",
+        "Disinfection and firming of tissues for dissection and teaching.",
+        "Maintaining a lifelike form."
+      ]
+    },
+    {
+      "id": "embalming-fluid-components",
+      "heading": "Embalming Fluid Components",
+      "bullets": [
+        "Formaldehyde (as formalin) — fixative and preservative.",
+        "Phenol — disinfectant and mould inhibitor.",
+        "Glycerine — keeps tissues supple.",
+        "Alcohol/methanol — carrier and preservative; water as the diluent."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Embalming is the chemical treatment of a dead body to delay decomposition and preserve it for study.",
+    "keyFacts": [
+      "Formalin is about 37–40% formaldehyde solution.",
+      "Arterial injection is the commonest route in anatomy departments.",
+      "Glycerine helps prevent excessive hardening."
+    ],
+    "keyTerms": [
+      "Embalming",
+      "Formalin",
+      "Phenol",
+      "Glycerine",
+      "Arterial injection"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Formaldehyde cross-links proteins to fix tissue."
+    ],
+    "commonTraps": [
+      "Formalin is the solution; formaldehyde is the gas."
+    ],
+    "mustRemember": [
+      "Preserve, disinfect, firm, soften with glycerine."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

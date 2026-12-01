@@ -1,0 +1,64 @@
+{
+  "id": "museum-planning-and-arrangement",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 58,
+  "title": "Museum: Planning and Arrangement",
+  "shortDescription": "Planning museum space, display and maintenance.",
+  "genZNote": "A museum plan decides how it will look in ten years.",
+  "sections": [
+    {
+      "id": "planning",
+      "heading": "Planning",
+      "bullets": [
+        "Decide purpose, size and sections.",
+        "Plan shelves, lighting and ventilation.",
+        "Provide for future growth."
+      ]
+    },
+    {
+      "id": "arrangement-and-maintenance",
+      "heading": "Arrangement and Maintenance",
+      "bullets": [
+        "Dust-free cases, safe flooring and fire safety.",
+        "Regular inspection of fluid levels and seals."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Museum planning is designing space, display and upkeep so specimens stay safe and useful.",
+    "keyFacts": [
+      "Good lighting without direct sun.",
+      "Periodic inspection prevents loss of specimens."
+    ],
+    "keyTerms": [
+      "Display",
+      "Ventilation",
+      "Maintenance"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Plan for growth and safety."
+    ],
+    "commonTraps": [
+      "Neglecting fluid level checks ruins specimens."
+    ],
+    "mustRemember": [
+      "Plan, display, maintain."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

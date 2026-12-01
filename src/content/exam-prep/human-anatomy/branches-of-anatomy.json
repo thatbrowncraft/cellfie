@@ -1,0 +1,78 @@
+{
+  "id": "branches-of-anatomy",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 20,
+  "title": "Branches of Anatomy",
+  "shortDescription": "The big map of anatomy: gross, microscopic, developmental and applied branches, and what each one studies.",
+  "genZNote": "Anatomy has more branches than a banyan tree — know which branch asks which question.",
+  "sections": [
+    {
+      "id": "gross-macroscopic-anatomy",
+      "heading": "Gross (Macroscopic) Anatomy",
+      "bullets": [
+        "Regional anatomy — body studied part by part (head, thorax, limbs).",
+        "Systemic anatomy — body studied system by system (skeletal, muscular, etc.).",
+        "Surface anatomy — landmarks seen or felt through the skin.",
+        "Radiological anatomy — structures seen on X-ray, CT, MRI and ultrasound."
+      ]
+    },
+    {
+      "id": "microscopic-anatomy",
+      "heading": "Microscopic Anatomy",
+      "bullets": [
+        "Histology — study of tissues under the microscope.",
+        "Cytology — study of cells."
+      ]
+    },
+    {
+      "id": "developmental-and-other-branches",
+      "heading": "Developmental and Other Branches",
+      "bullets": [
+        "Embryology — development from fertilisation to birth.",
+        "Neuroanatomy — nervous system structure.",
+        "Comparative anatomy — structure compared across species.",
+        "Clinical (applied) anatomy — anatomy in relation to diagnosis and treatment.",
+        "Pathological anatomy — structural changes caused by disease."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Anatomy is the science of the structure of the body, divided into gross, microscopic, developmental and applied branches.",
+    "keyFacts": [
+      "Gross anatomy is studied with the naked eye; histology and cytology need a microscope.",
+      "Regional = by body part; systemic = by organ system.",
+      "Embryology deals with prenatal development."
+    ],
+    "keyTerms": [
+      "Gross anatomy",
+      "Histology",
+      "Cytology",
+      "Embryology",
+      "Regional anatomy",
+      "Systemic anatomy",
+      "Surface anatomy"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Histology = tissues; cytology = cells.",
+      "Embryology = development before birth."
+    ],
+    "commonTraps": [
+      "Regional vs systemic anatomy are often swapped — regional is part-wise, systemic is system-wise."
+    ],
+    "mustRemember": [
+      "Gross, microscopic, developmental, applied — the four families of anatomy."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

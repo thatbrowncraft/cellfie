@@ -1,0 +1,101 @@
+{
+  "id": "general-features-of-cell",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 36,
+  "title": "General Features of a Cell",
+  "shortDescription": "The cell as the basic unit of life — membrane, cytoplasm, nucleus and the main organelles with their jobs.",
+  "genZNote": "Tiny city, big job list: every organelle has a department.",
+  "sections": [
+    {
+      "id": "main-parts",
+      "heading": "Main Parts",
+      "bullets": [
+        "Plasma membrane — selective barrier (phospholipid bilayer).",
+        "Cytoplasm — fluid and organelles.",
+        "Nucleus — DNA and control centre."
+      ]
+    },
+    {
+      "id": "organelles-and-roles",
+      "heading": "Organelles and Roles",
+      "table": {
+        "columnHeaders": [
+          "Function"
+        ],
+        "rows": [
+          [
+            "Mitochondria",
+            "ATP production (powerhouse)"
+          ],
+          [
+            "Rough ER",
+            "Protein synthesis (ribosomes)"
+          ],
+          [
+            "Smooth ER",
+            "Lipid synthesis and detoxification"
+          ],
+          [
+            "Golgi apparatus",
+            "Modification and packaging"
+          ],
+          [
+            "Lysosomes",
+            "Intracellular digestion"
+          ],
+          [
+            "Ribosomes",
+            "Protein synthesis"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cell-division",
+      "heading": "Cell Division",
+      "bullets": [
+        "Mitosis — somatic cells; Meiosis — gametes."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The cell is the structural and functional unit of the body, with a membrane, cytoplasm and nucleus.",
+    "keyFacts": [
+      "Human somatic cells have 46 chromosomes; gametes have 23.",
+      "Mitochondria have their own DNA.",
+      "Lysosomes contain hydrolytic enzymes."
+    ],
+    "keyTerms": [
+      "Plasma membrane",
+      "Nucleus",
+      "Mitochondria",
+      "Golgi apparatus",
+      "Lysosome"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Mitochondria = ATP; lysosomes = digestion."
+    ],
+    "commonTraps": [
+      "Rough ER is studded with ribosomes; smooth ER is not."
+    ],
+    "mustRemember": [
+      "Mitosis 46 → 46; meiosis 46 → 23."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

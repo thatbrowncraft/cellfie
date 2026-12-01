@@ -1,0 +1,91 @@
+{
+  "id": "abdominal-quadrants-and-regions",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 28,
+  "title": "Quadrants of the Abdomen",
+  "shortDescription": "Dividing the abdomen into four quadrants (and nine regions) to locate pain, organs and clinical findings.",
+  "genZNote": "Two imaginary lines, four quadrants — the doctor's way to say 'where does it hurt?'",
+  "sections": [
+    {
+      "id": "four-quadrants",
+      "heading": "Four Quadrants",
+      "table": {
+        "columnHeaders": [
+          "Main organs"
+        ],
+        "rows": [
+          [
+            "Right upper (RUQ)",
+            "Liver, gallbladder, right kidney, part of colon"
+          ],
+          [
+            "Left upper (LUQ)",
+            "Stomach, spleen, left kidney, pancreas tail"
+          ],
+          [
+            "Right lower (RLQ)",
+            "Caecum, appendix, right ovary"
+          ],
+          [
+            "Left lower (LLQ)",
+            "Descending and sigmoid colon, left ovary"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nine-regions",
+      "heading": "Nine Regions",
+      "bullets": [
+        "Right hypochondriac, epigastric, left hypochondriac.",
+        "Right lumbar, umbilical, left lumbar.",
+        "Right iliac (inguinal), hypogastric (pubic), left iliac (inguinal)."
+      ]
+    },
+    {
+      "id": "planes-used",
+      "heading": "Planes Used",
+      "bullets": [
+        "Median (vertical) plane through umbilicus and pubic symphysis.",
+        "Transumbilical (horizontal) plane through the umbilicus."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Quadrants divide the abdomen by one vertical and one horizontal plane crossing at the umbilicus.",
+    "keyFacts": [
+      "RUQ pain suggests gallbladder or liver problems.",
+      "Appendicitis pain typically localises to the right lower quadrant.",
+      "Nine-region scheme uses two vertical and two horizontal planes."
+    ],
+    "keyTerms": [
+      "Quadrant",
+      "Hypochondriac",
+      "Epigastric",
+      "Umbilical",
+      "Iliac fossa"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "McBurney's point lies in the right iliac region.",
+      "Epigastric region is above the umbilical region."
+    ],
+    "commonTraps": [
+      "Quadrants (4) are not the same as regions (9)."
+    ],
+    "mustRemember": [
+      "Two planes = four quadrants; four planes = nine regions."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "muscle-groups-study",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 25,
+  "title": "Study of Muscles in Groups",
+  "shortDescription": "Muscles organised by body region and action, so you learn them as working teams instead of a random list.",
+  "genZNote": "Muscles work in squads — flexors, extensors and their rivals.",
+  "sections": [
+    {
+      "id": "head-and-neck",
+      "heading": "Head and Neck",
+      "bullets": [
+        "Facial expression: orbicularis oculi, orbicularis oris.",
+        "Mastication: masseter, temporalis, pterygoids.",
+        "Neck: sternocleidomastoid, trapezius."
+      ]
+    },
+    {
+      "id": "upper-limb",
+      "heading": "Upper Limb",
+      "bullets": [
+        "Shoulder: deltoid, supraspinatus (rotator cuff).",
+        "Arm: biceps brachii (flexor), triceps brachii (extensor).",
+        "Forearm: flexor group (front) and extensor group (back)."
+      ]
+    },
+    {
+      "id": "trunk",
+      "heading": "Trunk",
+      "bullets": [
+        "Thorax: intercostals, diaphragm, pectoralis major.",
+        "Abdomen: rectus abdominis, external and internal obliques, transversus abdominis.",
+        "Back: erector spinae, latissimus dorsi."
+      ]
+    },
+    {
+      "id": "lower-limb",
+      "heading": "Lower Limb",
+      "bullets": [
+        "Gluteal: gluteus maximus (hip extensor).",
+        "Thigh: quadriceps (extensor), hamstrings (flexors), adductors.",
+        "Leg: tibialis anterior (dorsiflexion), gastrocnemius and soleus (plantarflexion)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Muscle groups are sets of muscles in a region that act together for a movement such as flexion or extension.",
+    "keyFacts": [
+      "Biceps flexes the elbow; triceps extends it.",
+      "Quadriceps extends the knee; hamstrings flex it.",
+      "Diaphragm is the main muscle of inspiration.",
+      "Masseter is a powerful muscle of mastication."
+    ],
+    "keyTerms": [
+      "Flexor",
+      "Extensor",
+      "Agonist",
+      "Antagonist",
+      "Rotator cuff",
+      "Mastication"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Gluteus maximus is the largest muscle in the body.",
+      "Rotator cuff = supraspinatus, infraspinatus, teres minor, subscapularis."
+    ],
+    "commonTraps": [
+      "Gastrocnemius plantarflexes; tibialis anterior dorsiflexes."
+    ],
+    "mustRemember": [
+      "Learn muscles in groups: region first, then action."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

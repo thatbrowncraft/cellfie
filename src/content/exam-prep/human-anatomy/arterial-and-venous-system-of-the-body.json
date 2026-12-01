@@ -1,0 +1,76 @@
+{
+  "id": "arterial-and-venous-system-of-the-body",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 29,
+  "title": "Arterial and Venous System of the Body",
+  "shortDescription": "The major arteries and veins of the body — aorta and its branches, limb vessels, and the main venous channels.",
+  "genZNote": "Arteries leave the heart, veins return — follow the highway, name the exits.",
+  "sections": [
+    {
+      "id": "major-arteries",
+      "heading": "Major Arteries",
+      "bullets": [
+        "Aorta: ascending, arch, descending thoracic, abdominal.",
+        "Arch branches: brachiocephalic trunk, left common carotid, left subclavian.",
+        "Abdominal branches: coeliac trunk, superior and inferior mesenteric, renal arteries.",
+        "Upper limb: subclavian → axillary → brachial → radial and ulnar.",
+        "Lower limb: external iliac → femoral → popliteal → anterior and posterior tibial."
+      ]
+    },
+    {
+      "id": "major-veins",
+      "heading": "Major Veins",
+      "bullets": [
+        "Superior vena cava drains the upper body; inferior vena cava drains the lower body.",
+        "Superficial veins: cephalic, basilic, median cubital (venepuncture site), great and small saphenous.",
+        "Neck veins: internal and external jugular.",
+        "Hepatic portal vein carries blood from gut to liver."
+      ]
+    },
+    {
+      "id": "pulse-points",
+      "heading": "Pulse Points",
+      "bullets": [
+        "Radial at the wrist, carotid at the neck, femoral at the groin, dorsalis pedis on the foot."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The arterial system carries blood away from the heart; the venous system returns blood to the heart.",
+    "keyFacts": [
+      "Great saphenous vein is the longest vein.",
+      "Median cubital vein is commonly used for blood collection.",
+      "Pulmonary artery carries deoxygenated blood; pulmonary veins carry oxygenated blood."
+    ],
+    "keyTerms": [
+      "Aorta",
+      "Vena cava",
+      "Portal vein",
+      "Saphenous vein",
+      "Median cubital vein",
+      "Coeliac trunk"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Right coronary and left coronary arteries arise from the ascending aorta.",
+      "Brachiocephalic trunk arises only on the right."
+    ],
+    "commonTraps": [
+      "Pulmonary vessels break the 'arteries carry oxygenated blood' rule."
+    ],
+    "mustRemember": [
+      "Arteries = away from heart; veins = towards heart, regardless of oxygen content."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

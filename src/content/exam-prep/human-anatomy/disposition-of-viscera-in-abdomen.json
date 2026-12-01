@@ -1,0 +1,74 @@
+{
+  "id": "disposition-of-viscera-in-abdomen",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 26,
+  "title": "Disposition of Viscera in the Abdomen",
+  "shortDescription": "Where each abdominal organ sits — a position map for liver, stomach, spleen, pancreas, kidneys, intestines and more.",
+  "genZNote": "The abdomen is a crowded apartment — everyone has an assigned room.",
+  "sections": [
+    {
+      "id": "upper-abdomen",
+      "heading": "Upper Abdomen",
+      "bullets": [
+        "Liver and gallbladder — mainly right upper side.",
+        "Stomach — left upper, extending to the midline.",
+        "Spleen — left upper, behind the stomach, under ribs 9–11.",
+        "Pancreas — lies across the back of the upper abdomen behind the stomach."
+      ]
+    },
+    {
+      "id": "middle-and-lower-abdomen",
+      "heading": "Middle and Lower Abdomen",
+      "bullets": [
+        "Small intestine — central abdomen, coiled.",
+        "Large intestine — frames the small intestine (caecum right iliac, descending colon left).",
+        "Kidneys and ureters — high on the back wall (retroperitoneal).",
+        "Urinary bladder and rectum — in the pelvis."
+      ]
+    },
+    {
+      "id": "peritoneal-relationship",
+      "heading": "Peritoneal Relationship",
+      "bullets": [
+        "Intraperitoneal: stomach, jejunum, ileum, spleen, liver.",
+        "Retroperitoneal: kidneys, aorta, most of duodenum and pancreas."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Disposition of viscera describes the position of abdominal organs relative to regions and the peritoneum.",
+    "keyFacts": [
+      "Liver lies mostly in the right hypochondrium.",
+      "Spleen is in the left hypochondrium.",
+      "Kidneys are retroperitoneal."
+    ],
+    "keyTerms": [
+      "Viscera",
+      "Hypochondrium",
+      "Retroperitoneal",
+      "Intraperitoneal"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Appendix lies in the right iliac fossa (base at caecum).",
+      "Spleen is the largest lymphoid organ."
+    ],
+    "commonTraps": [
+      "Kidneys sit behind the peritoneum, not inside the peritoneal sac."
+    ],
+    "mustRemember": [
+      "Right = liver and gallbladder; left = stomach and spleen."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

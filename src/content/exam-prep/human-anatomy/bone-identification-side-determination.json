@@ -1,0 +1,110 @@
+{
+  "id": "bone-identification-side-determination",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 23,
+  "title": "Bone Identification and Side Determination",
+  "shortDescription": "The systematic method for naming a bone and deciding whether it is right or left, with landmark clues for common long bones.",
+  "genZNote": "Pick up the bone, find the head, point it up — and the side tells itself.",
+  "sections": [
+    {
+      "id": "method",
+      "heading": "Method",
+      "bullets": [
+        "Identify the bone from its shape and general features.",
+        "Fix the upper (proximal) end — usually the larger or articular end.",
+        "Find the anterior surface and the medial/lateral side using landmarks.",
+        "Hold in anatomical position to decide right or left."
+      ]
+    },
+    {
+      "id": "landmark-clues",
+      "heading": "Landmark Clues",
+      "table": {
+        "columnHeaders": [
+          "Key landmark",
+          "Side clue"
+        ],
+        "rows": [
+          [
+            "Humerus",
+            "Rounded head, bicipital groove",
+            "Head faces medially and backwards"
+          ],
+          [
+            "Femur",
+            "Head, neck, greater trochanter, linea aspera",
+            "Head medial; linea aspera at the back"
+          ],
+          [
+            "Tibia",
+            "Medial malleolus, sharp anterior border",
+            "Medial malleolus lies on the medial side"
+          ],
+          [
+            "Radius",
+            "Styloid process at distal end",
+            "Styloid process is lateral"
+          ],
+          [
+            "Ulna",
+            "Olecranon, trochlear notch",
+            "Trochlear notch faces forward"
+          ],
+          [
+            "Clavicle",
+            "Conoid tubercle, flat lateral end",
+            "Rounded end medial; tubercle on under-surface"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "general-features-to-note",
+      "heading": "General Features to Note",
+      "bullets": [
+        "Articular surfaces, tubercles and processes.",
+        "Grooves, foramina and nutrient foramen.",
+        "Shaft shape (round, triangular, flattened)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Side determination is deciding whether a bone belongs to the right or left side using its landmarks in anatomical position.",
+    "keyFacts": [
+      "The head of the humerus and femur faces medially.",
+      "Medial malleolus (tibia) and lateral malleolus (fibula) form the ankle.",
+      "Radius styloid is lateral; ulna olecranon is proximal."
+    ],
+    "keyTerms": [
+      "Side determination",
+      "Head",
+      "Neck",
+      "Trochanter",
+      "Malleolus",
+      "Olecranon",
+      "Styloid process"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Medial malleolus = tibia; lateral malleolus = fibula.",
+      "Linea aspera is on the posterior femur."
+    ],
+    "commonTraps": [
+      "Mixing up radius and ulna: radius is lateral, ulna is medial."
+    ],
+    "mustRemember": [
+      "Always orient the bone in anatomical position before declaring the side."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

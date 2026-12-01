@@ -1,0 +1,66 @@
+{
+  "id": "methods-of-maceration",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 64,
+  "title": "Methods of Maceration",
+  "shortDescription": "How bones are cleaned of soft tissue by maceration.",
+  "genZNote": "Maceration is letting nature (and chemistry) clean the bones for you.",
+  "sections": [
+    {
+      "id": "methods",
+      "heading": "Methods",
+      "bullets": [
+        "Cold water maceration — slow, bacterial action.",
+        "Warm or hot water maceration — faster.",
+        "Chemical maceration with sodium hydroxide or bleach (careful).",
+        "Insect (dermestid beetle) cleaning.",
+        "Bleaching with hydrogen peroxide afterwards."
+      ]
+    },
+    {
+      "id": "cautions",
+      "heading": "Cautions",
+      "bullets": [
+        "Avoid boiling — it can damage bone structure.",
+        "Degrease and dry bones thoroughly."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Maceration removes soft tissue from bone using water, chemicals or insects.",
+    "keyFacts": [
+      "Cold water maceration is gentle but slow.",
+      "Hydrogen peroxide whitens clean bone."
+    ],
+    "keyTerms": [
+      "Maceration",
+      "Degreasing",
+      "Dermestid beetle"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Gentle methods preserve bone detail."
+    ],
+    "commonTraps": [
+      "Over-treatment with strong chemicals weakens bone."
+    ],
+    "mustRemember": [
+      "Macerate, degrease, bleach, dry."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "xray-thorax",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 32,
+  "title": "X-Ray Identification: Thorax",
+  "shortDescription": "Reading a chest X-ray — ribs, clavicles, heart shadow, trachea, lung fields and diaphragm.",
+  "genZNote": "The chest film is a silhouette show: heart in the middle, lungs dark on both sides.",
+  "sections": [
+    {
+      "id": "structures-on-a-pa-chest-film",
+      "heading": "Structures on a PA Chest Film",
+      "bullets": [
+        "Bony: ribs, clavicles, scapulae, thoracic vertebrae.",
+        "Midline: trachea (dark air column), heart and aortic knuckle.",
+        "Lungs: dark (air-filled) lung fields with hilar shadows.",
+        "Diaphragm: domes below the lungs; right dome slightly higher."
+      ]
+    },
+    {
+      "id": "landmarks",
+      "heading": "Landmarks",
+      "bullets": [
+        "Costophrenic angles — sharp in a normal film; blunting suggests pleural fluid.",
+        "Cardiothoracic ratio — heart width should be under half the chest width."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Chest X-ray identification is recognising the normal bony thorax, mediastinum, lungs and diaphragm on a standard PA view.",
+    "keyFacts": [
+      "Right dome of diaphragm is higher because of the liver.",
+      "Normal cardiothoracic ratio is less than 50% on a PA film.",
+      "Air in the lungs appears black."
+    ],
+    "keyTerms": [
+      "PA view",
+      "Costophrenic angle",
+      "Cardiothoracic ratio",
+      "Hilum",
+      "Mediastinum"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Blunted costophrenic angle suggests pleural effusion.",
+      "Heart size is judged on the PA view, not AP."
+    ],
+    "commonTraps": [
+      "Left dome is not the higher one — the liver pushes the right dome up."
+    ],
+    "mustRemember": [
+      "PA chest film: heart, lungs, ribs, diaphragm, angles."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

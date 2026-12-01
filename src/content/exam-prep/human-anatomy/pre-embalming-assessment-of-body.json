@@ -1,0 +1,67 @@
+{
+  "id": "pre-embalming-assessment-of-body",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 44,
+  "title": "Pre-Embalming Assessment of the Body",
+  "shortDescription": "Checks done before embalming — identity, consent, condition and time since death.",
+  "genZNote": "A good embalmer inspects first, injects second.",
+  "sections": [
+    {
+      "id": "documents-and-identity",
+      "heading": "Documents and Identity",
+      "bullets": [
+        "Confirm identity, tag number and donor consent or legal papers.",
+        "Check cause and time of death."
+      ]
+    },
+    {
+      "id": "body-assessment",
+      "heading": "Body Assessment",
+      "bullets": [
+        "Rigor mortis, livor mortis, signs of decomposition.",
+        "Injuries, oedema, jaundice, previous surgery.",
+        "Infectious disease status and precautions needed.",
+        "Body weight to decide fluid volume."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Pre-embalming assessment is the examination and paperwork carried out before any fluid is injected.",
+    "keyFacts": [
+      "Embalm as soon as possible after death.",
+      "Weight and condition guide fluid strength and volume.",
+      "Universal precautions apply to every body."
+    ],
+    "keyTerms": [
+      "Rigor mortis",
+      "Livor mortis",
+      "Consent",
+      "Universal precautions"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Early embalming gives the best preservation."
+    ],
+    "commonTraps": [
+      "Skipping documentation can make a specimen unusable legally."
+    ],
+    "mustRemember": [
+      "Assess identity, legal papers, condition, infection risk."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

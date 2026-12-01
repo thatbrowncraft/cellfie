@@ -1,0 +1,66 @@
+{
+  "id": "museum-mounting-of-specimens",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 54,
+  "title": "Museum: Mounting of Specimens",
+  "shortDescription": "Selection, mounting, filling and sealing — the four stages of mounting a museum specimen.",
+  "genZNote": "Mounting is where the specimen becomes an exhibit.",
+  "sections": [
+    {
+      "id": "stages",
+      "heading": "Stages",
+      "bullets": [
+        "Selection — choose a suitable specimen and jar.",
+        "Mounting — fix the specimen in position on a plate or frame.",
+        "Filling — add preservative fluid without trapping air.",
+        "Sealing — close the jar so the fluid cannot evaporate."
+      ]
+    },
+    {
+      "id": "tips",
+      "heading": "Tips",
+      "bullets": [
+        "Avoid trapped air bubbles.",
+        "Use inert materials for supports and sealants."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Mounting prepares a specimen for display by positioning, filling and sealing it in a jar.",
+    "keyFacts": [
+      "Sealing prevents evaporation of the fluid.",
+      "Air bubbles spoil appearance."
+    ],
+    "keyTerms": [
+      "Mounting",
+      "Filling",
+      "Sealing",
+      "Jar"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Four stages: selection, mounting, filling, sealing."
+    ],
+    "commonTraps": [
+      "An unsealed jar dries out and ruins the specimen."
+    ],
+    "mustRemember": [
+      "Selection, mounting, filling, sealing."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

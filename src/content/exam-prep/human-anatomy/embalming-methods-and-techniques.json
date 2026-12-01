@@ -1,0 +1,68 @@
+{
+  "id": "embalming-methods-and-techniques",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 45,
+  "title": "Embalming Methods and Techniques",
+  "shortDescription": "Arterial, cavity, hypodermic and surface embalming and how they are combined.",
+  "genZNote": "One method rarely does the whole job — arterial leads, others finish.",
+  "sections": [
+    {
+      "id": "main-methods",
+      "heading": "Main Methods",
+      "bullets": [
+        "Arterial — fluid injected into an artery (femoral or common carotid) and displaces blood.",
+        "Cavity — trocar used to aspirate and inject hollow organs of trunk.",
+        "Hypodermic — local injection in poorly perfused areas.",
+        "Surface — cloths soaked in fluid for localised preservation."
+      ]
+    },
+    {
+      "id": "technique-points",
+      "heading": "Technique Points",
+      "bullets": [
+        "Raise the vessel, insert cannula, start fluid slowly, allow drainage.",
+        "Massage limbs to help distribution.",
+        "Close incisions after treatment."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Embalming techniques are the routes and procedures by which preservative fluid is delivered into the body.",
+    "keyFacts": [
+      "Femoral artery is a common site in anatomy departments.",
+      "Cavity embalming reaches viscera not perfused by arteries.",
+      "Slow, steady pressure improves distribution."
+    ],
+    "keyTerms": [
+      "Arterial embalming",
+      "Cavity embalming",
+      "Trocar",
+      "Cannula"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Arterial first, cavity after."
+    ],
+    "commonTraps": [
+      "Cavity embalming is not a substitute for arterial injection."
+    ],
+    "mustRemember": [
+      "Arterial, cavity, hypodermic, surface."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "museum-solutions-and-methods",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 53,
+  "title": "Museum: Solutions and Methods",
+  "shortDescription": "Preservative solutions and common methods used to preserve specimens.",
+  "genZNote": "Pick the right jar fluid and the specimen keeps its looks.",
+  "sections": [
+    {
+      "id": "common-solutions",
+      "heading": "Common Solutions",
+      "bullets": [
+        "Formalin-based fixing solutions (about 10%).",
+        "Kaiserling method solutions to retain natural colour.",
+        "Glycerine and alcohol-based mounting fluids for storage."
+      ]
+    },
+    {
+      "id": "methods",
+      "heading": "Methods",
+      "bullets": [
+        "Fixation, colour restoration and final preservation are separate steps.",
+        "Fluid must cover the specimen completely."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Museum solutions and methods preserve the structure and, where possible, the colour of specimens.",
+    "keyFacts": [
+      "Formalin fixes but fades colour.",
+      "Kaiserling methods restore colour."
+    ],
+    "keyTerms": [
+      "Formalin",
+      "Kaiserling",
+      "Mounting fluid"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Colour restoration is a separate step after fixation."
+    ],
+    "commonTraps": [
+      "Formalin alone does not preserve natural colour."
+    ],
+    "mustRemember": [
+      "Fix, restore colour, preserve in suitable fluid."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

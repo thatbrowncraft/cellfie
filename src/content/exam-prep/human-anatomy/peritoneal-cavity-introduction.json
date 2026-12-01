@@ -1,0 +1,75 @@
+{
+  "id": "peritoneal-cavity-introduction",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 27,
+  "title": "Introduction to the Peritoneal Cavity",
+  "shortDescription": "Parietal and visceral peritoneum, the potential peritoneal space, omenta, mesentery, and why some organs are called retroperitoneal.",
+  "genZNote": "A slippery bag inside the belly — and most organs are tucked into it like fists in a balloon.",
+  "sections": [
+    {
+      "id": "peritoneum",
+      "heading": "Peritoneum",
+      "bullets": [
+        "Parietal layer lines the abdominal wall.",
+        "Visceral layer covers the organs.",
+        "Peritoneal cavity is the potential space between them with a thin film of serous fluid."
+      ]
+    },
+    {
+      "id": "folds-and-sacs",
+      "heading": "Folds and Sacs",
+      "bullets": [
+        "Greater omentum — hangs from the stomach like an apron.",
+        "Lesser omentum — links liver, stomach and duodenum.",
+        "Mesentery — attaches small intestine to the posterior wall.",
+        "Greater sac and lesser sac (omental bursa)."
+      ]
+    },
+    {
+      "id": "clinical-links",
+      "heading": "Clinical Links",
+      "bullets": [
+        "Peritonitis — inflammation of peritoneum.",
+        "Ascites — excess fluid in the peritoneal cavity.",
+        "Retroperitoneal organs: kidneys, ureters, aorta, IVC, most of duodenum and pancreas."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The peritoneum is a serous membrane lining the abdominal cavity and covering its organs, enclosing the peritoneal cavity.",
+    "keyFacts": [
+      "Peritoneum is a serous membrane made of mesothelium.",
+      "Greater omentum is called the 'policeman of the abdomen'.",
+      "Mesentery carries vessels and nerves to the small intestine."
+    ],
+    "keyTerms": [
+      "Parietal peritoneum",
+      "Visceral peritoneum",
+      "Omentum",
+      "Mesentery",
+      "Retroperitoneal",
+      "Ascites"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Peritoneal cavity is a potential space in males (closed); in females it communicates with the exterior via uterine tubes."
+    ],
+    "commonTraps": [
+      "Retroperitoneal organs lie behind the peritoneum — not within the peritoneal cavity."
+    ],
+    "mustRemember": [
+      "Parietal = wall; visceral = organ."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    }
+  ]
+}

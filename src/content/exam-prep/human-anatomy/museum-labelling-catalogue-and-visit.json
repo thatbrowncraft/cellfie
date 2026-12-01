@@ -1,0 +1,64 @@
+{
+  "id": "museum-labelling-catalogue-and-visit",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 57,
+  "title": "Museum: Labelling, Catalogue Preparation and Museum Visit",
+  "shortDescription": "Labelling specimens, preparing the catalogue and organising a museum visit.",
+  "genZNote": "A specimen without a label is just a mystery in a jar.",
+  "sections": [
+    {
+      "id": "labelling-and-catalogue",
+      "heading": "Labelling and Catalogue",
+      "bullets": [
+        "Each specimen gets a number, name and brief description.",
+        "Catalogue records number, location, date and source.",
+        "Labels must survive the fluid."
+      ]
+    },
+    {
+      "id": "museum-visit",
+      "heading": "Museum Visit",
+      "bullets": [
+        "Visits help students link theory and specimens.",
+        "Plan guided sessions with a checklist."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Labelling and cataloguing make each specimen identifiable and traceable; visits turn the museum into a learning tool.",
+    "keyFacts": [
+      "Every specimen should match a catalogue entry.",
+      "Waterproof labels are essential."
+    ],
+    "keyTerms": [
+      "Catalogue",
+      "Label",
+      "Accession number"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Number, name, description, location."
+    ],
+    "commonTraps": [
+      "A paper label inside fluid will disintegrate."
+    ],
+    "mustRemember": [
+      "Label it, catalogue it, use it."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}

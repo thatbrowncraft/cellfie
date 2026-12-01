@@ -1,0 +1,63 @@
+{
+  "id": "preservation-of-viscera",
+  "subjectId": "human-anatomy",
+  "syllabusOrder": 69,
+  "title": "Dissection Hall Management: Preservation of Viscera",
+  "shortDescription": "Preserving viscera removed during dissection for later study.",
+  "genZNote": "Organs have a shelf life — preservation extends it.",
+  "sections": [
+    {
+      "id": "preservation",
+      "heading": "Preservation",
+      "bullets": [
+        "Wash and fix viscera in formalin solution.",
+        "Store in labelled containers with enough fluid.",
+        "Keep in a cool, dark place."
+      ]
+    },
+    {
+      "id": "records",
+      "heading": "Records",
+      "bullets": [
+        "Label with body number, organ and date."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Preservation of viscera is keeping dissected organs in fixative for later teaching.",
+    "keyFacts": [
+      "Fluid must cover the organ.",
+      "Labelling avoids mix-ups."
+    ],
+    "keyTerms": [
+      "Viscera",
+      "Formalin",
+      "Label"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Fix and label promptly."
+    ],
+    "commonTraps": [
+      "Insufficient fluid causes decay."
+    ],
+    "mustRemember": [
+      "Wash, fix, label, store."
+    ]
+  },
+  "sources": [
+    {
+      "name": "BD Chaurasia's Human Anatomy",
+      "kind": "educational"
+    },
+    {
+      "name": "Gray's Anatomy for Students",
+      "kind": "educational"
+    },
+    {
+      "name": "Bancroft's Theory and Practice of Histological Techniques",
+      "kind": "educational"
+    }
+  ]
+}
