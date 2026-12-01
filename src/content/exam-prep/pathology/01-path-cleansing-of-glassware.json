@@ -1,0 +1,68 @@
+{
+  "id": "path-cleansing-of-glassware",
+  "subjectId": "pathology",
+  "syllabusOrder": 1,
+  "title": "Cleansing of Glassware",
+  "shortDescription": "Cleaning, disinfecting and drying laboratory glassware correctly.",
+  "genZNote": "Dirty glassware = wrong results. Simple as that.",
+  "sections": [
+    {
+      "id": "new-glassware",
+      "heading": "New Glassware",
+      "bullets": [
+        "Soak in dilute hydrochloric acid, then rinse well to remove alkali."
+      ]
+    },
+    {
+      "id": "used-glassware",
+      "heading": "Used Glassware",
+      "bullets": [
+        "Disinfect infectious material first (autoclave or hypochlorite).",
+        "Wash with detergent and brush, rinse in tap water then distilled water.",
+        "Drain and dry in a hot-air oven."
+      ]
+    },
+    {
+      "id": "special-cases",
+      "heading": "Special Cases",
+      "bullets": [
+        "Volumetric glassware is not oven-heated.",
+        "Pipettes are soaked, rinsed and dried; slides are cleaned with alcohol.",
+        "Chromic acid cleaning solution is used cautiously for stubborn residues."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Cleansing of glassware removes contaminants so that tests are not affected by residues.",
+    "keyFacts": [
+      "Disinfect before washing infected glassware.",
+      "Distilled water is the final rinse."
+    ],
+    "keyTerms": [
+      "Detergent",
+      "Hot-air oven",
+      "Chromic acid"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Disinfect, wash, rinse, dry."
+    ],
+    "commonTraps": [
+      "Never heat volumetric glassware in an oven."
+    ],
+    "mustRemember": [
+      "Disinfect, wash, rinse, dry."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

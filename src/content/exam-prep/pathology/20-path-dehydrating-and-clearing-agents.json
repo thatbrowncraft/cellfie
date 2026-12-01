@@ -1,0 +1,103 @@
+{
+  "id": "path-dehydrating-and-clearing-agents",
+  "subjectId": "pathology",
+  "syllabusOrder": 20,
+  "title": "Dehydrating and Clearing Agents: Merits and Demerits",
+  "shortDescription": "Agents used to remove water and then replace alcohol before wax infiltration.",
+  "genZNote": "Take the water out, then the alcohol — only then can the wax go in.",
+  "sections": [
+    {
+      "id": "dehydrating-agents",
+      "heading": "Dehydrating Agents",
+      "table": {
+        "columnHeaders": [
+          "Merit",
+          "Demerit"
+        ],
+        "rows": [
+          [
+            "Ethanol",
+            "Standard, good penetration",
+            "Causes hardening and shrinkage if prolonged"
+          ],
+          [
+            "Acetone",
+            "Fast",
+            "Flammable, shrinks tissue"
+          ],
+          [
+            "Isopropanol",
+            "Less costly",
+            "Slower, may harden tissue"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clearing-agents",
+      "heading": "Clearing Agents",
+      "table": {
+        "columnHeaders": [
+          "Merit",
+          "Demerit"
+        ],
+        "rows": [
+          [
+            "Xylene",
+            "Rapid and widely used",
+            "Toxic; makes tissue brittle if prolonged"
+          ],
+          [
+            "Toluene",
+            "Less hardening",
+            "Toxic and flammable"
+          ],
+          [
+            "Chloroform",
+            "Little shrinkage",
+            "Slow and hazardous"
+          ],
+          [
+            "Cedarwood oil",
+            "Gentle on tissue",
+            "Very slow and expensive"
+          ]
+        ]
+      }
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Dehydrating agents remove water; clearing agents remove the dehydrant and make tissue miscible with paraffin.",
+    "keyFacts": [
+      "Ethanol is used in graded concentrations.",
+      "Clearing agents are miscible with both alcohol and wax."
+    ],
+    "keyTerms": [
+      "Dehydration",
+      "Clearing",
+      "Xylene",
+      "Ethanol"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Clearing agents are called that because tissue becomes translucent."
+    ],
+    "commonTraps": [
+      "Prolonged xylene exposure makes tissue brittle."
+    ],
+    "mustRemember": [
+      "Water out with alcohol, alcohol out with xylene, wax in."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

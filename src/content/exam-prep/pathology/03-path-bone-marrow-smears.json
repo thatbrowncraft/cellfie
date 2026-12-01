@@ -1,0 +1,68 @@
+{
+  "id": "path-bone-marrow-smears",
+  "subjectId": "pathology",
+  "syllabusOrder": 3,
+  "title": "Preparation and Staining of Bone Marrow Smears",
+  "shortDescription": "Collection, smear making and staining of bone marrow aspirates.",
+  "genZNote": "The bone marrow is the blood factory's blueprint.",
+  "sections": [
+    {
+      "id": "collection",
+      "heading": "Collection",
+      "bullets": [
+        "Aspiration from the posterior iliac crest in adults; sternum or tibia in infants.",
+        "Smears made immediately from marrow spicules."
+      ]
+    },
+    {
+      "id": "preparation",
+      "heading": "Preparation",
+      "bullets": [
+        "Make thin films, air-dry, fix in methanol.",
+        "Stain with Leishman or Giemsa; iron stain (Perls') for iron stores."
+      ]
+    },
+    {
+      "id": "uses",
+      "heading": "Uses",
+      "bullets": [
+        "Anaemias, leukaemias and marrow failure.",
+        "Assess cellularity and myeloid:erythroid ratio."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Bone marrow smears are thin films of aspirated marrow stained to examine blood-forming cells.",
+    "keyFacts": [
+      "Marrow clots quickly, so smears are made fast.",
+      "Perls' stain shows iron."
+    ],
+    "keyTerms": [
+      "Aspirate",
+      "Spicule",
+      "M:E ratio",
+      "Perls' stain"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Prepare smears immediately after aspiration."
+    ],
+    "commonTraps": [
+      "Delay makes the sample clot and ruins the smears."
+    ],
+    "mustRemember": [
+      "Aspirate, smear, fix, stain."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

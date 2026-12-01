@@ -1,0 +1,62 @@
+{
+  "id": "path-knives-for-block-cutting",
+  "subjectId": "pathology",
+  "syllabusOrder": 22,
+  "title": "Types of Knives for Block Cutting and Their Sharpening",
+  "shortDescription": "Microtome knives and the sharpening techniques of honing and stropping.",
+  "genZNote": "A good section needs a sharp edge — and a sharp edge needs maintenance.",
+  "sections": [
+    {
+      "id": "types-of-knives",
+      "heading": "Types of Knives",
+      "bullets": [
+        "Biconcave — for paraffin sections.",
+        "Plano-concave — for celloidin sections.",
+        "Wedge or tool-edge — for hard tissue and frozen sections.",
+        "Disposable blades are widely used today."
+      ]
+    },
+    {
+      "id": "sharpening",
+      "heading": "Sharpening",
+      "bullets": [
+        "Honing — removes nicks and forms an edge using hones or abrasive-coated glass plates.",
+        "Stropping — polishes and removes the burr on a leather strop."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Microtome knives cut thin sections and must be kept sharp by honing and stropping.",
+    "keyFacts": [
+      "Honing is coarse sharpening; stropping is fine finishing.",
+      "Disposable blades remove the need for sharpening."
+    ],
+    "keyTerms": [
+      "Biconcave knife",
+      "Honing",
+      "Stropping",
+      "Disposable blade"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Honing first, then stropping."
+    ],
+    "commonTraps": [
+      "Stropping does not repair a nicked knife."
+    ],
+    "mustRemember": [
+      "Match knife to tissue; hone, then strop."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

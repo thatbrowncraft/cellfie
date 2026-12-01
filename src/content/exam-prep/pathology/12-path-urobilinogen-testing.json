@@ -1,0 +1,66 @@
+{
+  "id": "path-urobilinogen-testing",
+  "subjectId": "pathology",
+  "syllabusOrder": 12,
+  "title": "Urobilinogen Testing in Urine",
+  "shortDescription": "Ehrlich's test for urobilinogen and what the result means.",
+  "genZNote": "A colour test that helps sort out the three kinds of jaundice.",
+  "sections": [
+    {
+      "id": "principle",
+      "heading": "Principle",
+      "bullets": [
+        "Urobilinogen reacts with Ehrlich's aldehyde reagent to give a cherry-red colour."
+      ]
+    },
+    {
+      "id": "points",
+      "heading": "Points",
+      "bullets": [
+        "Use fresh urine; urobilinogen oxidises to urobilin in light.",
+        "Reagent strips are also used."
+      ]
+    },
+    {
+      "id": "interpretation",
+      "heading": "Interpretation",
+      "bullets": [
+        "Increased in haemolytic and hepatocellular jaundice.",
+        "Absent in complete obstructive jaundice."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Urobilinogen testing detects bilirubin metabolites in urine to help classify jaundice.",
+    "keyFacts": [
+      "Normal urine contains a small amount of urobilinogen.",
+      "Obstruction prevents bile pigments reaching the gut."
+    ],
+    "keyTerms": [
+      "Urobilinogen",
+      "Ehrlich's reagent",
+      "Jaundice"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Absent urobilinogen suggests obstruction."
+    ],
+    "commonTraps": [
+      "Old urine gives false negatives due to oxidation."
+    ],
+    "mustRemember": [
+      "Ehrlich: cherry red."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

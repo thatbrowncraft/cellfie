@@ -1,0 +1,62 @@
+{
+  "id": "path-methods-of-preparation-of-cytology-smears",
+  "subjectId": "pathology",
+  "syllabusOrder": 26,
+  "title": "Methods of Preparation of Areas for Cytology",
+  "shortDescription": "Ways to prepare slides from different cytology samples.",
+  "genZNote": "Different samples, different slide-making tricks.",
+  "sections": [
+    {
+      "id": "smear-methods",
+      "heading": "Smear Methods",
+      "bullets": [
+        "Direct smear for cervical, nipple and similar samples.",
+        "Pull-apart and squash methods for thick samples.",
+        "Smears from centrifuged sediment of fluids and urine.",
+        "Cytospin and liquid-based preparations; cell blocks."
+      ]
+    },
+    {
+      "id": "tips",
+      "heading": "Tips",
+      "bullets": [
+        "Select blood-stained or purulent flecks in sputum.",
+        "Make thin, even films."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Cytology slide preparation spreads sample cells in a thin, even layer for staining and examination.",
+    "keyFacts": [
+      "Cytospin concentrates cells onto the slide.",
+      "Liquid-based cytology reduces obscuring material."
+    ],
+    "keyTerms": [
+      "Direct smear",
+      "Cytospin",
+      "Cell block",
+      "Liquid-based cytology"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Thin even films give the best reading."
+    ],
+    "commonTraps": [
+      "Thick smears hide cells."
+    ],
+    "mustRemember": [
+      "Sample, spread thin, fix, stain."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

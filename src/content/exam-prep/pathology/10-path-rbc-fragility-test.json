@@ -1,0 +1,67 @@
+{
+  "id": "path-rbc-fragility-test",
+  "subjectId": "pathology",
+  "syllabusOrder": 10,
+  "title": "RBC Fragility Test",
+  "shortDescription": "Osmotic fragility test and its interpretation.",
+  "genZNote": "Red cells in salty water: how long do they stay intact?",
+  "sections": [
+    {
+      "id": "principle",
+      "heading": "Principle",
+      "bullets": [
+        "Red cells are placed in decreasing concentrations of saline; they swell and lyse when hypotonic."
+      ]
+    },
+    {
+      "id": "procedure",
+      "heading": "Procedure",
+      "bullets": [
+        "Prepare a series of tubes from 0.85% to 0.1% NaCl.",
+        "Add blood, incubate and read haemolysis."
+      ]
+    },
+    {
+      "id": "interpretation",
+      "heading": "Interpretation",
+      "bullets": [
+        "Normal cells begin to lyse at about 0.45–0.50% NaCl and are fully lysed by about 0.30–0.35%.",
+        "Increased fragility: hereditary spherocytosis.",
+        "Decreased fragility: thalassaemia, iron deficiency, sickle cell disease."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The RBC fragility test measures the resistance of red cells to hypotonic saline.",
+    "keyFacts": [
+      "Spherocytes lyse earlier because of reduced surface-to-volume ratio.",
+      "Target cells are more resistant."
+    ],
+    "keyTerms": [
+      "Osmotic fragility",
+      "Spherocyte",
+      "Hypotonic saline"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Increased fragility = spherocytosis."
+    ],
+    "commonTraps": [
+      "Do not use old blood — it affects fragility."
+    ],
+    "mustRemember": [
+      "Hypotonic saline series; lyse earlier or later."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

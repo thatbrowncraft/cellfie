@@ -1,0 +1,62 @@
+{
+  "id": "path-collection-of-cytology-materials",
+  "subjectId": "pathology",
+  "syllabusOrder": 24,
+  "title": "Collection of Various Pathology Materials for Cytology",
+  "shortDescription": "Sources and handling of material for cytology — exfoliative and aspiration samples.",
+  "genZNote": "Cytology reads single cells — so collection technique decides everything.",
+  "sections": [
+    {
+      "id": "sources",
+      "heading": "Sources",
+      "bullets": [
+        "Cervical smears (Pap smear), sputum, urine, body fluids.",
+        "Fine needle aspiration cytology (FNAC) from lumps.",
+        "Brush cytology and imprints."
+      ]
+    },
+    {
+      "id": "handling",
+      "heading": "Handling",
+      "bullets": [
+        "Label slides in pencil.",
+        "Spread thinly and fix immediately for wet-fixed smears (to avoid drying artefact).",
+        "Air-dry smears intended for Romanowsky stains."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Cytology collection obtains cells from body surfaces, fluids or lesions for microscopic study.",
+    "keyFacts": [
+      "FNAC uses a fine needle of about 22–25 gauge.",
+      "Immediate fixation preserves nuclear detail."
+    ],
+    "keyTerms": [
+      "Exfoliative cytology",
+      "FNAC",
+      "Wet fixation",
+      "Air drying"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Wet fixation for Pap; air drying for Giemsa."
+    ],
+    "commonTraps": [
+      "Delay before fixation gives drying artefact."
+    ],
+    "mustRemember": [
+      "Collect, spread thin, fix right away."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

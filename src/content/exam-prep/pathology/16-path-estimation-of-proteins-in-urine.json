@@ -1,0 +1,69 @@
+{
+  "id": "path-estimation-of-proteins-in-urine",
+  "subjectId": "pathology",
+  "syllabusOrder": 16,
+  "title": "Estimation of Proteins in Urine",
+  "shortDescription": "Qualitative and quantitative methods for urinary protein.",
+  "genZNote": "Protein in urine is a kidney warning sign.",
+  "sections": [
+    {
+      "id": "qualitative-tests",
+      "heading": "Qualitative Tests",
+      "bullets": [
+        "Heat and acetic acid — cloudiness persisting after acid indicates protein.",
+        "Sulphosalicylic acid test.",
+        "Reagent strip — detects mainly albumin."
+      ]
+    },
+    {
+      "id": "quantitative",
+      "heading": "Quantitative",
+      "bullets": [
+        "Esbach's albuminometer.",
+        "24-hour urine protein or spot protein:creatinine ratio."
+      ]
+    },
+    {
+      "id": "notes",
+      "heading": "Notes",
+      "bullets": [
+        "Normal excretion is below about 150 mg/day.",
+        "Bence Jones protein precipitates at 50–60 °C and redissolves on boiling."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Urinary protein estimation detects and measures protein loss through the kidneys.",
+    "keyFacts": [
+      "Dipsticks detect albumin better than globulins.",
+      "Persistent proteinuria indicates kidney disease."
+    ],
+    "keyTerms": [
+      "Proteinuria",
+      "Esbach's test",
+      "Sulphosalicylic acid",
+      "Bence Jones protein"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Bence Jones protein: precipitates at 50–60 °C."
+    ],
+    "commonTraps": [
+      "Phosphates also cloud on heating — acid dissolves them but not protein."
+    ],
+    "mustRemember": [
+      "Heat with acid, or SSA, or strip; measure 24 h."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

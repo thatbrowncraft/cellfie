@@ -1,0 +1,74 @@
+{
+  "id": "path-factors-in-repair-of-wounds",
+  "subjectId": "pathology",
+  "syllabusOrder": 11,
+  "title": "Factors Involved in the Repair of Wounds",
+  "shortDescription": "Stages of wound healing and the factors that speed up or delay it.",
+  "genZNote": "Wounds heal in stages — and a lot can go wrong along the way.",
+  "sections": [
+    {
+      "id": "stages",
+      "heading": "Stages",
+      "bullets": [
+        "Haemostasis and inflammation.",
+        "Proliferation — granulation tissue and new vessels.",
+        "Remodelling — collagen reorganisation."
+      ]
+    },
+    {
+      "id": "local-factors",
+      "heading": "Local Factors",
+      "bullets": [
+        "Infection, foreign bodies, poor blood supply, tension and movement."
+      ]
+    },
+    {
+      "id": "systemic-factors",
+      "heading": "Systemic Factors",
+      "bullets": [
+        "Age, protein and vitamin C deficiency, zinc deficiency, diabetes, steroids, anaemia and smoking."
+      ]
+    },
+    {
+      "id": "types",
+      "heading": "Types",
+      "bullets": [
+        "Healing by primary intention (clean, closed) and secondary intention (gaping, granulation)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Wound repair is the replacement of damaged tissue by regeneration and scar formation, influenced by local and systemic factors.",
+    "keyFacts": [
+      "Vitamin C is needed for collagen synthesis.",
+      "Infection is the commonest cause of delayed healing."
+    ],
+    "keyTerms": [
+      "Granulation tissue",
+      "Primary intention",
+      "Collagen",
+      "Scar"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Vitamin C deficiency delays wound healing."
+    ],
+    "commonTraps": [
+      "Secondary intention healing leaves a larger scar."
+    ],
+    "mustRemember": [
+      "Clean, close, nourish, protect."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

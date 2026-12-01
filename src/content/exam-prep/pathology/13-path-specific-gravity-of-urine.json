@@ -1,0 +1,69 @@
+{
+  "id": "path-specific-gravity-of-urine",
+  "subjectId": "pathology",
+  "syllabusOrder": 13,
+  "title": "Specific Gravity of Urine",
+  "shortDescription": "Measuring urine concentration with a urinometer, refractometer or strip.",
+  "genZNote": "A quick snapshot of how well the kidney concentrates urine.",
+  "sections": [
+    {
+      "id": "methods",
+      "heading": "Methods",
+      "bullets": [
+        "Urinometer (hydrometer).",
+        "Refractometer.",
+        "Reagent strip."
+      ]
+    },
+    {
+      "id": "reference-and-meaning",
+      "heading": "Reference and Meaning",
+      "bullets": [
+        "Normal range about 1.003–1.030.",
+        "High in dehydration and diabetes mellitus; low in diabetes insipidus.",
+        "Fixed at about 1.010 in advanced renal failure (isosthenuria)."
+      ]
+    },
+    {
+      "id": "corrections-for-urinometer",
+      "heading": "Corrections for Urinometer",
+      "bullets": [
+        "Temperature correction as per the instrument.",
+        "Subtract about 0.003 per g/dL protein and 0.004 per g/dL glucose."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Urine specific gravity expresses the concentration of solutes in urine compared with water.",
+    "keyFacts": [
+      "Urinometer needs enough urine to float freely.",
+      "Glucose and protein raise specific gravity."
+    ],
+    "keyTerms": [
+      "Urinometer",
+      "Isosthenuria",
+      "Refractometer"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Fixed 1.010 = isosthenuria."
+    ],
+    "commonTraps": [
+      "Do not read the urinometer when it touches the cylinder wall."
+    ],
+    "mustRemember": [
+      "Float, read, correct."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

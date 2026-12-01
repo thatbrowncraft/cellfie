@@ -1,0 +1,67 @@
+{
+  "id": "path-reticulocyte-count",
+  "subjectId": "pathology",
+  "syllabusOrder": 4,
+  "title": "Reticulocyte Count",
+  "shortDescription": "Supravital staining and counting of reticulocytes.",
+  "genZNote": "Reticulocytes are the baby red cells that show how hard the marrow is trying.",
+  "sections": [
+    {
+      "id": "principle",
+      "heading": "Principle",
+      "bullets": [
+        "Reticulocytes contain residual RNA that stains blue as a network with a supravital stain."
+      ]
+    },
+    {
+      "id": "method",
+      "heading": "Method",
+      "bullets": [
+        "Mix blood with new methylene blue or brilliant cresyl blue and incubate for 15 minutes.",
+        "Make a smear and count about 1000 red cells under oil immersion.",
+        "Reticulocyte % = reticulocytes ÷ red cells counted × 100."
+      ]
+    },
+    {
+      "id": "reference-and-meaning",
+      "heading": "Reference and Meaning",
+      "bullets": [
+        "Adults about 0.5–2.5%.",
+        "Raised in haemolysis and after bleeding; low in aplastic anaemia."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The reticulocyte count measures young red cells and shows bone marrow activity.",
+    "keyFacts": [
+      "Supravital stain stains living cells.",
+      "Raised count indicates a regenerating marrow."
+    ],
+    "keyTerms": [
+      "Reticulocyte",
+      "Supravital stain",
+      "Brilliant cresyl blue"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Reticulocytosis = marrow response."
+    ],
+    "commonTraps": [
+      "Do not fix the smear before staining — the stain acts on living cells."
+    ],
+    "mustRemember": [
+      "Stain live, count 1000, express as %."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

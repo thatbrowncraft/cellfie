@@ -1,0 +1,59 @@
+{
+  "id": "path-museum-cutting-and-glass-frame",
+  "subjectId": "pathology",
+  "syllabusOrder": 27,
+  "title": "Museum Technology: Cutting Specimens for Mounting and Glass Frame Preparation",
+  "shortDescription": "Preparing pathological specimens for display: slicing and making a glass frame.",
+  "genZNote": "Cut it right and frame it well — the specimen becomes a teaching exhibit.",
+  "sections": [
+    {
+      "id": "cutting-the-specimen",
+      "heading": "Cutting the Specimen",
+      "bullets": [
+        "Slice fixed organs to show the lesion and its relation to normal tissue.",
+        "Keep the cut surface smooth and uniform."
+      ]
+    },
+    {
+      "id": "glass-frame",
+      "heading": "Glass Frame",
+      "bullets": [
+        "Prepare a clean glass plate or frame of a suitable size.",
+        "Secure the specimen to the plate with thread or clips before placing in the jar."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Cutting and frame-making prepares gross specimens for display in the pathology museum.",
+    "keyFacts": [
+      "Cut after fixation, not before.",
+      "Smooth cut surfaces show lesions better."
+    ],
+    "keyTerms": [
+      "Gross specimen",
+      "Glass plate",
+      "Slicing"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Display the best cut surface towards the viewer."
+    ],
+    "commonTraps": [
+      "Ragged cuts spoil the display value."
+    ],
+    "mustRemember": [
+      "Slice, secure, frame."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

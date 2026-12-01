@@ -1,0 +1,68 @@
+{
+  "id": "path-bleeding-time-and-clotting-time",
+  "subjectId": "pathology",
+  "syllabusOrder": 9,
+  "title": "Bleeding Time and Clotting Time (BT and CT)",
+  "shortDescription": "Tests of primary haemostasis and whole-blood clotting.",
+  "genZNote": "BT tests the platelet plug; CT tests the clot.",
+  "sections": [
+    {
+      "id": "bleeding-time",
+      "heading": "Bleeding Time",
+      "bullets": [
+        "Duke's method — ear lobe puncture, blot every 30 seconds.",
+        "Ivy's method — forearm puncture under a BP cuff at 40 mmHg.",
+        "Prolonged in platelet disorders and von Willebrand disease."
+      ]
+    },
+    {
+      "id": "clotting-time",
+      "heading": "Clotting Time",
+      "bullets": [
+        "Lee–White method — whole blood in tubes tilted at intervals.",
+        "Capillary tube method — breaking the tube to see fibrin strands.",
+        "Prolonged in coagulation factor deficiencies and heparin therapy."
+      ]
+    },
+    {
+      "id": "note",
+      "heading": "Note",
+      "bullets": [
+        "Normal ranges are method-dependent; use the laboratory's reference values."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "BT measures platelet-dependent haemostasis; CT measures the overall time for blood to clot.",
+    "keyFacts": [
+      "BT is normal in haemophilia; CT may be prolonged.",
+      "Do not touch the wound while blotting in Duke's method."
+    ],
+    "keyTerms": [
+      "Duke's method",
+      "Ivy's method",
+      "Lee–White method"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "BT = platelets/vessels; CT = coagulation factors."
+    ],
+    "commonTraps": [
+      "Do not confuse BT with CT."
+    ],
+    "mustRemember": [
+      "BT platelets; CT clotting factors."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

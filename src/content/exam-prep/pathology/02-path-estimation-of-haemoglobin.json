@@ -1,0 +1,67 @@
+{
+  "id": "path-estimation-of-haemoglobin",
+  "subjectId": "pathology",
+  "syllabusOrder": 2,
+  "title": "Estimation of Haemoglobin",
+  "shortDescription": "Cyanmethaemoglobin and Sahli's methods for measuring haemoglobin.",
+  "genZNote": "Hb is the iron-carrying protein that makes blood red — and the first number checked in anaemia.",
+  "sections": [
+    {
+      "id": "methods",
+      "heading": "Methods",
+      "bullets": [
+        "Cyanmethaemoglobin (Drabkin's) method — reference method; read at 540 nm.",
+        "Sahli's acid haematin method — visual comparison, less accurate.",
+        "Automated analyzers."
+      ]
+    },
+    {
+      "id": "cyanmethaemoglobin-principle",
+      "heading": "Cyanmethaemoglobin Principle",
+      "bullets": [
+        "Ferricyanide converts haemoglobin to methaemoglobin; cyanide converts it to stable cyanmethaemoglobin; colour is proportional to Hb."
+      ]
+    },
+    {
+      "id": "reference-values",
+      "heading": "Reference Values",
+      "bullets": [
+        "Men about 13–17 g/dL; women about 12–15 g/dL."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Haemoglobin estimation measures the concentration of haemoglobin in blood to detect anaemia.",
+    "keyFacts": [
+      "Drabkin's solution is the reagent for cyanmethaemoglobin.",
+      "Sahli's method does not measure all Hb forms."
+    ],
+    "keyTerms": [
+      "Drabkin's solution",
+      "Cyanmethaemoglobin",
+      "Sahli's method",
+      "Anaemia"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Cyanmethaemoglobin is the standard method."
+    ],
+    "commonTraps": [
+      "Cyanide reagents are toxic — handle and dispose carefully."
+    ],
+    "mustRemember": [
+      "Convert, read at 540 nm, compare to standard."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

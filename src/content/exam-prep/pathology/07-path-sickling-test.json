@@ -1,0 +1,66 @@
+{
+  "id": "path-sickling-test",
+  "subjectId": "pathology",
+  "syllabusOrder": 7,
+  "title": "Sickling Test",
+  "shortDescription": "Detecting haemoglobin S by inducing sickling in red cells.",
+  "genZNote": "No oxygen, no problem — unless your red cells are sickle cells.",
+  "sections": [
+    {
+      "id": "principle",
+      "heading": "Principle",
+      "bullets": [
+        "Low oxygen tension makes HbS red cells form sickle shapes."
+      ]
+    },
+    {
+      "id": "method",
+      "heading": "Method",
+      "bullets": [
+        "Mix blood with 2% sodium metabisulphite on a slide, cover with a coverslip and seal with wax.",
+        "Examine after 15 minutes to a few hours."
+      ]
+    },
+    {
+      "id": "interpretation",
+      "heading": "Interpretation",
+      "bullets": [
+        "Sickle-shaped cells indicate sickle cell trait or disease.",
+        "Confirm with haemoglobin electrophoresis."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The sickling test induces sickling of HbS-containing red cells using a reducing agent.",
+    "keyFacts": [
+      "Sodium metabisulphite is the reducing agent.",
+      "Both trait and disease give a positive test."
+    ],
+    "keyTerms": [
+      "Sickling",
+      "Sodium metabisulphite",
+      "Haemoglobin S"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Test cannot distinguish trait from disease."
+    ],
+    "commonTraps": [
+      "Positive test does not tell the genotype."
+    ],
+    "mustRemember": [
+      "Reduce oxygen, seal, observe, confirm."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

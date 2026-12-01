@@ -1,0 +1,67 @@
+{
+  "id": "path-pap-staining",
+  "subjectId": "pathology",
+  "syllabusOrder": 25,
+  "title": "Papanicolaou (Pap) Staining",
+  "shortDescription": "The classic cytology stain and the colours it gives.",
+  "genZNote": "The Pap stain turned cell-by-cell reading into cancer screening.",
+  "sections": [
+    {
+      "id": "stain",
+      "heading": "Stain",
+      "bullets": [
+        "Haematoxylin stains nuclei.",
+        "OG-6 and EA polychrome counterstains colour cytoplasm."
+      ]
+    },
+    {
+      "id": "fixation-and-steps",
+      "heading": "Fixation and Steps",
+      "bullets": [
+        "Fix in 95% ethanol immediately.",
+        "Hydrate, stain with haematoxylin, blue, dehydrate, OG-6, EA, dehydrate, clear and mount."
+      ]
+    },
+    {
+      "id": "results",
+      "heading": "Results",
+      "bullets": [
+        "Superficial squamous cells pink; intermediate cells blue-green; keratinised cells orange; nuclei blue-black."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The Pap stain is a polychrome method that gives fine nuclear and cytoplasmic detail in cytology smears.",
+    "keyFacts": [
+      "Pap smear screens for cervical cancer.",
+      "Wet fixation is essential."
+    ],
+    "keyTerms": [
+      "Papanicolaou stain",
+      "OG-6",
+      "EA",
+      "Pap smear"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Pap smears need wet fixation in alcohol."
+    ],
+    "commonTraps": [
+      "Air drying ruins Pap-stained nuclear detail."
+    ],
+    "mustRemember": [
+      "Fix wet, haematoxylin, OG-6, EA."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

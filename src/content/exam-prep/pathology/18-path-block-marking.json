@@ -1,0 +1,59 @@
+{
+  "id": "path-block-marking",
+  "subjectId": "pathology",
+  "syllabusOrder": 18,
+  "title": "Block Marking",
+  "shortDescription": "Labelling and orienting tissue blocks so that every section can be traced.",
+  "genZNote": "Every block needs an identity — or the diagnosis gets lost.",
+  "sections": [
+    {
+      "id": "identification",
+      "heading": "Identification",
+      "bullets": [
+        "Assign laboratory number and block number on cassette and block.",
+        "Match labels with the request form."
+      ]
+    },
+    {
+      "id": "orientation-and-records",
+      "heading": "Orientation and Records",
+      "bullets": [
+        "Orient tissue correctly in the mould.",
+        "Record block details in a register."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Block marking is the labelling and tracking of tissue blocks through histology processing.",
+    "keyFacts": [
+      "Mix-ups are among the most serious histology errors.",
+      "Cassettes are labelled in solvent-resistant ink or pencil."
+    ],
+    "keyTerms": [
+      "Cassette",
+      "Block number",
+      "Orientation"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Label at every step."
+    ],
+    "commonTraps": [
+      "A wrongly labelled block can cause a wrong diagnosis."
+    ],
+    "mustRemember": [
+      "Number, orient, record."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

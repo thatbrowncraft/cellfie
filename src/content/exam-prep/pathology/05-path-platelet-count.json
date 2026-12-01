@@ -1,0 +1,60 @@
+{
+  "id": "path-platelet-count",
+  "subjectId": "pathology",
+  "syllabusOrder": 5,
+  "title": "Platelet Count",
+  "shortDescription": "Direct and indirect methods for counting platelets.",
+  "genZNote": "Platelets are tiny — so counting them needs patience.",
+  "sections": [
+    {
+      "id": "methods",
+      "heading": "Methods",
+      "bullets": [
+        "Direct haemocytometer method with Rees–Ecker fluid.",
+        "Indirect method — Fonio's, counting platelets per 1000 red cells on a smear.",
+        "Automated counters."
+      ]
+    },
+    {
+      "id": "reference",
+      "heading": "Reference",
+      "bullets": [
+        "About 1.5–4.5 lakh per microlitre.",
+        "Count below 1.5 lakh is thrombocytopenia."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "A platelet count measures the number of platelets per unit volume of blood.",
+    "keyFacts": [
+      "Rees–Ecker fluid stains and preserves platelets.",
+      "EDTA clumping can falsely lower counts."
+    ],
+    "keyTerms": [
+      "Rees–Ecker fluid",
+      "Fonio's method",
+      "Thrombocytopenia"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Normal 1.5–4.5 lakh/µL."
+    ],
+    "commonTraps": [
+      "Platelet clumping produces falsely low counts."
+    ],
+    "mustRemember": [
+      "Dilute, count, report per µL."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

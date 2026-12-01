@@ -1,0 +1,66 @@
+{
+  "id": "path-benedicts-quantitative-reagent",
+  "subjectId": "pathology",
+  "syllabusOrder": 15,
+  "title": "Benedict's Quantitative Reagent",
+  "shortDescription": "Estimating urine glucose by titration with Benedict's quantitative reagent.",
+  "genZNote": "Titration instead of guesswork: how much sugar is in this urine?",
+  "sections": [
+    {
+      "id": "reagent",
+      "heading": "Reagent",
+      "bullets": [
+        "Contains copper sulphate, sodium carbonate, sodium citrate, potassium thiocyanate and potassium ferrocyanide."
+      ]
+    },
+    {
+      "id": "method",
+      "heading": "Method",
+      "bullets": [
+        "Boil 25 mL reagent with sodium carbonate and run urine in from a burette until the blue colour disappears.",
+        "Endpoint: white precipitate of cuprous thiocyanate."
+      ]
+    },
+    {
+      "id": "calculation",
+      "heading": "Calculation",
+      "bullets": [
+        "25 mL of reagent is reduced by 50 mg of glucose.",
+        "Glucose (g/dL) = 5 ÷ titre volume (mL) for undiluted urine; multiply by the dilution factor."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Benedict's quantitative method measures reducing sugar in urine by titration.",
+    "keyFacts": [
+      "Thiocyanate gives a white precipitate instead of red cuprous oxide.",
+      "Dilute very sugary urine first."
+    ],
+    "keyTerms": [
+      "Cuprous thiocyanate",
+      "Titration",
+      "Reducing sugar"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "25 mL reagent = 50 mg glucose."
+    ],
+    "commonTraps": [
+      "Not specific for glucose — other reducing substances react."
+    ],
+    "mustRemember": [
+      "Boil, titrate, white precipitate, calculate."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

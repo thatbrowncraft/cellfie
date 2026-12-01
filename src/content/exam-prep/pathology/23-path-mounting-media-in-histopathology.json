@@ -1,0 +1,60 @@
+{
+  "id": "path-mounting-media-in-histopathology",
+  "subjectId": "pathology",
+  "syllabusOrder": 23,
+  "title": "Mounting Media Used in the Histopathology Laboratory",
+  "shortDescription": "Resinous and aqueous media for coverslipping stained sections.",
+  "genZNote": "The glue that holds the coverslip and the colours in place.",
+  "sections": [
+    {
+      "id": "types",
+      "heading": "Types",
+      "bullets": [
+        "Resinous (DPX, Canada balsam) — used after dehydration and clearing.",
+        "Aqueous (glycerine jelly, Farrant's) — for stains that dissolve in alcohol or xylene."
+      ]
+    },
+    {
+      "id": "ideal-properties",
+      "heading": "Ideal Properties",
+      "bullets": [
+        "Refractive index close to glass (about 1.52).",
+        "Colourless, non-fading and non-reacting with the stain."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "A mounting medium attaches the coverslip and preserves the stained section for microscopy.",
+    "keyFacts": [
+      "DPX is the commonest synthetic mountant.",
+      "Aqueous mountants are used for fat stains."
+    ],
+    "keyTerms": [
+      "DPX",
+      "Canada balsam",
+      "Glycerine jelly",
+      "Refractive index"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Match the mountant to the stain type."
+    ],
+    "commonTraps": [
+      "Putting water in a resinous mountant causes cloudiness."
+    ],
+    "mustRemember": [
+      "Resinous after xylene; aqueous for alcohol-sensitive stains."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

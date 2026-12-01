@@ -1,0 +1,60 @@
+{
+  "id": "path-preservation-of-tissue-from-autopsy",
+  "subjectId": "pathology",
+  "syllabusOrder": 28,
+  "title": "Preservation of Tissue from Autopsy",
+  "shortDescription": "Fixing and storing tissue taken during an autopsy.",
+  "genZNote": "Autopsy tissue is irreplaceable — preserve it right.",
+  "sections": [
+    {
+      "id": "histology-samples",
+      "heading": "Histology Samples",
+      "bullets": [
+        "Fix in 10% neutral buffered formalin in a volume 10–20 times that of tissue.",
+        "Take thin pieces (3–4 mm thick) so fixative penetrates.",
+        "Label with case number and organ."
+      ]
+    },
+    {
+      "id": "other-specimens",
+      "heading": "Other Specimens",
+      "bullets": [
+        "Viscera for chemical analysis are preserved according to forensic rules, not in formalin.",
+        "Keep cool and document chain of custody."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Autopsy tissue preservation ensures that samples remain suitable for later microscopic and chemical examination.",
+    "keyFacts": [
+      "Autolysis begins soon after death, so fix promptly.",
+      "Labelling and chain of custody are essential for legal cases."
+    ],
+    "keyTerms": [
+      "Autolysis",
+      "Formalin",
+      "Chain of custody"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "10:1 fixative-to-tissue volume."
+    ],
+    "commonTraps": [
+      "Thick pieces fix poorly in the centre."
+    ],
+    "mustRemember": [
+      "Cut thin, fix well, label, document."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "path-occult-blood-in-stool",
+  "subjectId": "pathology",
+  "syllabusOrder": 17,
+  "title": "Testing for Occult Blood in Stool",
+  "shortDescription": "Chemical and immunochemical tests for hidden gastrointestinal bleeding.",
+  "genZNote": "Blood you can't see — but the test can.",
+  "sections": [
+    {
+      "id": "principle",
+      "heading": "Principle",
+      "bullets": [
+        "Haemoglobin's peroxidase-like activity oxidises a chromogen in the presence of hydrogen peroxide, producing a colour."
+      ]
+    },
+    {
+      "id": "tests",
+      "heading": "Tests",
+      "bullets": [
+        "Guaiac-based test.",
+        "Immunochemical test (FIT) — specific for human haemoglobin.",
+        "Benzidine is no longer used because it is carcinogenic."
+      ]
+    },
+    {
+      "id": "precautions",
+      "heading": "Precautions",
+      "bullets": [
+        "Red meat and peroxidase-rich vegetables can cause false positives; vitamin C can cause false negatives."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Occult blood testing detects small amounts of blood in stool that are not visible.",
+    "keyFacts": [
+      "Occult blood may signal GI bleeding or colorectal cancer.",
+      "FIT is more specific than guaiac."
+    ],
+    "keyTerms": [
+      "Occult blood",
+      "Guaiac",
+      "FIT",
+      "Peroxidase"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "FIT detects human haemoglobin only."
+    ],
+    "commonTraps": [
+      "Dietary red meat can cause false positive guaiac tests."
+    ],
+    "mustRemember": [
+      "Peroxidase, colour, diet precautions."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

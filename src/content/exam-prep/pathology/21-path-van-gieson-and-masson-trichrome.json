@@ -1,0 +1,66 @@
+{
+  "id": "path-van-gieson-and-masson-trichrome",
+  "subjectId": "pathology",
+  "syllabusOrder": 21,
+  "title": "Van Gieson and Masson's Trichrome Stains",
+  "shortDescription": "Connective-tissue stains that distinguish collagen from muscle.",
+  "genZNote": "Collagen vs muscle: two stains to settle it.",
+  "sections": [
+    {
+      "id": "van-gieson",
+      "heading": "Van Gieson",
+      "bullets": [
+        "Picric acid with acid fuchsin; nuclei stained with Weigert's iron haematoxylin.",
+        "Collagen red; muscle and cytoplasm yellow; nuclei black."
+      ]
+    },
+    {
+      "id": "masson-s-trichrome",
+      "heading": "Masson's Trichrome",
+      "bullets": [
+        "Nuclei black with iron haematoxylin; cytoplasm and muscle red; collagen blue (aniline blue) or green (light green)."
+      ]
+    },
+    {
+      "id": "uses",
+      "heading": "Uses",
+      "bullets": [
+        "Demonstrate fibrosis in liver, heart and kidney."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Van Gieson and Masson's trichrome are connective tissue stains that highlight collagen.",
+    "keyFacts": [
+      "Masson's trichrome is more colourful and used for fibrosis.",
+      "Weigert's haematoxylin is resistant to acid counterstains."
+    ],
+    "keyTerms": [
+      "Van Gieson",
+      "Trichrome",
+      "Collagen",
+      "Fibrosis"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "VG: collagen red; MT: collagen blue or green."
+    ],
+    "commonTraps": [
+      "Collagen is red in Van Gieson but blue/green in Masson's trichrome."
+    ],
+    "mustRemember": [
+      "Collagen red (VG) or blue/green (MT)."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

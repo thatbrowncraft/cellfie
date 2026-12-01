@@ -1,0 +1,69 @@
+{
+  "id": "path-leishmans-stain",
+  "subjectId": "pathology",
+  "syllabusOrder": 8,
+  "title": "Leishman's Stain: Preparation, Procedure and Use",
+  "shortDescription": "Romanowsky stain for blood and marrow films.",
+  "genZNote": "The classic blood film stain — pink red cells, purple nuclei.",
+  "sections": [
+    {
+      "id": "preparation",
+      "heading": "Preparation",
+      "bullets": [
+        "Methylene blue and eosin dissolved in methanol (about 0.15%).",
+        "Methanol fixes the smear while it stains."
+      ]
+    },
+    {
+      "id": "procedure",
+      "heading": "Procedure",
+      "bullets": [
+        "Cover smear with stain for 1–2 minutes.",
+        "Add twice the volume of buffered water (pH 6.8) and stain 10–15 minutes.",
+        "Wash, dry and examine."
+      ]
+    },
+    {
+      "id": "results",
+      "heading": "Results",
+      "bullets": [
+        "Red cells pink; nuclei purple; eosinophil granules orange-red; basophil granules blue-black.",
+        "Used for differential counts and malaria parasite detection."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Leishman's stain is a Romanowsky-type stain that differentiates blood cells and parasites.",
+    "keyFacts": [
+      "Buffer pH 6.8 is critical.",
+      "Methanol in the stain fixes the cells."
+    ],
+    "keyTerms": [
+      "Romanowsky stain",
+      "Buffer",
+      "Eosinophil",
+      "Differential count"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Correct buffer pH gives proper colours."
+    ],
+    "commonTraps": [
+      "Wrong pH leads to bluish or pale smears."
+    ],
+    "mustRemember": [
+      "Stain, dilute with buffer, wash, dry."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

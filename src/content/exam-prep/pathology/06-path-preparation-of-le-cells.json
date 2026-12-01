@@ -1,0 +1,66 @@
+{
+  "id": "path-preparation-of-le-cells",
+  "subjectId": "pathology",
+  "syllabusOrder": 6,
+  "title": "Preparation of L.E. Cells",
+  "shortDescription": "How LE cells are demonstrated in vitro and their significance in SLE.",
+  "genZNote": "LE cells are leftovers of an immune attack on the nucleus.",
+  "sections": [
+    {
+      "id": "what-an-le-cell-is",
+      "heading": "What an LE Cell Is",
+      "bullets": [
+        "A neutrophil or macrophage that has engulfed a homogeneous mass of denatured nuclear material."
+      ]
+    },
+    {
+      "id": "preparation",
+      "heading": "Preparation",
+      "bullets": [
+        "Allow blood to clot and incubate at 37 °C.",
+        "Crush the clot, spin, and make smears from the buffy coat.",
+        "Stain with Leishman or Giemsa."
+      ]
+    },
+    {
+      "id": "significance",
+      "heading": "Significance",
+      "bullets": [
+        "Seen in systemic lupus erythematosus; now largely replaced by ANA testing."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The LE cell test demonstrates a phenomenon produced by antinuclear antibodies in lupus.",
+    "keyFacts": [
+      "LE cells are seen in SLE.",
+      "ANA and anti-dsDNA tests are preferred today."
+    ],
+    "keyTerms": [
+      "LE cell",
+      "SLE",
+      "Antinuclear antibody"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "LE cell test is historical but still examinable."
+    ],
+    "commonTraps": [
+      "LE cells are not specific to SLE."
+    ],
+    "mustRemember": [
+      "Clot, incubate, crush, smear, stain."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

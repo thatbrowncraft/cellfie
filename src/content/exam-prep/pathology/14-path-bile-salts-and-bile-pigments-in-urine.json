@@ -1,0 +1,67 @@
+{
+  "id": "path-bile-salts-and-bile-pigments-in-urine",
+  "subjectId": "pathology",
+  "syllabusOrder": 14,
+  "title": "Examination of Urine for Bile Salts and Bile Pigments",
+  "shortDescription": "Hay's, Fouchet's and Gmelin's tests.",
+  "genZNote": "Bile in urine means the liver or ducts have a problem.",
+  "sections": [
+    {
+      "id": "bile-salts",
+      "heading": "Bile Salts",
+      "bullets": [
+        "Hay's sulphur test — sulphur powder sinks when bile salts lower surface tension."
+      ]
+    },
+    {
+      "id": "bile-pigments",
+      "heading": "Bile Pigments",
+      "bullets": [
+        "Fouchet's test — barium chloride and ferric chloride give a green or blue colour.",
+        "Gmelin's test — a play of colours at the junction with nitric acid.",
+        "Smith's iodine test — green ring."
+      ]
+    },
+    {
+      "id": "significance",
+      "heading": "Significance",
+      "bullets": [
+        "Positive in obstructive and hepatocellular jaundice."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "These tests detect bile salts and bilirubin in urine, reflecting hepatobiliary disease.",
+    "keyFacts": [
+      "Bile salts reduce surface tension.",
+      "Bilirubin in urine is conjugated bilirubin."
+    ],
+    "keyTerms": [
+      "Hay's test",
+      "Fouchet's test",
+      "Gmelin's test",
+      "Bilirubin"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Hay's test = bile salts."
+    ],
+    "commonTraps": [
+      "Do not confuse Hay's test (salts) with Fouchet's (pigments)."
+    ],
+    "mustRemember": [
+      "Salts: Hay; pigments: Fouchet, Gmelin."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}

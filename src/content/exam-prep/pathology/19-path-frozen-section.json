@@ -1,0 +1,66 @@
+{
+  "id": "path-frozen-section",
+  "subjectId": "pathology",
+  "syllabusOrder": 19,
+  "title": "Frozen Section Technique",
+  "shortDescription": "Rapid sectioning of unfixed frozen tissue for intra-operative diagnosis.",
+  "genZNote": "The surgeon waits on the table — frozen sections deliver in minutes.",
+  "sections": [
+    {
+      "id": "procedure",
+      "heading": "Procedure",
+      "bullets": [
+        "Fresh tissue is frozen (about −20 to −30 °C) in a cryostat, often with OCT embedding compound.",
+        "Sections of 5–10 µm are cut and stained quickly, often with H&E or toluidine blue."
+      ]
+    },
+    {
+      "id": "uses",
+      "heading": "Uses",
+      "bullets": [
+        "Intra-operative diagnosis and margin assessment.",
+        "Demonstrating fat and some enzymes, which are lost in routine processing."
+      ]
+    },
+    {
+      "id": "limitations",
+      "heading": "Limitations",
+      "bullets": [
+        "Ice-crystal artefacts and poorer morphology compared with paraffin sections."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Frozen section is a rapid technique that cuts frozen unfixed tissue for immediate microscopic study.",
+    "keyFacts": [
+      "Fat stains such as Oil Red O need frozen sections.",
+      "Final diagnosis is confirmed on paraffin sections."
+    ],
+    "keyTerms": [
+      "Cryostat",
+      "OCT",
+      "Frozen section"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Frozen sections give a fast answer, not a final one."
+    ],
+    "commonTraps": [
+      "Fat is dissolved in routine paraffin processing, so it must be demonstrated on frozen sections."
+    ],
+    "mustRemember": [
+      "Freeze, cut, stain, report quickly."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Textbook of Medical Laboratory Technology (Mukherjee)",
+      "kind": "educational"
+    },
+    {
+      "name": "Dacie and Lewis Practical Haematology",
+      "kind": "educational"
+    }
+  ]
+}
