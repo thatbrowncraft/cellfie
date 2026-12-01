@@ -1,0 +1,84 @@
+{
+  "id": "bioc-diabetes-glucose-tolerance-tests",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 8,
+  "title": "Diabetes: Glucose Tolerance Tests",
+  "shortDescription": "Oral glucose tolerance test — preparation, procedure and interpretation.",
+  "genZNote": "GTT is a stress test for your sugar control.",
+  "sections": [
+    {
+      "id": "preparation",
+      "heading": "Preparation",
+      "bullets": [
+        "Unrestricted carbohydrate diet for three days.",
+        "Overnight fast of 8–14 hours."
+      ]
+    },
+    {
+      "id": "procedure",
+      "heading": "Procedure",
+      "bullets": [
+        "Fasting blood sample.",
+        "Adult drinks 75 g glucose in water.",
+        "Blood sample at 2 hours."
+      ]
+    },
+    {
+      "id": "interpretation-2-hour-plasma-glucose",
+      "heading": "Interpretation (2-hour plasma glucose)",
+      "table": {
+        "columnHeaders": [
+          "Value"
+        ],
+        "rows": [
+          [
+            "Normal",
+            "Below 140 mg/dL"
+          ],
+          [
+            "Impaired glucose tolerance",
+            "140–199 mg/dL"
+          ],
+          [
+            "Diabetes mellitus",
+            "200 mg/dL or more"
+          ]
+        ]
+      }
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The oral glucose tolerance test measures how the body handles a standard glucose load.",
+    "keyFacts": [
+      "Fasting glucose of 126 mg/dL or more indicates diabetes.",
+      "Pregnancy GTT uses different cut-offs.",
+      "Smoking and exercise should be avoided during the test."
+    ],
+    "keyTerms": [
+      "OGTT",
+      "Impaired glucose tolerance",
+      "Fasting glucose"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "2-hour value of 200 mg/dL or more = diabetes."
+    ],
+    "commonTraps": [
+      "Restricting carbohydrates before the test falsely impairs tolerance."
+    ],
+    "mustRemember": [
+      "Fast, 75 g load, 2-hour reading."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

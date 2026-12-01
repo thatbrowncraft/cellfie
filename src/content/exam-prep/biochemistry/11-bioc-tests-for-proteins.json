@@ -1,0 +1,89 @@
+{
+  "id": "bioc-tests-for-proteins",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 11,
+  "title": "Qualitative Tests for Proteins",
+  "shortDescription": "Biuret, ninhydrin, xanthoproteic, Millon's and other protein tests.",
+  "genZNote": "Protein tests are chemistry detectives — each hunts a specific group.",
+  "sections": [
+    {
+      "id": "tests",
+      "heading": "Tests",
+      "table": {
+        "columnHeaders": [
+          "Detects",
+          "Positive sign"
+        ],
+        "rows": [
+          [
+            "Biuret",
+            "Peptide bonds",
+            "Violet"
+          ],
+          [
+            "Ninhydrin",
+            "Free amino acids",
+            "Purple"
+          ],
+          [
+            "Xanthoproteic",
+            "Aromatic amino acids",
+            "Yellow to orange"
+          ],
+          [
+            "Millon's",
+            "Tyrosine",
+            "Red"
+          ],
+          [
+            "Hopkins–Cole",
+            "Tryptophan",
+            "Violet ring"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "precipitation",
+      "heading": "Precipitation",
+      "bullets": [
+        "Heat and acetic acid; trichloroacetic acid; sulfosalicylic acid."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Protein tests detect peptide bonds or specific amino acids by colour change or precipitation.",
+    "keyFacts": [
+      "Biuret needs at least two peptide bonds.",
+      "Ninhydrin reacts with free amino groups.",
+      "Millon's reagent is specific for tyrosine."
+    ],
+    "keyTerms": [
+      "Biuret test",
+      "Ninhydrin",
+      "Xanthoproteic",
+      "Millon's test"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Biuret = peptide bond; Millon = tyrosine; Hopkins–Cole = tryptophan."
+    ],
+    "commonTraps": [
+      "Amino acids give ninhydrin positive but not biuret."
+    ],
+    "mustRemember": [
+      "Biuret violet; ninhydrin purple."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

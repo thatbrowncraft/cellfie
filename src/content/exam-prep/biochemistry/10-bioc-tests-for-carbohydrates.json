@@ -1,0 +1,89 @@
+{
+  "id": "bioc-tests-for-carbohydrates",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 10,
+  "title": "Qualitative Tests for Carbohydrates",
+  "shortDescription": "Molisch, Benedict's, Barfoed's, Seliwanoff's and iodine tests.",
+  "genZNote": "Each sugar test is a colour code for a different clue.",
+  "sections": [
+    {
+      "id": "tests",
+      "heading": "Tests",
+      "table": {
+        "columnHeaders": [
+          "Detects",
+          "Positive sign"
+        ],
+        "rows": [
+          [
+            "Molisch",
+            "All carbohydrates",
+            "Purple ring"
+          ],
+          [
+            "Benedict's",
+            "Reducing sugars",
+            "Green to brick-red"
+          ],
+          [
+            "Barfoed's",
+            "Monosaccharides",
+            "Red precipitate quickly"
+          ],
+          [
+            "Seliwanoff's",
+            "Ketoses (fructose)",
+            "Cherry red"
+          ],
+          [
+            "Iodine",
+            "Starch",
+            "Blue-black"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "notes",
+      "heading": "Notes",
+      "bullets": [
+        "Sucrose is non-reducing, so Benedict's is negative until hydrolysed."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Qualitative carbohydrate tests identify sugar types using characteristic colour reactions.",
+    "keyFacts": [
+      "Benedict's reagent contains copper sulphate.",
+      "Iodine turns starch blue-black.",
+      "Seliwanoff's distinguishes ketoses."
+    ],
+    "keyTerms": [
+      "Molisch",
+      "Benedict's",
+      "Barfoed's",
+      "Seliwanoff's"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Sucrose is negative to Benedict's."
+    ],
+    "commonTraps": [
+      "Molisch is general for carbohydrates; it does not identify the type."
+    ],
+    "mustRemember": [
+      "Molisch general; Benedict reducing; Seliwanoff ketose."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "bioc-estimation-of-blood-sugar",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 9,
+  "title": "Estimation of Blood Sugar",
+  "shortDescription": "Glucose estimation methods, sample handling and reference values.",
+  "genZNote": "A blood sugar report is only as good as the tube it came in.",
+  "sections": [
+    {
+      "id": "methods",
+      "heading": "Methods",
+      "bullets": [
+        "Glucose oxidase–peroxidase (GOD-POD) — enzymatic colorimetric.",
+        "Hexokinase — reference method."
+      ]
+    },
+    {
+      "id": "sample-handling",
+      "heading": "Sample Handling",
+      "bullets": [
+        "Use sodium fluoride–oxalate tubes; fluoride stops glycolysis.",
+        "Delay without fluoride falsely lowers glucose."
+      ]
+    },
+    {
+      "id": "reference-values",
+      "heading": "Reference Values",
+      "bullets": [
+        "Fasting 70–99 mg/dL.",
+        "Random value of 200 mg/dL or more with symptoms suggests diabetes."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Blood sugar estimation measures glucose concentration in blood to screen and monitor diabetes.",
+    "keyFacts": [
+      "Glycolysis in the tube lowers glucose over time.",
+      "Grey-top tube contains fluoride.",
+      "HbA1c reflects the past 2–3 months."
+    ],
+    "keyTerms": [
+      "GOD-POD",
+      "Hexokinase",
+      "Fluoride",
+      "Glycolysis"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Fluoride–oxalate tube prevents glycolysis."
+    ],
+    "commonTraps": [
+      "Plain serum left standing gives a falsely low glucose."
+    ],
+    "mustRemember": [
+      "Enzymatic method, fluoride tube, fasting 70–99."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

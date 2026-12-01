@@ -1,0 +1,93 @@
+{
+  "id": "bioc-clinical-enzymology",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 5,
+  "title": "Clinical Enzymology",
+  "shortDescription": "Using serum enzymes as diagnostic markers and the organ each one points to.",
+  "genZNote": "Enzymes in the blood are leaks — and each leak points to an organ.",
+  "sections": [
+    {
+      "id": "key-diagnostic-enzymes",
+      "heading": "Key Diagnostic Enzymes",
+      "table": {
+        "columnHeaders": [
+          "Main clinical use"
+        ],
+        "rows": [
+          [
+            "ALT",
+            "Liver cell injury"
+          ],
+          [
+            "AST",
+            "Liver and heart/muscle injury"
+          ],
+          [
+            "ALP",
+            "Biliary and bone disease"
+          ],
+          [
+            "GGT",
+            "Biliary disease; alcohol"
+          ],
+          [
+            "Amylase and lipase",
+            "Pancreatitis"
+          ],
+          [
+            "CK-MB",
+            "Myocardial infarction"
+          ],
+          [
+            "LDH",
+            "Tissue damage, haemolysis"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "measuring-enzymes",
+      "heading": "Measuring Enzymes",
+      "bullets": [
+        "Activity is measured as rate of reaction and reported in U/L.",
+        "Temperature, pH and substrate must be controlled."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Clinical enzymology is the study of serum enzyme levels to diagnose and monitor disease.",
+    "keyFacts": [
+      "ALT is more specific to liver than AST.",
+      "CK-MB is a marker of cardiac muscle damage.",
+      "Isoenzymes help locate the tissue source."
+    ],
+    "keyTerms": [
+      "Isoenzyme",
+      "ALT",
+      "CK-MB",
+      "GGT",
+      "Enzyme activity"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Lipase is more specific than amylase for pancreatitis."
+    ],
+    "commonTraps": [
+      "High enzyme level shows damage or leakage, not always disease."
+    ],
+    "mustRemember": [
+      "ALT liver, CK-MB heart, ALP bone/bile, amylase pancreas."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

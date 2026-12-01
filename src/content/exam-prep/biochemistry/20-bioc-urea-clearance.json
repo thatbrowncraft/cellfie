@@ -1,0 +1,66 @@
+{
+  "id": "bioc-urea-clearance",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 20,
+  "title": "Urea Clearance",
+  "shortDescription": "The urea clearance test, its formula and why it has largely been replaced.",
+  "genZNote": "An old-school kidney test with a simple formula.",
+  "sections": [
+    {
+      "id": "concept",
+      "heading": "Concept",
+      "bullets": [
+        "Clearance is the volume of plasma cleared of urea per minute.",
+        "Formula: C = (U × V) ÷ B, where U is urine urea, V is urine volume per minute and B is blood urea."
+      ]
+    },
+    {
+      "id": "types",
+      "heading": "Types",
+      "bullets": [
+        "Maximum clearance (urine flow 2 mL/min or more).",
+        "Standard clearance (urine flow below 2 mL/min)."
+      ]
+    },
+    {
+      "id": "current-use",
+      "heading": "Current Use",
+      "bullets": [
+        "Creatinine clearance and eGFR have largely replaced urea clearance."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Urea clearance estimates kidney function from the rate at which urea is removed from plasma.",
+    "keyFacts": [
+      "Part of filtered urea is reabsorbed, so urea underestimates GFR.",
+      "Creatinine is a better marker."
+    ],
+    "keyTerms": [
+      "Clearance",
+      "Maximum clearance",
+      "Standard clearance"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "C = U × V / B."
+    ],
+    "commonTraps": [
+      "Urea clearance is not a true GFR."
+    ],
+    "mustRemember": [
+      "U times V over B."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

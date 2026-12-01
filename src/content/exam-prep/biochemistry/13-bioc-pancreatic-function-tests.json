@@ -1,0 +1,59 @@
+{
+  "id": "bioc-pancreatic-function-tests",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 13,
+  "title": "Pancreatic Function Tests",
+  "shortDescription": "Tests for exocrine and endocrine pancreatic function.",
+  "genZNote": "Pancreas does two jobs — enzymes for digestion and insulin for sugar.",
+  "sections": [
+    {
+      "id": "exocrine-tests",
+      "heading": "Exocrine Tests",
+      "bullets": [
+        "Direct: secretin–CCK stimulation (accurate but invasive).",
+        "Indirect: faecal elastase-1 and faecal fat estimation.",
+        "Serum amylase and lipase in acute pancreatitis."
+      ]
+    },
+    {
+      "id": "endocrine-tests",
+      "heading": "Endocrine Tests",
+      "bullets": [
+        "Fasting glucose, OGTT and HbA1c."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Pancreatic function tests assess enzyme secretion and glucose regulation by the pancreas.",
+    "keyFacts": [
+      "Faecal elastase-1 is a convenient non-invasive test.",
+      "Secretin test is the reference test for exocrine function."
+    ],
+    "keyTerms": [
+      "Secretin test",
+      "Faecal elastase",
+      "Steatorrhoea"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Faecal elastase-1 is low in chronic pancreatitis."
+    ],
+    "commonTraps": [
+      "Serum amylase is not a test of chronic pancreatic function."
+    ],
+    "mustRemember": [
+      "Exocrine: secretin, elastase; endocrine: glucose."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "bioc-iron-and-total-iron-binding-capacity",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 19,
+  "title": "Estimation of Iron and Iron-Binding Capacity",
+  "shortDescription": "Serum iron, TIBC and transferrin saturation in anaemia work-up.",
+  "genZNote": "Iron tests separate 'not enough iron' from 'iron stuck somewhere'.",
+  "sections": [
+    {
+      "id": "tests",
+      "heading": "Tests",
+      "bullets": [
+        "Serum iron by ferrozine or similar colorimetric method.",
+        "TIBC reflects transferrin available.",
+        "Transferrin saturation = serum iron ÷ TIBC × 100."
+      ]
+    },
+    {
+      "id": "patterns",
+      "heading": "Patterns",
+      "table": {
+        "columnHeaders": [
+          "Iron",
+          "TIBC"
+        ],
+        "rows": [
+          [
+            "Iron deficiency",
+            "Low",
+            "High"
+          ],
+          [
+            "Anaemia of chronic disease",
+            "Low",
+            "Low or normal"
+          ],
+          [
+            "Iron overload",
+            "High",
+            "Normal or low"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "precautions",
+      "heading": "Precautions",
+      "bullets": [
+        "Morning sample preferred (diurnal variation).",
+        "Avoid haemolysis and use iron-free glassware."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Iron studies measure circulating iron and transport capacity to classify anaemia.",
+    "keyFacts": [
+      "Transferrin carries iron in plasma.",
+      "TIBC rises in iron deficiency."
+    ],
+    "keyTerms": [
+      "Serum iron",
+      "TIBC",
+      "Transferrin saturation",
+      "Ferrozine"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Iron deficiency: iron low, TIBC high."
+    ],
+    "commonTraps": [
+      "Haemolysis falsely raises serum iron."
+    ],
+    "mustRemember": [
+      "Iron/TIBC pattern separates deficiency from chronic disease."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

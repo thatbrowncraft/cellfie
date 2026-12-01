@@ -1,0 +1,69 @@
+{
+  "id": "bioc-total-protein-albumin-ag-ratio",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 17,
+  "title": "Estimation of Total Protein, Albumin and A:G Ratio",
+  "shortDescription": "Methods and meaning of total protein, albumin and the albumin-globulin ratio.",
+  "genZNote": "A:G ratio flips when the liver or kidneys are in trouble.",
+  "sections": [
+    {
+      "id": "methods",
+      "heading": "Methods",
+      "bullets": [
+        "Total protein by Biuret method.",
+        "Albumin by bromocresol green dye binding.",
+        "Globulin = total protein − albumin."
+      ]
+    },
+    {
+      "id": "reference-values",
+      "heading": "Reference Values",
+      "bullets": [
+        "Total protein about 6.0–8.3 g/dL; albumin about 3.5–5.0 g/dL.",
+        "A:G ratio about 1.2–2.2."
+      ]
+    },
+    {
+      "id": "clinical-meaning",
+      "heading": "Clinical Meaning",
+      "bullets": [
+        "Low albumin in liver disease and nephrotic syndrome.",
+        "A:G reversal (below 1) in cirrhosis and myeloma."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Total protein, albumin and the A:G ratio indicate nutritional, liver and kidney status.",
+    "keyFacts": [
+      "Albumin is made by the liver.",
+      "Reversed A:G ratio indicates increased globulins or decreased albumin."
+    ],
+    "keyTerms": [
+      "Biuret",
+      "Bromocresol green",
+      "A:G ratio",
+      "Globulin"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Globulin is calculated, not measured directly."
+    ],
+    "commonTraps": [
+      "Low albumin is not always liver disease — it can be nephrotic or malnutrition."
+    ],
+    "mustRemember": [
+      "Total protein minus albumin = globulin."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

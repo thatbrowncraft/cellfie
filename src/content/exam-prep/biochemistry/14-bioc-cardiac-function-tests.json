@@ -1,0 +1,78 @@
+{
+  "id": "bioc-cardiac-function-tests",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 14,
+  "title": "Cardiac Function Tests (Cardiac Markers)",
+  "shortDescription": "Biochemical markers used to diagnose myocardial infarction and heart failure.",
+  "genZNote": "When the heart muscle is injured, it spills markers into the blood.",
+  "sections": [
+    {
+      "id": "markers",
+      "heading": "Markers",
+      "table": {
+        "columnHeaders": [
+          "Use and timing"
+        ],
+        "rows": [
+          [
+            "Troponin I / T",
+            "Most specific; rises in a few hours and stays high for days"
+          ],
+          [
+            "CK-MB",
+            "Rises early, normalises within days"
+          ],
+          [
+            "Myoglobin",
+            "Earliest but not specific"
+          ],
+          [
+            "BNP / NT-proBNP",
+            "Heart failure"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "notes",
+      "heading": "Notes",
+      "bullets": [
+        "Serial troponin measurements are the standard in suspected MI."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Cardiac function tests measure biomarkers released during myocardial injury or heart strain.",
+    "keyFacts": [
+      "Troponin is the preferred marker for MI.",
+      "BNP is raised in heart failure."
+    ],
+    "keyTerms": [
+      "Troponin",
+      "CK-MB",
+      "Myoglobin",
+      "BNP"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Troponin remains raised longer than CK-MB."
+    ],
+    "commonTraps": [
+      "Myoglobin rises early but is not cardiac specific."
+    ],
+    "mustRemember": [
+      "Troponin for MI; BNP for failure."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

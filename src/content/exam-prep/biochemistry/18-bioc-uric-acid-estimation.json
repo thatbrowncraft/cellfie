@@ -1,0 +1,67 @@
+{
+  "id": "bioc-uric-acid-estimation",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 18,
+  "title": "Estimation of Uric Acid",
+  "shortDescription": "Uric acid, its metabolism, assay method and clinical significance.",
+  "genZNote": "Uric acid is the purine leftover that gout loves.",
+  "sections": [
+    {
+      "id": "background",
+      "heading": "Background",
+      "bullets": [
+        "End product of purine metabolism in humans.",
+        "Excreted mainly by kidneys."
+      ]
+    },
+    {
+      "id": "method",
+      "heading": "Method",
+      "bullets": [
+        "Uricase–peroxidase enzymatic colorimetric method."
+      ]
+    },
+    {
+      "id": "clinical-meaning",
+      "heading": "Clinical Meaning",
+      "bullets": [
+        "Raised in gout, renal failure, tumour lysis and high-purine diet.",
+        "Reference range slightly higher in men than women."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Uric acid estimation measures the end product of purine breakdown, mainly to diagnose gout.",
+    "keyFacts": [
+      "Gout is caused by monosodium urate crystals.",
+      "Allopurinol lowers uric acid by inhibiting xanthine oxidase."
+    ],
+    "keyTerms": [
+      "Uric acid",
+      "Purine",
+      "Gout",
+      "Uricase"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Uric acid is the end product of purine catabolism."
+    ],
+    "commonTraps": [
+      "Hyperuricaemia does not always cause gout."
+    ],
+    "mustRemember": [
+      "Purines to uric acid to gout."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

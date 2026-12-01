@@ -1,0 +1,84 @@
+{
+  "id": "bioc-thyroid-function-tests",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 12,
+  "title": "Thyroid Function Tests and Thyroid Hormone Estimation",
+  "shortDescription": "TSH, T3 and T4 tests and how to read them.",
+  "genZNote": "Pituitary says TSH, thyroid answers with T3 and T4.",
+  "sections": [
+    {
+      "id": "tests",
+      "heading": "Tests",
+      "bullets": [
+        "TSH — first-line screening test.",
+        "Free T4 and free T3.",
+        "Anti-TPO antibodies where autoimmune disease is suspected."
+      ]
+    },
+    {
+      "id": "interpretation",
+      "heading": "Interpretation",
+      "table": {
+        "columnHeaders": [
+          "TSH",
+          "Free T4"
+        ],
+        "rows": [
+          [
+            "Primary hypothyroidism",
+            "High",
+            "Low"
+          ],
+          [
+            "Primary hyperthyroidism",
+            "Low",
+            "High"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "method",
+      "heading": "Method",
+      "bullets": [
+        "Serum immunoassay (ELISA/chemiluminescence).",
+        "No fasting needed, though some labs prefer morning sampling."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Thyroid function tests measure TSH and thyroid hormones in serum to assess thyroid status.",
+    "keyFacts": [
+      "TSH is the most sensitive indicator of primary thyroid disease.",
+      "T4 is the main hormone secreted; T3 is the more active form."
+    ],
+    "keyTerms": [
+      "TSH",
+      "T3",
+      "T4",
+      "Anti-TPO",
+      "Immunoassay"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Primary hypothyroidism: high TSH, low T4."
+    ],
+    "commonTraps": [
+      "Pituitary disease can give low TSH with low T4."
+    ],
+    "mustRemember": [
+      "TSH first, then free T4."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

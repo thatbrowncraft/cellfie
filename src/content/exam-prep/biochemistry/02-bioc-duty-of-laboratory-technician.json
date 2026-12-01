@@ -1,0 +1,64 @@
+{
+  "id": "bioc-duty-of-laboratory-technician",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 2,
+  "title": "Duties of the Laboratory Technician",
+  "shortDescription": "Responsibilities of a lab technician from sample handling to ethics.",
+  "genZNote": "Technicians are the quiet reason a report can be trusted.",
+  "sections": [
+    {
+      "id": "daily-duties",
+      "heading": "Daily Duties",
+      "bullets": [
+        "Receive, label and process samples.",
+        "Prepare reagents and standards.",
+        "Operate and maintain instruments.",
+        "Run internal quality control and record results.",
+        "Report results to the supervising pathologist or biochemist."
+      ]
+    },
+    {
+      "id": "professional-conduct",
+      "heading": "Professional Conduct",
+      "bullets": [
+        "Follow safety rules and use PPE.",
+        "Keep patient information confidential.",
+        "Dispose of waste correctly and report errors honestly."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "A laboratory technician carries out testing, maintains equipment and follows quality and safety rules under supervision.",
+    "keyFacts": [
+      "Confidentiality is a core duty.",
+      "Instruments need daily maintenance and logs.",
+      "Errors must be reported, not hidden."
+    ],
+    "keyTerms": [
+      "Confidentiality",
+      "PPE",
+      "Maintenance log"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Technician works under a pathologist or biochemist."
+    ],
+    "commonTraps": [
+      "Issuing a result without QC check is a serious lapse."
+    ],
+    "mustRemember": [
+      "Test, maintain, document, protect confidentiality."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

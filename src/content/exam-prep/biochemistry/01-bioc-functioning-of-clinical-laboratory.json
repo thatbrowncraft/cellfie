@@ -1,0 +1,71 @@
+{
+  "id": "bioc-functioning-of-clinical-laboratory",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 1,
+  "title": "Functioning of the Clinical Laboratory",
+  "shortDescription": "How a clinical laboratory is organised into sections and how work flows through it.",
+  "genZNote": "The lab is a relay race: sample in, result out, nobody drops the baton.",
+  "sections": [
+    {
+      "id": "sections",
+      "heading": "Sections",
+      "bullets": [
+        "Clinical biochemistry, haematology, microbiology, pathology/histopathology and serology.",
+        "Each section has dedicated instruments, staff and quality checks."
+      ]
+    },
+    {
+      "id": "work-flow",
+      "heading": "Work Flow",
+      "bullets": [
+        "Receive and register the sample.",
+        "Process and analyse using validated methods.",
+        "Verify results and issue the report.",
+        "Store samples and records for the required time."
+      ]
+    },
+    {
+      "id": "reports",
+      "heading": "Reports",
+      "bullets": [
+        "Report contains patient identity, test, result, unit, reference range and signature.",
+        "Critical values are informed to the doctor immediately."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The clinical laboratory is a facility that tests patient samples to support diagnosis, monitoring and treatment.",
+    "keyFacts": [
+      "Reports must carry units and reference ranges.",
+      "Critical values need immediate communication.",
+      "Records are kept for traceability."
+    ],
+    "keyTerms": [
+      "Reference range",
+      "Critical value",
+      "Turnaround time",
+      "Registration"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Result without units is incomplete."
+    ],
+    "commonTraps": [
+      "Reference range is not a diagnosis — it is context."
+    ],
+    "mustRemember": [
+      "Register, analyse, verify, report, store."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "bioc-serum-amylase",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 6,
+  "title": "Estimation of Serum Amylase",
+  "shortDescription": "Amylase estimation, its diagnostic role and key points.",
+  "genZNote": "Amylase climbs fast in pancreatitis — but lipase stays longer.",
+  "sections": [
+    {
+      "id": "background",
+      "heading": "Background",
+      "bullets": [
+        "Produced by pancreas and salivary glands.",
+        "Raised in acute pancreatitis, mumps and some other conditions."
+      ]
+    },
+    {
+      "id": "method-and-time-course",
+      "heading": "Method and Time Course",
+      "bullets": [
+        "Assayed with starch-iodine or chromogenic substrates.",
+        "Rises within hours of pancreatitis and returns to normal in days.",
+        "Serum or heparinised plasma; avoid EDTA and oxalate (bind calcium)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Serum amylase estimation measures amylase activity to help diagnose pancreatic disease.",
+    "keyFacts": [
+      "Amylase requires calcium for activity.",
+      "Lipase stays raised longer than amylase.",
+      "Saliva contamination can raise results."
+    ],
+    "keyTerms": [
+      "Amylase",
+      "Pancreatitis",
+      "Chromogenic substrate"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Do not use EDTA — it removes calcium needed by amylase."
+    ],
+    "commonTraps": [
+      "High amylase is not specific to pancreas."
+    ],
+    "mustRemember": [
+      "Amylase: early; lipase: specific and longer-lasting."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

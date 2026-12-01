@@ -1,0 +1,61 @@
+{
+  "id": "bioc-acid-phosphatase",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 7,
+  "title": "Estimation of Acid Phosphatase",
+  "shortDescription": "Acid phosphatase, its prostatic fraction and assay precautions.",
+  "genZNote": "Prostate special enzyme — and picky about handling.",
+  "sections": [
+    {
+      "id": "background",
+      "heading": "Background",
+      "bullets": [
+        "Present in prostate, red cells, bone and platelets.",
+        "Prostatic fraction is inhibited by tartrate."
+      ]
+    },
+    {
+      "id": "method-and-precautions",
+      "heading": "Method and Precautions",
+      "bullets": [
+        "p-nitrophenyl phosphate at acid pH is a common substrate.",
+        "Separate serum quickly and keep at acid pH or freeze, as activity is lost on standing.",
+        "Avoid haemolysis."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Acid phosphatase estimation measures a phosphatase enzyme active at acidic pH, mainly used for the prostatic fraction.",
+    "keyFacts": [
+      "Tartrate-labile fraction is prostatic.",
+      "Raised in metastatic prostate cancer.",
+      "PSA is now preferred for prostate screening."
+    ],
+    "keyTerms": [
+      "Acid phosphatase",
+      "Tartrate inhibition",
+      "Prostate"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Tartrate inhibits prostatic acid phosphatase."
+    ],
+    "commonTraps": [
+      "Delay in separating serum destroys activity."
+    ],
+    "mustRemember": [
+      "Prostatic ACP: tartrate-labile; handle fast."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

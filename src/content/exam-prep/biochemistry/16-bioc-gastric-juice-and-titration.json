@@ -1,0 +1,72 @@
+{
+  "id": "bioc-gastric-juice-and-titration",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 16,
+  "title": "Gastric Juice Analysis and Titration",
+  "shortDescription": "Collecting gastric juice and measuring free and total acidity by titration.",
+  "genZNote": "Acid test, literally: how much HCl does the stomach make?",
+  "sections": [
+    {
+      "id": "collection",
+      "heading": "Collection",
+      "bullets": [
+        "Fasting stomach contents collected by a Ryle's tube.",
+        "Basal and stimulated (pentagastrin or histamine) samples."
+      ]
+    },
+    {
+      "id": "titration",
+      "heading": "Titration",
+      "bullets": [
+        "Titrate with 0.1 N NaOH.",
+        "Topfer's reagent endpoint gives free HCl.",
+        "Phenolphthalein endpoint gives total acidity.",
+        "Combined acid = total acidity minus free HCl."
+      ]
+    },
+    {
+      "id": "interpretation",
+      "heading": "Interpretation",
+      "bullets": [
+        "Absent acid (achlorhydria) is seen in pernicious anaemia.",
+        "Very high acid output suggests Zollinger–Ellison syndrome."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Gastric analysis measures acid secretion by titrating gastric juice with standard alkali.",
+    "keyFacts": [
+      "Topfer's reagent indicates free HCl.",
+      "Phenolphthalein indicates total acidity.",
+      "Achlorhydria means no free HCl."
+    ],
+    "keyTerms": [
+      "Ryle's tube",
+      "Topfer's reagent",
+      "Free HCl",
+      "Total acidity",
+      "Achlorhydria"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Topfer's reagent = free HCl; phenolphthalein = total acidity."
+    ],
+    "commonTraps": [
+      "Do not confuse free HCl with total acidity."
+    ],
+    "mustRemember": [
+      "Collect, titrate, compare free and total."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

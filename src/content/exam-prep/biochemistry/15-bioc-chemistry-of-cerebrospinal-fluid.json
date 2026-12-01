@@ -1,0 +1,88 @@
+{
+  "id": "bioc-chemistry-of-cerebrospinal-fluid",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 15,
+  "title": "Chemistry of Cerebrospinal Fluid",
+  "shortDescription": "CSF collection, normal values and typical patterns in infection.",
+  "genZNote": "CSF is the brain's clear fluid — a small change tells a big story.",
+  "sections": [
+    {
+      "id": "collection-and-appearance",
+      "heading": "Collection and Appearance",
+      "bullets": [
+        "Collected by lumbar puncture into sterile tubes.",
+        "Normal CSF is clear and colourless."
+      ]
+    },
+    {
+      "id": "normal-chemistry",
+      "heading": "Normal Chemistry",
+      "bullets": [
+        "Protein about 15–45 mg/dL.",
+        "Glucose about 50–80 mg/dL (roughly 60% of blood glucose).",
+        "Cells 0–5 lymphocytes per microlitre."
+      ]
+    },
+    {
+      "id": "patterns",
+      "heading": "Patterns",
+      "table": {
+        "columnHeaders": [
+          "Protein",
+          "Glucose"
+        ],
+        "rows": [
+          [
+            "Bacterial meningitis",
+            "High",
+            "Low"
+          ],
+          [
+            "Viral meningitis",
+            "Mild rise",
+            "Normal"
+          ],
+          [
+            "Tuberculous meningitis",
+            "High",
+            "Low"
+          ]
+        ]
+      }
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "CSF chemistry examines protein, glucose and other constituents of cerebrospinal fluid to diagnose CNS disease.",
+    "keyFacts": [
+      "CSF glucose is compared with simultaneous blood glucose.",
+      "Bacterial meningitis shows many neutrophils."
+    ],
+    "keyTerms": [
+      "CSF",
+      "Lumbar puncture",
+      "Meningitis",
+      "Pleocytosis"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Low CSF glucose with high protein suggests bacterial or TB meningitis."
+    ],
+    "commonTraps": [
+      "Do not compare CSF glucose with an old blood value."
+    ],
+    "mustRemember": [
+      "Protein up, glucose down = bacterial/TB."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

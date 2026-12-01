@@ -1,0 +1,89 @@
+{
+  "id": "bioc-flame-photometer",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 3,
+  "title": "Flame Photometer",
+  "shortDescription": "Principle, parts and use of the flame photometer for sodium, potassium and other alkali metals.",
+  "genZNote": "Heat the sample and read its colour — each metal sings its own note.",
+  "sections": [
+    {
+      "id": "principle",
+      "heading": "Principle",
+      "bullets": [
+        "Atoms in a flame are excited and emit light of a characteristic wavelength when they return to ground state.",
+        "Intensity of emitted light is proportional to the concentration."
+      ]
+    },
+    {
+      "id": "emission-colours",
+      "heading": "Emission Colours",
+      "table": {
+        "columnHeaders": [
+          "Flame colour"
+        ],
+        "rows": [
+          [
+            "Sodium",
+            "Yellow (589 nm)"
+          ],
+          [
+            "Potassium",
+            "Violet (767 nm)"
+          ],
+          [
+            "Lithium",
+            "Red (671 nm)"
+          ],
+          [
+            "Calcium",
+            "Brick red"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "parts-and-use",
+      "heading": "Parts and Use",
+      "bullets": [
+        "Burner with fuel and air, atomiser, optical filters, photodetector.",
+        "Lithium or caesium often used as internal standard.",
+        "Used for serum and urine sodium and potassium."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "A flame photometer measures alkali metal concentration by the intensity of light emitted in a flame.",
+    "keyFacts": [
+      "Normal serum sodium is about 135–145 mmol/L; potassium about 3.5–5.0 mmol/L.",
+      "Filters select the metal's wavelength.",
+      "Ion-selective electrodes have largely replaced flame photometers."
+    ],
+    "keyTerms": [
+      "Emission",
+      "Atomiser",
+      "Internal standard",
+      "Filter"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Na gives a yellow flame; K gives violet."
+    ],
+    "commonTraps": [
+      "Flame photometry measures emission, while AAS measures absorption."
+    ],
+    "mustRemember": [
+      "Excite, emit, filter, detect."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}
