@@ -1,0 +1,66 @@
+{
+  "id": "pharm-laboratory-animals-and-maintenance",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 48,
+  "title": "Types of Laboratory Animals and Their Maintenance",
+  "shortDescription": "Common laboratory animals and how they are housed and fed.",
+  "genZNote": "Healthy animals give reliable results.",
+  "sections": [
+    {
+      "id": "types",
+      "heading": "Types",
+      "bullets": [
+        "Mice, rats, guinea pigs, rabbits, hamsters, frogs, dogs and cats."
+      ]
+    },
+    {
+      "id": "maintenance",
+      "heading": "Maintenance",
+      "bullets": [
+        "Clean cages, clean water, suitable feed and bedding.",
+        "Controlled temperature, humidity and light cycle.",
+        "Regular health checks and humane handling."
+      ]
+    },
+    {
+      "id": "ethics",
+      "heading": "Ethics",
+      "bullets": [
+        "Follow national guidelines for animal care."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Laboratory animal maintenance ensures animal welfare and the quality of experimental data.",
+    "keyFacts": [
+      "Stress alters experimental results.",
+      "Housing and feeding are recorded."
+    ],
+    "keyTerms": [
+      "Animal house",
+      "Bedding",
+      "Humane handling"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Animal welfare affects data quality."
+    ],
+    "commonTraps": [
+      "Overcrowding stresses animals and spoils results."
+    ],
+    "mustRemember": [
+      "Clean, feed, monitor, respect."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

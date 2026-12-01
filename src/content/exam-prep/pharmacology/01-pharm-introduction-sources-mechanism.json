@@ -1,0 +1,73 @@
+{
+  "id": "pharm-introduction-sources-mechanism",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 1,
+  "title": "Introduction to Pharmacology: Sources, Mechanism and Site of Action",
+  "shortDescription": "What pharmacology studies, where drugs come from and how they act.",
+  "genZNote": "Drugs are keys — pharmacology studies the locks they fit.",
+  "sections": [
+    {
+      "id": "sources-of-drugs",
+      "heading": "Sources of Drugs",
+      "bullets": [
+        "Plants — morphine, digoxin, atropine.",
+        "Animals — insulin, heparin.",
+        "Minerals — iron, magnesium sulphate.",
+        "Micro-organisms — penicillin.",
+        "Synthetic and genetically engineered — human insulin."
+      ]
+    },
+    {
+      "id": "mechanism-and-type-of-action",
+      "heading": "Mechanism and Type of Action",
+      "bullets": [
+        "Receptor action: agonist, antagonist, partial agonist.",
+        "Enzyme inhibition — ACE inhibitors.",
+        "Ion channel and transporter effects — local anaesthetics, loop diuretics.",
+        "Physical or chemical action — antacids."
+      ]
+    },
+    {
+      "id": "site-of-drug-action",
+      "heading": "Site of Drug Action",
+      "bullets": [
+        "Receptors, enzymes, ion channels and carrier molecules."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Pharmacology is the science of drugs — their sources, actions, uses and effects on living systems.",
+    "keyFacts": [
+      "Receptors are the commonest drug targets.",
+      "An antagonist blocks the receptor without activating it.",
+      "Penicillin was derived from Penicillium mould."
+    ],
+    "keyTerms": [
+      "Agonist",
+      "Antagonist",
+      "Receptor",
+      "Pharmacodynamics"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Agonist activates; antagonist blocks."
+    ],
+    "commonTraps": [
+      "Pharmacodynamics (what drug does to body) is not pharmacokinetics (what body does to drug)."
+    ],
+    "mustRemember": [
+      "Source, action, site."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

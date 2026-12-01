@@ -1,0 +1,86 @@
+{
+  "id": "pharm-routes-of-drug-administration",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 3,
+  "title": "Routes of Drug Administration: Local and Systemic",
+  "shortDescription": "Local and systemic routes, with advantages and limits of each.",
+  "genZNote": "Same drug, different route — completely different speed and strength.",
+  "sections": [
+    {
+      "id": "local-routes",
+      "heading": "Local Routes",
+      "bullets": [
+        "Topical (skin, eye, ear), mucous membranes, intra-articular."
+      ]
+    },
+    {
+      "id": "systemic-routes",
+      "heading": "Systemic Routes",
+      "table": {
+        "columnHeaders": [
+          "Key point"
+        ],
+        "rows": [
+          [
+            "Oral",
+            "Convenient; subject to first-pass metabolism"
+          ],
+          [
+            "Sublingual",
+            "Avoids first-pass; fast (e.g. nitroglycerin)"
+          ],
+          [
+            "Rectal",
+            "Partly avoids first-pass"
+          ],
+          [
+            "Intravenous",
+            "Fastest; 100% bioavailability"
+          ],
+          [
+            "Intramuscular / subcutaneous",
+            "Moderate speed"
+          ],
+          [
+            "Inhalational / transdermal",
+            "Local or systemic effect"
+          ]
+        ]
+      }
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "A route of administration is the path by which a drug enters the body.",
+    "keyFacts": [
+      "Sublingual route avoids first-pass metabolism.",
+      "IV route gives immediate effect."
+    ],
+    "keyTerms": [
+      "Oral",
+      "Sublingual",
+      "Parenteral",
+      "Transdermal"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Parenteral means non-oral (injections), not only IV."
+    ],
+    "commonTraps": [
+      "Rectal route only partly avoids first-pass."
+    ],
+    "mustRemember": [
+      "Choose route by speed, site and patient."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

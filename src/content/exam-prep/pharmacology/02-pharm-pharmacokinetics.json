@@ -1,0 +1,65 @@
+{
+  "id": "pharm-pharmacokinetics",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 2,
+  "title": "Pharmacokinetics",
+  "shortDescription": "Absorption, distribution, metabolism and excretion — the journey of a drug in the body.",
+  "genZNote": "ADME — the drug's four-stop road trip through your body.",
+  "sections": [
+    {
+      "id": "adme",
+      "heading": "ADME",
+      "bullets": [
+        "Absorption — entry into the blood; bioavailability is the fraction reaching circulation.",
+        "Distribution — volume of distribution and plasma protein binding.",
+        "Metabolism — mainly liver; phase I (oxidation by CYP450) and phase II (conjugation).",
+        "Excretion — mainly kidneys."
+      ]
+    },
+    {
+      "id": "key-terms",
+      "heading": "Key Terms",
+      "bullets": [
+        "First-pass metabolism reduces oral bioavailability.",
+        "Half-life — time for plasma level to fall by half.",
+        "Steady state is reached in about 4–5 half-lives."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Pharmacokinetics describes what the body does to a drug — absorption, distribution, metabolism and excretion.",
+    "keyFacts": [
+      "IV drugs have 100% bioavailability.",
+      "Liver is the major site of drug metabolism.",
+      "Kidney is the major site of excretion."
+    ],
+    "keyTerms": [
+      "Bioavailability",
+      "First-pass effect",
+      "Half-life",
+      "Volume of distribution",
+      "CYP450"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Steady state takes about 4–5 half-lives."
+    ],
+    "commonTraps": [
+      "Pharmacokinetics is not pharmacodynamics."
+    ],
+    "mustRemember": [
+      "ADME."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

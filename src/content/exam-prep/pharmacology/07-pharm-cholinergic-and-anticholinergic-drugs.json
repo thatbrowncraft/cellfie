@@ -1,0 +1,62 @@
+{
+  "id": "pharm-cholinergic-and-anticholinergic-drugs",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 7,
+  "title": "Cholinergic and Cholinergic Blocking Drugs",
+  "shortDescription": "Drugs that mimic or block acetylcholine and their uses.",
+  "genZNote": "Rest-and-digest drugs: on, and off.",
+  "sections": [
+    {
+      "id": "cholinergics",
+      "heading": "Cholinergics",
+      "bullets": [
+        "Direct: pilocarpine, bethanechol.",
+        "Indirect (anticholinesterases): neostigmine, physostigmine; organophosphates are irreversible.",
+        "Uses: glaucoma, myasthenia gravis, urinary retention."
+      ]
+    },
+    {
+      "id": "anticholinergics",
+      "heading": "Anticholinergics",
+      "bullets": [
+        "Atropine, hyoscine, ipratropium.",
+        "Effects: dry mouth, dilated pupils, tachycardia, urinary retention.",
+        "Organophosphate poisoning: atropine plus pralidoxime."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Cholinergic drugs stimulate muscarinic or nicotinic receptors; cholinergic blockers oppose acetylcholine.",
+    "keyFacts": [
+      "Neostigmine treats myasthenia gravis.",
+      "Atropine is the antidote for organophosphate poisoning."
+    ],
+    "keyTerms": [
+      "Pilocarpine",
+      "Neostigmine",
+      "Atropine",
+      "Anticholinesterase"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Atropine is a muscarinic antagonist."
+    ],
+    "commonTraps": [
+      "Atropine blocks muscarinic, not nicotinic, receptors."
+    ],
+    "mustRemember": [
+      "Cholinergic: miosis; atropine: mydriasis."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

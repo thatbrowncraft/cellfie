@@ -1,0 +1,74 @@
+{
+  "id": "pharm-antidepressants-stimulants-tranquilizers",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 15,
+  "title": "Antidepressants, CNS Stimulants, Tranquilizers and Antianxiety Drugs",
+  "shortDescription": "Psychotropic drug classes with examples.",
+  "genZNote": "Mood, alertness, calm: a quick map of psychotropics.",
+  "sections": [
+    {
+      "id": "antidepressants",
+      "heading": "Antidepressants",
+      "bullets": [
+        "SSRIs — fluoxetine, sertraline.",
+        "TCAs — amitriptyline.",
+        "MAO inhibitors."
+      ]
+    },
+    {
+      "id": "stimulants",
+      "heading": "Stimulants",
+      "bullets": [
+        "Caffeine, amphetamine, methylphenidate."
+      ]
+    },
+    {
+      "id": "tranquilizers",
+      "heading": "Tranquilizers",
+      "bullets": [
+        "Antipsychotics — chlorpromazine, haloperidol."
+      ]
+    },
+    {
+      "id": "antianxiety",
+      "heading": "Antianxiety",
+      "bullets": [
+        "Benzodiazepines; buspirone (non-sedating)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Psychotropic drugs alter mood, alertness or anxiety by acting on brain neurotransmitters.",
+    "keyFacts": [
+      "SSRIs increase serotonin by blocking its reuptake.",
+      "Haloperidol is a typical antipsychotic."
+    ],
+    "keyTerms": [
+      "SSRI",
+      "Tricyclic antidepressant",
+      "Chlorpromazine",
+      "Buspirone"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "SSRIs are the first choice for depression."
+    ],
+    "commonTraps": [
+      "Antidepressants take weeks to work."
+    ],
+    "mustRemember": [
+      "Mood: antidepressants; psychosis: antipsychotics; anxiety: benzodiazepines."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

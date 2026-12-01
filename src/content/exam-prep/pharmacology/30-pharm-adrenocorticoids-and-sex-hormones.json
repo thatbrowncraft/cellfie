@@ -1,0 +1,62 @@
+{
+  "id": "pharm-adrenocorticoids-and-sex-hormones",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 30,
+  "title": "Pharmacology of Adrenocorticoids and Male and Female Sex Hormones",
+  "shortDescription": "Corticosteroids, oestrogens, progestins and androgens.",
+  "genZNote": "Steroids: miracle drugs with a long list of side effects.",
+  "sections": [
+    {
+      "id": "adrenocorticoids",
+      "heading": "Adrenocorticoids",
+      "bullets": [
+        "Hydrocortisone, prednisolone, dexamethasone.",
+        "Uses: inflammation, allergy, replacement therapy.",
+        "Side effects: Cushingoid features, osteoporosis, infection risk."
+      ]
+    },
+    {
+      "id": "sex-hormones",
+      "heading": "Sex Hormones",
+      "bullets": [
+        "Oestrogens and progestins — contraception and HRT.",
+        "Androgens — testosterone replacement.",
+        "Antagonists — tamoxifen, finasteride."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Corticosteroids suppress inflammation; sex hormones are used for contraception, replacement and cancer therapy.",
+    "keyFacts": [
+      "Abrupt stopping of long-term steroids can cause adrenal crisis.",
+      "Combined oral pills contain oestrogen and progestin."
+    ],
+    "keyTerms": [
+      "Prednisolone",
+      "Cushing's syndrome",
+      "Oestrogen",
+      "Tamoxifen"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Long-term steroids suppress the adrenal axis."
+    ],
+    "commonTraps": [
+      "Never stop long-term steroids suddenly."
+    ],
+    "mustRemember": [
+      "Steroids: anti-inflammatory but with metabolic cost."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

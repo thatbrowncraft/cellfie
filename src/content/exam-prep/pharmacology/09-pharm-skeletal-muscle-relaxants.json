@@ -1,0 +1,61 @@
+{
+  "id": "pharm-skeletal-muscle-relaxants",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 9,
+  "title": "Skeletal Muscle Relaxants",
+  "shortDescription": "Neuromuscular blockers and centrally acting relaxants.",
+  "genZNote": "Relax the muscle, secure the airway, operate in peace.",
+  "sections": [
+    {
+      "id": "neuromuscular-blockers",
+      "heading": "Neuromuscular Blockers",
+      "bullets": [
+        "Non-depolarising: tubocurarine, atracurium, vecuronium.",
+        "Depolarising: succinylcholine."
+      ]
+    },
+    {
+      "id": "others",
+      "heading": "Others",
+      "bullets": [
+        "Centrally acting: baclofen, diazepam.",
+        "Directly acting: dantrolene (malignant hyperthermia).",
+        "Neostigmine reverses non-depolarising blockers."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Skeletal muscle relaxants reduce muscle tone or cause paralysis, mainly for surgery or spasticity.",
+    "keyFacts": [
+      "Succinylcholine has a rapid onset and short duration.",
+      "Dantrolene is used for malignant hyperthermia."
+    ],
+    "keyTerms": [
+      "Tubocurarine",
+      "Succinylcholine",
+      "Baclofen",
+      "Dantrolene"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Neostigmine reverses non-depolarising blockers."
+    ],
+    "commonTraps": [
+      "Succinylcholine is not reversed by neostigmine."
+    ],
+    "mustRemember": [
+      "Peripheral blockers vs central relaxants."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

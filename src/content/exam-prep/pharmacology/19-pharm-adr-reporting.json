@@ -1,0 +1,60 @@
+{
+  "id": "pharm-adr-reporting",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 19,
+  "title": "Adverse Drug Reaction Reporting (ADR-I and ADR-II)",
+  "shortDescription": "Why and how suspected adverse drug reactions are reported.",
+  "genZNote": "Report it: that's how unsafe drugs get caught.",
+  "sections": [
+    {
+      "id": "why-report",
+      "heading": "Why Report",
+      "bullets": [
+        "Detects rare or new adverse effects after a drug is marketed.",
+        "Supports pharmacovigilance and drug safety decisions."
+      ]
+    },
+    {
+      "id": "how",
+      "heading": "How",
+      "bullets": [
+        "Healthcare professionals complete the standard suspected ADR reporting form.",
+        "Report patient details, drug, reaction and outcome.",
+        "Reports go to the national pharmacovigilance programme."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "ADR reporting is the formal notification of suspected adverse drug reactions to a pharmacovigilance system.",
+    "keyFacts": [
+      "Pharmacovigilance Programme of India monitors ADRs.",
+      "Any suspected serious reaction should be reported."
+    ],
+    "keyTerms": [
+      "Pharmacovigilance",
+      "ADR form",
+      "Causality"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Reporting does not require proof of causation."
+    ],
+    "commonTraps": [
+      "Waiting for certainty delays safety signals."
+    ],
+    "mustRemember": [
+      "Observe, document, report."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

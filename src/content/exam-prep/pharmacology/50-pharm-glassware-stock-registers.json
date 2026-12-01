@@ -1,0 +1,59 @@
+{
+  "id": "pharm-glassware-stock-registers",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 50,
+  "title": "Glassware Techniques and Maintenance of Stock Registers",
+  "shortDescription": "Handling glassware and keeping records of instruments, chemicals and dead stock.",
+  "genZNote": "If it isn't in the register, it doesn't exist.",
+  "sections": [
+    {
+      "id": "glassware",
+      "heading": "Glassware",
+      "bullets": [
+        "Clean, dry and store properly; discard cracked pieces."
+      ]
+    },
+    {
+      "id": "registers",
+      "heading": "Registers",
+      "bullets": [
+        "Stock registers for instruments, chemicals and glassware.",
+        "Dead stock register for permanent items.",
+        "Record of animal feeds and consumables."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Stock registers track what is available, used and discarded in the laboratory.",
+    "keyFacts": [
+      "Regular stock-taking prevents shortages.",
+      "Dead stock = long-life equipment."
+    ],
+    "keyTerms": [
+      "Stock register",
+      "Dead stock",
+      "Inventory"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Maintain registers for chemicals, glassware and dead stock."
+    ],
+    "commonTraps": [
+      "Unrecorded breakages cause audit problems."
+    ],
+    "mustRemember": [
+      "Count, record, reconcile."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

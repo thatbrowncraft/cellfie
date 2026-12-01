@@ -1,0 +1,60 @@
+{
+  "id": "pharm-communication-with-patients",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 21,
+  "title": "Communication with Patients",
+  "shortDescription": "Counselling skills for dispensing and medicine use.",
+  "genZNote": "The best prescription fails if the patient doesn't understand it.",
+  "sections": [
+    {
+      "id": "what-to-explain",
+      "heading": "What to Explain",
+      "bullets": [
+        "Name, dose, timing and duration of the medicine.",
+        "Storage and expiry.",
+        "Common side effects and what to do.",
+        "Importance of completing a course (such as antibiotics)."
+      ]
+    },
+    {
+      "id": "how-to-communicate",
+      "heading": "How to Communicate",
+      "bullets": [
+        "Use simple language, listen, check understanding and keep information confidential."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Patient communication ensures people understand how to use their medicines safely and correctly.",
+    "keyFacts": [
+      "Poor understanding is a major cause of non-adherence.",
+      "Teach-back confirms understanding."
+    ],
+    "keyTerms": [
+      "Counselling",
+      "Adherence",
+      "Teach-back"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Explain dose, timing, duration, storage, side effects."
+    ],
+    "commonTraps": [
+      "Using technical jargon reduces understanding."
+    ],
+    "mustRemember": [
+      "Clear, simple, confidential."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

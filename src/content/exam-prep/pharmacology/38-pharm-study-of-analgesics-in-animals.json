@@ -1,0 +1,59 @@
+{
+  "id": "pharm-study-of-analgesics-in-animals",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 38,
+  "title": "Study of Analgesics in Experimental Animals",
+  "shortDescription": "Pain models used to screen analgesic drugs.",
+  "genZNote": "To test a painkiller, you first need a controlled pain.",
+  "sections": [
+    {
+      "id": "methods",
+      "heading": "Methods",
+      "bullets": [
+        "Tail-flick and hot-plate tests — centrally acting (opioid) analgesics.",
+        "Acetic acid writhing test in mice — peripheral analgesics.",
+        "Formalin test — two phases of pain."
+      ]
+    },
+    {
+      "id": "evaluation",
+      "heading": "Evaluation",
+      "bullets": [
+        "Measure reaction time or number of writhes against a control group."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Analgesic screening measures how a drug changes pain responses in animals.",
+    "keyFacts": [
+      "Hot-plate and tail-flick test central analgesia.",
+      "Writhing test is suited to NSAIDs."
+    ],
+    "keyTerms": [
+      "Tail-flick",
+      "Hot plate",
+      "Writhing test"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Writhing test: peripheral; hot plate: central."
+    ],
+    "commonTraps": [
+      "Use control animals and ethical approval."
+    ],
+    "mustRemember": [
+      "Model, measure, compare."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "pharm-dosage-formulations",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 23,
+  "title": "Dosage Formulations: Solid Oral, Liquid Oral, Parenteral and Topical",
+  "shortDescription": "Common dosage forms and what each is used for.",
+  "genZNote": "Same drug, different packaging — each form has a reason.",
+  "sections": [
+    {
+      "id": "types",
+      "heading": "Types",
+      "table": {
+        "columnHeaders": [
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Solid oral",
+            "Tablets, capsules, powders, granules"
+          ],
+          [
+            "Liquid oral",
+            "Syrups, suspensions, emulsions, elixirs"
+          ],
+          [
+            "Parenteral",
+            "Injections in ampoules and vials, IV infusions"
+          ],
+          [
+            "Topical",
+            "Creams, ointments, gels, lotions, patches"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "notes",
+      "heading": "Notes",
+      "bullets": [
+        "Syrups are sugar-based; suspensions need shaking before use.",
+        "Parenteral products must be sterile."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Dosage forms are the physical forms in which a drug is prepared for administration.",
+    "keyFacts": [
+      "Parenteral products must be sterile and pyrogen-free.",
+      "Ointments are oil-based; creams are emulsions."
+    ],
+    "keyTerms": [
+      "Tablet",
+      "Capsule",
+      "Suspension",
+      "Ointment"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Parenteral dosage forms are sterile."
+    ],
+    "commonTraps": [
+      "Suspensions must be shaken; solutions need not."
+    ],
+    "mustRemember": [
+      "Solid, liquid, injectable, topical."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "pharm-hypertension-angina-chf-anaemia-drugs",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 16,
+  "title": "Drugs for Hypertension, Angina, Congestive Heart Failure and Anaemia",
+  "shortDescription": "Main drug classes for common cardiovascular conditions and anaemia.",
+  "genZNote": "Four conditions, a handful of drug families.",
+  "sections": [
+    {
+      "id": "hypertension",
+      "heading": "Hypertension",
+      "bullets": [
+        "ACE inhibitors (enalapril), ARBs (losartan), calcium-channel blockers (amlodipine), beta blockers, thiazide diuretics."
+      ]
+    },
+    {
+      "id": "angina",
+      "heading": "Angina",
+      "bullets": [
+        "Nitrates (sublingual GTN), beta blockers, calcium-channel blockers."
+      ]
+    },
+    {
+      "id": "heart-failure",
+      "heading": "Heart Failure",
+      "bullets": [
+        "Diuretics, ACE inhibitors, beta blockers, spironolactone, digoxin."
+      ]
+    },
+    {
+      "id": "anaemia",
+      "heading": "Anaemia",
+      "bullets": [
+        "Iron for iron deficiency; folic acid and vitamin B12 for megaloblastic anaemia; erythropoietin for renal anaemia."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "These drugs reduce blood pressure, relieve ischaemia, support the failing heart or correct deficiency anaemia.",
+    "keyFacts": [
+      "ACE inhibitors cause dry cough.",
+      "Sublingual nitroglycerin relieves acute angina."
+    ],
+    "keyTerms": [
+      "ACE inhibitor",
+      "Nitrate",
+      "Digoxin",
+      "Ferrous sulphate"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "ACE inhibitor: dry cough."
+    ],
+    "commonTraps": [
+      "Beta blockers are not first-line in all hypertension."
+    ],
+    "mustRemember": [
+      "Match the drug class to the condition."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

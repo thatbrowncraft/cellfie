@@ -1,0 +1,74 @@
+{
+  "id": "pharm-introduction-to-ans",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 6,
+  "title": "Introduction to the Autonomic Nervous System",
+  "shortDescription": "Sympathetic and parasympathetic divisions, neurotransmitters and receptors.",
+  "genZNote": "Two systems, two messengers: noradrenaline and acetylcholine.",
+  "sections": [
+    {
+      "id": "divisions",
+      "heading": "Divisions",
+      "table": {
+        "columnHeaders": [
+          "Origin",
+          "Main transmitter"
+        ],
+        "rows": [
+          [
+            "Sympathetic",
+            "Thoracolumbar",
+            "Noradrenaline (adrenergic)"
+          ],
+          [
+            "Parasympathetic",
+            "Craniosacral",
+            "Acetylcholine (cholinergic)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "receptors",
+      "heading": "Receptors",
+      "bullets": [
+        "Cholinergic: muscarinic (M) and nicotinic (N).",
+        "Adrenergic: alpha (α1, α2) and beta (β1, β2)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The ANS controls involuntary functions through sympathetic and parasympathetic pathways.",
+    "keyFacts": [
+      "Sweat glands have sympathetic cholinergic supply.",
+      "β1 acts on heart; β2 on bronchi."
+    ],
+    "keyTerms": [
+      "Sympathetic",
+      "Parasympathetic",
+      "Muscarinic",
+      "Adrenergic"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Sympathetic = fight or flight; parasympathetic = rest and digest."
+    ],
+    "commonTraps": [
+      "Sweat glands are sympathetic but cholinergic."
+    ],
+    "mustRemember": [
+      "NA for sympathetic, ACh for parasympathetic."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pharm-principles-of-chemotherapy",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 31,
+  "title": "General Principles of Chemotherapy",
+  "shortDescription": "Selective toxicity, drug classes and rules of using antimicrobial drugs.",
+  "genZNote": "Kill the invader, spare the host.",
+  "sections": [
+    {
+      "id": "principle",
+      "heading": "Principle",
+      "bullets": [
+        "Selective toxicity — harm the microbe or cancer cell more than the host."
+      ]
+    },
+    {
+      "id": "classes",
+      "heading": "Classes",
+      "bullets": [
+        "Antibacterial (penicillins, aminoglycosides, macrolides, quinolones).",
+        "Antiviral, antifungal, antimalarial, antitubercular (HRZE) and anticancer drugs."
+      ]
+    },
+    {
+      "id": "rules",
+      "heading": "Rules",
+      "bullets": [
+        "Right drug, adequate dose and duration.",
+        "Combination therapy prevents resistance.",
+        "Avoid unnecessary antibiotic use."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Chemotherapy is the treatment of infection or cancer with drugs that selectively damage the target cells.",
+    "keyFacts": [
+      "Resistance develops with incomplete or inappropriate therapy.",
+      "TB is treated with multiple drugs."
+    ],
+    "keyTerms": [
+      "Selective toxicity",
+      "Resistance",
+      "Combination therapy"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "TB needs combination therapy to prevent resistance."
+    ],
+    "commonTraps": [
+      "Antibiotics do not work against viruses."
+    ],
+    "mustRemember": [
+      "Select, dose, complete the course."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

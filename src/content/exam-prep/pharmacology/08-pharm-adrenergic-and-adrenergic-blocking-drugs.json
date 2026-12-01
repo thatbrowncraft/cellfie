@@ -1,0 +1,63 @@
+{
+  "id": "pharm-adrenergic-and-adrenergic-blocking-drugs",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 8,
+  "title": "Adrenergic and Adrenergic Blocking Drugs",
+  "shortDescription": "Sympathomimetics and sympatholytics with key examples.",
+  "genZNote": "Adrenaline in, propranolol out.",
+  "sections": [
+    {
+      "id": "adrenergic-drugs",
+      "heading": "Adrenergic Drugs",
+      "bullets": [
+        "Adrenaline — anaphylaxis and cardiac arrest.",
+        "Noradrenaline — vasopressor.",
+        "Dopamine and dobutamine — shock and heart failure.",
+        "Salbutamol (β2) — asthma."
+      ]
+    },
+    {
+      "id": "blockers",
+      "heading": "Blockers",
+      "bullets": [
+        "Alpha blockers: prazosin — hypertension, BPH.",
+        "Beta blockers: propranolol (non-selective), atenolol and metoprolol (β1 selective).",
+        "Beta blockers are avoided in asthma."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Adrenergic drugs mimic sympathetic stimulation; adrenergic blockers oppose it.",
+    "keyFacts": [
+      "Adrenaline is the drug of choice in anaphylaxis.",
+      "Propranolol is a non-selective beta blocker."
+    ],
+    "keyTerms": [
+      "Adrenaline",
+      "Salbutamol",
+      "Prazosin",
+      "Propranolol"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Beta blockers can worsen asthma."
+    ],
+    "commonTraps": [
+      "β1 selective blockers are safer in asthma but not completely safe."
+    ],
+    "mustRemember": [
+      "Alpha for vessels; beta1 heart; beta2 lungs."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

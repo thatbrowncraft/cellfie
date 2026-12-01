@@ -1,0 +1,60 @@
+{
+  "id": "pharm-pre-anaesthetic-medication",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 11,
+  "title": "Pre-Anaesthetic Medication",
+  "shortDescription": "Drugs given before anaesthesia and why.",
+  "genZNote": "Prep the patient before the main act.",
+  "sections": [
+    {
+      "id": "aims",
+      "heading": "Aims",
+      "bullets": [
+        "Reduce anxiety, secretions and vomiting, and ease induction."
+      ]
+    },
+    {
+      "id": "common-drugs",
+      "heading": "Common Drugs",
+      "bullets": [
+        "Benzodiazepines (e.g. midazolam) — anxiolysis.",
+        "Atropine or glycopyrrolate — reduce secretions.",
+        "Opioids — analgesia.",
+        "Antiemetics and H2 blockers or antacids."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Pre-anaesthetic medication is the set of drugs given before anaesthesia to make it safer and smoother.",
+    "keyFacts": [
+      "Atropine reduces salivary and bronchial secretions.",
+      "Benzodiazepines provide anxiolysis and amnesia."
+    ],
+    "keyTerms": [
+      "Premedication",
+      "Glycopyrrolate",
+      "Midazolam"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Anticholinergics reduce secretions."
+    ],
+    "commonTraps": [
+      "Premedication does not replace the anaesthetic."
+    ],
+    "mustRemember": [
+      "Calm, dry, comfortable, no vomiting."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

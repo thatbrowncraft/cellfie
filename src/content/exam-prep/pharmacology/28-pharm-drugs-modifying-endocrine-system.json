@@ -1,0 +1,59 @@
+{
+  "id": "pharm-drugs-modifying-endocrine-system",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 28,
+  "title": "Drugs Modifying the Endocrine System",
+  "shortDescription": "General principles of hormone replacement and hormone inhibition therapy.",
+  "genZNote": "Replace what's missing, block what's too much.",
+  "sections": [
+    {
+      "id": "principles",
+      "heading": "Principles",
+      "bullets": [
+        "Replacement therapy — e.g. insulin, thyroxine.",
+        "Inhibitory therapy — e.g. antithyroid drugs.",
+        "Hormone antagonists — e.g. tamoxifen."
+      ]
+    },
+    {
+      "id": "control",
+      "heading": "Control",
+      "bullets": [
+        "Many hormones act through feedback loops that drugs can alter."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Endocrine drugs replace, block or modulate hormone action.",
+    "keyFacts": [
+      "Hormone replacement is lifelong in many deficiencies.",
+      "Feedback inhibition can suppress natural production."
+    ],
+    "keyTerms": [
+      "Replacement therapy",
+      "Feedback",
+      "Hormone antagonist"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Replace deficiency; block excess."
+    ],
+    "commonTraps": [
+      "Long-term steroids suppress the adrenal gland."
+    ],
+    "mustRemember": [
+      "Replace, inhibit, antagonise."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

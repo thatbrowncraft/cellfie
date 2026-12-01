@@ -1,0 +1,63 @@
+{
+  "id": "pharm-ors-powder",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 22,
+  "title": "Oral Rehydration Salts (ORS) Powder",
+  "shortDescription": "Composition, preparation and use of ORS in diarrhoea.",
+  "genZNote": "Cheap, simple and has saved millions of lives.",
+  "sections": [
+    {
+      "id": "composition-per-litre-who-low-osmolarity",
+      "heading": "Composition (per litre, WHO low-osmolarity)",
+      "bullets": [
+        "Sodium chloride 2.6 g.",
+        "Glucose (anhydrous) 13.5 g.",
+        "Potassium chloride 1.5 g.",
+        "Trisodium citrate dihydrate 2.9 g."
+      ]
+    },
+    {
+      "id": "use",
+      "heading": "Use",
+      "bullets": [
+        "Dissolve one sachet in one litre of clean, boiled, cooled water.",
+        "Use within 24 hours.",
+        "Zinc supplementation is added in children with diarrhoea."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "ORS is a glucose–electrolyte mixture that corrects dehydration through sodium–glucose co-transport.",
+    "keyFacts": [
+      "Glucose helps sodium and water absorption.",
+      "Do not add extra sugar or salt."
+    ],
+    "keyTerms": [
+      "ORS",
+      "Co-transport",
+      "Dehydration",
+      "Zinc"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "ORS works because glucose drives sodium uptake."
+    ],
+    "commonTraps": [
+      "Do not boil ORS after mixing."
+    ],
+    "mustRemember": [
+      "Sachet, one litre, clean water, within 24 hours."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

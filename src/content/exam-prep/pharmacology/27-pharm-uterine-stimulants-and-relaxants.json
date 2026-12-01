@@ -1,0 +1,59 @@
+{
+  "id": "pharm-uterine-stimulants-and-relaxants",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 27,
+  "title": "Uterine Stimulant and Relaxant Drugs",
+  "shortDescription": "Oxytocics and tocolytics and their uses.",
+  "genZNote": "Stimulate to deliver, relax to delay.",
+  "sections": [
+    {
+      "id": "uterine-stimulants",
+      "heading": "Uterine Stimulants",
+      "bullets": [
+        "Oxytocin — induction of labour and postpartum haemorrhage.",
+        "Ergometrine / methylergometrine — postpartum haemorrhage.",
+        "Prostaglandins — carboprost, misoprostol."
+      ]
+    },
+    {
+      "id": "uterine-relaxants-tocolytics",
+      "heading": "Uterine Relaxants (Tocolytics)",
+      "bullets": [
+        "Salbutamol, nifedipine, atosiban — delay preterm labour."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Uterine stimulants increase uterine contractions; relaxants reduce them.",
+    "keyFacts": [
+      "Ergometrine is contraindicated in hypertension.",
+      "Oxytocin is given by IV infusion."
+    ],
+    "keyTerms": [
+      "Oxytocin",
+      "Ergometrine",
+      "Tocolytic"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Oxytocin for induction; ergometrine for PPH."
+    ],
+    "commonTraps": [
+      "Do not use ergometrine before delivery of the baby."
+    ],
+    "mustRemember": [
+      "Oxytocics contract; tocolytics relax."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

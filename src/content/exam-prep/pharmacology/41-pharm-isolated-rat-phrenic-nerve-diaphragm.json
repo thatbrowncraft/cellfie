@@ -1,0 +1,59 @@
+{
+  "id": "pharm-isolated-rat-phrenic-nerve-diaphragm",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 41,
+  "title": "Effect of Drugs on Isolated Rat Phrenic Nerve Diaphragm",
+  "shortDescription": "Neuromuscular transmission studies using the nerve–diaphragm preparation.",
+  "genZNote": "Tweak the nerve and watch the diaphragm twitch — then add a blocker.",
+  "sections": [
+    {
+      "id": "preparation",
+      "heading": "Preparation",
+      "bullets": [
+        "Rat diaphragm with its phrenic nerve in an organ bath.",
+        "Nerve stimulated electrically; twitches recorded."
+      ]
+    },
+    {
+      "id": "drug-effects",
+      "heading": "Drug Effects",
+      "bullets": [
+        "Tubocurarine reduces twitch height.",
+        "Neostigmine reverses non-depolarising block."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The phrenic nerve–diaphragm preparation tests neuromuscular blockers and their reversal.",
+    "keyFacts": [
+      "Neuromuscular blockers reduce twitch height.",
+      "Neostigmine antagonises tubocurarine."
+    ],
+    "keyTerms": [
+      "Phrenic nerve",
+      "Twitch",
+      "Neuromuscular blocker"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Neostigmine reverses curare-like block."
+    ],
+    "commonTraps": [
+      "Poor oxygenation reduces twitches."
+    ],
+    "mustRemember": [
+      "Stimulate, record, block, reverse."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

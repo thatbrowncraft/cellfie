@@ -1,0 +1,68 @@
+{
+  "id": "pharm-coagulants-anticoagulants-parenteral-fluids",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 18,
+  "title": "Coagulants, Anticoagulants and Parenteral Fluids",
+  "shortDescription": "Drugs that promote or prevent clotting, and intravenous fluids.",
+  "genZNote": "Stop the bleeding or stop the clot — and keep the drip going.",
+  "sections": [
+    {
+      "id": "coagulants",
+      "heading": "Coagulants",
+      "bullets": [
+        "Vitamin K, tranexamic acid, protamine (heparin antidote)."
+      ]
+    },
+    {
+      "id": "anticoagulants",
+      "heading": "Anticoagulants",
+      "bullets": [
+        "Heparin — IV/SC, monitored by aPTT.",
+        "Warfarin — oral, monitored by PT/INR; antidote vitamin K.",
+        "Antiplatelets: aspirin, clopidogrel."
+      ]
+    },
+    {
+      "id": "parenteral-fluids",
+      "heading": "Parenteral Fluids",
+      "bullets": [
+        "Crystalloids: normal saline, Ringer's lactate, 5% dextrose.",
+        "Colloids: dextran, albumin, gelatin."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "These agents control clotting and replace body fluids when oral intake is not enough.",
+    "keyFacts": [
+      "Protamine neutralises heparin.",
+      "Warfarin needs INR monitoring."
+    ],
+    "keyTerms": [
+      "Heparin",
+      "Warfarin",
+      "Protamine",
+      "Normal saline"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Heparin: aPTT; warfarin: PT/INR."
+    ],
+    "commonTraps": [
+      "Warfarin is not reversed by protamine — use vitamin K."
+    ],
+    "mustRemember": [
+      "Heparin acts fast; warfarin takes days."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

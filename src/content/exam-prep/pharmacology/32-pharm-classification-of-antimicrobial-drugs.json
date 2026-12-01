@@ -1,0 +1,118 @@
+{
+  "id": "pharm-classification-of-antimicrobial-drugs",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 32,
+  "title": "Classification of Antimicrobial Drugs",
+  "shortDescription": "Main classes of antibacterial, antitubercular, antimalarial, antifungal, antiviral and anthelmintic drugs with key adverse effects.",
+  "genZNote": "Know the class, the target and the signature side effect — that's most of the exam questions.",
+  "sections": [
+    {
+      "id": "antibacterials",
+      "heading": "Antibacterials",
+      "table": {
+        "columnHeaders": [
+          "Example",
+          "Key point"
+        ],
+        "rows": [
+          [
+            "Penicillins",
+            "Amoxicillin",
+            "Block cell-wall synthesis; hypersensitivity"
+          ],
+          [
+            "Cephalosporins",
+            "Ceftriaxone",
+            "Cell-wall inhibitors; generations 1–5"
+          ],
+          [
+            "Aminoglycosides",
+            "Gentamicin",
+            "30S inhibitors; nephro- and ototoxic"
+          ],
+          [
+            "Macrolides",
+            "Azithromycin",
+            "50S inhibitors"
+          ],
+          [
+            "Tetracyclines",
+            "Doxycycline",
+            "Teeth discolouration in children"
+          ],
+          [
+            "Fluoroquinolones",
+            "Ciprofloxacin",
+            "Inhibit DNA gyrase; tendon damage"
+          ],
+          [
+            "Sulphonamides",
+            "Cotrimoxazole",
+            "Block folate synthesis"
+          ],
+          [
+            "Others",
+            "Metronidazole, vancomycin, chloramphenicol",
+            "Anaerobes; MRSA; grey baby syndrome"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "antitubercular-hrze",
+      "heading": "Antitubercular (HRZE)",
+      "bullets": [
+        "Isoniazid — neuropathy (give pyridoxine).",
+        "Rifampicin — orange urine, enzyme inducer.",
+        "Pyrazinamide — hyperuricaemia.",
+        "Ethambutol — optic neuritis."
+      ]
+    },
+    {
+      "id": "other-groups",
+      "heading": "Other Groups",
+      "bullets": [
+        "Antimalarials: chloroquine, artemisinin combinations, primaquine (radical cure of vivax; haemolysis in G6PD deficiency).",
+        "Antifungals: fluconazole, amphotericin B, nystatin, terbinafine.",
+        "Antivirals: acyclovir, oseltamivir, antiretrovirals.",
+        "Anthelmintics: albendazole, praziquantel, ivermectin."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Antimicrobial drugs are grouped by the organism they treat and by their mechanism of action.",
+    "keyFacts": [
+      "Aminoglycosides are given parenterally and need level monitoring.",
+      "Rifampicin induces liver enzymes and reduces the effect of other drugs.",
+      "Primaquine is avoided in G6PD deficiency."
+    ],
+    "keyTerms": [
+      "Beta-lactam",
+      "Aminoglycoside",
+      "Fluoroquinolone",
+      "HRZE",
+      "Artemisinin"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Isoniazid neuropathy: give pyridoxine."
+    ],
+    "commonTraps": [
+      "Tetracyclines and fluoroquinolones are generally avoided in young children and pregnancy."
+    ],
+    "mustRemember": [
+      "Class, target, side effect."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

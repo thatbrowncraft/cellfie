@@ -1,0 +1,67 @@
+{
+  "id": "pharm-gastrointestinal-drugs",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 24,
+  "title": "Drugs Used in Gastrointestinal Disorders: Constipation, Diarrhoea and Peptic Ulcer",
+  "shortDescription": "Antacids, acid suppressants, laxatives and antidiarrhoeals.",
+  "genZNote": "Gut drugs in four groups: neutralise, suppress, move, stop.",
+  "sections": [
+    {
+      "id": "peptic-ulcer",
+      "heading": "Peptic Ulcer",
+      "bullets": [
+        "Antacids (aluminium and magnesium hydroxide).",
+        "H2 blockers (famotidine) and proton-pump inhibitors (omeprazole, pantoprazole).",
+        "H. pylori triple therapy: PPI with two antibiotics."
+      ]
+    },
+    {
+      "id": "constipation",
+      "heading": "Constipation",
+      "bullets": [
+        "Bulk (ispaghula), osmotic (lactulose), stimulant (bisacodyl, senna), lubricant (liquid paraffin)."
+      ]
+    },
+    {
+      "id": "diarrhoea",
+      "heading": "Diarrhoea",
+      "bullets": [
+        "ORS first; loperamide; racecadotril."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "GI drugs treat acid-related disease, constipation and diarrhoea.",
+    "keyFacts": [
+      "PPIs are the most effective acid suppressants.",
+      "Lactulose is an osmotic laxative."
+    ],
+    "keyTerms": [
+      "Proton-pump inhibitor",
+      "Antacid",
+      "Laxative",
+      "Loperamide"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "PPI + 2 antibiotics for H. pylori."
+    ],
+    "commonTraps": [
+      "Loperamide is avoided in infectious bloody diarrhoea."
+    ],
+    "mustRemember": [
+      "Neutralise, suppress, move, stop."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

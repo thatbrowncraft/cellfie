@@ -1,0 +1,69 @@
+{
+  "id": "pharm-drugs-on-bp-respiration-organ-volume",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 39,
+  "title": "Study of Drugs on Blood Pressure, Respiration and Organ Volume in Anaesthetised Dog or Cat",
+  "shortDescription": "Recording cardiovascular and respiratory responses in an anaesthetised animal.",
+  "genZNote": "Anaesthetise, cannulate, record, inject.",
+  "sections": [
+    {
+      "id": "preparation",
+      "heading": "Preparation",
+      "bullets": [
+        "Animal anaesthetised and kept under ethical oversight.",
+        "Carotid artery cannulated and linked to a pressure recorder.",
+        "Trachea cannulated to record respiration; organ volume by plethysmograph."
+      ]
+    },
+    {
+      "id": "typical-drug-effects",
+      "heading": "Typical Drug Effects",
+      "bullets": [
+        "Adrenaline raises BP.",
+        "Acetylcholine lowers BP.",
+        "Histamine causes vasodilatation and hypotension."
+      ]
+    },
+    {
+      "id": "ethics",
+      "heading": "Ethics",
+      "bullets": [
+        "Follow national animal ethics guidelines (CPCSEA in India) and the 3 Rs: replace, reduce, refine."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "These experiments record the effect of drugs on circulation and breathing in anaesthetised animals.",
+    "keyFacts": [
+      "Heparin prevents clotting in the cannula.",
+      "Ethics approval is mandatory."
+    ],
+    "keyTerms": [
+      "Cannula",
+      "Plethysmograph",
+      "CPCSEA",
+      "3 Rs"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Adrenaline up; acetylcholine down."
+    ],
+    "commonTraps": [
+      "Skipping anaesthesia or ethics approval is unacceptable."
+    ],
+    "mustRemember": [
+      "Cannulate, record, drug, observe."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

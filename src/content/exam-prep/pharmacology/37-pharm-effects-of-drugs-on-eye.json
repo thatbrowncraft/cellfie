@@ -1,0 +1,67 @@
+{
+  "id": "pharm-effects-of-drugs-on-eye",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 37,
+  "title": "Effects of Drugs on the Eye",
+  "shortDescription": "How drugs alter pupil size and eye reflexes in experimental animals.",
+  "genZNote": "A drop in the eye shows the autonomic system at work.",
+  "sections": [
+    {
+      "id": "pupillary-effects",
+      "heading": "Pupillary Effects",
+      "bullets": [
+        "Atropine causes mydriasis (dilation).",
+        "Pilocarpine and physostigmine cause miosis (constriction)."
+      ]
+    },
+    {
+      "id": "procedure",
+      "heading": "Procedure",
+      "bullets": [
+        "Instil the drug in the conjunctival sac of a rabbit.",
+        "Measure pupil diameter and light reflex before and after."
+      ]
+    },
+    {
+      "id": "other-effects",
+      "heading": "Other Effects",
+      "bullets": [
+        "Local anaesthetics abolish the corneal reflex."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Eye experiments show drug effects on pupil size, light reflex and corneal reflex.",
+    "keyFacts": [
+      "Atropine dilates the pupil.",
+      "Pilocarpine constricts the pupil."
+    ],
+    "keyTerms": [
+      "Mydriasis",
+      "Miosis",
+      "Corneal reflex",
+      "Cycloplegia"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Atropine: mydriasis; pilocarpine: miosis."
+    ],
+    "commonTraps": [
+      "Compare against the untreated eye as control."
+    ],
+    "mustRemember": [
+      "Dilate, constrict, reflex."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

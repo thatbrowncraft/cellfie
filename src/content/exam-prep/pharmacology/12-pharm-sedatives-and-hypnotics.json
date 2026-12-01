@@ -1,0 +1,61 @@
+{
+  "id": "pharm-sedatives-and-hypnotics",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 12,
+  "title": "Sedatives and Hypnotics",
+  "shortDescription": "Drugs that calm or induce sleep — benzodiazepines, barbiturates and others.",
+  "genZNote": "Sedative to settle, hypnotic to sleep — same family, different doses.",
+  "sections": [
+    {
+      "id": "groups",
+      "heading": "Groups",
+      "bullets": [
+        "Benzodiazepines — diazepam, lorazepam, midazolam; act via GABA-A receptors.",
+        "Barbiturates — phenobarbitone, thiopentone.",
+        "Newer hypnotics — zolpidem."
+      ]
+    },
+    {
+      "id": "safety",
+      "heading": "Safety",
+      "bullets": [
+        "Flumazenil reverses benzodiazepines.",
+        "Risk of dependence and respiratory depression, especially with alcohol."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Sedatives reduce anxiety and excitement; hypnotics induce and maintain sleep.",
+    "keyFacts": [
+      "Benzodiazepines increase GABA-A channel opening frequency.",
+      "Flumazenil is the benzodiazepine antidote."
+    ],
+    "keyTerms": [
+      "Benzodiazepine",
+      "GABA",
+      "Flumazenil",
+      "Barbiturate"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Flumazenil = antidote for benzodiazepines."
+    ],
+    "commonTraps": [
+      "Barbiturates are more dangerous in overdose than benzodiazepines."
+    ],
+    "mustRemember": [
+      "Sedative: calm; hypnotic: sleep."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

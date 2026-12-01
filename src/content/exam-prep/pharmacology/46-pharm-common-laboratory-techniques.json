@@ -1,0 +1,59 @@
+{
+  "id": "pharm-common-laboratory-techniques",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 46,
+  "title": "Common Laboratory Techniques and Measurement in Pharmacology",
+  "shortDescription": "Basic measurements and routine tasks in a pharmacology laboratory.",
+  "genZNote": "Accuracy in small volumes is the whole game.",
+  "sections": [
+    {
+      "id": "measurements",
+      "heading": "Measurements",
+      "bullets": [
+        "Weighing with balances; measuring volumes with pipettes and burettes.",
+        "Dilutions and preparation of stock solutions.",
+        "Units: mg, µg, mL."
+      ]
+    },
+    {
+      "id": "good-practice",
+      "heading": "Good Practice",
+      "bullets": [
+        "Calibrate instruments; record every step in a notebook."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Pharmacology lab measurement is accurate weighing, measuring and dilution of drugs and solutions.",
+    "keyFacts": [
+      "Dilution errors cause dosing errors.",
+      "Accurate records support reproducibility."
+    ],
+    "keyTerms": [
+      "Stock solution",
+      "Dilution",
+      "Calibration"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Check units before every dilution."
+    ],
+    "commonTraps": [
+      "Mixing mg and µg is a common error."
+    ],
+    "mustRemember": [
+      "Weigh, dilute, record."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

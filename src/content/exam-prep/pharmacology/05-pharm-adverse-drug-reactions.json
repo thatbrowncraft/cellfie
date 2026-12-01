@@ -1,0 +1,62 @@
+{
+  "id": "pharm-adverse-drug-reactions",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 5,
+  "title": "Adverse Drug Reactions",
+  "shortDescription": "Types of unwanted drug effects, with examples.",
+  "genZNote": "Every drug has a flip side — know the common ones.",
+  "sections": [
+    {
+      "id": "types",
+      "heading": "Types",
+      "bullets": [
+        "Type A (augmented): dose-related and predictable.",
+        "Type B (bizarre): unpredictable, allergic or idiosyncratic.",
+        "Side effects, toxic effects, teratogenicity, dependence."
+      ]
+    },
+    {
+      "id": "examples",
+      "heading": "Examples",
+      "bullets": [
+        "Penicillin anaphylaxis.",
+        "Thalidomide birth defects.",
+        "Opioid respiratory depression."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "An adverse drug reaction is a harmful, unintended response to a drug at normal doses.",
+    "keyFacts": [
+      "Type A reactions are common and preventable; type B are rare.",
+      "Pharmacovigilance monitors ADRs."
+    ],
+    "keyTerms": [
+      "Side effect",
+      "Teratogenic",
+      "Idiosyncrasy",
+      "Hypersensitivity"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Thalidomide is a classic teratogen."
+    ],
+    "commonTraps": [
+      "A side effect is not always harmful."
+    ],
+    "mustRemember": [
+      "Type A predictable; type B bizarre."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

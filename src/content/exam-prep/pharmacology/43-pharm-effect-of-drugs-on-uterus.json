@@ -1,0 +1,59 @@
+{
+  "id": "pharm-effect-of-drugs-on-uterus",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 43,
+  "title": "Effect of Drugs on the Uterus",
+  "shortDescription": "Isolated uterus studies and drug responses.",
+  "genZNote": "The uterus in a bath responds to the same drugs as in the body.",
+  "sections": [
+    {
+      "id": "preparation",
+      "heading": "Preparation",
+      "bullets": [
+        "Isolated rat or guinea pig uterus in De Jalon's solution at about 32 °C.",
+        "Oestrogen-primed rats are often used."
+      ]
+    },
+    {
+      "id": "responses",
+      "heading": "Responses",
+      "bullets": [
+        "Oxytocin and ergometrine increase contractions.",
+        "Salbutamol relaxes the uterus."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Isolated uterus experiments show how oxytocics and relaxants affect uterine muscle.",
+    "keyFacts": [
+      "De Jalon's solution has low calcium.",
+      "Oxytocin assay uses the rat uterus."
+    ],
+    "keyTerms": [
+      "Isolated uterus",
+      "De Jalon's solution",
+      "Oxytocin"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Oxytocin contracts; salbutamol relaxes."
+    ],
+    "commonTraps": [
+      "Using the wrong solution reduces responses."
+    ],
+    "mustRemember": [
+      "Prepare, bathe, add drug, record."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

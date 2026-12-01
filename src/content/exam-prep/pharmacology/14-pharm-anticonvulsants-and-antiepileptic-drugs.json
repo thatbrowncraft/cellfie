@@ -1,0 +1,61 @@
+{
+  "id": "pharm-anticonvulsants-and-antiepileptic-drugs",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 14,
+  "title": "Anticonvulsants and Antiepileptic Drugs",
+  "shortDescription": "Drugs used to prevent seizures and their key adverse effects.",
+  "genZNote": "Antiepileptics keep the neurons calm.",
+  "sections": [
+    {
+      "id": "common-drugs",
+      "heading": "Common Drugs",
+      "bullets": [
+        "Phenytoin, carbamazepine, valproate, phenobarbitone, lamotrigine.",
+        "Ethosuximide for absence seizures.",
+        "IV lorazepam or diazepam for status epilepticus."
+      ]
+    },
+    {
+      "id": "adverse-effects",
+      "heading": "Adverse Effects",
+      "bullets": [
+        "Phenytoin — gingival hyperplasia.",
+        "Valproate — neural tube defects and liver toxicity.",
+        "Carbamazepine — hyponatraemia."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Antiepileptic drugs reduce abnormal neuronal firing to prevent or stop seizures.",
+    "keyFacts": [
+      "Ethosuximide is for absence seizures.",
+      "Many antiepileptics are teratogenic."
+    ],
+    "keyTerms": [
+      "Phenytoin",
+      "Valproate",
+      "Status epilepticus"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Phenytoin: gingival hyperplasia."
+    ],
+    "commonTraps": [
+      "Phenytoin is not useful in absence seizures."
+    ],
+    "mustRemember": [
+      "Drug choice depends on seizure type."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

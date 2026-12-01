@@ -1,0 +1,60 @@
+{
+  "id": "pharm-fundamental-laboratory-operations",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 47,
+  "title": "Fundamental Laboratory Operations",
+  "shortDescription": "Filtration, dissolution, mixing and other basic operations.",
+  "genZNote": "Simple operations done well make complicated experiments possible.",
+  "sections": [
+    {
+      "id": "operations",
+      "heading": "Operations",
+      "bullets": [
+        "Dissolving, mixing and stirring.",
+        "Filtration and decantation.",
+        "Heating and cooling.",
+        "Measuring pH."
+      ]
+    },
+    {
+      "id": "safety",
+      "heading": "Safety",
+      "bullets": [
+        "Wear a lab coat and gloves; handle chemicals as per safety rules."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Fundamental operations are the basic physical and chemical steps used in all pharmacology work.",
+    "keyFacts": [
+      "Filtration separates solid from liquid.",
+      "Safety rules apply to all operations."
+    ],
+    "keyTerms": [
+      "Filtration",
+      "Decantation",
+      "Dissolution"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Know each operation's purpose."
+    ],
+    "commonTraps": [
+      "Never heat closed containers."
+    ],
+    "mustRemember": [
+      "Dissolve, filter, mix, measure."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

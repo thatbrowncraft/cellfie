@@ -1,0 +1,52 @@
+{
+  "id": "pharm-preservation-of-drugs-in-fluids",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 51,
+  "title": "Preservation of Drugs in Fluids",
+  "shortDescription": "How drug solutions are preserved against microbial growth and degradation.",
+  "genZNote": "Liquids spoil fast — preservatives buy time.",
+  "sections": [
+    {
+      "id": "methods",
+      "heading": "Methods",
+      "bullets": [
+        "Use of preservatives such as benzoates and parabens.",
+        "Correct pH and storage temperature.",
+        "Sterile filtration and aseptic filling for injectables."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Fluid preservation keeps drug solutions stable and free from microbial growth.",
+    "keyFacts": [
+      "Multi-dose vials contain preservatives.",
+      "Opened liquids have limited shelf life."
+    ],
+    "keyTerms": [
+      "Preservative",
+      "Paraben",
+      "Shelf life"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Liquids need preservatives or sterile packaging."
+    ],
+    "commonTraps": [
+      "Preservatives are not a substitute for clean handling."
+    ],
+    "mustRemember": [
+      "Preserve, protect, discard on time."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

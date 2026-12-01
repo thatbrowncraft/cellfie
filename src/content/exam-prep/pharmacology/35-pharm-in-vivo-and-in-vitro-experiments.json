@@ -1,0 +1,80 @@
+{
+  "id": "pharm-in-vivo-and-in-vitro-experiments",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 35,
+  "title": "In Vivo and In Vitro Experiments and In Vitro Set-up",
+  "shortDescription": "Difference between whole-animal and isolated-tissue experiments and how an organ bath is set up.",
+  "genZNote": "In vivo = inside the living animal; in vitro = in the glass.",
+  "sections": [
+    {
+      "id": "comparison",
+      "heading": "Comparison",
+      "table": {
+        "columnHeaders": [
+          "In vivo",
+          "In vitro"
+        ],
+        "rows": [
+          [
+            "Subject",
+            "Whole living animal",
+            "Isolated tissue or organ"
+          ],
+          [
+            "Advantages",
+            "Real physiological conditions",
+            "Controlled, fewer animals"
+          ],
+          [
+            "Example",
+            "BP in anaesthetised dog",
+            "Rabbit ileum in organ bath"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "organ-bath-set-up",
+      "heading": "Organ Bath Set-up",
+      "bullets": [
+        "Isolated tissue is suspended in physiological salt solution.",
+        "Temperature kept at about 37 °C (32 °C for some tissues) with aeration by air or oxygen.",
+        "One end is tied to the writing lever; the tissue is allowed to equilibrate before drugs are added."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "In vivo experiments use living animals; in vitro experiments use isolated tissues in controlled conditions.",
+    "keyFacts": [
+      "Aeration provides oxygen to the tissue.",
+      "Equilibration period stabilises the baseline."
+    ],
+    "keyTerms": [
+      "In vivo",
+      "In vitro",
+      "Organ bath",
+      "Equilibration"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Warm, aerated, physiological solution."
+    ],
+    "commonTraps": [
+      "Cold or unaerated tissues stop responding."
+    ],
+    "mustRemember": [
+      "Tissue, solution, temperature, oxygen."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

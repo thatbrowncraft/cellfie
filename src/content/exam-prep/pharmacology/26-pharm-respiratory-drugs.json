@@ -1,0 +1,63 @@
+{
+  "id": "pharm-respiratory-drugs",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 26,
+  "title": "Drugs for Respiratory Disorders: Cough and Bronchial Asthma",
+  "shortDescription": "Bronchodilators, anti-inflammatory drugs and cough remedies.",
+  "genZNote": "Open the airways, calm inflammation, handle the cough.",
+  "sections": [
+    {
+      "id": "asthma",
+      "heading": "Asthma",
+      "bullets": [
+        "Beta-2 agonists — salbutamol.",
+        "Anticholinergic — ipratropium.",
+        "Theophylline.",
+        "Inhaled corticosteroids (budesonide) and montelukast for control."
+      ]
+    },
+    {
+      "id": "cough",
+      "heading": "Cough",
+      "bullets": [
+        "Antitussives — codeine, dextromethorphan.",
+        "Expectorants — guaifenesin.",
+        "Mucolytics — bromhexine, acetylcysteine."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Respiratory drugs relieve bronchospasm, reduce airway inflammation and manage cough.",
+    "keyFacts": [
+      "Salbutamol is a rapid-relief reliever.",
+      "Inhaled steroids are preventers."
+    ],
+    "keyTerms": [
+      "Salbutamol",
+      "Budesonide",
+      "Montelukast",
+      "Expectorant"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Reliever: salbutamol; preventer: inhaled steroid."
+    ],
+    "commonTraps": [
+      "Beta blockers can trigger asthma."
+    ],
+    "mustRemember": [
+      "Relieve, prevent, soothe cough."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

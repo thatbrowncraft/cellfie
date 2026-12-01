@@ -1,0 +1,54 @@
+{
+  "id": "pharm-antiemetics",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 25,
+  "title": "Antiemetics",
+  "shortDescription": "Drug classes that prevent nausea and vomiting.",
+  "genZNote": "Nausea has several triggers — so antiemetics target several receptors.",
+  "sections": [
+    {
+      "id": "classes",
+      "heading": "Classes",
+      "bullets": [
+        "5-HT3 blockers — ondansetron (chemotherapy nausea).",
+        "Dopamine blockers — metoclopramide, domperidone.",
+        "Antihistamines — promethazine, cyclizine (motion sickness).",
+        "Anticholinergic — hyoscine."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Antiemetics block pathways in the vomiting centre, chemoreceptor trigger zone or gut.",
+    "keyFacts": [
+      "Ondansetron is the drug of choice for chemotherapy-induced vomiting.",
+      "Metoclopramide is also a prokinetic."
+    ],
+    "keyTerms": [
+      "Ondansetron",
+      "Metoclopramide",
+      "Domperidone",
+      "Hyoscine"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "5-HT3 blockers for chemotherapy nausea."
+    ],
+    "commonTraps": [
+      "Metoclopramide can cause extrapyramidal side effects."
+    ],
+    "mustRemember": [
+      "Match antiemetic to trigger."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

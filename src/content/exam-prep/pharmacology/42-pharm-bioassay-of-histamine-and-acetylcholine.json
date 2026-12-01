@@ -1,0 +1,68 @@
+{
+  "id": "pharm-bioassay-of-histamine-and-acetylcholine",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 42,
+  "title": "Bioassay of Histamine and Acetylcholine",
+  "shortDescription": "Estimating potency of an unknown sample against a standard using tissue response.",
+  "genZNote": "When chemical tests can't measure a drug, a living tissue can.",
+  "sections": [
+    {
+      "id": "principle",
+      "heading": "Principle",
+      "bullets": [
+        "Compare tissue response to unknown against a standard drug."
+      ]
+    },
+    {
+      "id": "methods",
+      "heading": "Methods",
+      "bullets": [
+        "Matching (bracketing) method.",
+        "Interpolation using a dose–response curve.",
+        "Three-point and four-point assays."
+      ]
+    },
+    {
+      "id": "tissues",
+      "heading": "Tissues",
+      "bullets": [
+        "Guinea pig ileum for histamine.",
+        "Frog rectus abdominis or leech muscle for acetylcholine."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Bioassay measures the strength of a substance by its effect on living tissue.",
+    "keyFacts": [
+      "Bioassay is useful when chemical assay is not possible.",
+      "Histamine is classically assayed on guinea pig ileum."
+    ],
+    "keyTerms": [
+      "Bioassay",
+      "Bracketing",
+      "Interpolation",
+      "Standard"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Guinea pig ileum for histamine."
+    ],
+    "commonTraps": [
+      "Unknown dose must be matched to standard within the same tissue conditions."
+    ],
+    "mustRemember": [
+      "Standard, unknown, compare."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

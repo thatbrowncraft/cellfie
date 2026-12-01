@@ -1,0 +1,69 @@
+{
+  "id": "pharm-physiological-salt-solutions",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 36,
+  "title": "Preparation of Physiological Salt Solutions",
+  "shortDescription": "Ringer, Locke, Tyrode and related solutions used to keep tissues alive.",
+  "genZNote": "A salty soup that keeps the tissue happy outside the body.",
+  "sections": [
+    {
+      "id": "purpose",
+      "heading": "Purpose",
+      "bullets": [
+        "Mimic body fluids with the right ions, pH and osmolarity."
+      ]
+    },
+    {
+      "id": "common-solutions",
+      "heading": "Common Solutions",
+      "bullets": [
+        "Ringer's solution — frog tissues.",
+        "Locke's solution — mammalian tissues (contains glucose).",
+        "Tyrode's solution — intestine.",
+        "De Jalon's solution — uterus.",
+        "Krebs–Henseleit — general mammalian tissue."
+      ]
+    },
+    {
+      "id": "preparation",
+      "heading": "Preparation",
+      "bullets": [
+        "Dissolve salts (NaCl, KCl, CaCl2, NaHCO3, glucose) in distilled water; add calcium last to avoid precipitation."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Physiological salt solutions are balanced ionic solutions used to maintain isolated tissues.",
+    "keyFacts": [
+      "Add calcium chloride last.",
+      "Fresh solution is prepared for each experiment."
+    ],
+    "keyTerms": [
+      "Ringer",
+      "Locke",
+      "Tyrode",
+      "De Jalon"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Ringer: frog; Locke: mammalian."
+    ],
+    "commonTraps": [
+      "Adding calcium early with bicarbonate can precipitate it."
+    ],
+    "mustRemember": [
+      "Right ions, right pH, fresh."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

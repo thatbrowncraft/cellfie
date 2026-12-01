@@ -1,0 +1,68 @@
+{
+  "id": "pharm-intro-experimental-pharmacology",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 34,
+  "title": "Introduction to Experimental Pharmacology, Animals and Kymograph",
+  "shortDescription": "Laboratory animals, the kymograph and preparing smoked drums.",
+  "genZNote": "The kymograph draws a drug's effect on a rotating drum — the original graph paper.",
+  "sections": [
+    {
+      "id": "experimental-animals",
+      "heading": "Experimental Animals",
+      "bullets": [
+        "Mice and rats for screening and toxicity.",
+        "Guinea pigs for ileum and airway studies; rabbits for eye and ileum; frogs for rectus abdominis; dogs and cats for cardiovascular studies."
+      ]
+    },
+    {
+      "id": "kymograph-and-instruments",
+      "heading": "Kymograph and Instruments",
+      "bullets": [
+        "Kymograph — rotating drum that records tracings on smoked paper.",
+        "Writing lever, Dale's organ bath, stand, clamps and tubing."
+      ]
+    },
+    {
+      "id": "smoked-paper",
+      "heading": "Smoked Paper",
+      "bullets": [
+        "Paper is smoked over a burning flame to give an even black layer.",
+        "After recording, the tracing is fixed in a shellac varnish solution and dried."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Experimental pharmacology studies drug effects on animals and isolated tissues using recording instruments such as the kymograph.",
+    "keyFacts": [
+      "Kymograph records on smoked paper.",
+      "Even soot and correct drum speed matter for a clean tracing."
+    ],
+    "keyTerms": [
+      "Kymograph",
+      "Smoked paper",
+      "Organ bath",
+      "Writing lever"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Tracings are fixed with shellac varnish."
+    ],
+    "commonTraps": [
+      "Unevenly smoked paper gives faint or broken tracings."
+    ],
+    "mustRemember": [
+      "Animal, tissue, lever, drum."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

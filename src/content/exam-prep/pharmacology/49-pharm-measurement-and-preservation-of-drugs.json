@@ -1,0 +1,59 @@
+{
+  "id": "pharm-measurement-and-preservation-of-drugs",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 49,
+  "title": "Measurements and Preservation of Drugs",
+  "shortDescription": "Storing drugs correctly so they stay potent.",
+  "genZNote": "Heat, light and moisture are a drug's enemies.",
+  "sections": [
+    {
+      "id": "measurement",
+      "heading": "Measurement",
+      "bullets": [
+        "Use calibrated balances and volumetric apparatus."
+      ]
+    },
+    {
+      "id": "preservation",
+      "heading": "Preservation",
+      "bullets": [
+        "Store in tight, light-resistant containers at recommended temperature.",
+        "Keep thermolabile drugs in the refrigerator.",
+        "Observe expiry dates and label clearly."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Drug preservation means storage conditions that protect potency until the expiry date.",
+    "keyFacts": [
+      "Light and moisture degrade many drugs.",
+      "Expired drugs must be removed."
+    ],
+    "keyTerms": [
+      "Expiry date",
+      "Thermolabile",
+      "Light-resistant"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Follow label storage conditions."
+    ],
+    "commonTraps": [
+      "Using drugs past expiry is a safety risk."
+    ],
+    "mustRemember": [
+      "Cool, dry, dark, labelled."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

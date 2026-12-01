@@ -1,0 +1,59 @@
+{
+  "id": "pharm-evaluation-of-analgesics-in-human-volunteers",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 44,
+  "title": "Evaluation of Analgesics in Human Volunteers",
+  "shortDescription": "Ethical testing of pain relief using experimentally induced pain in healthy volunteers.",
+  "genZNote": "Human volunteers need rules, consent and safety nets.",
+  "sections": [
+    {
+      "id": "methods",
+      "heading": "Methods",
+      "bullets": [
+        "Pressure, cold-pressor or tourniquet pain models.",
+        "Subjective rating with a visual analogue scale."
+      ]
+    },
+    {
+      "id": "ethics",
+      "heading": "Ethics",
+      "bullets": [
+        "Informed consent, ethics committee approval and the right to withdraw.",
+        "Follow Declaration of Helsinki and national guidelines."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Human volunteer studies assess analgesic effect under controlled and ethical conditions.",
+    "keyFacts": [
+      "Informed consent is mandatory.",
+      "Volunteers can withdraw at any time."
+    ],
+    "keyTerms": [
+      "Visual analogue scale",
+      "Informed consent",
+      "Helsinki"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Consent and ethics approval come first."
+    ],
+    "commonTraps": [
+      "Never test without ethical clearance."
+    ],
+    "mustRemember": [
+      "Consent, safe pain model, scale."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

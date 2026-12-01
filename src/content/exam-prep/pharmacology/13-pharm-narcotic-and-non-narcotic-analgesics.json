@@ -1,0 +1,61 @@
+{
+  "id": "pharm-narcotic-and-non-narcotic-analgesics",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 13,
+  "title": "Narcotic and Non-Narcotic Analgesics",
+  "shortDescription": "Opioid and non-opioid pain relievers with actions and antidotes.",
+  "genZNote": "Opioids for severe pain; NSAIDs for everyday pain.",
+  "sections": [
+    {
+      "id": "narcotic-opioid",
+      "heading": "Narcotic (Opioid)",
+      "bullets": [
+        "Morphine, pethidine, fentanyl, codeine, tramadol.",
+        "Act on mu receptors; cause respiratory depression, constipation, miosis.",
+        "Naloxone reverses opioid effects."
+      ]
+    },
+    {
+      "id": "non-narcotic",
+      "heading": "Non-Narcotic",
+      "bullets": [
+        "Aspirin, ibuprofen, diclofenac — inhibit COX; analgesic, antipyretic and anti-inflammatory.",
+        "Paracetamol — analgesic and antipyretic; overdose damages the liver (antidote N-acetylcysteine)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Analgesics relieve pain — opioids act centrally on opioid receptors; non-narcotic analgesics mostly inhibit prostaglandin synthesis.",
+    "keyFacts": [
+      "Pinpoint pupils suggest opioid poisoning.",
+      "Paracetamol has weak anti-inflammatory action."
+    ],
+    "keyTerms": [
+      "Morphine",
+      "Naloxone",
+      "NSAID",
+      "Paracetamol"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Naloxone = opioid antidote; N-acetylcysteine = paracetamol antidote."
+    ],
+    "commonTraps": [
+      "Paracetamol is not an NSAID with anti-inflammatory power."
+    ],
+    "mustRemember": [
+      "Opioids: central; NSAIDs: COX."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

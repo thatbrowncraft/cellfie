@@ -1,0 +1,88 @@
+{
+  "id": "pharm-diuretics-and-antidiuretics",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 17,
+  "title": "Diuretics and Antidiuretics",
+  "shortDescription": "Types of diuretics and antidiuretic therapy.",
+  "genZNote": "Make more urine — or less.",
+  "sections": [
+    {
+      "id": "diuretics",
+      "heading": "Diuretics",
+      "table": {
+        "columnHeaders": [
+          "Example",
+          "Key use"
+        ],
+        "rows": [
+          [
+            "Loop",
+            "Furosemide",
+            "Oedema, heart failure"
+          ],
+          [
+            "Thiazide",
+            "Hydrochlorothiazide",
+            "Hypertension"
+          ],
+          [
+            "Potassium-sparing",
+            "Spironolactone",
+            "Heart failure, hyperaldosteronism"
+          ],
+          [
+            "Osmotic",
+            "Mannitol",
+            "Raised intracranial pressure"
+          ],
+          [
+            "Carbonic anhydrase inhibitor",
+            "Acetazolamide",
+            "Glaucoma"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "antidiuretics",
+      "heading": "Antidiuretics",
+      "bullets": [
+        "Vasopressin and desmopressin for diabetes insipidus."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Diuretics increase urine output; antidiuretics reduce it.",
+    "keyFacts": [
+      "Loop diuretics are the most powerful.",
+      "Spironolactone spares potassium."
+    ],
+    "keyTerms": [
+      "Furosemide",
+      "Thiazide",
+      "Mannitol",
+      "Desmopressin"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Furosemide causes hypokalaemia."
+    ],
+    "commonTraps": [
+      "Potassium-sparing diuretics can cause hyperkalaemia."
+    ],
+    "mustRemember": [
+      "Loop strongest; thiazide for BP; K-sparing spares potassium."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

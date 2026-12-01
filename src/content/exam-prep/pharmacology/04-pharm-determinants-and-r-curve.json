@@ -1,0 +1,65 @@
+{
+  "id": "pharm-determinants-and-r-curve",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 4,
+  "title": "Determinants and Factors Affecting Drug Response — R Curve",
+  "shortDescription": "Patient and drug factors that change response, and the dose–response (R) curve.",
+  "genZNote": "Why the same dose works on one person and flops on another.",
+  "sections": [
+    {
+      "id": "factors",
+      "heading": "Factors",
+      "bullets": [
+        "Age, body weight, sex and genetics.",
+        "Disease states (liver, kidney, heart).",
+        "Route, tolerance and drug interactions.",
+        "Placebo effect and psychological state."
+      ]
+    },
+    {
+      "id": "dose-response-r-curve",
+      "heading": "Dose–Response (R) Curve",
+      "bullets": [
+        "Plot of response against dose — hyperbolic; sigmoid on a log-dose scale.",
+        "Potency — dose needed for an effect; efficacy — maximum effect.",
+        "ED50 — dose that produces effect in half of subjects.",
+        "Therapeutic index = LD50 ÷ ED50."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Drug response varies with patient and drug factors and is described by the dose–response curve.",
+    "keyFacts": [
+      "Larger therapeutic index means a safer drug.",
+      "Potency is not the same as efficacy."
+    ],
+    "keyTerms": [
+      "ED50",
+      "Potency",
+      "Efficacy",
+      "Therapeutic index",
+      "Tolerance"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Therapeutic index = LD50/ED50."
+    ],
+    "commonTraps": [
+      "A more potent drug is not necessarily more effective."
+    ],
+    "mustRemember": [
+      "Dose up, response up — until the ceiling."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

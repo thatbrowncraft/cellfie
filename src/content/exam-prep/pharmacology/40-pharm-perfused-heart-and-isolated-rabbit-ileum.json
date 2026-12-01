@@ -1,0 +1,60 @@
+{
+  "id": "pharm-perfused-heart-and-isolated-rabbit-ileum",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 40,
+  "title": "Effect of Drugs on Perfused Heart and Isolated Rabbit Ileum",
+  "shortDescription": "Langendorff heart and Magnus rabbit ileum experiments.",
+  "genZNote": "Two classic preparations: a beating heart and a moving gut, both in a dish.",
+  "sections": [
+    {
+      "id": "perfused-heart-langendorff",
+      "heading": "Perfused Heart (Langendorff)",
+      "bullets": [
+        "Heart perfused through the aorta with oxygenated solution.",
+        "Adrenaline increases rate and force; acetylcholine decreases them."
+      ]
+    },
+    {
+      "id": "isolated-rabbit-ileum",
+      "heading": "Isolated Rabbit Ileum",
+      "bullets": [
+        "Tissue in an organ bath records spontaneous pendular movements.",
+        "Acetylcholine contracts it; atropine blocks the effect; adrenaline relaxes it."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "These isolated-tissue experiments study drug effects on cardiac and intestinal smooth muscle.",
+    "keyFacts": [
+      "Atropine antagonises acetylcholine on the ileum.",
+      "Adrenaline relaxes intestinal smooth muscle."
+    ],
+    "keyTerms": [
+      "Langendorff",
+      "Rabbit ileum",
+      "Acetylcholine",
+      "Atropine"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Ileum: ACh contracts; atropine blocks."
+    ],
+    "commonTraps": [
+      "Do not mix the two preparations' solutions."
+    ],
+    "mustRemember": [
+      "Heart: rate and force; ileum: contract or relax."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

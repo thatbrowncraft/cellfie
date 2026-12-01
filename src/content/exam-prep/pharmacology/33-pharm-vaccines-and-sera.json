@@ -1,0 +1,70 @@
+{
+  "id": "pharm-vaccines-and-sera",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 33,
+  "title": "Pharmacology of Vaccines and Sera",
+  "shortDescription": "Types of vaccines, antitoxins and antivenoms.",
+  "genZNote": "Vaccines train the immune system; sera lend it ready-made help.",
+  "sections": [
+    {
+      "id": "vaccines",
+      "heading": "Vaccines",
+      "bullets": [
+        "Live attenuated: BCG, oral polio, MMR.",
+        "Inactivated: injectable polio, rabies, hepatitis A.",
+        "Toxoids: tetanus and diphtheria.",
+        "Recombinant: hepatitis B."
+      ]
+    },
+    {
+      "id": "sera-and-immunoglobulins",
+      "heading": "Sera and Immunoglobulins",
+      "bullets": [
+        "Antitoxins: tetanus, diphtheria.",
+        "Antivenom for snakebite.",
+        "Human immunoglobulins (e.g. rabies)."
+      ]
+    },
+    {
+      "id": "active-vs-passive",
+      "heading": "Active vs Passive",
+      "bullets": [
+        "Vaccines give active immunity; sera give immediate passive immunity."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Vaccines stimulate the immune system for long-term protection; sera provide ready-made antibodies.",
+    "keyFacts": [
+      "Live vaccines are avoided in pregnancy and immunosuppression.",
+      "Antivenom is a passive immunity product."
+    ],
+    "keyTerms": [
+      "Vaccine",
+      "Toxoid",
+      "Antiserum",
+      "Passive immunity"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Vaccine = active; serum = passive."
+    ],
+    "commonTraps": [
+      "Sera give quick but short-lived protection."
+    ],
+    "mustRemember": [
+      "Active builds memory; passive is immediate."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pharm-anticholinergics-and-salivary-volume",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 45,
+  "title": "Effect of Anticholinergic Drugs on Salivary Volume in Human Volunteers",
+  "shortDescription": "Measuring saliva before and after anticholinergic dosing.",
+  "genZNote": "Dry mouth is the experiment's visible result.",
+  "sections": [
+    {
+      "id": "procedure",
+      "heading": "Procedure",
+      "bullets": [
+        "Baseline saliva collected for a fixed time.",
+        "Drug such as atropine or hyoscine given.",
+        "Saliva volume measured again at intervals."
+      ]
+    },
+    {
+      "id": "result",
+      "heading": "Result",
+      "bullets": [
+        "Anticholinergics reduce salivary secretion — dry mouth."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Salivary volume is a simple measure of anticholinergic activity in humans.",
+    "keyFacts": [
+      "Atropine blocks muscarinic receptors on salivary glands.",
+      "Pilocarpine increases salivation."
+    ],
+    "keyTerms": [
+      "Antisialagogue",
+      "Atropine",
+      "Saliva"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Anticholinergics reduce saliva."
+    ],
+    "commonTraps": [
+      "Control timing and stimulus to avoid variation."
+    ],
+    "mustRemember": [
+      "Baseline, dose, measure."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Practical Pharmacology (Kulkarni)",
+      "kind": "educational"
+    }
+  ]
+}

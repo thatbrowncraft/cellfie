@@ -1,0 +1,70 @@
+{
+  "id": "pharm-general-and-local-anaesthetics",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 10,
+  "title": "General and Local Anaesthetic Drugs Used in Humans and Animals",
+  "shortDescription": "Inhalational, intravenous and local anaesthetics and how they work.",
+  "genZNote": "Sleep for surgery, numbness for stitches.",
+  "sections": [
+    {
+      "id": "general-anaesthetics",
+      "heading": "General Anaesthetics",
+      "bullets": [
+        "Inhalational: halothane, isoflurane, sevoflurane, nitrous oxide.",
+        "Intravenous: propofol, thiopentone, ketamine.",
+        "Stages of anaesthesia: analgesia, delirium, surgical anaesthesia, medullary paralysis."
+      ]
+    },
+    {
+      "id": "local-anaesthetics",
+      "heading": "Local Anaesthetics",
+      "bullets": [
+        "Lignocaine, bupivacaine, procaine.",
+        "Block sodium channels in nerves.",
+        "Adrenaline prolongs the effect.",
+        "Techniques: surface, infiltration, nerve block, spinal, epidural."
+      ]
+    },
+    {
+      "id": "use-in-animals",
+      "heading": "Use in Animals",
+      "bullets": [
+        "Ketamine and xylazine are used in veterinary practice."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Anaesthetics produce loss of sensation — general agents cause loss of consciousness, local agents numb one area.",
+    "keyFacts": [
+      "Ketamine gives dissociative anaesthesia.",
+      "Local anaesthetics block voltage-gated sodium channels."
+    ],
+    "keyTerms": [
+      "Propofol",
+      "Ketamine",
+      "Lignocaine",
+      "Spinal anaesthesia"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Adrenaline added to lignocaine prolongs action."
+    ],
+    "commonTraps": [
+      "Local anaesthetics are less effective in infected (acidic) tissue."
+    ],
+    "mustRemember": [
+      "General: consciousness lost; local: only sensation."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

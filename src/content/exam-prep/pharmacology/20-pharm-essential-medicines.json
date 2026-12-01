@@ -1,0 +1,59 @@
+{
+  "id": "pharm-essential-medicines",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 20,
+  "title": "Essential Medicines",
+  "shortDescription": "The concept of essential medicines and national and WHO lists.",
+  "genZNote": "Not every drug is essential — these are the ones a health system can't do without.",
+  "sections": [
+    {
+      "id": "concept",
+      "heading": "Concept",
+      "bullets": [
+        "Medicines that satisfy priority health needs of the population.",
+        "Chosen for efficacy, safety, cost-effectiveness and availability."
+      ]
+    },
+    {
+      "id": "lists",
+      "heading": "Lists",
+      "bullets": [
+        "WHO Model List of Essential Medicines.",
+        "India's National List of Essential Medicines (NLEM)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Essential medicines are those that meet the priority health care needs of a population.",
+    "keyFacts": [
+      "Essential medicines should be available at affordable prices.",
+      "NLEM guides price control in India."
+    ],
+    "keyTerms": [
+      "NLEM",
+      "WHO Model List",
+      "Essential medicine"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "WHO started the essential medicines list in 1977."
+    ],
+    "commonTraps": [
+      "Essential does not mean cheapest; it means most necessary and cost-effective."
+    ],
+    "mustRemember": [
+      "Priority needs, safe, effective, affordable."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "pharm-thyroid-disorders-and-diabetes-drugs",
+  "subjectId": "pharmacology",
+  "syllabusOrder": 29,
+  "title": "Drugs Used in Thyroid Disorders and Diabetes Mellitus",
+  "shortDescription": "Thyroid drugs and antidiabetic medicines.",
+  "genZNote": "Thyroid: raise or lower. Diabetes: insulin or insulin helpers.",
+  "sections": [
+    {
+      "id": "thyroid",
+      "heading": "Thyroid",
+      "bullets": [
+        "Hypothyroidism — levothyroxine.",
+        "Hyperthyroidism — carbimazole, propylthiouracil, radioactive iodine, propranolol for symptoms."
+      ]
+    },
+    {
+      "id": "diabetes",
+      "heading": "Diabetes",
+      "bullets": [
+        "Insulin: rapid, short, intermediate (NPH) and long-acting (glargine).",
+        "Metformin — first-line oral drug.",
+        "Sulphonylureas (glibenclamide), glitazones, DPP-4 and SGLT2 inhibitors."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "These drugs correct thyroid hormone imbalance and lower blood glucose in diabetes.",
+    "keyFacts": [
+      "Metformin does not cause hypoglycaemia by itself.",
+      "Sulphonylureas can cause hypoglycaemia."
+    ],
+    "keyTerms": [
+      "Levothyroxine",
+      "Carbimazole",
+      "Insulin",
+      "Metformin"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Metformin is the first-line oral antidiabetic."
+    ],
+    "commonTraps": [
+      "Insulin is the main treatment for type 1 diabetes."
+    ],
+    "mustRemember": [
+      "Thyroid: replace or block; diabetes: insulin or insulin helpers."
+    ]
+  },
+  "sources": [
+    {
+      "name": "KD Tripathi Essentials of Medical Pharmacology",
+      "kind": "educational"
+    },
+    {
+      "name": "Rang and Dale's Pharmacology",
+      "kind": "educational"
+    }
+  ]
+}
