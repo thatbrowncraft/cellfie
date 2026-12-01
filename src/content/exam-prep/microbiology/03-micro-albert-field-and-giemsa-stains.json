@@ -1,0 +1,65 @@
+{
+  "id": "micro-albert-field-and-giemsa-stains",
+  "subjectId": "microbiology",
+  "syllabusOrder": 3,
+  "title": "Albert, Field and Giemsa Stains",
+  "shortDescription": "Special stains for diphtheria bacilli, malaria parasites and other organisms.",
+  "genZNote": "When Gram is not enough, bring in the special stains.",
+  "sections": [
+    {
+      "id": "albert-s-stain",
+      "heading": "Albert's Stain",
+      "bullets": [
+        "Demonstrates metachromatic (volutin) granules of Corynebacterium diphtheriae.",
+        "Granules appear bluish-black; bacilli green."
+      ]
+    },
+    {
+      "id": "field-s-stain",
+      "heading": "Field's Stain",
+      "bullets": [
+        "Rapid Romanowsky-type stain for malaria parasites in thick and thin blood films."
+      ]
+    },
+    {
+      "id": "giemsa-stain",
+      "heading": "Giemsa Stain",
+      "bullets": [
+        "Romanowsky stain for blood parasites, Borrelia, chlamydial inclusions and fungi like Histoplasma."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Albert, Field and Giemsa are special stains that reveal granules, blood parasites and intracellular organisms.",
+    "keyFacts": [
+      "Albert's stain shows diphtheria granules.",
+      "Field's stain is fast and used for malaria."
+    ],
+    "keyTerms": [
+      "Metachromatic granules",
+      "Romanowsky stain",
+      "Thick film"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Albert = diphtheria granules; Field/Giemsa = blood parasites."
+    ],
+    "commonTraps": [
+      "Gram and ZN stains are not repeated here — they are covered in laboratory protocols."
+    ],
+    "mustRemember": [
+      "Albert granules; Field and Giemsa parasites."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

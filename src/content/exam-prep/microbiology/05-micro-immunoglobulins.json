@@ -1,0 +1,82 @@
+{
+  "id": "micro-immunoglobulins",
+  "subjectId": "microbiology",
+  "syllabusOrder": 5,
+  "title": "Immunoglobulins",
+  "shortDescription": "Classes of antibodies and their roles.",
+  "genZNote": "Five antibody classes, five different jobs.",
+  "sections": [
+    {
+      "id": "structure",
+      "heading": "Structure",
+      "bullets": [
+        "Two heavy and two light chains; Fab binds antigen; Fc mediates effector functions."
+      ]
+    },
+    {
+      "id": "classes",
+      "heading": "Classes",
+      "table": {
+        "columnHeaders": [
+          "Main role"
+        ],
+        "rows": [
+          [
+            "IgG",
+            "Most abundant; crosses placenta"
+          ],
+          [
+            "IgM",
+            "First antibody made; pentamer"
+          ],
+          [
+            "IgA",
+            "Secretions such as saliva and milk"
+          ],
+          [
+            "IgE",
+            "Allergy and parasites"
+          ],
+          [
+            "IgD",
+            "B-cell receptor"
+          ]
+        ]
+      }
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Immunoglobulins are antibody proteins produced by plasma cells that bind specific antigens.",
+    "keyFacts": [
+      "IgG is the only class to cross the placenta.",
+      "IgM indicates recent infection."
+    ],
+    "keyTerms": [
+      "Antibody",
+      "Fab",
+      "Fc",
+      "Plasma cell"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "IgM = early; IgG = late and long-lasting."
+    ],
+    "commonTraps": [
+      "IgA is secretory; IgE is linked to allergy."
+    ],
+    "mustRemember": [
+      "G placenta, M first, A secretions, E allergy."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

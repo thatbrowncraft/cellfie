@@ -1,0 +1,69 @@
+{
+  "id": "micro-enterobacteriaceae",
+  "subjectId": "microbiology",
+  "syllabusOrder": 10,
+  "title": "Gram-Negative Bacilli: Enterobacteriaceae",
+  "shortDescription": "Escherichia, Klebsiella, Salmonella, Shigella and Proteus.",
+  "genZNote": "The gut family: some live in you, some make you ill.",
+  "sections": [
+    {
+      "id": "features",
+      "heading": "Features",
+      "bullets": [
+        "Gram-negative rods, oxidase-negative, ferment glucose, grow on MacConkey agar."
+      ]
+    },
+    {
+      "id": "members",
+      "heading": "Members",
+      "bullets": [
+        "E. coli — urinary tract infection, diarrhoea.",
+        "Klebsiella — pneumonia, UTI (mucoid colonies).",
+        "Salmonella — typhoid and food poisoning.",
+        "Shigella — bacillary dysentery.",
+        "Proteus — swarming growth; urease-positive."
+      ]
+    },
+    {
+      "id": "lactose",
+      "heading": "Lactose",
+      "bullets": [
+        "Lactose fermenters: E. coli, Klebsiella; non-fermenters: Salmonella, Shigella, Proteus."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Enterobacteriaceae are a large family of gram-negative rods inhabiting the gut and causing enteric and urinary infections.",
+    "keyFacts": [
+      "Salmonella Typhi causes enteric fever.",
+      "Proteus is urease-positive and swarms on blood agar."
+    ],
+    "keyTerms": [
+      "Lactose fermenter",
+      "Swarming",
+      "Typhoid",
+      "Dysentery"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Salmonella and Shigella are non-lactose fermenters."
+    ],
+    "commonTraps": [
+      "E. coli is a normal gut commensal but can be pathogenic."
+    ],
+    "mustRemember": [
+      "Ferment lactose or not — the first sorting question."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

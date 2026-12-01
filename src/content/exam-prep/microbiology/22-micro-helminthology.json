@@ -1,0 +1,74 @@
+{
+  "id": "micro-helminthology",
+  "subjectId": "microbiology",
+  "syllabusOrder": 22,
+  "title": "Parasitology: Helminthology",
+  "shortDescription": "Roundworms, tapeworms and flukes — main species and diagnosis.",
+  "genZNote": "Worms come in three families — round, flat and fluke.",
+  "sections": [
+    {
+      "id": "groups",
+      "heading": "Groups",
+      "table": {
+        "columnHeaders": [
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Nematodes (roundworms)",
+            "Ascaris, hookworm, Enterobius, Wuchereria"
+          ],
+          [
+            "Cestodes (tapeworms)",
+            "Taenia solium, Taenia saginata"
+          ],
+          [
+            "Trematodes (flukes)",
+            "Schistosoma, Fasciola"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diagnosis",
+      "heading": "Diagnosis",
+      "bullets": [
+        "Stool microscopy for eggs; blood film for microfilariae; concentration methods."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Helminthology is the study of parasitic worms affecting humans.",
+    "keyFacts": [
+      "Enterobius is diagnosed by the cellophane tape method.",
+      "Microfilariae are found in blood."
+    ],
+    "keyTerms": [
+      "Nematode",
+      "Cestode",
+      "Trematode",
+      "Microfilaria"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Pinworm: cellophane tape test."
+    ],
+    "commonTraps": [
+      "Different worms need different specimens — stool, blood or tissue."
+    ],
+    "mustRemember": [
+      "Round, flat, fluke."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

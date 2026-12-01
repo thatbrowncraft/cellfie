@@ -1,0 +1,66 @@
+{
+  "id": "micro-morphology-of-bacteria",
+  "subjectId": "microbiology",
+  "syllabusOrder": 2,
+  "title": "Morphology of Bacteria",
+  "shortDescription": "Shapes, arrangements and structures of bacterial cells.",
+  "genZNote": "Shape is the first clue in identifying a bacterium.",
+  "sections": [
+    {
+      "id": "shapes",
+      "heading": "Shapes",
+      "bullets": [
+        "Cocci (spherical), bacilli (rods), vibrios (comma), spirilla and spirochaetes (spiral)."
+      ]
+    },
+    {
+      "id": "arrangements",
+      "heading": "Arrangements",
+      "bullets": [
+        "Clusters (Staphylococcus), chains (Streptococcus), pairs (diplococci), tetrads."
+      ]
+    },
+    {
+      "id": "structures",
+      "heading": "Structures",
+      "bullets": [
+        "Cell wall (peptidoglycan), capsule, flagella (motility), pili/fimbriae (adhesion), spores (resistance), plasmids."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Bacterial morphology describes the size, shape, arrangement and structures of bacteria.",
+    "keyFacts": [
+      "Gram-positive walls have thick peptidoglycan.",
+      "Spores are highly resistant forms."
+    ],
+    "keyTerms": [
+      "Coccus",
+      "Bacillus",
+      "Capsule",
+      "Flagella",
+      "Spore"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Staphylococci cluster; streptococci form chains."
+    ],
+    "commonTraps": [
+      "Capsule resists phagocytosis; spore resists heat."
+    ],
+    "mustRemember": [
+      "Shape, arrangement, structures."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

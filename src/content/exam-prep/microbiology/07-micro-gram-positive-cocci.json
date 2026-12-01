@@ -1,0 +1,68 @@
+{
+  "id": "micro-gram-positive-cocci",
+  "subjectId": "microbiology",
+  "syllabusOrder": 7,
+  "title": "Gram-Positive Cocci: Staphylococcus, Streptococcus, Pneumococcus, Enterococcus",
+  "shortDescription": "Key features and diseases of the main gram-positive cocci.",
+  "genZNote": "Clusters or chains — the arrangement gives it away.",
+  "sections": [
+    {
+      "id": "staphylococcus",
+      "heading": "Staphylococcus",
+      "bullets": [
+        "Clusters; catalase-positive.",
+        "S. aureus is coagulase-positive; causes boils, wound infection, food poisoning, toxic shock."
+      ]
+    },
+    {
+      "id": "streptococcus",
+      "heading": "Streptococcus",
+      "bullets": [
+        "Chains; catalase-negative.",
+        "Beta-haemolytic Group A (S. pyogenes): pharyngitis, rheumatic fever."
+      ]
+    },
+    {
+      "id": "pneumococcus-and-enterococcus",
+      "heading": "Pneumococcus and Enterococcus",
+      "bullets": [
+        "S. pneumoniae: lancet-shaped diplococci; pneumonia and meningitis; optochin sensitive.",
+        "Enterococcus: bile-esculin positive; urinary infections."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "These cocci stain gram-positive and cause a wide range of pyogenic and systemic infections.",
+    "keyFacts": [
+      "Catalase separates staphylococci from streptococci.",
+      "Pneumococcus is optochin sensitive."
+    ],
+    "keyTerms": [
+      "Catalase",
+      "Coagulase",
+      "Beta-haemolysis",
+      "Optochin"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Staph: catalase +; strep: catalase −."
+    ],
+    "commonTraps": [
+      "S. aureus is coagulase-positive; other staphylococci are negative."
+    ],
+    "mustRemember": [
+      "Clusters staph; chains strep."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "micro-spirochaetes-mycoplasma-chlamydia-rickettsiae-actinomycetes",
+  "subjectId": "microbiology",
+  "syllabusOrder": 13,
+  "title": "Miscellaneous Bacteria: Spirochaetes, Mycoplasma, Chlamydia, Rickettsiae, Actinomycetes",
+  "shortDescription": "Special groups of bacteria and the diseases they cause (superficial).",
+  "genZNote": "Unusual bacteria with unusual features.",
+  "sections": [
+    {
+      "id": "spirochaetes",
+      "heading": "Spirochaetes",
+      "bullets": [
+        "Treponema pallidum — syphilis; dark-field microscopy; VDRL.",
+        "Leptospira — leptospirosis; Borrelia — relapsing fever."
+      ]
+    },
+    {
+      "id": "mycoplasma",
+      "heading": "Mycoplasma",
+      "bullets": [
+        "No cell wall; 'fried-egg' colonies; atypical pneumonia."
+      ]
+    },
+    {
+      "id": "chlamydia",
+      "heading": "Chlamydia",
+      "bullets": [
+        "Obligate intracellular; trachoma and genital infection."
+      ]
+    },
+    {
+      "id": "rickettsiae",
+      "heading": "Rickettsiae",
+      "bullets": [
+        "Arthropod-borne; Weil–Felix test; typhus and spotted fevers."
+      ]
+    },
+    {
+      "id": "actinomycetes",
+      "heading": "Actinomycetes",
+      "bullets": [
+        "Branching filaments; Actinomyces causes actinomycosis with sulphur granules."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "This group includes bacteria with unusual structure or lifestyle that require special diagnostic approaches.",
+    "keyFacts": [
+      "Mycoplasma lacks a cell wall so penicillin is ineffective.",
+      "Syphilis spirochaete is not seen with Gram stain."
+    ],
+    "keyTerms": [
+      "Spirochaete",
+      "Dark-field microscopy",
+      "Weil–Felix test",
+      "Sulphur granule"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Mycoplasma has no cell wall."
+    ],
+    "commonTraps": [
+      "Chlamydia and Rickettsia are obligate intracellular."
+    ],
+    "mustRemember": [
+      "Spiral, wall-less, intracellular, branching."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

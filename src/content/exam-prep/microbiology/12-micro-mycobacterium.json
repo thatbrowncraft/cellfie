@@ -1,0 +1,68 @@
+{
+  "id": "micro-mycobacterium",
+  "subjectId": "microbiology",
+  "syllabusOrder": 12,
+  "title": "Mycobacterium",
+  "shortDescription": "Tubercle and leprosy bacilli, their staining and culture.",
+  "genZNote": "The acid-fast family: slow growers with a waxy coat.",
+  "sections": [
+    {
+      "id": "features",
+      "heading": "Features",
+      "bullets": [
+        "Acid-fast rods with mycolic acid-rich walls.",
+        "Aerobic, slow-growing."
+      ]
+    },
+    {
+      "id": "species",
+      "heading": "Species",
+      "bullets": [
+        "M. tuberculosis — tuberculosis.",
+        "M. leprae — leprosy; cannot be cultured in vitro.",
+        "Non-tuberculous mycobacteria."
+      ]
+    },
+    {
+      "id": "culture",
+      "heading": "Culture",
+      "bullets": [
+        "Löwenstein–Jensen medium; colonies appear in 2–8 weeks.",
+        "Liquid culture and molecular tests such as CBNAAT are also used."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Mycobacteria are acid-fast bacilli causing tuberculosis, leprosy and other chronic infections.",
+    "keyFacts": [
+      "M. leprae is not cultivable on artificial media.",
+      "LJ medium contains egg and malachite green."
+    ],
+    "keyTerms": [
+      "Acid-fast bacillus",
+      "Mycolic acid",
+      "Löwenstein–Jensen medium"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "LJ medium is for M. tuberculosis."
+    ],
+    "commonTraps": [
+      "Acid-fast staining technique is covered in laboratory protocols."
+    ],
+    "mustRemember": [
+      "Waxy, slow, acid-fast."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

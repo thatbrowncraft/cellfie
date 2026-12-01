@@ -1,0 +1,79 @@
+{
+  "id": "micro-normal-flora",
+  "subjectId": "microbiology",
+  "syllabusOrder": 4,
+  "title": "Normal Flora of the Human Body",
+  "shortDescription": "Microorganisms that live on and in healthy people and their benefits.",
+  "genZNote": "Your body hosts trillions of microbes — mostly on your side.",
+  "sections": [
+    {
+      "id": "sites-and-examples",
+      "heading": "Sites and Examples",
+      "table": {
+        "columnHeaders": [
+          "Common organisms"
+        ],
+        "rows": [
+          [
+            "Skin",
+            "Staphylococcus epidermidis, diphtheroids"
+          ],
+          [
+            "Mouth",
+            "Viridans streptococci"
+          ],
+          [
+            "Intestine",
+            "Escherichia coli, Bacteroides, Lactobacillus"
+          ],
+          [
+            "Vagina",
+            "Lactobacillus"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "roles",
+      "heading": "Roles",
+      "bullets": [
+        "Colonisation resistance against pathogens.",
+        "Vitamin K synthesis in the gut.",
+        "Opportunistic infections when flora is disturbed."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Normal flora are resident microorganisms that colonise the body without causing disease under healthy conditions.",
+    "keyFacts": [
+      "Most gut bacteria are anaerobes.",
+      "Antibiotics can disrupt flora and cause overgrowth."
+    ],
+    "keyTerms": [
+      "Normal flora",
+      "Commensal",
+      "Colonisation resistance"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Blood, CSF and urine are normally sterile."
+    ],
+    "commonTraps": [
+      "Flora can become pathogenic if displaced."
+    ],
+    "mustRemember": [
+      "Skin, mouth, gut, vagina each have their own residents."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

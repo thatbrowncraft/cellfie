@@ -1,0 +1,88 @@
+{
+  "id": "micro-microscopic-and-living-agents-of-disease",
+  "subjectId": "microbiology",
+  "syllabusOrder": 1,
+  "title": "Microscopic and Living Agents of Disease",
+  "shortDescription": "The main groups of disease-causing microorganisms and how they differ.",
+  "genZNote": "Bacteria, viruses, fungi, parasites — know the cast of villains.",
+  "sections": [
+    {
+      "id": "groups",
+      "heading": "Groups",
+      "table": {
+        "columnHeaders": [
+          "Key feature",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Bacteria",
+            "Prokaryotes, no nucleus",
+            "Salmonella"
+          ],
+          [
+            "Viruses",
+            "Need host cells; DNA or RNA",
+            "HIV"
+          ],
+          [
+            "Fungi",
+            "Eukaryotes with chitin cell wall",
+            "Candida"
+          ],
+          [
+            "Protozoa",
+            "Single-celled eukaryotes",
+            "Plasmodium"
+          ],
+          [
+            "Helminths",
+            "Multicellular worms",
+            "Ascaris"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "basics",
+      "heading": "Basics",
+      "bullets": [
+        "Pathogen causes disease; commensal lives harmlessly; opportunist causes disease when defences are weak."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Agents of disease are microorganisms and parasites capable of causing infection in humans.",
+    "keyFacts": [
+      "Viruses are obligate intracellular parasites.",
+      "Fungal cell wall contains chitin."
+    ],
+    "keyTerms": [
+      "Pathogen",
+      "Commensal",
+      "Opportunist",
+      "Obligate parasite"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Bacteria are prokaryotes; fungi and protozoa are eukaryotes."
+    ],
+    "commonTraps": [
+      "Viruses are not cells."
+    ],
+    "mustRemember": [
+      "Bacteria, virus, fungus, protozoa, helminth."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

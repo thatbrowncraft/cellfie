@@ -1,0 +1,68 @@
+{
+  "id": "micro-malaria-and-sporozoa",
+  "subjectId": "microbiology",
+  "syllabusOrder": 21,
+  "title": "Parasitology: Malaria and Other Sporozoa",
+  "shortDescription": "Plasmodium species, life cycle and diagnosis.",
+  "genZNote": "Mosquito, liver, red cell — the malaria cycle in three words.",
+  "sections": [
+    {
+      "id": "malaria",
+      "heading": "Malaria",
+      "bullets": [
+        "Plasmodium vivax, P. falciparum, P. malariae, P. ovale.",
+        "Transmitted by the female Anopheles mosquito.",
+        "Life cycle: liver (exo-erythrocytic) then red cell (erythrocytic) stages."
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "heading": "Diagnosis",
+      "bullets": [
+        "Thick and thin blood films stained with Field's or Giemsa stain.",
+        "Rapid antigen tests."
+      ]
+    },
+    {
+      "id": "other-sporozoa",
+      "heading": "Other Sporozoa",
+      "bullets": [
+        "Toxoplasma, Cryptosporidium."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Malaria is a mosquito-borne sporozoan infection diagnosed mainly by blood film examination.",
+    "keyFacts": [
+      "Falciparum malaria is the most severe.",
+      "Thick film detects; thin film identifies species."
+    ],
+    "keyTerms": [
+      "Plasmodium",
+      "Anopheles",
+      "Thick film",
+      "Thin film"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Thick film for detection; thin film for species."
+    ],
+    "commonTraps": [
+      "P. falciparum can cause cerebral malaria and is a medical emergency."
+    ],
+    "mustRemember": [
+      "Mosquito, liver, red cell, film."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "micro-yersinia-brucella-bordetella-haemophilus",
+  "subjectId": "microbiology",
+  "syllabusOrder": 14,
+  "title": "Miscellaneous Bacteria: Yersinia, Brucella, Bordetella, Haemophilus",
+  "shortDescription": "Zoonotic and respiratory gram-negative bacteria (superficial).",
+  "genZNote": "Plague, brucellosis, whooping cough and influenza-bacillus.",
+  "sections": [
+    {
+      "id": "yersinia",
+      "heading": "Yersinia",
+      "bullets": [
+        "Y. pestis — plague; bipolar 'safety-pin' staining; flea-borne."
+      ]
+    },
+    {
+      "id": "brucella",
+      "heading": "Brucella",
+      "bullets": [
+        "Brucellosis (undulant fever); acquired from infected animals or unpasteurised milk."
+      ]
+    },
+    {
+      "id": "bordetella",
+      "heading": "Bordetella",
+      "bullets": [
+        "B. pertussis — whooping cough; Bordet–Gengou medium."
+      ]
+    },
+    {
+      "id": "haemophilus",
+      "heading": "Haemophilus",
+      "bullets": [
+        "H. influenzae — meningitis and respiratory infection; needs factors X and V; satellitism around Staphylococcus."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "These small gram-negative bacteria cause zoonoses and respiratory disease.",
+    "keyFacts": [
+      "Plague is transmitted by rat fleas.",
+      "Haemophilus grows on chocolate agar."
+    ],
+    "keyTerms": [
+      "Safety-pin appearance",
+      "Undulant fever",
+      "Bordet–Gengou medium",
+      "Satellitism"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "H. influenzae needs X and V factors."
+    ],
+    "commonTraps": [
+      "H. influenzae is a bacterium, not the influenza virus."
+    ],
+    "mustRemember": [
+      "Plague, brucella, pertussis, Haemophilus."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "micro-hiv-hepatitis-polio-dengue-arboviruses",
+  "subjectId": "microbiology",
+  "syllabusOrder": 18,
+  "title": "Virus: HIV, Hepatitis, Polio, Dengue and Other Arboviruses",
+  "shortDescription": "Key viral diseases and their lab diagnosis.",
+  "genZNote": "Five big names in virology.",
+  "sections": [
+    {
+      "id": "hiv",
+      "heading": "HIV",
+      "bullets": [
+        "Retrovirus infecting CD4 T cells; diagnosed by ELISA and confirmed by western blot or NAT."
+      ]
+    },
+    {
+      "id": "hepatitis-viruses",
+      "heading": "Hepatitis Viruses",
+      "bullets": [
+        "A and E faecal-oral; B, C, D bloodborne.",
+        "HBsAg is the first marker of hepatitis B infection."
+      ]
+    },
+    {
+      "id": "polio",
+      "heading": "Polio",
+      "bullets": [
+        "Enterovirus; faecal-oral; paralysis; vaccine-preventable."
+      ]
+    },
+    {
+      "id": "dengue-and-arboviruses",
+      "heading": "Dengue and Arboviruses",
+      "bullets": [
+        "Aedes-borne dengue; NS1 antigen early and IgM later.",
+        "Other arboviruses: chikungunya, Japanese encephalitis."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "These important viruses are diagnosed by serology and molecular tests and spread by blood, faecal-oral or insect routes.",
+    "keyFacts": [
+      "HBsAg indicates hepatitis B infection.",
+      "Dengue NS1 antigen is detectable in the early phase."
+    ],
+    "keyTerms": [
+      "Retrovirus",
+      "HBsAg",
+      "NS1 antigen",
+      "Arbovirus"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Hepatitis A and E are faecal-oral."
+    ],
+    "commonTraps": [
+      "Hepatitis B is not spread by casual contact."
+    ],
+    "mustRemember": [
+      "HIV CD4; HBsAg first; dengue Aedes."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

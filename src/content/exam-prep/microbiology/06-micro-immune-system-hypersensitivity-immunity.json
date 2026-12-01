@@ -1,0 +1,85 @@
+{
+  "id": "micro-immune-system-hypersensitivity-immunity",
+  "subjectId": "microbiology",
+  "syllabusOrder": 6,
+  "title": "Immune System: Hypersensitivity and Immunity",
+  "shortDescription": "Innate and adaptive immunity and the four types of hypersensitivity.",
+  "genZNote": "Immunity protects; hypersensitivity is protection gone wrong.",
+  "sections": [
+    {
+      "id": "immunity",
+      "heading": "Immunity",
+      "bullets": [
+        "Innate — skin, phagocytes, complement.",
+        "Adaptive — B cells (antibodies) and T cells.",
+        "Active (vaccine/infection) vs passive (antibody transfer)."
+      ]
+    },
+    {
+      "id": "hypersensitivity",
+      "heading": "Hypersensitivity",
+      "table": {
+        "columnHeaders": [
+          "Mechanism",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Type I",
+            "IgE-mediated, immediate",
+            "Anaphylaxis, asthma"
+          ],
+          [
+            "Type II",
+            "Antibody to cell antigens",
+            "Transfusion reaction"
+          ],
+          [
+            "Type III",
+            "Immune complexes",
+            "Serum sickness"
+          ],
+          [
+            "Type IV",
+            "T-cell mediated, delayed",
+            "Mantoux test, contact dermatitis"
+          ]
+        ]
+      }
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "The immune system defends against infection; hypersensitivity is an exaggerated or harmful immune response.",
+    "keyFacts": [
+      "Type IV is delayed and does not involve antibody.",
+      "Type I is the commonest allergy."
+    ],
+    "keyTerms": [
+      "Innate immunity",
+      "Adaptive immunity",
+      "Anaphylaxis",
+      "Hypersensitivity"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Mantoux test is type IV."
+    ],
+    "commonTraps": [
+      "Active immunity builds memory; passive does not."
+    ],
+    "mustRemember": [
+      "I immediate, II cytotoxic, III complex, IV delayed."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

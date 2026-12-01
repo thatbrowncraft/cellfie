@@ -1,0 +1,60 @@
+{
+  "id": "micro-anaerobic-bacteria-and-anaerobiosis",
+  "subjectId": "microbiology",
+  "syllabusOrder": 15,
+  "title": "Anaerobic Bacteria and Anaerobiosis",
+  "shortDescription": "How anaerobes are grown and which organisms matter clinically.",
+  "genZNote": "Oxygen is toxic to these bacteria — so they need a special home.",
+  "sections": [
+    {
+      "id": "anaerobiosis-methods",
+      "heading": "Anaerobiosis Methods",
+      "bullets": [
+        "Anaerobic jar with gas pack or catalyst.",
+        "Anaerobic chamber.",
+        "Robertson's cooked meat medium."
+      ]
+    },
+    {
+      "id": "clinical-anaerobes",
+      "heading": "Clinical Anaerobes",
+      "bullets": [
+        "Clostridium species, Bacteroides fragilis, Peptostreptococcus.",
+        "Typical in deep wounds, abscesses and gut infections."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Anaerobes grow only in the absence of oxygen and are cultured using methods that remove it.",
+    "keyFacts": [
+      "Anaerobes lack catalase and superoxide dismutase.",
+      "Foul-smelling pus suggests anaerobes."
+    ],
+    "keyTerms": [
+      "Anaerobic jar",
+      "Robertson's cooked meat medium",
+      "Bacteroides"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Gas-pack removes oxygen in an anaerobic jar."
+    ],
+    "commonTraps": [
+      "Thioglycollate broth is a different laboratory topic."
+    ],
+    "mustRemember": [
+      "Remove oxygen, grow slowly."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

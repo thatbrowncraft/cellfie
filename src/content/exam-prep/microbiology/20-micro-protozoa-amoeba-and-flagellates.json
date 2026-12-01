@@ -1,0 +1,60 @@
+{
+  "id": "micro-protozoa-amoeba-and-flagellates",
+  "subjectId": "microbiology",
+  "syllabusOrder": 20,
+  "title": "Parasitology: Protozoa — Amoeba and Flagellates",
+  "shortDescription": "Entamoeba, Giardia, Trichomonas and haemoflagellates.",
+  "genZNote": "Single-celled parasites with a variety of lifestyles.",
+  "sections": [
+    {
+      "id": "amoeba",
+      "heading": "Amoeba",
+      "bullets": [
+        "Entamoeba histolytica — amoebic dysentery and liver abscess; cyst is the infective stage."
+      ]
+    },
+    {
+      "id": "flagellates",
+      "heading": "Flagellates",
+      "bullets": [
+        "Giardia lamblia — diarrhoea; 'falling leaf' motility.",
+        "Trichomonas vaginalis — sexually transmitted.",
+        "Leishmania — kala-azar via sandfly; Trypanosoma — sleeping sickness and Chagas disease."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Amoebae and flagellates are protozoa that cause intestinal, genital and systemic disease.",
+    "keyFacts": [
+      "Cysts are the infective form of intestinal protozoa.",
+      "Leishmania is transmitted by sandflies."
+    ],
+    "keyTerms": [
+      "Entamoeba",
+      "Giardia",
+      "Trichomonas",
+      "Leishmania"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "E. histolytica trophozoite ingests red cells."
+    ],
+    "commonTraps": [
+      "Trichomonas has no cyst stage."
+    ],
+    "mustRemember": [
+      "Cyst infects; trophozoite causes disease."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

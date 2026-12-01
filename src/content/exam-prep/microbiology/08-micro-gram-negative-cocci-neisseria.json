@@ -1,0 +1,65 @@
+{
+  "id": "micro-gram-negative-cocci-neisseria",
+  "subjectId": "microbiology",
+  "syllabusOrder": 8,
+  "title": "Gram-Negative Cocci: Neisseria",
+  "shortDescription": "Neisseria gonorrhoeae and N. meningitidis.",
+  "genZNote": "Kidney-bean diplococci: gonorrhoea and meningitis.",
+  "sections": [
+    {
+      "id": "features",
+      "heading": "Features",
+      "bullets": [
+        "Gram-negative diplococci, kidney-bean shaped, oxidase-positive."
+      ]
+    },
+    {
+      "id": "species",
+      "heading": "Species",
+      "bullets": [
+        "N. gonorrhoeae — gonorrhoea; intracellular in pus cells.",
+        "N. meningitidis — meningitis and meningococcaemia."
+      ]
+    },
+    {
+      "id": "culture",
+      "heading": "Culture",
+      "bullets": [
+        "Chocolate agar; Thayer–Martin selective medium; grown in CO2."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Neisseria are fastidious gram-negative diplococci causing gonorrhoea and meningitis.",
+    "keyFacts": [
+      "Neisseria are oxidase-positive.",
+      "Meningococci ferment maltose; gonococci do not."
+    ],
+    "keyTerms": [
+      "Diplococci",
+      "Oxidase",
+      "Thayer–Martin medium"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Gonococcus: glucose only; meningococcus: glucose and maltose."
+    ],
+    "commonTraps": [
+      "Neisseria are fastidious and die quickly outside the body."
+    ],
+    "mustRemember": [
+      "Kidney-bean, oxidase-positive."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "micro-miscellaneous-viruses",
+  "subjectId": "microbiology",
+  "syllabusOrder": 19,
+  "title": "Miscellaneous Viruses (Superficial)",
+  "shortDescription": "Short overview of other medically important viruses.",
+  "genZNote": "The rest of the viral lineup.",
+  "sections": [
+    {
+      "id": "examples",
+      "heading": "Examples",
+      "bullets": [
+        "Herpes viruses — HSV, varicella zoster, CMV, EBV.",
+        "Influenza, measles, mumps, rubella.",
+        "Rabies virus — bite-transmitted, fatal encephalitis.",
+        "Adenovirus, rotavirus, SARS-CoV-2."
+      ]
+    },
+    {
+      "id": "notes",
+      "heading": "Notes",
+      "bullets": [
+        "Many are vaccine preventable.",
+        "Rabies is prevented by post-exposure prophylaxis."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Miscellaneous viruses include many common respiratory, childhood and zoonotic infections.",
+    "keyFacts": [
+      "Rabies has Negri bodies.",
+      "Rotavirus is the main cause of viral diarrhoea in children."
+    ],
+    "keyTerms": [
+      "Herpesvirus",
+      "Negri body",
+      "Rotavirus"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Negri bodies are diagnostic of rabies."
+    ],
+    "commonTraps": [
+      "MMR vaccine protects against measles, mumps and rubella only."
+    ],
+    "mustRemember": [
+      "Herpes, respiratory, childhood, zoonotic."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

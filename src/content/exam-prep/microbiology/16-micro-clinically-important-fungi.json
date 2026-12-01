@@ -1,0 +1,66 @@
+{
+  "id": "micro-clinically-important-fungi",
+  "subjectId": "microbiology",
+  "syllabusOrder": 16,
+  "title": "Clinically Important Fungi: Morphology, Classification and Laboratory Diagnosis",
+  "shortDescription": "Yeasts, moulds and dimorphic fungi and how they are diagnosed.",
+  "genZNote": "Fungi: from athlete's foot to life-threatening mycoses.",
+  "sections": [
+    {
+      "id": "morphology",
+      "heading": "Morphology",
+      "bullets": [
+        "Yeasts (Candida, Cryptococcus), moulds (Aspergillus), dimorphic fungi (Histoplasma)."
+      ]
+    },
+    {
+      "id": "classification-of-infections",
+      "heading": "Classification of Infections",
+      "bullets": [
+        "Superficial (Malassezia), cutaneous (dermatophytes), subcutaneous, systemic and opportunistic."
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "heading": "Diagnosis",
+      "bullets": [
+        "KOH mount for skin and nail scrapings.",
+        "India ink for Cryptococcus capsule.",
+        "Culture on Sabouraud dextrose agar."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Medical mycology covers pathogenic fungi, their classification and the laboratory methods used to identify them.",
+    "keyFacts": [
+      "Dermatophytes are keratin-loving fungi.",
+      "India ink shows a halo around Cryptococcus."
+    ],
+    "keyTerms": [
+      "Dermatophyte",
+      "KOH mount",
+      "Dimorphic fungus"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "KOH digests keratin to reveal hyphae."
+    ],
+    "commonTraps": [
+      "Candida is a yeast but can form pseudohyphae."
+    ],
+    "mustRemember": [
+      "KOH, India ink, Sabouraud."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

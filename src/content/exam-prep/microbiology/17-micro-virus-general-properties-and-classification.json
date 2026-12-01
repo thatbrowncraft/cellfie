@@ -1,0 +1,66 @@
+{
+  "id": "micro-virus-general-properties-and-classification",
+  "subjectId": "microbiology",
+  "syllabusOrder": 17,
+  "title": "Virus: General Properties, Classification and Laboratory Diagnosis",
+  "shortDescription": "Basic virology — structure, replication and diagnostic methods.",
+  "genZNote": "Viruses are tiny, simple and absolutely dependent on a host.",
+  "sections": [
+    {
+      "id": "properties",
+      "heading": "Properties",
+      "bullets": [
+        "Contain either DNA or RNA, a protein capsid and sometimes an envelope.",
+        "Obligate intracellular; replicate inside host cells."
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Classification",
+      "bullets": [
+        "By nucleic acid type, symmetry, envelope and host."
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "heading": "Diagnosis",
+      "bullets": [
+        "Microscopy (inclusion bodies), cell culture, antigen and antibody detection (ELISA), PCR."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Viruses are obligate intracellular agents classified by genome and structure and diagnosed by culture, serology and molecular methods.",
+    "keyFacts": [
+      "Antibiotics do not act on viruses.",
+      "PCR is a sensitive viral diagnostic tool."
+    ],
+    "keyTerms": [
+      "Capsid",
+      "Envelope",
+      "Inclusion body",
+      "Cell culture"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Virus has either DNA or RNA, never both."
+    ],
+    "commonTraps": [
+      "Viruses are not killed by antibiotics."
+    ],
+    "mustRemember": [
+      "Genome, capsid, envelope, host."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

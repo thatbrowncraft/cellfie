@@ -1,0 +1,63 @@
+{
+  "id": "micro-gram-positive-bacilli-clostridia-diphtheria",
+  "subjectId": "microbiology",
+  "syllabusOrder": 9,
+  "title": "Gram-Positive Bacilli: Clostridia and Diphtheria",
+  "shortDescription": "Clostridium species and Corynebacterium diphtheriae.",
+  "genZNote": "Spore-formers that make toxins — tetanus, botulism, gas gangrene, diphtheria.",
+  "sections": [
+    {
+      "id": "clostridia",
+      "heading": "Clostridia",
+      "bullets": [
+        "Anaerobic spore-forming bacilli.",
+        "C. tetani — tetanus (tetanospasmin).",
+        "C. botulinum — botulism.",
+        "C. perfringens — gas gangrene.",
+        "C. difficile — antibiotic-associated colitis."
+      ]
+    },
+    {
+      "id": "diphtheria",
+      "heading": "Diphtheria",
+      "bullets": [
+        "Corynebacterium diphtheriae — non-spore-forming; Chinese-letter arrangement.",
+        "Toxin causes pseudomembrane; Albert stain shows granules; Loeffler's serum slope used."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Clostridia and diphtheria bacilli are gram-positive rods whose toxins cause serious disease.",
+    "keyFacts": [
+      "Tetanus spores have a drumstick appearance.",
+      "Diphtheria toxin inhibits protein synthesis."
+    ],
+    "keyTerms": [
+      "Tetanospasmin",
+      "Pseudomembrane",
+      "Albert's stain",
+      "Loeffler's serum slope"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Drumstick spores = C. tetani."
+    ],
+    "commonTraps": [
+      "Clostridia are spore-formers; Corynebacterium is not."
+    ],
+    "mustRemember": [
+      "Toxins make the disease."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}

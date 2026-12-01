@@ -1,0 +1,62 @@
+{
+  "id": "micro-vibrio-and-pseudomonas",
+  "subjectId": "microbiology",
+  "syllabusOrder": 11,
+  "title": "Gram-Negative Bacilli: Vibrio and Pseudomonas",
+  "shortDescription": "Vibrio cholerae and Pseudomonas aeruginosa.",
+  "genZNote": "Comma-shaped cholera vs the blue-green opportunist.",
+  "sections": [
+    {
+      "id": "vibrio-cholerae",
+      "heading": "Vibrio cholerae",
+      "bullets": [
+        "Comma-shaped, motile, oxidase-positive.",
+        "Rice-water stools through cholera toxin.",
+        "Grown on TCBS agar (yellow colonies); alkaline peptone water enrichment."
+      ]
+    },
+    {
+      "id": "pseudomonas-aeruginosa",
+      "heading": "Pseudomonas aeruginosa",
+      "bullets": [
+        "Aerobic, oxidase-positive, non-lactose fermenter.",
+        "Blue-green pigment (pyocyanin) with fruity odour.",
+        "Hospital-acquired infections, burns, drug resistant."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Vibrio and Pseudomonas are oxidase-positive gram-negative rods with distinct disease patterns.",
+    "keyFacts": [
+      "Cholera toxin raises cAMP.",
+      "Pseudomonas is intrinsically resistant to many antibiotics."
+    ],
+    "keyTerms": [
+      "TCBS agar",
+      "Cholera toxin",
+      "Pyocyanin",
+      "Oxidase"
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "TCBS: V. cholerae yellow colonies."
+    ],
+    "commonTraps": [
+      "Vibrios and Pseudomonas are both oxidase-positive."
+    ],
+    "mustRemember": [
+      "Vibrio comma; Pseudomonas blue-green."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ananthanarayan and Paniker's Textbook of Microbiology",
+      "kind": "educational"
+    },
+    {
+      "name": "Jawetz Medical Microbiology",
+      "kind": "educational"
+    }
+  ]
+}
