@@ -192,6 +192,14 @@ export default defineConfig({
           if (id.includes('world-atlas') || id.includes('topojson-client')) {
             return 'geo-world-atlas'
           }
+          // Exam Prep content is bundled eagerly via import.meta.glob in
+          // core/exam-prep/registry.ts. Giving each subject folder its own
+          // chunk keeps every emitted file under Workbox's 2 MiB precache
+          // ceiling as the subject library grows, without raising it.
+          const examPrep = id.match(/\/src\/content\/exam-prep\/([^/]+)\//)
+          if (examPrep) {
+            return `exam-prep-${examPrep[1]}`
+          }
         }
       }
     }
