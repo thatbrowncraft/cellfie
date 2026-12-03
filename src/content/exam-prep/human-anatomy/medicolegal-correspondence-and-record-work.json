@@ -21,18 +21,83 @@
         "Register of specimens received and returned.",
         "Chain of custody and dated signatures."
       ]
+    },
+    {
+      "id": "correspondence-2",
+      "heading": "Correspondence",
+      "bullets": [
+        "Requests arrive from the police, courts or other authorities with details of the specimen and questions asked.",
+        "Reply in a formal, factual and precise way: describe the specimens, tests done and findings without speculation.",
+        "Reports are signed, dated and sent through proper channels.",
+        "Keep copies of all letters and acknowledgements."
+      ]
+    },
+    {
+      "id": "record-work-and-chain-of-custody",
+      "heading": "Record Work and Chain of Custody",
+      "table": {
+        "columnHeaders": [
+          "Entry"
+        ],
+        "rows": [
+          [
+            "Register of specimens received",
+            "Date, source, description, case number"
+          ],
+          [
+            "Chain-of-custody form",
+            "Names, dates and signatures at each transfer"
+          ],
+          [
+            "Examination notes",
+            "Measurements, observations and photographs"
+          ],
+          [
+            "Report register",
+            "Report number, date and recipient"
+          ],
+          [
+            "Disposal record",
+            "Return or destruction of specimens"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "legal-points",
+      "heading": "Legal Points",
+      "bullets": [
+        "Specimens must be packed, sealed and labelled to prevent tampering.",
+        "Experts may be called to court to give evidence; reports must be accurate.",
+        "Confidentiality of case details is necessary.",
+        "Follow rules about retention and return of specimens."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Chain of custody = who had the specimen, when and why.",
+        "A medico-legal report must be objective and based on findings."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Correspondence and record work document medico-legal specimens and keep a proper chain of custody.",
     "keyFacts": [
       "Accurate records protect legal validity.",
-      "Specimens must be traceable at every step."
+      "Specimens must be traceable at every step.",
+      "Specimens are sealed and signed for.",
+      "Records must be maintained for legal review."
     ],
     "keyTerms": [
       "Chain of custody",
       "Register",
       "Correspondence"
+    ],
+    "commonConfusion": [
+      "Report vs opinion.",
+      "Chain of custody vs inventory."
     ]
   },
   "examFocus": {
@@ -44,6 +109,13 @@
     ],
     "mustRemember": [
       "Record, label, sign, date."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Chain of custody",
+        "termB": "Inventory",
+        "distinction": "Chain of custody tracks each transfer of a specimen; inventory lists what is held."
+      }
     ]
   },
   "sources": [

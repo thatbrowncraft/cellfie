@@ -66,6 +66,97 @@
         "Grooves, foramina and nutrient foramen.",
         "Shaft shape (round, triangular, flattened)."
       ]
+    },
+    {
+      "id": "orientation-steps-for-any-bone",
+      "heading": "Orientation Steps for Any Bone",
+      "bullets": [
+        "Identify the bone from its overall shape, length and features.",
+        "Determine the proximal (upper) end: usually the head or larger articular end, except in the humerus and femur where the head is proximal and the tibia where the expanded condyles are proximal.",
+        "Identify the anterior surface and posterior surface by ridges and grooves.",
+        "Decide the medial and lateral sides, then right or left."
+      ]
+    },
+    {
+      "id": "detailed-identification-table",
+      "heading": "Detailed Identification Table",
+      "table": {
+        "columnHeaders": [
+          "Upper end and surface clues",
+          "Side clue"
+        ],
+        "rows": [
+          [
+            "Clavicle",
+            "S-shaped; medial end is rounded (sternal), lateral end is flat (acromial)",
+            "Conoid tubercle on the inferior surface of the lateral end; groove for subclavius below"
+          ],
+          [
+            "Scapula",
+            "Triangular flat bone with spine on the posterior surface",
+            "Glenoid cavity points laterally; coracoid process faces forward"
+          ],
+          [
+            "Humerus",
+            "Head, anatomical neck, greater and lesser tubercles, intertubercular groove",
+            "Head faces medially and backwards; greater tubercle lateral; olecranon fossa at the back of the lower end"
+          ],
+          [
+            "Radius",
+            "Disc-shaped head proximal; styloid process distal",
+            "Styloid process on lateral side; radial tuberosity medial"
+          ],
+          [
+            "Ulna",
+            "Olecranon proximal; trochlear notch",
+            "Trochlear notch faces forward; head and styloid process at distal end on the medial side"
+          ],
+          [
+            "Femur",
+            "Head, neck, greater and lesser trochanters",
+            "Head faces medially; linea aspera on the posterior surface; neck makes about 125 degrees"
+          ],
+          [
+            "Tibia",
+            "Medial and lateral condyles proximal; medial malleolus distal",
+            "Sharp anterior border; medial malleolus on medial side"
+          ],
+          [
+            "Fibula",
+            "Slender with head proximal and lateral malleolus distal",
+            "Lateral malleolus is longer and lower with a groove behind"
+          ],
+          [
+            "Ribs",
+            "Head, neck, tubercle and angle",
+            "Costal groove on the inferior border of the internal surface"
+          ],
+          [
+            "Hip bone",
+            "Ilium, ischium and pubis meeting at the acetabulum",
+            "Acetabulum faces laterally and downwards"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "general-features-to-observe",
+      "heading": "General Features to Observe",
+      "bullets": [
+        "Articular surfaces (smooth) and non-articular roughness for muscles or ligaments.",
+        "Nutrient foramen directs towards the elbow in the humerus and away from the knee in the femur ('towards the elbow I go, from the knee I flee').",
+        "Tubercles, trochanters, condyles, epicondyles, fossae, grooves and foramina.",
+        "Ossification centres and age features may also be asked."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Humerus: head to the medial side and back; Femur: head to the medial side; Tibia: medial malleolus is medial.",
+        "Ulna and radius: 'the radius is on the thumb side'.",
+        "For a rib, the head points back to the vertebral column and the shaft slopes downward and forward."
+      ]
     }
   ],
   "quickRevision": {
@@ -73,7 +164,9 @@
     "keyFacts": [
       "The head of the humerus and femur faces medially.",
       "Medial malleolus (tibia) and lateral malleolus (fibula) form the ankle.",
-      "Radius styloid is lateral; ulna olecranon is proximal."
+      "Radius styloid is lateral; ulna olecranon is proximal.",
+      "Nutrient foramen of humerus points toward the elbow.",
+      "Conoid tubercle is on the clavicle."
     ],
     "keyTerms": [
       "Side determination",
@@ -83,6 +176,10 @@
       "Malleolus",
       "Olecranon",
       "Styloid process"
+    ],
+    "commonConfusion": [
+      "Medial vs lateral malleolus.",
+      "Radius vs ulna."
     ]
   },
   "examFocus": {
@@ -95,6 +192,13 @@
     ],
     "mustRemember": [
       "Always orient the bone in anatomical position before declaring the side."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Radius",
+        "termB": "Ulna",
+        "distinction": "The radius is lateral (thumb side) with its head proximal; the ulna is medial with its olecranon proximal."
+      }
     ]
   },
   "sources": [

@@ -22,18 +22,90 @@
         "Fixation, colour restoration and final preservation are separate steps.",
         "Fluid must cover the specimen completely."
       ]
+    },
+    {
+      "id": "fixing-and-preserving-solutions",
+      "heading": "Fixing and Preserving Solutions",
+      "table": {
+        "columnHeaders": [
+          "Composition and use"
+        ],
+        "rows": [
+          [
+            "Formalin 10% (4% formaldehyde)",
+            "Standard fixing fluid; loses colour"
+          ],
+          [
+            "Kaiserling I",
+            "Formalin, potassium nitrate and potassium acetate; fixes and preserves colour"
+          ],
+          [
+            "Kaiserling II",
+            "80–95% alcohol; restores colour (oxyhaemoglobin)"
+          ],
+          [
+            "Kaiserling III",
+            "Glycerine and potassium acetate; final storage fluid"
+          ],
+          [
+            "Pulvertaft's method",
+            "Variation of Kaiserling for colour"
+          ],
+          [
+            "Glycerine and alcohol mixtures",
+            "For storing small specimens"
+          ],
+          [
+            "Wet preservative with thymol or chloral",
+            "Antifungal additives"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "steps-of-the-kaiserling-method",
+      "heading": "Steps of the Kaiserling Method",
+      "bullets": [
+        "Fixation in Kaiserling I for 1–7 days depending on thickness (in the dark).",
+        "Wash in water briefly and place in 80–95% alcohol for colour restoration (watch the colour return, usually 1–2 hours).",
+        "Place in Kaiserling III for permanent storage and mounting.",
+        "Seal the jar to avoid evaporation."
+      ]
+    },
+    {
+      "id": "preparation-of-solutions",
+      "heading": "Preparation of Solutions",
+      "bullets": [
+        "Prepare by dissolving the salts in water first and then adding formalin.",
+        "Filter and store in dark bottles.",
+        "Replace the fluid when it becomes cloudy or discoloured."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Kaiserling I fixes; II restores colour; III preserves.",
+        "Formalin alone causes loss of natural colour; the alcohol step restores it."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Museum solutions and methods preserve the structure and, where possible, the colour of specimens.",
     "keyFacts": [
       "Formalin fixes but fades colour.",
-      "Kaiserling methods restore colour."
+      "Kaiserling methods restore colour.",
+      "Kaiserling II uses alcohol for colour restoration.",
+      "Kaiserling III stores specimens in glycerine."
     ],
     "keyTerms": [
       "Formalin",
       "Kaiserling",
       "Mounting fluid"
+    ],
+    "commonConfusion": [
+      "Fixing fluid vs mounting fluid.",
+      "Kaiserling I vs II vs III."
     ]
   },
   "examFocus": {
@@ -45,6 +117,13 @@
     ],
     "mustRemember": [
       "Fix, restore colour, preserve in suitable fluid."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Kaiserling I",
+        "termB": "Kaiserling III",
+        "distinction": "Kaiserling I fixes and preserves colour initially; Kaiserling III is the final storage and mounting fluid."
+      }
     ]
   },
   "sources": [

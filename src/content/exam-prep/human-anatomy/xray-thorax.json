@@ -23,6 +23,113 @@
         "Costophrenic angles — sharp in a normal film; blunting suggests pleural fluid.",
         "Cardiothoracic ratio — heart width should be under half the chest width."
       ]
+    },
+    {
+      "id": "systematic-approach-abcde",
+      "heading": "Systematic Approach (ABCDE)",
+      "bullets": [
+        "Airway: trachea central, carina, main bronchi.",
+        "Breathing: lung fields for symmetry, opacities and the pleural spaces.",
+        "Circulation: heart size (cardiothoracic ratio below 50%), borders (right: SVC, right atrium; left: aortic knuckle, pulmonary trunk, left ventricle) and mediastinum.",
+        "Diaphragm: both domes and costophrenic angles; free air under the diaphragm.",
+        "Everything else: ribs, clavicles, soft tissues, lines and tubes."
+      ]
+    },
+    {
+      "id": "normal-structures-seen",
+      "heading": "Normal Structures Seen",
+      "table": {
+        "columnHeaders": [
+          "Where"
+        ],
+        "rows": [
+          [
+            "Trachea",
+            "Midline air column above the carina at T4–T5"
+          ],
+          [
+            "Right heart border",
+            "Right atrium"
+          ],
+          [
+            "Left heart border",
+            "Left ventricle; left atrial appendage; pulmonary trunk; aortic knuckle (aortic arch)"
+          ],
+          [
+            "Hila",
+            "Pulmonary arteries and veins; left hilum slightly higher than the right"
+          ],
+          [
+            "Diaphragm",
+            "Right dome higher than left (liver); gastric air bubble under the left dome"
+          ],
+          [
+            "Costophrenic angles",
+            "Sharp in normal"
+          ],
+          [
+            "Ribs",
+            "Posterior ribs are more horizontal; anterior ribs slope downwards"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "common-abnormalities",
+      "heading": "Common Abnormalities",
+      "table": {
+        "columnHeaders": [
+          "Appearance"
+        ],
+        "rows": [
+          [
+            "Pneumonia (consolidation)",
+            "Air bronchograms and patchy or lobar opacity"
+          ],
+          [
+            "Pleural effusion",
+            "Blunted costophrenic angle with meniscus sign"
+          ],
+          [
+            "Pneumothorax",
+            "Visible pleural line with absent lung markings beyond it"
+          ],
+          [
+            "Cardiomegaly",
+            "Cardiothoracic ratio above 50%"
+          ],
+          [
+            "Tuberculosis",
+            "Upper zone cavities and fibrosis"
+          ],
+          [
+            "Collapse",
+            "Volume loss with shift of the trachea toward the lesion"
+          ],
+          [
+            "Tension pneumothorax",
+            "Mediastinal shift away from the affected side"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "technical-points",
+      "heading": "Technical Points",
+      "bullets": [
+        "PA (posterior-anterior) view in erect position at full inspiration is the standard; AP views magnify the heart.",
+        "Adequate inspiration shows 5–6 anterior ribs or 9–10 posterior ribs above the diaphragm.",
+        "Lateral view localises lesions; rotation is checked by comparing the clavicle heads and the spinous processes."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Normal cardiothoracic ratio is below 0.5 on a PA film.",
+        "Right dome of the diaphragm is higher than the left.",
+        "Radio-opaque (white): bone, calcification, metal; radiolucent (black): air in lungs."
+      ]
     }
   ],
   "quickRevision": {
@@ -30,7 +137,9 @@
     "keyFacts": [
       "Right dome of diaphragm is higher because of the liver.",
       "Normal cardiothoracic ratio is less than 50% on a PA film.",
-      "Air in the lungs appears black."
+      "Air in the lungs appears black.",
+      "Heart size is assessed on a PA view.",
+      "Costophrenic angle blunting suggests pleural effusion."
     ],
     "keyTerms": [
       "PA view",
@@ -38,6 +147,10 @@
       "Cardiothoracic ratio",
       "Hilum",
       "Mediastinum"
+    ],
+    "commonConfusion": [
+      "PA vs AP chest films.",
+      "Consolidation vs collapse."
     ]
   },
   "examFocus": {
@@ -50,6 +163,13 @@
     ],
     "mustRemember": [
       "PA chest film: heart, lungs, ribs, diaphragm, angles."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Pneumothorax",
+        "termB": "Pleural effusion",
+        "distinction": "Pneumothorax is air in the pleural space with absent lung markings; effusion is fluid causing a dense opacity with a meniscus."
+      }
     ]
   },
   "sources": [

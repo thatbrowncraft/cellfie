@@ -22,18 +22,94 @@
         "Dust-free cases, safe flooring and fire safety.",
         "Regular inspection of fluid levels and seals."
       ]
+    },
+    {
+      "id": "planning-a-museum",
+      "heading": "Planning a Museum",
+      "table": {
+        "columnHeaders": [
+          "Considerations"
+        ],
+        "rows": [
+          [
+            "Purpose",
+            "Teaching, research and public education"
+          ],
+          [
+            "Space",
+            "Galleries by system, store room, preparation room and office"
+          ],
+          [
+            "Lighting",
+            "Diffuse, non-UV lighting; avoid direct sun"
+          ],
+          [
+            "Ventilation",
+            "Fume extraction for formalin"
+          ],
+          [
+            "Safety",
+            "Fire safety, non-slip floors, security and emergency exits"
+          ],
+          [
+            "Furniture",
+            "Glass cabinets, shelves and stands of correct height"
+          ],
+          [
+            "Budget and staffing",
+            "Technician, curator, maintenance cost"
+          ],
+          [
+            "Expansion",
+            "Provision for future specimens"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "arrangement-and-maintenance-2",
+      "heading": "Arrangement and Maintenance",
+      "bullets": [
+        "Group by system and region with adequate spacing.",
+        "Inspect fluid levels and seals regularly; top up evaporated fluid.",
+        "Clean glass and dust shelves; control temperature and humidity.",
+        "Have a record of repairs and replacements.",
+        "Provide signage and an entry register for visitors."
+      ]
+    },
+    {
+      "id": "preparation-room",
+      "heading": "Preparation Room",
+      "bullets": [
+        "Contains sinks, fume hood, instruments, work tables, chemicals and storage.",
+        "Waste disposal as per biomedical waste rules."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "A museum must be safe, accessible and well documented.",
+        "Avoid direct sun and heat for wet specimens."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Museum planning is designing space, display and upkeep so specimens stay safe and useful.",
     "keyFacts": [
       "Good lighting without direct sun.",
-      "Periodic inspection prevents loss of specimens."
+      "Periodic inspection prevents loss of specimens.",
+      "Provide space for expansion.",
+      "Ventilation reduces formalin exposure."
     ],
     "keyTerms": [
       "Display",
       "Ventilation",
       "Maintenance"
+    ],
+    "commonConfusion": [
+      "Museum vs dissection hall.",
+      "Preparation room vs gallery."
     ]
   },
   "examFocus": {
@@ -45,6 +121,13 @@
     ],
     "mustRemember": [
       "Plan, display, maintain."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Gallery",
+        "termB": "Preparation room",
+        "distinction": "The gallery displays specimens to students; the preparation room is where specimens are processed."
+      }
     ]
   },
   "sources": [

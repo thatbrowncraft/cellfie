@@ -24,18 +24,107 @@
         "Traceability and legal safety.",
         "Quality review and troubleshooting of past cases."
       ]
+    },
+    {
+      "id": "contents-of-the-embalming-register",
+      "heading": "Contents of the Embalming Register",
+      "table": {
+        "columnHeaders": [
+          "Entry"
+        ],
+        "rows": [
+          [
+            "Body number or accession number",
+            "Unique identification"
+          ],
+          [
+            "Date and time of death and receipt",
+            "Medico-legal record"
+          ],
+          [
+            "Name, age, sex, cause of death",
+            "From the death certificate"
+          ],
+          [
+            "Weight and condition",
+            "Pre-embalming assessment"
+          ],
+          [
+            "Site of injection",
+            "Femoral, carotid"
+          ],
+          [
+            "Fluid composition and index",
+            "Formula used"
+          ],
+          [
+            "Volume injected",
+            "In litres"
+          ],
+          [
+            "Pressure and duration",
+            "Technical record"
+          ],
+          [
+            "Complications and remedies",
+            "For quality review"
+          ],
+          [
+            "Embalmer's name and signature",
+            "Accountability"
+          ],
+          [
+            "Final disposal details",
+            "Cremation or burial date and place"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "why-records-are-kept",
+      "heading": "Why Records Are Kept",
+      "bullets": [
+        "Traceability and legal accountability.",
+        "Teaching and audit: compare results with fluid and technique.",
+        "Research use of body data with consent.",
+        "Evidence in case of disputes or inspections."
+      ]
+    },
+    {
+      "id": "maintenance-of-records",
+      "heading": "Maintenance of Records",
+      "bullets": [
+        "Use bound registers or a digital database with backup.",
+        "Make entries in ink and avoid overwriting; initial corrections.",
+        "Retain records for the period required by law (often many years).",
+        "Restrict access to protect confidentiality."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Each body must be linked to its consent form and embalming record.",
+        "If it is not recorded, it cannot be verified."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Embalming records document who was embalmed, how, when and with what.",
     "keyFacts": [
       "Each body gets a unique number.",
-      "Records link the body to consent papers."
+      "Records link the body to consent papers.",
+      "Embalming records include fluid volume and site.",
+      "Records support legal traceability."
     ],
     "keyTerms": [
       "Accession number",
       "Record register",
       "Traceability"
+    ],
+    "commonConfusion": [
+      "Register vs consent form.",
+      "Accession number vs name."
     ]
   },
   "examFocus": {
@@ -47,6 +136,13 @@
     ],
     "mustRemember": [
       "Number, date, fluid, site, embalmer, remarks."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Embalming register",
+        "termB": "Consent form",
+        "distinction": "The register records the procedure; the consent form documents the donor's wish."
+      }
     ]
   },
   "sources": [

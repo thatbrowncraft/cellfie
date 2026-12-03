@@ -29,19 +29,106 @@
         "Species differences in skull, teeth and limb bones.",
         "Race features seen in skull and facial bones."
       ]
+    },
+    {
+      "id": "estimation-of-age",
+      "heading": "Estimation of Age",
+      "table": {
+        "columnHeaders": [
+          "Method"
+        ],
+        "rows": [
+          [
+            "Fetal and infant",
+            "Ossification centres; crown–rump length; teeth eruption"
+          ],
+          [
+            "Childhood and adolescence",
+            "Appearance and fusion of epiphyses; dental eruption (permanent teeth by about 12–13 years, third molar at 17–25)"
+          ],
+          [
+            "Young adult",
+            "Fusion of epiphyses complete by about 25 years; medial end of clavicle last (about 25–30)"
+          ],
+          [
+            "Adults",
+            "Closure of cranial sutures, changes in the pubic symphysis face, rib ends, auricular surface, tooth wear"
+          ],
+          [
+            "Elderly",
+            "Osteoporosis, degenerative changes, loss of teeth"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "estimation-of-sex",
+      "heading": "Estimation of Sex",
+      "table": {
+        "columnHeaders": [
+          "Male",
+          "Female"
+        ],
+        "rows": [
+          [
+            "Pelvis",
+            "Narrow, heart-shaped inlet; subpubic angle about 70–80 degrees",
+            "Wide, rounded inlet; subpubic angle above 90 degrees; wide greater sciatic notch"
+          ],
+          [
+            "Skull",
+            "Heavier, larger mastoids, prominent brow ridges and external occipital protuberance",
+            "Smoother, rounder, sharper orbital margins"
+          ],
+          [
+            "Long bones",
+            "Longer and thicker with large joint surfaces",
+            "Shorter and more slender"
+          ],
+          [
+            "Sternum",
+            "Longer; body more than twice the manubrium",
+            "Shorter"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "species-and-race-2",
+      "heading": "Species and Race",
+      "bullets": [
+        "Species: human vs animal bones differ in size, skull shape, tooth pattern, bone structure and microscopy; microscopic features (Haversian systems) and precipitin tests on blood help.",
+        "Race (ancestry) estimates use skull and facial features, tooth shape and some measurements; accuracy is limited and conclusions are probabilistic.",
+        "Stature is estimated from long bone length using regression formulae (for example Pearson, Trotter and Gleser)."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Pelvis is the most reliable bone for sex determination; skull is second.",
+        "Age from epiphyseal fusion is best up to 25 years; teeth are useful in children.",
+        "Medico-legal reports must state ranges and not a single exact value."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Identification is estimating age, sex, species and race from bones and teeth.",
     "keyFacts": [
       "Pelvis is the most reliable bone for sex determination.",
-      "Epiphyseal fusion helps estimate age in the young."
+      "Epiphyseal fusion helps estimate age in the young.",
+      "Pelvis is the most reliable sex indicator.",
+      "Epiphyseal fusion completes by about 25 years."
     ],
     "keyTerms": [
       "Epiphyseal fusion",
       "Pelvic outlet",
       "Species",
       "Ossification"
+    ],
+    "commonConfusion": [
+      "Primary vs secondary ossification centres.",
+      "Male vs female pelvis."
     ]
   },
   "examFocus": {
@@ -53,6 +140,13 @@
     ],
     "mustRemember": [
       "Age: fusion; sex: pelvis; species: teeth and skull."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Male pelvis",
+        "termB": "Female pelvis",
+        "distinction": "The male pelvis has a narrow heart-shaped inlet and a narrow subpubic angle; the female pelvis is wider with a rounded inlet and wide subpubic angle."
+      }
     ]
   },
   "sources": [

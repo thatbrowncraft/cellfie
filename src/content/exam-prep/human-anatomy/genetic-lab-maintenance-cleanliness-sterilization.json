@@ -23,18 +23,91 @@
         "Sterilize glassware and tools by autoclave or hot-air oven.",
         "UV light for decontamination of work areas."
       ]
+    },
+    {
+      "id": "contamination-control-in-genetic-work",
+      "heading": "Contamination Control in Genetic Work",
+      "bullets": [
+        "Genetic techniques such as PCR amplify even a single DNA molecule, so contamination gives false results.",
+        "Separate areas (zones) for reagent preparation, sample preparation and amplification or post-PCR analysis.",
+        "One-way flow of samples and personnel; dedicated lab coats and equipment for each area.",
+        "Use filter tips, sterile consumables, and aliquoted reagents; run negative controls."
+      ]
+    },
+    {
+      "id": "cleaning-and-decontamination",
+      "heading": "Cleaning and Decontamination",
+      "table": {
+        "columnHeaders": [
+          "Method"
+        ],
+        "rows": [
+          [
+            "Daily cleaning",
+            "Wipe benches with 70% ethanol, then 10% bleach (sodium hypochlorite) or DNA-removing solution"
+          ],
+          [
+            "UV irradiation",
+            "Decontaminates hoods and surfaces"
+          ],
+          [
+            "Fumigation",
+            "Periodic room fumigation (formaldehyde or hydrogen peroxide vapour) after proper sealing"
+          ],
+          [
+            "Autoclaving",
+            "121 °C for 15–20 minutes for glassware, tips and media"
+          ],
+          [
+            "Dry heat",
+            "Hot-air oven at 160–180 °C for glassware and instruments"
+          ],
+          [
+            "Filtration",
+            "0.22 micrometre filters for heat-sensitive solutions"
+          ],
+          [
+            "Waste disposal",
+            "Biomedical waste rules"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "good-laboratory-practice",
+      "heading": "Good Laboratory Practice",
+      "bullets": [
+        "Wear gloves and change them frequently; do not wear lab coats outside.",
+        "Restrict access and keep records of cleaning and maintenance.",
+        "Calibrate pipettes, centrifuges and thermal cyclers regularly.",
+        "Store reagents at the correct temperature and label with dates."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Pre-PCR and post-PCR areas must be physically separate.",
+        "Autoclave = moist heat at 121 °C; hot-air oven = dry heat at 160 °C for 2 hours."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Genetic lab maintenance is the set of cleaning, fumigation and sterilization routines that prevent contamination.",
     "keyFacts": [
       "Contamination is the main source of error in genetic work.",
-      "Separate work areas prevent carry-over."
+      "Separate work areas prevent carry-over.",
+      "Autoclave: 121 °C for 15–20 minutes.",
+      "UV light decontaminates work surfaces."
     ],
     "keyTerms": [
       "Fumigation",
       "Sterilization",
       "UV decontamination"
+    ],
+    "commonConfusion": [
+      "Disinfection vs sterilisation.",
+      "Pre-PCR vs post-PCR room."
     ]
   },
   "examFocus": {
@@ -46,6 +119,13 @@
     ],
     "mustRemember": [
       "Clean, fumigate, sterilize, separate."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Fumigation",
+        "termB": "Autoclaving",
+        "distinction": "Fumigation decontaminates rooms with vapour; autoclaving sterilises objects with steam under pressure."
+      }
     ]
   },
   "sources": [

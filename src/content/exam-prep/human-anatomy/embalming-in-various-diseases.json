@@ -22,19 +22,92 @@
       "bullets": [
         "Gloves, gown, mask, eye protection and safe sharps disposal."
       ]
+    },
+    {
+      "id": "adjustments-for-specific-conditions",
+      "heading": "Adjustments for Specific Conditions",
+      "table": {
+        "columnHeaders": [
+          "Technique and precautions"
+        ],
+        "rows": [
+          [
+            "Oedema, ascites",
+            "Use high-index fluid, extra drainage and cavity aspiration; dilution reduces preservation"
+          ],
+          [
+            "Jaundice",
+            "Use fluids with special dyes or bleaching agents; avoid over-fixing"
+          ],
+          [
+            "Decomposed bodies",
+            "High-index fluid, slow injection, hypodermic treatment and cavity treatment"
+          ],
+          [
+            "Septicaemia and gas gangrene",
+            "Strong disinfecting fluid and local injection"
+          ],
+          [
+            "Cancer and cachexia",
+            "Lower volume; delicate vessels"
+          ],
+          [
+            "Diabetes",
+            "Possible rapid decomposition; use stronger solution"
+          ],
+          [
+            "Burns",
+            "Hypodermic and surface treatment"
+          ],
+          [
+            "Infectious diseases (TB, hepatitis B and C, HIV)",
+            "Universal precautions, minimise aerosol and sharps injury, thorough disinfection"
+          ],
+          [
+            "Obese bodies",
+            "More fluid and longer time"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "safety-rules-for-infectious-cases",
+      "heading": "Safety Rules for Infectious Cases",
+      "bullets": [
+        "Treat every body as infectious.",
+        "Wear double gloves, apron, mask, eye protection and boots.",
+        "Avoid sharps; never recap needles.",
+        "Disinfect surfaces with 1% sodium hypochlorite.",
+        "Dispose of waste as biohazard; vaccinate staff against hepatitis B."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Oedema dilutes the fluid, so increase fluid strength.",
+        "In decomposition, increase strength and add hypodermic injection.",
+        "Standard precautions apply to every body regardless of known disease."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Disease-specific embalming adjusts fluid strength and technique to the condition of the body.",
     "keyFacts": [
       "Oedema dilutes fluid, so a stronger mixture is used.",
-      "Infection control is vital to prevent staff exposure."
+      "Infection control is vital to prevent staff exposure.",
+      "Hepatitis B vaccination is recommended for staff.",
+      "Oedematous bodies need stronger fluid."
     ],
     "keyTerms": [
       "Oedema",
       "Jaundice",
       "Disinfection",
       "Universal precautions"
+    ],
+    "commonConfusion": [
+      "High-index vs low-index fluid.",
+      "Jaundice vs decomposition discolouration."
     ]
   },
   "examFocus": {
@@ -46,6 +119,13 @@
     ],
     "mustRemember": [
       "Assess disease first, then adjust fluid and precautions."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Oedema",
+        "termB": "Dehydration",
+        "distinction": "In oedema extra fluid dilutes embalming fluid; in dehydrated bodies less fluid is needed but tissues absorb it avidly."
+      }
     ]
   },
   "sources": [

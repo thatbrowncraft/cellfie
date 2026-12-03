@@ -22,18 +22,88 @@
         "Visits help students link theory and specimens.",
         "Plan guided sessions with a checklist."
       ]
+    },
+    {
+      "id": "labelling-specimens",
+      "heading": "Labelling Specimens",
+      "bullets": [
+        "Label the jar with the specimen number, name, system and a brief description.",
+        "Use waterproof, fade-resistant labels (printed on plastic or engraved) on the outside; internal labels should be of inert material.",
+        "Add additional teaching notes (clinical relevance) on card holders.",
+        "Keep font large and legible; use both English and local language if appropriate."
+      ]
+    },
+    {
+      "id": "catalogue-preparation",
+      "heading": "Catalogue Preparation",
+      "table": {
+        "columnHeaders": [
+          "Details"
+        ],
+        "rows": [
+          [
+            "Specimen number",
+            "Unique number matched with the label"
+          ],
+          [
+            "Name and description",
+            "Of the organ and its features"
+          ],
+          [
+            "Source and date",
+            "Donor or acquisition details"
+          ],
+          [
+            "Method of preservation",
+            "Fixative, mounting fluid"
+          ],
+          [
+            "Location",
+            "Cabinet and shelf number"
+          ],
+          [
+            "Condition and maintenance",
+            "Date of last refill or repair"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "organising-a-museum-visit",
+      "heading": "Organising a Museum Visit",
+      "bullets": [
+        "Plan the visit with the teacher: objectives, groups and time.",
+        "Give students a worksheet or checklist for identification.",
+        "Maintain discipline: no touching, no photography unless allowed.",
+        "Follow up with a discussion or test.",
+        "Provide guides and explanatory notes."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Catalogue = inventory + description + location.",
+        "Museum visits link theory with real specimens and increase retention."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Labelling and cataloguing make each specimen identifiable and traceable; visits turn the museum into a learning tool.",
     "keyFacts": [
       "Every specimen should match a catalogue entry.",
-      "Waterproof labels are essential."
+      "Waterproof labels are essential.",
+      "Catalogue records number, name, source and location.",
+      "Labels must be waterproof."
     ],
     "keyTerms": [
       "Catalogue",
       "Label",
       "Accession number"
+    ],
+    "commonConfusion": [
+      "Label vs catalogue.",
+      "Accession number vs specimen name."
     ]
   },
   "examFocus": {
@@ -45,6 +115,13 @@
     ],
     "mustRemember": [
       "Label it, catalogue it, use it."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Label",
+        "termB": "Catalogue",
+        "distinction": "A label identifies a single specimen; a catalogue is the complete record of all specimens."
+      }
     ]
   },
   "sources": [

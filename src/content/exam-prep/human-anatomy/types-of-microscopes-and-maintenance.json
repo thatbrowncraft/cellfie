@@ -50,6 +50,90 @@
         "Lower the stage, turn the light down and cover the microscope after use.",
         "Carry with two hands; store in a dust-free, dry place."
       ]
+    },
+    {
+      "id": "compound-light-microscope-parts-and-use",
+      "heading": "Compound Light Microscope Parts and Use",
+      "bullets": [
+        "Eyepiece (usually 10×) and objectives (4×, 10×, 40×, 100× oil immersion) on a revolving nosepiece; total magnification = eyepiece × objective.",
+        "Stage with mechanical stage, condenser with iris diaphragm, light source and coarse and fine focus.",
+        "Resolving power = 0.61 λ / numerical aperture; typical limit about 0.2 micrometres.",
+        "Oil immersion lens uses cedar wood or synthetic oil (refractive index 1.52) to improve resolution.",
+        "Köhler illumination provides even light."
+      ]
+    },
+    {
+      "id": "specialised-microscopes",
+      "heading": "Specialised Microscopes",
+      "table": {
+        "columnHeaders": [
+          "Principle and use"
+        ],
+        "rows": [
+          [
+            "Dark-field",
+            "Hollow cone of light; objects shine on dark background; unstained live spirochaetes (Treponema)"
+          ],
+          [
+            "Phase contrast",
+            "Converts phase differences into intensity; live unstained cells and tissue culture"
+          ],
+          [
+            "Fluorescence",
+            "UV or blue light excites fluorochromes; immunofluorescence, auramine stain for TB"
+          ],
+          [
+            "Polarising",
+            "Birefringent crystals and fibres; urate and amyloid (Congo red)"
+          ],
+          [
+            "Confocal",
+            "Optical sections of thick specimens"
+          ],
+          [
+            "Transmission electron microscope",
+            "Electron beam through ultrathin sections; magnification up to 1,000,000×; ultrastructure"
+          ],
+          [
+            "Scanning electron microscope",
+            "Surface topography in three dimensions"
+          ],
+          [
+            "Stereo (dissecting) microscope",
+            "Low-power 3D view of larger specimens"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "daily-care-and-maintenance",
+      "heading": "Daily Care and Maintenance",
+      "bullets": [
+        "Carry with both hands (one on the arm, one under the base).",
+        "Start with the lowest power objective and move up.",
+        "Clean lenses with lens paper (dry or with lens cleaner); clean oil from the 100× objective after use and never use alcohol on mounted lenses excessively.",
+        "Turn off the light, lower the stage, and cover with a dust cover after use.",
+        "Store in a dry, clean room; use silica gel to prevent fungus growth in humid climates.",
+        "Keep a log and arrange annual servicing."
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "bullets": [
+        "Dark field: adjust the diaphragm or bulb; blurry image: dirty lens or too little oil.",
+        "Uneven illumination: centre the condenser.",
+        "Image not in focus on high power: slide upside-down or coverslip too thick."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Dark-field is used for Treponema pallidum; fluorescence for auramine-stained TB.",
+        "Electron microscope: TEM shows internal structure, SEM the surface.",
+        "Resolution is more important than magnification."
+      ]
     }
   ],
   "quickRevision": {
@@ -57,7 +141,9 @@
     "keyFacts": [
       "Compound microscope total magnification = objective × eyepiece.",
       "Electron microscopes give far higher resolution than light microscopes.",
-      "Oil immersion uses the 100× objective."
+      "Oil immersion uses the 100× objective.",
+      "Oil immersion objective: 100×.",
+      "Dark-field microscopy shows spirochaetes."
     ],
     "keyTerms": [
       "Compound microscope",
@@ -65,6 +151,10 @@
       "Fluorescence",
       "Electron microscope",
       "Oil immersion"
+    ],
+    "commonConfusion": [
+      "Magnification vs resolution.",
+      "TEM vs SEM."
     ]
   },
   "examFocus": {
@@ -76,6 +166,13 @@
     ],
     "mustRemember": [
       "Right microscope, clean lens, covered after use."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Magnification",
+        "termB": "Resolution",
+        "distinction": "Magnification enlarges the image; resolution is the ability to distinguish two close points as separate."
+      }
     ]
   },
   "sources": [

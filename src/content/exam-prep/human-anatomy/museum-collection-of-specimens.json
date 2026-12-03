@@ -23,18 +23,98 @@
         "Wash, trim and fix before further treatment.",
         "Record origin and details."
       ]
+    },
+    {
+      "id": "types-of-museum-specimens",
+      "heading": "Types of Museum Specimens",
+      "table": {
+        "columnHeaders": [
+          "Examples and preservation"
+        ],
+        "rows": [
+          [
+            "Wet specimens",
+            "Organs or parts kept in fluid in jars"
+          ],
+          [
+            "Dry specimens",
+            "Bones, skulls, articulated skeletons"
+          ],
+          [
+            "Plastinated specimens",
+            "Tissue impregnated with polymer; dry, odourless, durable"
+          ],
+          [
+            "Casts and models",
+            "Plaster or plastic casts, models of organs"
+          ],
+          [
+            "Dissections and prosections",
+            "Prepared dissections of regions"
+          ],
+          [
+            "Histological slides",
+            "Microscopic collections"
+          ],
+          [
+            "Radiographs and charts",
+            "Teaching aids"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sources-and-selection",
+      "heading": "Sources and Selection",
+      "bullets": [
+        "Dissection hall specimens (normal and variations), post-mortem and surgical specimens (with ethical permission), animal specimens for comparison.",
+        "Choose specimens with clear teaching value: normal anatomy, important variations and pathological conditions.",
+        "Prefer fresh and well-preserved material; avoid damaged specimens."
+      ]
+    },
+    {
+      "id": "initial-handling",
+      "heading": "Initial Handling",
+      "bullets": [
+        "Wash gently under running water to remove blood and debris.",
+        "Trim excess tissue; keep structures intact.",
+        "Fix promptly in 10% formalin for 3–7 days depending on size.",
+        "Label with a temporary number and record source and date."
+      ]
+    },
+    {
+      "id": "documentation",
+      "heading": "Documentation",
+      "bullets": [
+        "Each specimen must have a catalogue entry: number, name, source, date, preservation method and description.",
+        "Photographs of the specimen before and after preparation help in teaching."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Good specimen + good fixation = good museum piece.",
+        "Ethical permission is required for human specimens."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Collection of specimens is obtaining and preparing material that is worth preserving in the museum.",
     "keyFacts": [
       "Selection depends on teaching value.",
-      "Fixation comes before mounting."
+      "Fixation comes before mounting.",
+      "Plastination keeps specimens dry and durable.",
+      "Specimens are fixed before mounting."
     ],
     "keyTerms": [
       "Specimen",
       "Fixation",
       "Teaching value"
+    ],
+    "commonConfusion": [
+      "Wet vs dry specimens.",
+      "Prosection vs dissection."
     ]
   },
   "examFocus": {
@@ -46,6 +126,13 @@
     ],
     "mustRemember": [
       "Collect, wash, fix, record."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Prosection",
+        "termB": "Dissection",
+        "distinction": "A prosection is prepared in advance by an expert for demonstration; a dissection is done by the student."
+      }
     ]
   },
   "sources": [

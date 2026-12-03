@@ -22,6 +22,89 @@
         "Collection → fixation → processing → embedding → sectioning → staining → mounting.",
         "Each step preserves structure and makes it visible."
       ]
+    },
+    {
+      "id": "scope-and-importance",
+      "heading": "Scope and Importance",
+      "body": "Histology (microscopic anatomy) bridges gross anatomy and cell biology by showing how cells are arranged in tissues and organs. It is the basis of pathology because disease usually changes the normal microscopic structure. Histological study uses thin sections of tissue (usually 3–5 micrometres), because light cannot pass through thick tissue. Since living tissue is mostly transparent and colourless, the sections are stained to provide contrast. The study of tissue structure and function in health is called normal histology; study in disease is histopathology."
+    },
+    {
+      "id": "steps-of-routine-paraffin-technique",
+      "heading": "Steps of Routine Paraffin Technique",
+      "table": {
+        "columnHeaders": [
+          "Purpose"
+        ],
+        "rows": [
+          [
+            "1. Collection",
+            "Obtain a representative tissue sample promptly"
+          ],
+          [
+            "2. Fixation",
+            "Stop autolysis and bacterial decay and preserve structure; 10% neutral buffered formalin"
+          ],
+          [
+            "3. Dehydration",
+            "Remove water using graded alcohols"
+          ],
+          [
+            "4. Clearing",
+            "Replace alcohol with xylene so that wax can enter"
+          ],
+          [
+            "5. Infiltration (impregnation)",
+            "Tissue penetrated with molten paraffin wax"
+          ],
+          [
+            "6. Embedding",
+            "Orientation and casting into a block"
+          ],
+          [
+            "7. Sectioning",
+            "Cut thin sections with a microtome"
+          ],
+          [
+            "8. Staining",
+            "Contrast with haematoxylin and eosin or special stains"
+          ],
+          [
+            "9. Mounting",
+            "Coverslip with DPX or another mountant"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "other-techniques",
+      "heading": "Other Techniques",
+      "bullets": [
+        "Frozen sections for rapid diagnosis and for lipids.",
+        "Histochemistry: demonstrates chemical components (for example PAS for glycogen).",
+        "Immunohistochemistry: uses labelled antibodies to detect specific antigens.",
+        "Electron microscopy: ultrastructure of cells.",
+        "Autoradiography and in situ hybridisation for special studies."
+      ]
+    },
+    {
+      "id": "artefacts-to-avoid",
+      "heading": "Artefacts to Avoid",
+      "bullets": [
+        "Shrinkage and tissue folding.",
+        "Knife marks and chatter.",
+        "Air bubbles under the coverslip.",
+        "Stain precipitate and floaters (tissue contamination from another case).",
+        "Crush artefact from rough handling."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Standard stain: H&E; sections 3–5 micrometres thick.",
+        "Fixation is the most important step: poor fixation cannot be corrected later.",
+        "Order: fix, dehydrate, clear, infiltrate, embed, cut, stain, mount."
+      ]
     }
   ],
   "quickRevision": {
@@ -29,7 +112,9 @@
     "keyFacts": [
       "Routine sections are cut at about 3–5 micrometres.",
       "Fixation prevents autolysis and putrefaction.",
-      "Haematoxylin and eosin (H&E) is the routine stain."
+      "Haematoxylin and eosin (H&E) is the routine stain.",
+      "Routine fixative: 10% neutral buffered formalin.",
+      "Paraffin sections are 3–5 micrometres thick."
     ],
     "keyTerms": [
       "Histology",
@@ -37,6 +122,10 @@
       "Section",
       "Autolysis",
       "H&E"
+    ],
+    "commonConfusion": [
+      "Histology vs histopathology.",
+      "Fixation vs processing."
     ]
   },
   "examFocus": {
@@ -48,6 +137,13 @@
     ],
     "mustRemember": [
       "Collect, fix, process, embed, section, stain, mount."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Clearing",
+        "termB": "Dehydration",
+        "distinction": "Dehydration removes water; clearing removes the dehydrating agent and makes tissue wax-miscible."
+      }
     ]
   },
   "sources": [

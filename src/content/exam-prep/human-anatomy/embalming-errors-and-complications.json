@@ -26,6 +26,80 @@
         "Check body condition before starting.",
         "Store properly after embalming."
       ]
+    },
+    {
+      "id": "common-errors-and-their-causes",
+      "heading": "Common Errors and Their Causes",
+      "table": {
+        "columnHeaders": [
+          "Prevention"
+        ],
+        "rows": [
+          [
+            "Poor distribution",
+            "Vascular clots or atherosclerosis; massage, use pump at proper pressure, multiple injection sites"
+          ],
+          [
+            "Under-embalming",
+            "Weak fluid, insufficient volume; use correct index and volume"
+          ],
+          [
+            "Over-embalming",
+            "Hard, rubbery, dry tissues; avoid excess strength or volume"
+          ],
+          [
+            "Formalin gray",
+            "Grey-green discolouration in blood-rich tissues from reaction of formaldehyde with blood; use correct buffer and avoid prolonged exposure"
+          ],
+          [
+            "Swelling (oedema of face)",
+            "Over-pressure; reduce pressure and rate"
+          ],
+          [
+            "Leakage",
+            "Cut vessels, injuries; ligate and seal"
+          ],
+          [
+            "Mould growth",
+            "Moisture and warmth; add phenol or thymol, dry the surface and keep cool"
+          ],
+          [
+            "Skin slip and blisters",
+            "Decomposition; gentle handling"
+          ],
+          [
+            "Desiccation",
+            "Dry storage; keep moist with covering"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "complications-for-operators",
+      "heading": "Complications for Operators",
+      "bullets": [
+        "Splash exposure to formaldehyde: eye and skin irritation; flush with water.",
+        "Needle-stick injuries and infection.",
+        "Respiratory irritation from fumes.",
+        "Allergic dermatitis and long-term exposure risks."
+      ]
+    },
+    {
+      "id": "correcting-errors",
+      "heading": "Correcting Errors",
+      "bullets": [
+        "Re-injection with a second fluid after waiting for tissue swelling to subside.",
+        "Local hypodermic injection and surface packs for weak areas.",
+        "Dehydration treatment for swollen areas and reapplication of moisturising packs."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Most failures are due to poor circulation caused by clots.",
+        "Over- and under-embalming are both faults of strength or volume."
+      ]
     }
   ],
   "quickRevision": {
@@ -33,13 +107,19 @@
     "keyFacts": [
       "Clots can block perfusion.",
       "Over-embalming makes tissue hard and brittle.",
-      "Mould is prevented with phenol or thymol and proper storage."
+      "Mould is prevented with phenol or thymol and proper storage.",
+      "Formalin gray is a discolouration artefact.",
+      "Mould is prevented with phenol or thymol."
     ],
     "keyTerms": [
       "Under-embalming",
       "Over-embalming",
       "Discolouration",
       "Mould"
+    ],
+    "commonConfusion": [
+      "Under- vs over-embalming.",
+      "Mould vs discolouration."
     ]
   },
   "examFocus": {
@@ -51,6 +131,13 @@
     ],
     "mustRemember": [
       "Right strength, right pressure, right storage."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Under-embalming",
+        "termB": "Over-embalming",
+        "distinction": "Under-embalming leaves tissues soft and prone to decomposition; over-embalming makes them hard and dry."
+      }
     ]
   },
   "sources": [

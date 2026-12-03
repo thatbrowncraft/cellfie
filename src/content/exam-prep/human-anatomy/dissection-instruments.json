@@ -23,19 +23,110 @@
         "Clean after use, dry and store safely.",
         "Dispose of used blades in sharps containers."
       ]
+    },
+    {
+      "id": "instruments-and-their-use",
+      "heading": "Instruments and Their Use",
+      "table": {
+        "columnHeaders": [
+          "Use"
+        ],
+        "rows": [
+          [
+            "Scalpel with number 10, 15, 20 blade",
+            "Skin incision and fine dissection"
+          ],
+          [
+            "Toothed forceps",
+            "Hold skin and tough tissues"
+          ],
+          [
+            "Non-toothed (plain) forceps",
+            "Hold delicate structures such as vessels and nerves"
+          ],
+          [
+            "Scissors (sharp-sharp, blunt-sharp)",
+            "Cutting tissues and fascia"
+          ],
+          [
+            "Probes and blunt dissectors",
+            "Separating structures"
+          ],
+          [
+            "Bone cutter, saw and chisel",
+            "Cutting bone (skull, vertebral column)"
+          ],
+          [
+            "Hammer and mallet",
+            "With the chisel"
+          ],
+          [
+            "Hooks and retractors",
+            "Holding tissue apart"
+          ],
+          [
+            "Needle and thread",
+            "Tying tags and sewing"
+          ],
+          [
+            "Measuring tape and rulers",
+            "Measurements"
+          ],
+          [
+            "Tags and labels",
+            "Identify structures"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "care-and-safety",
+      "heading": "Care and Safety",
+      "bullets": [
+        "Wash and dry instruments after each session; sharpen or replace blades.",
+        "Handle blades with forceps or a holder and never recap by hand.",
+        "Dispose of used blades in a sharps container.",
+        "Use gloves and apron; keep long hair tied.",
+        "Check instruments for rust and keep a count before and after each class."
+      ]
+    },
+    {
+      "id": "basic-dissection-technique",
+      "heading": "Basic Dissection Technique",
+      "bullets": [
+        "Make clean, shallow incisions along planned lines.",
+        "Reflect skin flaps and clean fascia with blunt dissection.",
+        "Follow nerves and vessels carefully and preserve them for study.",
+        "Keep tissue moist and cover unused parts."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Use toothed forceps for skin; plain forceps for vessels and nerves.",
+        "Blunt dissection reduces damage to structures.",
+        "Sharps injuries should be reported immediately."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Dissection instruments are the tools used to expose and study body structures.",
     "keyFacts": [
       "Sharps need a puncture-proof container.",
-      "Clean instruments last longer."
+      "Clean instruments last longer.",
+      "Blades are discarded in sharps containers.",
+      "Plain forceps are used for delicate structures."
     ],
     "keyTerms": [
       "Scalpel",
       "Forceps",
       "Probe",
       "Sharps container"
+    ],
+    "commonConfusion": [
+      "Toothed vs plain forceps.",
+      "Sharp vs blunt dissection."
     ]
   },
   "examFocus": {
@@ -47,6 +138,13 @@
     ],
     "mustRemember": [
       "Cut, hold, probe — then clean and store."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Toothed forceps",
+        "termB": "Plain forceps",
+        "distinction": "Toothed forceps grip tough tissues like skin; plain forceps hold delicate structures without damaging them."
+      }
     ]
   },
   "sources": [

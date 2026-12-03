@@ -23,19 +23,88 @@
         "Legal documents and death certificate.",
         "Respectful handling, transport and acknowledgement."
       ]
+    },
+    {
+      "id": "importance-of-body-donation",
+      "heading": "Importance of Body Donation",
+      "bullets": [
+        "Cadaveric dissection teaches three-dimensional anatomy, variations and relations better than any model.",
+        "Used in surgical training, clinical research, development of medical devices and forensic studies.",
+        "Increases respect for human life and ethical sensitivity in students.",
+        "Voluntary donation reduces reliance on unclaimed bodies."
+      ]
+    },
+    {
+      "id": "process-of-donation",
+      "heading": "Process of Donation",
+      "table": {
+        "columnHeaders": [
+          "Details"
+        ],
+        "rows": [
+          [
+            "Pledge",
+            "Donor signs consent while alive, usually with witnesses and next of kin informed"
+          ],
+          [
+            "Death",
+            "Family informs the medical college or anatomy department as soon as possible"
+          ],
+          [
+            "Documents",
+            "Death certificate, consent form and identity proof; next of kin acknowledgement"
+          ],
+          [
+            "Transport and receipt",
+            "Body transported with care; embalmed within hours"
+          ],
+          [
+            "Use",
+            "Teaching and research for a specified period"
+          ],
+          [
+            "Last rites",
+            "Remains cremated or buried with dignity and a memorial ceremony in many institutions"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ethical-and-legal-aspects",
+      "heading": "Ethical and Legal Aspects",
+      "bullets": [
+        "Governed by state Anatomy Acts and institutional ethics committees.",
+        "Bodies of persons who died of unnatural causes (medico-legal) are not accepted without legal clearance.",
+        "Respect, confidentiality and dignity must be maintained; photographs only with permission.",
+        "Organ donation (eyes, kidneys, heart) is different: it takes place within hours of death; body donation usually after organ donation is completed, as per institutional policy."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Voluntary consent is the cornerstone of donation.",
+        "Dissection hall etiquette: silence, respect, no photography, proper dress."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Body donation is the voluntary gift of one's body after death for medical education and research.",
     "keyFacts": [
       "Consent is central to ethical donation.",
-      "Donated bodies are essential for dissection teaching."
+      "Donated bodies are essential for dissection teaching.",
+      "Consent is the key requirement.",
+      "Bodies are embalmed soon after receipt."
     ],
     "keyTerms": [
       "Body donation",
       "Consent",
       "Dissection",
       "Anatomy Act"
+    ],
+    "commonConfusion": [
+      "Body donation vs organ donation.",
+      "Unclaimed body vs donated body."
     ]
   },
   "examFocus": {
@@ -47,6 +116,13 @@
     ],
     "mustRemember": [
       "Consent, paperwork, respect."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Body donation",
+        "termB": "Organ donation",
+        "distinction": "Body donation gives the whole body for teaching; organ donation transplants specific organs to patients."
+      }
     ]
   },
   "sources": [

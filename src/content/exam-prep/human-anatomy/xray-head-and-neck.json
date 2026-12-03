@@ -23,6 +23,68 @@
         "Atlas (C1) has no body; axis (C2) has the dens (odontoid process).",
         "Normal lordotic curve is seen in the lateral view."
       ]
+    },
+    {
+      "id": "skull-radiograph-views",
+      "heading": "Skull Radiograph Views",
+      "table": {
+        "columnHeaders": [
+          "Seen"
+        ],
+        "rows": [
+          [
+            "Lateral view",
+            "Vault, sella turcica, frontal sinus, sphenoid sinus, mastoid air cells, cervical spine, mandible, grooves for middle meningeal artery"
+          ],
+          [
+            "PA (Caldwell) view",
+            "Frontal bone, orbits, ethmoid air cells, frontal sinuses"
+          ],
+          [
+            "Occipitomental (Water's) view",
+            "Maxillary sinuses, orbital floor, zygomatic arches"
+          ],
+          [
+            "Towne's view",
+            "Occipital bone, foramen magnum, petrous temporal bones"
+          ],
+          [
+            "Panoramic (OPG)",
+            "Teeth, mandible, temporomandibular joints"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cervical-spine-radiograph",
+      "heading": "Cervical Spine Radiograph",
+      "bullets": [
+        "Lateral view: seven vertebrae aligned in smooth lordotic curves (anterior and posterior vertebral lines, spinolaminar line).",
+        "Atlas (C1): ring-shaped with no body; axis (C2): dens (odontoid process) with the atlanto-dental interval below 3 mm in adults.",
+        "Open-mouth view demonstrates the dens and lateral masses.",
+        "C7 has a long non-bifid spinous process (vertebra prominens).",
+        "Prevertebral soft tissue thickness is a sign of injury or infection."
+      ]
+    },
+    {
+      "id": "common-abnormalities",
+      "heading": "Common Abnormalities",
+      "bullets": [
+        "Skull fractures: linear lucent lines that can be confused with sutures and vascular grooves.",
+        "Pituitary tumour: enlarged ('ballooned') sella turcica.",
+        "Sinusitis: opacification or air-fluid levels.",
+        "Cervical spine fractures and dislocations: jumped facets, vertebral subluxation, hangman's fracture of C2, Jefferson fracture of C1 and odontoid fractures.",
+        "Cervical spondylosis: osteophytes and disc space narrowing."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Sella turcica lodges the pituitary gland; the dorsum sellae forms its posterior boundary.",
+        "Atlas supports the skull, axis permits rotation through the dens.",
+        "In children, sutures and synchondroses are wider and should not be mistaken for fractures."
+      ]
     }
   ],
   "quickRevision": {
@@ -30,7 +92,9 @@
     "keyFacts": [
       "Sella turcica houses the pituitary gland.",
       "Atlas supports the skull; axis has the dens.",
-      "Paranasal sinuses appear as air-filled dark spaces."
+      "Paranasal sinuses appear as air-filled dark spaces.",
+      "C7 is the vertebra prominens.",
+      "Sella turcica houses the pituitary gland."
     ],
     "keyTerms": [
       "Sella turcica",
@@ -38,6 +102,10 @@
       "Atlas",
       "Axis",
       "Dens"
+    ],
+    "commonConfusion": [
+      "Suture vs fracture on skull films.",
+      "Atlas vs axis."
     ]
   },
   "examFocus": {
@@ -50,6 +118,13 @@
     ],
     "mustRemember": [
       "Lateral skull: sella, sinuses, mastoid; neck: C1–C7."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Atlas (C1)",
+        "termB": "Axis (C2)",
+        "distinction": "The atlas has no body and carries the skull; the axis has the dens around which the atlas rotates."
+      }
     ]
   },
   "sources": [

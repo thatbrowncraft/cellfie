@@ -41,6 +41,134 @@
         "Thigh: quadriceps (extensor), hamstrings (flexors), adductors.",
         "Leg: tibialis anterior (dorsiflexion), gastrocnemius and soleus (plantarflexion)."
       ]
+    },
+    {
+      "id": "muscles-of-the-upper-limb",
+      "heading": "Muscles of the Upper Limb",
+      "table": {
+        "columnHeaders": [
+          "Action",
+          "Nerve supply"
+        ],
+        "rows": [
+          [
+            "Deltoid",
+            "Abducts the arm (15–90 degrees)",
+            "Axillary nerve"
+          ],
+          [
+            "Supraspinatus",
+            "Initiates abduction",
+            "Suprascapular nerve"
+          ],
+          [
+            "Pectoralis major",
+            "Adducts and medially rotates the arm",
+            "Medial and lateral pectoral nerves"
+          ],
+          [
+            "Latissimus dorsi",
+            "Extends, adducts and medially rotates the arm",
+            "Thoracodorsal nerve"
+          ],
+          [
+            "Biceps brachii",
+            "Flexes the elbow and supinates the forearm",
+            "Musculocutaneous nerve"
+          ],
+          [
+            "Triceps brachii",
+            "Extends the elbow",
+            "Radial nerve"
+          ],
+          [
+            "Flexor group of forearm",
+            "Flex the wrist and fingers",
+            "Median and ulnar nerves"
+          ],
+          [
+            "Extensor group of forearm",
+            "Extend the wrist and fingers",
+            "Radial nerve (posterior interosseous)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "muscles-of-the-head-neck-thorax-and-abdo",
+      "heading": "Muscles of the Head, Neck, Thorax and Abdomen",
+      "bullets": [
+        "Facial expression muscles: supplied by the facial nerve (VII).",
+        "Muscles of mastication (temporalis, masseter, medial and lateral pterygoids): trigeminal nerve (mandibular division).",
+        "Sternocleidomastoid (accessory nerve) turns the head; trapezius elevates the shoulder.",
+        "Diaphragm (phrenic nerve C3–C5), external and internal intercostals (intercostal nerves).",
+        "Anterior abdominal wall: rectus abdominis, external oblique, internal oblique, transversus abdominis; support the viscera and aid forced expiration and defaecation."
+      ]
+    },
+    {
+      "id": "muscles-of-the-lower-limb",
+      "heading": "Muscles of the Lower Limb",
+      "table": {
+        "columnHeaders": [
+          "Action",
+          "Nerve supply"
+        ],
+        "rows": [
+          [
+            "Gluteus maximus",
+            "Extends and laterally rotates the hip",
+            "Inferior gluteal nerve"
+          ],
+          [
+            "Gluteus medius and minimus",
+            "Abduct and stabilise the pelvis",
+            "Superior gluteal nerve"
+          ],
+          [
+            "Quadriceps femoris",
+            "Extends the knee",
+            "Femoral nerve"
+          ],
+          [
+            "Hamstrings",
+            "Flex the knee, extend the hip",
+            "Sciatic nerve (tibial division)"
+          ],
+          [
+            "Adductor group",
+            "Adduct the thigh",
+            "Obturator nerve"
+          ],
+          [
+            "Tibialis anterior",
+            "Dorsiflexes and inverts the foot",
+            "Deep peroneal nerve"
+          ],
+          [
+            "Gastrocnemius and soleus",
+            "Plantarflex the foot",
+            "Tibial nerve"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clinical-points",
+      "heading": "Clinical Points",
+      "bullets": [
+        "Injury to the axillary nerve causes deltoid wasting; radial nerve injury causes wrist drop; common peroneal nerve injury causes foot drop; Trendelenburg sign suggests superior gluteal nerve palsy.",
+        "Intramuscular injections are given in the upper outer quadrant of the gluteal region or in the deltoid and vastus lateralis.",
+        "Compartment syndrome from raised pressure in a closed fascial compartment."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Longest muscle: sartorius; largest: gluteus maximus; strongest by weight: masseter.",
+        "Rotator cuff: SITS — supraspinatus, infraspinatus, teres minor, subscapularis.",
+        "Smallest skeletal muscle: stapedius."
+      ]
     }
   ],
   "quickRevision": {
@@ -49,7 +177,9 @@
       "Biceps flexes the elbow; triceps extends it.",
       "Quadriceps extends the knee; hamstrings flex it.",
       "Diaphragm is the main muscle of inspiration.",
-      "Masseter is a powerful muscle of mastication."
+      "Masseter is a powerful muscle of mastication.",
+      "Rotator cuff muscles: SITS.",
+      "Gluteus maximus is the largest muscle."
     ],
     "keyTerms": [
       "Flexor",
@@ -58,6 +188,10 @@
       "Antagonist",
       "Rotator cuff",
       "Mastication"
+    ],
+    "commonConfusion": [
+      "Agonist vs antagonist vs synergist.",
+      "Origin vs insertion."
     ]
   },
   "examFocus": {
@@ -70,6 +204,13 @@
     ],
     "mustRemember": [
       "Learn muscles in groups: region first, then action."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Origin",
+        "termB": "Insertion",
+        "distinction": "The origin is the fixed attachment; the insertion is the more mobile attachment that moves during contraction."
+      }
     ]
   },
   "sources": [

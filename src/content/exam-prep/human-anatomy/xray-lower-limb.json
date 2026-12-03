@@ -25,6 +25,75 @@
         "Calcaneus is the largest tarsal bone.",
         "Patella is a sesamoid bone seen in the lateral knee view."
       ]
+    },
+    {
+      "id": "regions-on-the-radiograph",
+      "heading": "Regions on the Radiograph",
+      "bullets": [
+        "Pelvis (AP): hip bones, sacrum, pubic rami, symphysis pubis, acetabula, femoral heads and Shenton's line.",
+        "Hip and femur: head, neck (neck-shaft angle about 125 degrees), greater and lesser trochanters, shaft.",
+        "Knee: femoral condyles, tibial plateau, intercondylar eminence, patella (in the lateral view), joint space.",
+        "Leg: tibia (medial, thicker) and fibula (lateral).",
+        "Ankle: tibia, fibula (malleoli) and talus; mortise view.",
+        "Foot: 7 tarsals (calcaneus, talus, navicular, cuboid, three cuneiforms), 5 metatarsals, 14 phalanges."
+      ]
+    },
+    {
+      "id": "common-findings-2",
+      "heading": "Common Findings",
+      "table": {
+        "columnHeaders": [
+          "Radiological feature"
+        ],
+        "rows": [
+          [
+            "Fracture neck of femur",
+            "Common in elderly women; risk of avascular necrosis of the femoral head"
+          ],
+          [
+            "Fractures of shaft of femur",
+            "Large blood loss"
+          ],
+          [
+            "Tibial plateau fracture",
+            "Seen on knee films; lipohaemarthrosis"
+          ],
+          [
+            "Pott's (ankle) fracture",
+            "Bimalleolar fracture-dislocation"
+          ],
+          [
+            "Calcaneal fracture",
+            "After a fall from height; Böhler's angle reduced"
+          ],
+          [
+            "Osteoarthritis of knee or hip",
+            "Joint space narrowing, osteophytes, subchondral sclerosis"
+          ],
+          [
+            "Slipped capital femoral epiphysis",
+            "Adolescents"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "age-related-features",
+      "heading": "Age-Related Features",
+      "bullets": [
+        "Epiphyseal plates are visible as dark lines in children and adolescents.",
+        "Knee ossification centres: distal femur at birth, proximal tibia at birth.",
+        "Leg length discrepancy and rickets (cupping and widening of the growth plates) are seen in children."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Calcaneus is the largest tarsal bone; talus is the second largest and has no muscle attachments.",
+        "Femur is the longest and strongest bone; tibia is the main weight-bearing bone of the leg.",
+        "Patella: largest sesamoid bone; ossifies at 3–6 years."
+      ]
     }
   ],
   "quickRevision": {
@@ -32,7 +101,9 @@
     "keyFacts": [
       "Foot has 26 bones (7 + 5 + 14).",
       "Talus articulates with tibia and fibula at the ankle.",
-      "Fibula is thin and does not bear much body weight."
+      "Fibula is thin and does not bear much body weight.",
+      "Foot has 26 bones.",
+      "Neck-shaft angle of the femur is about 125 degrees."
     ],
     "keyTerms": [
       "Neck of femur",
@@ -40,6 +111,10 @@
       "Calcaneus",
       "Talus",
       "Patella"
+    ],
+    "commonConfusion": [
+      "Tibia vs fibula on the film.",
+      "Intracapsular vs extracapsular hip fractures."
     ]
   },
   "examFocus": {
@@ -52,6 +127,13 @@
     ],
     "mustRemember": [
       "Femur, patella, tibia, fibula, tarsals — top to bottom."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Talus",
+        "termB": "Calcaneus",
+        "distinction": "The talus articulates with the tibia and fibula at the ankle; the calcaneus is the heel bone, the largest tarsal."
+      }
     ]
   },
   "sources": [

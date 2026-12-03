@@ -49,6 +49,103 @@
         "Median (vertical) plane through umbilicus and pubic symphysis.",
         "Transumbilical (horizontal) plane through the umbilicus."
       ]
+    },
+    {
+      "id": "planes-dividing-the-abdomen",
+      "heading": "Planes Dividing the Abdomen",
+      "table": {
+        "columnHeaders": [
+          "Description"
+        ],
+        "rows": [
+          [
+            "Median (midsagittal) plane",
+            "Vertical line through the xiphoid, umbilicus and pubic symphysis"
+          ],
+          [
+            "Transumbilical plane",
+            "Horizontal line through the umbilicus at L3–L4"
+          ],
+          [
+            "Right and left midclavicular planes",
+            "Vertical lines from mid-clavicle to mid-inguinal point"
+          ],
+          [
+            "Transpyloric plane",
+            "Upper horizontal line at L1"
+          ],
+          [
+            "Transtubercular plane",
+            "Lower horizontal line at the tubercles of the iliac crests (L5)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clinical-importance-of-quadrants",
+      "heading": "Clinical Importance of Quadrants",
+      "table": {
+        "columnHeaders": [
+          "Common conditions"
+        ],
+        "rows": [
+          [
+            "Right upper quadrant",
+            "Cholecystitis, gallstones, hepatitis, liver abscess, duodenal ulcer"
+          ],
+          [
+            "Left upper quadrant",
+            "Gastritis, splenic injury or enlargement, pancreatitis (tail)"
+          ],
+          [
+            "Right lower quadrant",
+            "Appendicitis, right ovarian cyst, ectopic pregnancy, ureteric stones, Crohn's disease (terminal ileum)"
+          ],
+          [
+            "Left lower quadrant",
+            "Diverticulitis (sigmoid colon), left ovarian pathology, ureteric stone"
+          ],
+          [
+            "Epigastric",
+            "Peptic ulcer, pancreatitis, myocardial infarction (referred)"
+          ],
+          [
+            "Umbilical",
+            "Early appendicitis, small bowel obstruction"
+          ],
+          [
+            "Hypogastric",
+            "Cystitis, uterine pathology"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "surface-landmarks",
+      "heading": "Surface Landmarks",
+      "bullets": [
+        "McBurney's point: one-third of the distance from the right anterior superior iliac spine to the umbilicus; tenderness in appendicitis.",
+        "Murphy's sign: pain on deep inspiration while palpating the right upper quadrant in gallbladder disease.",
+        "Linea alba: midline fibrous raphe between the rectus muscles; umbilicus at L3–L4.",
+        "Inguinal ligament runs between the anterior superior iliac spine and the pubic tubercle."
+      ]
+    },
+    {
+      "id": "examination-of-the-abdomen",
+      "heading": "Examination of the Abdomen",
+      "bullets": [
+        "Inspection, palpation (superficial and deep), percussion and auscultation.",
+        "Palpate lightly away from the painful area first.",
+        "Note guarding, rebound tenderness and masses in the appropriate quadrant."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Quadrants (4) are used clinically; regions (9) are used descriptively.",
+        "Appendix lies in the right iliac fossa: pain shifts there from the umbilical region (visceral to somatic pain)."
+      ]
     }
   ],
   "quickRevision": {
@@ -56,7 +153,9 @@
     "keyFacts": [
       "RUQ pain suggests gallbladder or liver problems.",
       "Appendicitis pain typically localises to the right lower quadrant.",
-      "Nine-region scheme uses two vertical and two horizontal planes."
+      "Nine-region scheme uses two vertical and two horizontal planes.",
+      "McBurney's point lies in the right lower quadrant.",
+      "Transpyloric plane is at L1."
     ],
     "keyTerms": [
       "Quadrant",
@@ -64,6 +163,10 @@
       "Epigastric",
       "Umbilical",
       "Iliac fossa"
+    ],
+    "commonConfusion": [
+      "Four quadrants vs nine regions.",
+      "Visceral vs somatic abdominal pain."
     ]
   },
   "examFocus": {
@@ -76,6 +179,13 @@
     ],
     "mustRemember": [
       "Two planes = four quadrants; four planes = nine regions."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Epigastric region",
+        "termB": "Hypogastric region",
+        "distinction": "The epigastric region lies above the umbilical region; the hypogastric region lies below it."
+      }
     ]
   },
   "sources": [

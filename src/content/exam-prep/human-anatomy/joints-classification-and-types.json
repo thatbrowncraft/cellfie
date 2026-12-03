@@ -65,6 +65,117 @@
         "Amphiarthrosis — slightly movable.",
         "Diarthrosis — freely movable (synovial)."
       ]
+    },
+    {
+      "id": "synovial-joint-structure",
+      "heading": "Synovial Joint Structure",
+      "bullets": [
+        "Articular cartilage (hyaline) covers the bone ends.",
+        "Joint capsule: outer fibrous layer and inner synovial membrane.",
+        "Synovial fluid: lubricates, nourishes cartilage and absorbs shock.",
+        "Ligaments strengthen the joint; bursae and menisci or discs may be present.",
+        "Movements: flexion, extension, abduction, adduction, rotation, circumduction, pronation, supination, inversion, eversion."
+      ]
+    },
+    {
+      "id": "examples-of-each-joint-type",
+      "heading": "Examples of Each Joint Type",
+      "table": {
+        "columnHeaders": [
+          "Fibrous",
+          "Cartilaginous",
+          "Synovial"
+        ],
+        "rows": [
+          [
+            "Sutures",
+            "Skull sutures (coronal, sagittal, lambdoid)",
+            "Primary: epiphyseal plate, first costochondral joint",
+            "—"
+          ],
+          [
+            "Syndesmosis",
+            "Inferior tibiofibular joint, interosseous membrane",
+            "Secondary: pubic symphysis, intervertebral disc, manubriosternal joint",
+            "—"
+          ],
+          [
+            "Gomphosis",
+            "Teeth in sockets",
+            "—",
+            "—"
+          ],
+          [
+            "Synovial",
+            "—",
+            "—",
+            "Shoulder, hip, elbow, knee, wrist, ankle, interphalangeal joints"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "special-synovial-joints",
+      "heading": "Special Synovial Joints",
+      "table": {
+        "columnHeaders": [
+          "Type and movement"
+        ],
+        "rows": [
+          [
+            "Shoulder (glenohumeral)",
+            "Ball and socket; most mobile and least stable; dislocation common"
+          ],
+          [
+            "Hip",
+            "Ball and socket; deep and stable"
+          ],
+          [
+            "Elbow",
+            "Hinge (plus pivot at radio-ulnar joints)"
+          ],
+          [
+            "Knee",
+            "Modified hinge with menisci and cruciate ligaments"
+          ],
+          [
+            "Ankle",
+            "Hinge between tibia, fibula and talus"
+          ],
+          [
+            "Atlanto-axial",
+            "Pivot; rotation of the head"
+          ],
+          [
+            "Carpometacarpal of thumb",
+            "Saddle; opposition"
+          ],
+          [
+            "Wrist",
+            "Condylar (ellipsoid)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clinical-points",
+      "heading": "Clinical Points",
+      "bullets": [
+        "Osteoarthritis: wear and tear of cartilage in weight-bearing joints.",
+        "Rheumatoid arthritis: autoimmune inflammation of synovial membrane.",
+        "Gout: urate crystal deposition.",
+        "Dislocation (loss of articular contact) and subluxation (partial).",
+        "Sprain involves ligaments; strain involves muscles or tendons."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Synovial joints are the only ones with a joint cavity.",
+        "Fibrous = sutures, syndesmoses, gomphoses; cartilaginous = synchondroses and symphyses.",
+        "Shoulder is the most mobile joint; hip is more stable."
+      ]
     }
   ],
   "quickRevision": {
@@ -72,7 +183,9 @@
     "keyFacts": [
       "Synovial joints have a capsule, synovial membrane, fluid and articular cartilage.",
       "Shoulder and hip are ball-and-socket joints.",
-      "Skull sutures are fibrous and immovable in adults."
+      "Skull sutures are fibrous and immovable in adults.",
+      "Intervertebral discs are secondary cartilaginous joints.",
+      "Thumb carpometacarpal joint is saddle-shaped."
     ],
     "keyTerms": [
       "Synovial joint",
@@ -81,6 +194,10 @@
       "Synchondrosis",
       "Hinge joint",
       "Ball and socket joint"
+    ],
+    "commonConfusion": [
+      "Synarthrosis vs amphiarthrosis vs diarthrosis.",
+      "Primary vs secondary cartilaginous joints."
     ]
   },
   "examFocus": {
@@ -93,6 +210,13 @@
     ],
     "mustRemember": [
       "Fibrous, cartilaginous, synovial — then match movement to the six synovial types."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Ligament",
+        "termB": "Tendon",
+        "distinction": "A ligament joins bone to bone; a tendon joins muscle to bone."
+      }
     ]
   },
   "sources": [

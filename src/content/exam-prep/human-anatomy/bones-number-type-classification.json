@@ -64,6 +64,132 @@
         "By development: membranous (flat skull bones) vs cartilaginous (most long bones).",
         "By structure: compact (dense outer) vs cancellous/spongy (inner)."
       ]
+    },
+    {
+      "id": "detailed-count-of-the-adult-skeleton",
+      "heading": "Detailed Count of the Adult Skeleton",
+      "table": {
+        "columnHeaders": [
+          "Number"
+        ],
+        "rows": [
+          [
+            "Cranial bones (frontal, 2 parietal, 2 temporal, occipital, sphenoid, ethmoid)",
+            "8"
+          ],
+          [
+            "Facial bones (2 maxillae, 2 zygomatic, 2 nasal, 2 lacrimal, 2 palatine, 2 inferior conchae, vomer, mandible)",
+            "14"
+          ],
+          [
+            "Hyoid",
+            "1"
+          ],
+          [
+            "Auditory ossicles (malleus, incus, stapes × 2)",
+            "6"
+          ],
+          [
+            "Vertebrae (7 cervical, 12 thoracic, 5 lumbar, sacrum, coccyx)",
+            "26"
+          ],
+          [
+            "Sternum",
+            "1"
+          ],
+          [
+            "Ribs",
+            "24"
+          ],
+          [
+            "Pectoral girdle (clavicle and scapula × 2)",
+            "4"
+          ],
+          [
+            "Upper limb bones (humerus, radius, ulna, 8 carpals, 5 metacarpals, 14 phalanges per side)",
+            "60"
+          ],
+          [
+            "Pelvic girdle (hip bones)",
+            "2"
+          ],
+          [
+            "Lower limb bones (femur, patella, tibia, fibula, 7 tarsals, 5 metatarsals, 14 phalanges per side)",
+            "60"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "classification-of-bones",
+      "heading": "Classification of Bones",
+      "bullets": [
+        "Long bones: a shaft (diaphysis) with two ends (epiphyses); marrow cavity; humerus, femur, metacarpals and phalanges.",
+        "Short bones: roughly cuboidal; carpals and tarsals.",
+        "Flat bones: protective and broad for muscle attachment; skull vault, scapula, sternum, ribs, hip bone.",
+        "Irregular bones: vertebrae, sacrum, some skull bones.",
+        "Sesamoid bones: develop in tendons; patella (largest), pisiform, in flexor hallucis brevis.",
+        "Pneumatic bones: contain air sinuses; maxilla, frontal, sphenoid, ethmoid, temporal.",
+        "Accessory (supernumerary) bones such as sutural bones."
+      ]
+    },
+    {
+      "id": "structure-of-a-long-bone-and-ossificatio",
+      "heading": "Structure of a Long Bone and Ossification",
+      "table": {
+        "columnHeaders": [
+          "Description"
+        ],
+        "rows": [
+          [
+            "Diaphysis",
+            "Shaft with a medullary cavity containing yellow marrow"
+          ],
+          [
+            "Epiphysis",
+            "Ends covered with articular cartilage; contains red marrow"
+          ],
+          [
+            "Metaphysis",
+            "Region between shaft and epiphysis (growth plate region)"
+          ],
+          [
+            "Periosteum",
+            "Fibrous outer covering; supplies blood and bone-forming cells"
+          ],
+          [
+            "Endosteum",
+            "Lines the medullary cavity"
+          ],
+          [
+            "Intramembranous ossification",
+            "Bone forms directly in membrane: flat bones of the skull, face and clavicle"
+          ],
+          [
+            "Endochondral ossification",
+            "Bone replaces a cartilage model: most long bones; primary centre in the shaft and secondary centres in the ends"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "functions-and-cells-of-bone",
+      "heading": "Functions and Cells of Bone",
+      "bullets": [
+        "Support, protection of organs, leverage for movement, storage of calcium and phosphate, haemopoiesis and fat storage.",
+        "Osteoblasts form bone; osteocytes maintain it; osteoclasts resorb it.",
+        "Compact bone consists of osteons (Haversian systems); cancellous bone has trabeculae.",
+        "Vitamin D and calcium are essential for bone mineralisation; deficiency causes rickets in children and osteomalacia in adults."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Total 206; at birth about 300 bones, which fuse with age.",
+        "Clavicle is the first bone to ossify and is partly membranous.",
+        "Epiphyseal plate closure marks the end of growth."
+      ]
     }
   ],
   "quickRevision": {
@@ -71,7 +197,9 @@
     "keyFacts": [
       "Adult skeleton = 206 bones; axial 80, appendicular 126.",
       "Patella is the largest sesamoid bone.",
-      "Femur is the longest bone; stapes is the smallest."
+      "Femur is the longest bone; stapes is the smallest.",
+      "Adult skeleton: 206 bones.",
+      "Axial: 80; appendicular: 126."
     ],
     "keyTerms": [
       "Axial skeleton",
@@ -80,6 +208,10 @@
       "Pneumatic bone",
       "Compact bone",
       "Cancellous bone"
+    ],
+    "commonConfusion": [
+      "Axial vs appendicular skeleton.",
+      "Intramembranous vs endochondral ossification."
     ]
   },
   "examFocus": {
@@ -92,6 +224,13 @@
     ],
     "mustRemember": [
       "80 + 126 = 206."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Osteoblast",
+        "termB": "Osteoclast",
+        "distinction": "Osteoblasts build bone; osteoclasts break it down."
+      }
     ]
   },
   "sources": [

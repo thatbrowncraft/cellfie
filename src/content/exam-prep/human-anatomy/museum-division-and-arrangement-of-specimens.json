@@ -23,18 +23,95 @@
         "Keep wet specimens away from direct light.",
         "Maintain clear aisles and labels."
       ]
+    },
+    {
+      "id": "systematic-division",
+      "heading": "Systematic Division",
+      "table": {
+        "columnHeaders": [
+          "Examples of exhibits"
+        ],
+        "rows": [
+          [
+            "Osteology",
+            "Skeletons, skulls, individual bones, bone sections"
+          ],
+          [
+            "Arthrology and myology",
+            "Joints and muscles"
+          ],
+          [
+            "Splanchnology",
+            "Viscera: heart, lungs, liver, stomach, kidneys"
+          ],
+          [
+            "Neuroanatomy",
+            "Brain sections, spinal cord"
+          ],
+          [
+            "Embryology",
+            "Foetuses at different stages, placenta"
+          ],
+          [
+            "Histology and pathology",
+            "Slides and pathological specimens"
+          ],
+          [
+            "Anomalies and variations",
+            "Congenital defects, rare variations"
+          ],
+          [
+            "Models and charts",
+            "Teaching aids"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rules-of-arrangement",
+      "heading": "Rules of Arrangement",
+      "bullets": [
+        "Arrange logically (system wise or region wise) with clear labels.",
+        "Place heavy items on lower shelves and delicate items higher with adequate support.",
+        "Keep wet specimens away from direct sunlight and heat.",
+        "Ensure aisles are wide enough for students.",
+        "Maintain good lighting and ventilation."
+      ]
+    },
+    {
+      "id": "display-aids",
+      "heading": "Display Aids",
+      "bullets": [
+        "Glass-fronted cabinets, shelves, stands.",
+        "Posters and charts describing each specimen.",
+        "Colour-coding of sections for easy navigation."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Direct sunlight fades colour in wet specimens.",
+        "Group specimens by system for easy learning."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Division and arrangement is the logical grouping and placement of specimens for easy study.",
     "keyFacts": [
       "Systematic grouping aids learning.",
-      "Light fades colour in wet specimens."
+      "Light fades colour in wet specimens.",
+      "Heavy specimens go on lower shelves.",
+      "Sunlight fades specimens."
     ],
     "keyTerms": [
       "Wet specimen",
       "Dry specimen",
       "Gallery"
+    ],
+    "commonConfusion": [
+      "System-wise vs region-wise arrangement.",
+      "Wet gallery vs dry gallery."
     ]
   },
   "examFocus": {
@@ -46,6 +123,13 @@
     ],
     "mustRemember": [
       "Group, place, label."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Region-wise arrangement",
+        "termB": "System-wise arrangement",
+        "distinction": "Region-wise groups specimens by body region; system-wise groups them by organ system."
+      }
     ]
   },
   "sources": [

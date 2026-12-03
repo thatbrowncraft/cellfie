@@ -22,18 +22,85 @@
         "Natural mummification occurs in dry, cold or acidic environments.",
         "Other cultures, such as the Incas, also mummified their dead."
       ]
+    },
+    {
+      "id": "why-mummification-was-practised",
+      "heading": "Why Mummification Was Practised",
+      "bullets": [
+        "Ancient Egyptian belief in life after death required the body to be preserved for the soul (ka and ba).",
+        "Status and religion: pharaohs, nobles and later commoners were mummified.",
+        "Cultural and ritual practices in other civilisations."
+      ]
+    },
+    {
+      "id": "timeline-and-cultures",
+      "heading": "Timeline and Cultures",
+      "table": {
+        "columnHeaders": [
+          "Practice"
+        ],
+        "rows": [
+          [
+            "Egypt (about 3000 BCE to Roman period)",
+            "Artificial mummification with natron, resins and linen"
+          ],
+          [
+            "Chinchorro (Chile) about 5000 BCE",
+            "Oldest known artificial mummies"
+          ],
+          [
+            "Incas (Peru)",
+            "Dry mummification in cold, dry mountain climates"
+          ],
+          [
+            "Tibet and Asia",
+            "Buddhist and other monk mummification"
+          ],
+          [
+            "Natural mummies",
+            "Bog bodies in Europe (peat acids), ice mummies (Ötzi) and desert bodies"
+          ],
+          [
+            "Modern",
+            "Study of mummies using CT scanning and DNA analysis"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "natural-vs-artificial-mummification",
+      "heading": "Natural vs Artificial Mummification",
+      "bullets": [
+        "Natural: dry heat, cold, salt or acids stop decay.",
+        "Artificial: deliberate removal of organs and drying chemicals.",
+        "Mummification preserves soft tissue and gives information about disease (arteriosclerosis, parasites)."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Natron is a natural salt (sodium carbonate and bicarbonate) used for drying.",
+        "Mummification studies are called paleopathology."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Mummification is the preservation of a body by drying or chemical treatment.",
     "keyFacts": [
       "Egyptian mummies used natron for drying.",
-      "Natural mummies form without human action."
+      "Natural mummies form without human action.",
+      "Natron was used to dry Egyptian mummies.",
+      "Ötzi is a natural ice mummy."
     ],
     "keyTerms": [
       "Mummification",
       "Natron",
       "Natural mummy"
+    ],
+    "commonConfusion": [
+      "Embalming vs mummification.",
+      "Natural vs artificial mummies."
     ]
   },
   "examFocus": {
@@ -45,6 +112,13 @@
     ],
     "mustRemember": [
       "Remove moisture, resist decay."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Embalming",
+        "termB": "Mummification",
+        "distinction": "Embalming uses preservative fluids; mummification preserves by dehydration (drying) of the body."
+      }
     ]
   },
   "sources": [

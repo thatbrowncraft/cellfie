@@ -33,6 +33,113 @@
         "Intraperitoneal: stomach, jejunum, ileum, spleen, liver.",
         "Retroperitoneal: kidneys, aorta, most of duodenum and pancreas."
       ]
+    },
+    {
+      "id": "organs-by-region-nine-region-scheme",
+      "heading": "Organs by Region (Nine-Region Scheme)",
+      "table": {
+        "columnHeaders": [
+          "Main organs"
+        ],
+        "rows": [
+          [
+            "Right hypochondrium",
+            "Right lobe of liver, gallbladder, right kidney (upper), hepatic flexure"
+          ],
+          [
+            "Epigastrium",
+            "Stomach, left lobe of liver, duodenum, pancreas (head and body), suprarenal glands"
+          ],
+          [
+            "Left hypochondrium",
+            "Spleen, fundus of stomach, tail of pancreas, splenic flexure, left kidney (upper)"
+          ],
+          [
+            "Right lumbar",
+            "Ascending colon, right kidney (lower)"
+          ],
+          [
+            "Umbilical",
+            "Transverse colon, small intestine loops, duodenum (third part), aorta, inferior vena cava"
+          ],
+          [
+            "Left lumbar",
+            "Descending colon, left kidney (lower)"
+          ],
+          [
+            "Right iliac fossa",
+            "Caecum, appendix, terminal ileum"
+          ],
+          [
+            "Hypogastrium (pubic)",
+            "Urinary bladder, uterus, sigmoid colon, coils of ileum"
+          ],
+          [
+            "Left iliac fossa",
+            "Sigmoid colon (start), descending colon"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "organ-positions-and-relations",
+      "heading": "Organ Positions and Relations",
+      "bullets": [
+        "Liver: largest gland, mostly under the right costal margin (ribs 7–11), extends to the epigastrium.",
+        "Stomach: J-shaped with cardiac, fundus, body and pyloric parts; lies in the left upper abdomen; transpyloric plane (L1) passes through the pylorus.",
+        "Spleen: lies against ribs 9–11 on the left, not palpable normally; enlarges towards the umbilicus.",
+        "Kidneys: retroperitoneal at T12–L3; the right is slightly lower because of the liver.",
+        "Pancreas: retroperitoneal, head in the C-loop of the duodenum.",
+        "Gallbladder: under the liver; fundus at the tip of the 9th costal cartilage."
+      ]
+    },
+    {
+      "id": "important-planes-and-levels",
+      "heading": "Important Planes and Levels",
+      "table": {
+        "columnHeaders": [
+          "Level"
+        ],
+        "rows": [
+          [
+            "Transpyloric plane",
+            "L1: pylorus, gallbladder fundus, pancreas neck, renal hila, spinal cord end, origin of SMA"
+          ],
+          [
+            "Subcostal plane",
+            "L3"
+          ],
+          [
+            "Supracristal plane",
+            "L4: bifurcation of the aorta"
+          ],
+          [
+            "Intertubercular plane",
+            "L5: formation of the inferior vena cava"
+          ],
+          [
+            "Transumbilical",
+            "L3–L4"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clinical-points",
+      "heading": "Clinical Points",
+      "bullets": [
+        "Referred pain from viscera: appendicitis begins around the umbilicus and moves to the right iliac fossa.",
+        "Hepatomegaly and splenomegaly are examined by palpation below the costal margin.",
+        "Palpable organs in a thin patient: lower edge of the liver, kidneys (right), bladder when full."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Transpyloric plane is halfway between the suprasternal notch and the pubic symphysis.",
+        "Liver is the largest gland; spleen the largest lymphoid organ."
+      ]
     }
   ],
   "quickRevision": {
@@ -40,13 +147,19 @@
     "keyFacts": [
       "Liver lies mostly in the right hypochondrium.",
       "Spleen is in the left hypochondrium.",
-      "Kidneys are retroperitoneal."
+      "Kidneys are retroperitoneal.",
+      "Transpyloric plane lies at L1.",
+      "Aortic bifurcation: L4."
     ],
     "keyTerms": [
       "Viscera",
       "Hypochondrium",
       "Retroperitoneal",
       "Intraperitoneal"
+    ],
+    "commonConfusion": [
+      "Intraperitoneal vs retroperitoneal.",
+      "Transpyloric vs transumbilical plane."
     ]
   },
   "examFocus": {
@@ -59,6 +172,13 @@
     ],
     "mustRemember": [
       "Right = liver and gallbladder; left = stomach and spleen."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Hypochondrium",
+        "termB": "Hypogastrium",
+        "distinction": "Hypochondrium lies below the ribs on each side; hypogastrium is the central lower (pubic) region."
+      }
     ]
   },
   "sources": [

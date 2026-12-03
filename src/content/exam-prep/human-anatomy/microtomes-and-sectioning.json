@@ -33,6 +33,110 @@
         "Keep blades sharp and replace worn ones.",
         "Clean wax debris and lock the handwheel when idle."
       ]
+    },
+    {
+      "id": "types-of-microtome-in-detail",
+      "heading": "Types of Microtome in Detail",
+      "table": {
+        "columnHeaders": [
+          "Use and features"
+        ],
+        "rows": [
+          [
+            "Rotary microtome",
+            "Most common; block moves vertically past a fixed knife with each turn of the wheel; gives ribbons of sections; used for paraffin blocks"
+          ],
+          [
+            "Sledge (sliding) microtome",
+            "Knife moves across the block; for celloidin and large or hard blocks"
+          ],
+          [
+            "Base-sledge microtome",
+            "Block carrier slides on a base; used for large sections such as brain"
+          ],
+          [
+            "Rocking microtome",
+            "Simple older design; rocking arm"
+          ],
+          [
+            "Freezing (cryostat) microtome",
+            "Chamber at −20 to −30 °C; frozen sections for rapid diagnosis and enzymes"
+          ],
+          [
+            "Ultramicrotome",
+            "Glass or diamond knives; sections of 50–100 nm for electron microscopy"
+          ],
+          [
+            "Vibrating microtome (vibratome)",
+            "Cuts fresh unfixed tissue without freezing"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "section-cutting-procedure",
+      "heading": "Section Cutting Procedure",
+      "bullets": [
+        "Cool paraffin blocks on ice or a cold plate to harden.",
+        "Trim the block to expose the full face of tissue.",
+        "Set the knife angle (clearance 3–10 degrees) and section thickness (3–5 micrometres routine).",
+        "Cut a ribbon with a smooth, even turn of the wheel.",
+        "Float sections on a warm water bath at 45–50 °C (5–10 °C below the wax melting point) to remove wrinkles.",
+        "Pick up on a clean adhesive-coated slide, drain and dry in an oven or on a hot plate at 56–60 °C."
+      ]
+    },
+    {
+      "id": "common-problems",
+      "heading": "Common Problems",
+      "table": {
+        "columnHeaders": [
+          "Cause and remedy"
+        ],
+        "rows": [
+          [
+            "Ribbon not forming (sections curl)",
+            "Block too cold or dull knife; warm the block slightly"
+          ],
+          [
+            "Chatter (thick and thin bands)",
+            "Loose knife or block; hard tissue; tighten clamps"
+          ],
+          [
+            "Scoring (lines)",
+            "Nick in the knife; use a new area or blade"
+          ],
+          [
+            "Compression",
+            "Block too warm or clearance angle too low"
+          ],
+          [
+            "Tearing or holes",
+            "Poor processing or dull knife"
+          ],
+          [
+            "Sections do not stick",
+            "Dirty slide, water bath too hot"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "care-and-safety",
+      "heading": "Care and Safety",
+      "bullets": [
+        "Never touch the blade edge; remove used blades into a sharps container.",
+        "Lock the handwheel when changing blocks or blades.",
+        "Clean wax with a brush, not fingers; wipe the machine with xylene substitute.",
+        "Lubricate moving parts as per the manual."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Rotary = ribbons; sledge = celloidin and large blocks; cryostat = frozen; ultramicrotome = electron microscopy.",
+        "The water bath temperature should be below the melting point of the wax."
+      ]
     }
   ],
   "quickRevision": {
@@ -40,7 +144,9 @@
     "keyFacts": [
       "Rotary microtomes produce ribbons of paraffin sections.",
       "A cryostat cuts frozen sections quickly.",
-      "Floating bath removes wrinkles from sections."
+      "Floating bath removes wrinkles from sections.",
+      "Water bath temperature: 45–50 °C.",
+      "Cryostat temperature: −20 to −30 °C."
     ],
     "keyTerms": [
       "Microtome",
@@ -48,6 +154,10 @@
       "Cryostat",
       "Section thickness",
       "Water bath"
+    ],
+    "commonConfusion": [
+      "Rotary vs sledge microtome.",
+      "Chatter vs scoring."
     ]
   },
   "examFocus": {
@@ -59,6 +169,13 @@
     ],
     "mustRemember": [
       "Block, blade angle, thickness, ribbon, float, pick up."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Cryostat",
+        "termB": "Ultramicrotome",
+        "distinction": "A cryostat cuts frozen sections for diagnosis; an ultramicrotome cuts very thin sections for electron microscopy."
+      }
     ]
   },
   "sources": [

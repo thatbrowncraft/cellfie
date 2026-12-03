@@ -32,6 +32,68 @@
         "Scaphoid is the most commonly fractured carpal bone.",
         "Clavicle fracture often at the junction of middle and lateral thirds."
       ]
+    },
+    {
+      "id": "bones-and-joints-on-the-radiograph",
+      "heading": "Bones and Joints on the Radiograph",
+      "bullets": [
+        "Shoulder: head of humerus with the glenoid cavity of the scapula; acromion and coracoid process; clavicle.",
+        "Elbow: humerus condyles, radial head, olecranon and coronoid process of the ulna; in children, ossification centres (CRITOE: Capitulum, Radial head, Internal epicondyle, Trochlea, Olecranon, External epicondyle).",
+        "Wrist: distal radius and ulna and eight carpals in two rows.",
+        "Hand: metacarpals and phalanges; sesamoid bones at the thumb."
+      ]
+    },
+    {
+      "id": "carpal-bones",
+      "heading": "Carpal Bones",
+      "table": {
+        "columnHeaders": [
+          "Bones"
+        ],
+        "rows": [
+          [
+            "Proximal row (lateral to medial)",
+            "Scaphoid, lunate, triquetral, pisiform"
+          ],
+          [
+            "Distal row (lateral to medial)",
+            "Trapezium, trapezoid, capitate, hamate"
+          ],
+          [
+            "Mnemonic",
+            "'Some Lovers Try Positions That They Can't Handle'"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "common-fractures",
+      "heading": "Common Fractures",
+      "bullets": [
+        "Colles' fracture: distal radius with dorsal displacement ('dinner fork' deformity) after a fall on an outstretched hand.",
+        "Smith's fracture: distal radius with volar displacement.",
+        "Scaphoid fracture: pain in the anatomical snuffbox; risk of avascular necrosis because of retrograde blood supply.",
+        "Supracondylar fracture of the humerus in children: risk to the brachial artery and median nerve.",
+        "Clavicle fracture at the junction of the middle and lateral thirds; Monteggia and Galeazzi fracture-dislocations of the forearm."
+      ]
+    },
+    {
+      "id": "reading-tips",
+      "heading": "Reading Tips",
+      "bullets": [
+        "Assess alignment, joint space, cortex, trabecular pattern and soft tissues.",
+        "Two views at right angles (AP and lateral) are needed to confirm a fracture.",
+        "Compare with the opposite side in children.",
+        "Bone age is assessed from a hand and wrist film using the ossification centres."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Hand: 27 bones; wrist: 8; metacarpals: 5; phalanges: 14.",
+        "The scaphoid is the most commonly fractured carpal bone; it may not show on the first X-ray."
+      ]
     }
   ],
   "quickRevision": {
@@ -39,7 +101,9 @@
     "keyFacts": [
       "Hand has 27 bones: 8 carpals, 5 metacarpals, 14 phalanges.",
       "Thumb has two phalanges; other fingers have three.",
-      "Radius is lateral in anatomical position."
+      "Radius is lateral in anatomical position.",
+      "Hand has 27 bones.",
+      "Scaphoid fracture can cause avascular necrosis."
     ],
     "keyTerms": [
       "Radiograph",
@@ -47,6 +111,10 @@
       "Carpal bones",
       "Colles' fracture",
       "Scaphoid"
+    ],
+    "commonConfusion": [
+      "Colles' vs Smith's fracture.",
+      "Proximal vs distal carpal row."
     ]
   },
   "examFocus": {
@@ -59,6 +127,13 @@
     ],
     "mustRemember": [
       "Identify the view, then the region, then the bones."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Colles' fracture",
+        "termB": "Smith's fracture",
+        "distinction": "Colles' has dorsal displacement of the distal fragment; Smith's has volar displacement."
+      }
     ]
   },
   "sources": [

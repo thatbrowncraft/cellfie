@@ -55,6 +55,134 @@
         "Cartilage — hyaline, elastic, fibrocartilage.",
         "Bone and blood are specialised connective tissues."
       ]
+    },
+    {
+      "id": "epithelial-tissue-in-detail",
+      "heading": "Epithelial Tissue in Detail",
+      "table": {
+        "columnHeaders": [
+          "Locations and function"
+        ],
+        "rows": [
+          [
+            "Simple squamous",
+            "Alveoli, blood vessel lining (endothelium), serous membranes (mesothelium); diffusion"
+          ],
+          [
+            "Simple cuboidal",
+            "Kidney tubules, thyroid follicles, glands; secretion and absorption"
+          ],
+          [
+            "Simple columnar",
+            "Stomach, intestine, gallbladder; absorption and secretion (goblet cells, microvilli)"
+          ],
+          [
+            "Stratified squamous (keratinised)",
+            "Epidermis; protection against abrasion and water loss"
+          ],
+          [
+            "Stratified squamous (non-keratinised)",
+            "Oral cavity, oesophagus, vagina"
+          ],
+          [
+            "Pseudostratified ciliated columnar",
+            "Trachea and bronchi; mucus movement"
+          ],
+          [
+            "Transitional (urothelium)",
+            "Ureter and bladder; stretches"
+          ],
+          [
+            "Glandular",
+            "Exocrine (sweat, salivary) and endocrine (thyroid, pituitary) glands"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "connective-tissue-types",
+      "heading": "Connective Tissue Types",
+      "table": {
+        "columnHeaders": [
+          "Features and examples"
+        ],
+        "rows": [
+          [
+            "Loose areolar",
+            "Fills spaces, supports organs; fibroblasts, collagen, elastin; under epithelia"
+          ],
+          [
+            "Adipose",
+            "Fat storage, insulation; subcutaneous layer"
+          ],
+          [
+            "Dense regular",
+            "Parallel collagen bundles; tendons, ligaments"
+          ],
+          [
+            "Dense irregular",
+            "Dermis, capsules of organs"
+          ],
+          [
+            "Elastic",
+            "Walls of large arteries, vocal cords"
+          ],
+          [
+            "Reticular",
+            "Lymph nodes, spleen, bone marrow"
+          ],
+          [
+            "Hyaline cartilage",
+            "Costal cartilage, trachea, articular surfaces"
+          ],
+          [
+            "Elastic cartilage",
+            "External ear, epiglottis"
+          ],
+          [
+            "Fibrocartilage",
+            "Intervertebral disc, pubic symphysis"
+          ],
+          [
+            "Bone",
+            "Compact and cancellous; osteocytes in lacunae"
+          ],
+          [
+            "Blood",
+            "Plasma with red cells, white cells and platelets"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "muscular-and-nervous-tissue",
+      "heading": "Muscular and Nervous Tissue",
+      "bullets": [
+        "Skeletal muscle: striated, voluntary, multinucleated.",
+        "Cardiac muscle: striated, involuntary, branched with intercalated discs.",
+        "Smooth muscle: non-striated, involuntary, spindle-shaped; walls of viscera and vessels.",
+        "Nervous tissue: neurons (cell body, dendrites, axon) and neuroglia (astrocytes, oligodendrocytes, microglia, ependymal cells, Schwann cells)."
+      ]
+    },
+    {
+      "id": "membranes-and-glands",
+      "heading": "Membranes and Glands",
+      "bullets": [
+        "Mucous membranes line passages open to the exterior.",
+        "Serous membranes (pleura, pericardium, peritoneum) line closed cavities.",
+        "Synovial membranes line joint cavities and secrete synovial fluid.",
+        "Cutaneous membrane is the skin.",
+        "Exocrine glands have ducts; endocrine glands are ductless and release hormones into blood."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Epithelium is avascular, rests on a basement membrane and has high regenerative capacity.",
+        "Connective tissue has abundant matrix: ground substance and fibres (collagen, elastic, reticular).",
+        "Cartilage is avascular and has chondrocytes in lacunae; its perichondrium supplies nutrients."
+      ]
     }
   ],
   "quickRevision": {
@@ -63,7 +191,9 @@
       "Epithelium lies on a basement membrane and has no blood vessels.",
       "Connective tissue cells sit in an abundant extracellular matrix.",
       "Hyaline cartilage is the commonest cartilage.",
-      "Transitional epithelium is found in the urinary tract."
+      "Transitional epithelium is found in the urinary tract.",
+      "Transitional epithelium lines the urinary bladder.",
+      "Cartilage lacks blood vessels."
     ],
     "keyTerms": [
       "Epithelium",
@@ -71,6 +201,10 @@
       "Matrix",
       "Basement membrane",
       "Hyaline cartilage"
+    ],
+    "commonConfusion": [
+      "Hyaline vs elastic vs fibrocartilage.",
+      "Exocrine vs endocrine glands."
     ]
   },
   "examFocus": {
@@ -83,6 +217,13 @@
     ],
     "mustRemember": [
       "Epithelium is avascular; it is nourished by diffusion from underlying tissue."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Tendon",
+        "termB": "Ligament",
+        "distinction": "Tendons connect muscle to bone; ligaments connect bone to bone."
+      }
     ]
   },
   "sources": [

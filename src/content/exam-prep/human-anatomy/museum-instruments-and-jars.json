@@ -23,19 +23,97 @@
         "Size chosen to fit the specimen with room for fluid.",
         "Glass plates or frames to hold specimens in place."
       ]
+    },
+    {
+      "id": "instruments-2",
+      "heading": "Instruments",
+      "table": {
+        "columnHeaders": [
+          "Use"
+        ],
+        "rows": [
+          [
+            "Scalpel and blades",
+            "Cutting specimens"
+          ],
+          [
+            "Long knife",
+            "Slicing large organs"
+          ],
+          [
+            "Scissors and forceps",
+            "Trimming and handling"
+          ],
+          [
+            "Needles and thread",
+            "Mounting"
+          ],
+          [
+            "Measuring cylinders, funnels",
+            "Preparing and pouring fluid"
+          ],
+          [
+            "Balance",
+            "Weighing chemicals"
+          ],
+          [
+            "Brushes and trays",
+            "Cleaning and display"
+          ],
+          [
+            "Glass cutter",
+            "Cutting plates to size"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "types-of-jars",
+      "heading": "Types of Jars",
+      "bullets": [
+        "Rectangular glass jars with glass lids (best viewing, sealed with cement).",
+        "Cylindrical jars for small specimens.",
+        "Acrylic (perspex) jars: light and unbreakable but scratch easily.",
+        "Plastic jars for temporary storage.",
+        "Standard sizes help arrangement and storage."
+      ]
+    },
+    {
+      "id": "care-of-jars",
+      "heading": "Care of Jars",
+      "bullets": [
+        "Wash jars with soap and water, rinse and dry.",
+        "Remove old sealant and stains with detergent, chromic acid or solvents.",
+        "Inspect for cracks and leaks.",
+        "Store empty jars upside down or covered."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "A glass plate fixed inside the jar supports the specimen.",
+        "Always use a jar with a lid that can be sealed airtight."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Museum instruments and jars are the tools and containers needed to prepare and store specimens.",
     "keyFacts": [
       "Clear containers allow viewing from all sides.",
-      "Lids must be airtight."
+      "Lids must be airtight.",
+      "Acrylic jars scratch easily.",
+      "Jars must be airtight."
     ],
     "keyTerms": [
       "Jar",
       "Glass plate",
       "Forceps",
       "Scalpel"
+    ],
+    "commonConfusion": [
+      "Glass vs acrylic jars.",
+      "Jar vs frame."
     ]
   },
   "examFocus": {
@@ -47,6 +125,13 @@
     ],
     "mustRemember": [
       "Instrument for preparing, jar for keeping."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Glass jar",
+        "termB": "Acrylic jar",
+        "distinction": "Glass resists scratches but is heavy and breakable; acrylic is light but scratches easily."
+      }
     ]
   },
   "sources": [

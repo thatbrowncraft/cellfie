@@ -24,6 +24,78 @@
         "Massage limbs to help distribution.",
         "Close incisions after treatment."
       ]
+    },
+    {
+      "id": "arterial-embalming-step-by-step",
+      "heading": "Arterial Embalming Step by Step",
+      "bullets": [
+        "Position the body supine and expose the vessel (femoral artery and vein in the femoral triangle or common carotid in the neck).",
+        "Insert a cannula into the artery and tie; insert a drainage tube into the vein if drainage is needed.",
+        "Start injection with a gentle pressure (usually 10–20 psi) and a slow rate; massage limbs to aid distribution.",
+        "Watch for firming of tissues and fluid appearing at the drainage site.",
+        "Continue until the required volume has been injected; remove cannulas and ligate vessels."
+      ]
+    },
+    {
+      "id": "other-methods",
+      "heading": "Other Methods",
+      "table": {
+        "columnHeaders": [
+          "Description"
+        ],
+        "rows": [
+          [
+            "Cavity embalming",
+            "A trocar aspirates fluids and gases from thoracic and abdominal cavities, then injects stronger cavity fluid"
+          ],
+          [
+            "Hypodermic embalming",
+            "Syringe injection into areas with poor perfusion (face, limbs)"
+          ],
+          [
+            "Surface embalming",
+            "Cotton soaked in fluid applied over skin lesions, face and hands"
+          ],
+          [
+            "Immersion",
+            "Body or part kept in fluid for a period"
+          ],
+          [
+            "Open circulation",
+            "Blood is allowed to drain (preferred in funeral embalming)"
+          ],
+          [
+            "Closed circulation",
+            "No drainage; used in anatomical embalming with perfusion under increased pressure"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "equipment",
+      "heading": "Equipment",
+      "bullets": [
+        "Embalming machine or pump with a pressure gauge.",
+        "Cannulae, drainage tubes, trocar, forceps and scalpel.",
+        "Tank for fluid mixing; protective clothing; waste disposal containers."
+      ]
+    },
+    {
+      "id": "common-sites-of-injection",
+      "heading": "Common Sites of Injection",
+      "bullets": [
+        "Femoral artery (most used in anatomy departments).",
+        "Common carotid artery (funeral embalming).",
+        "Axillary or brachial arteries in selected cases."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Arterial embalming is the primary method; cavity embalming supplements it.",
+        "Increase pressure gradually; a sudden increase can rupture vessels and cause swelling."
+      ]
     }
   ],
   "quickRevision": {
@@ -31,13 +103,19 @@
     "keyFacts": [
       "Femoral artery is a common site in anatomy departments.",
       "Cavity embalming reaches viscera not perfused by arteries.",
-      "Slow, steady pressure improves distribution."
+      "Slow, steady pressure improves distribution.",
+      "Femoral artery is the commonest site in anatomy.",
+      "A trocar is used in cavity embalming."
     ],
     "keyTerms": [
       "Arterial embalming",
       "Cavity embalming",
       "Trocar",
       "Cannula"
+    ],
+    "commonConfusion": [
+      "Arterial vs cavity embalming.",
+      "Open vs closed circulation."
     ]
   },
   "examFocus": {
@@ -49,6 +127,13 @@
     ],
     "mustRemember": [
       "Arterial, cavity, hypodermic, surface."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Arterial embalming",
+        "termB": "Cavity embalming",
+        "distinction": "Arterial embalming perfuses the tissues through blood vessels; cavity embalming treats the viscera of the body cavities with a trocar."
+      }
     ]
   },
   "sources": [

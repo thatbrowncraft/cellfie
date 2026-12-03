@@ -21,18 +21,84 @@
       "bullets": [
         "Label with body number, organ and date."
       ]
+    },
+    {
+      "id": "methods-of-preservation",
+      "heading": "Methods of Preservation",
+      "table": {
+        "columnHeaders": [
+          "Details"
+        ],
+        "rows": [
+          [
+            "Formalin fixation",
+            "Wash and place in 10% formalin; keep covered with fluid"
+          ],
+          [
+            "Kaiserling method",
+            "For organs where colour is important"
+          ],
+          [
+            "Dry preservation",
+            "Some hollow organs inflated and dried or plastinated"
+          ],
+          [
+            "Corrosion casts",
+            "Vessel injections with resin and corrosion of tissue"
+          ],
+          [
+            "Freezing",
+            "Short-term storage"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "practical-steps",
+      "heading": "Practical Steps",
+      "bullets": [
+        "Remove viscera carefully, keeping connections that are important.",
+        "Wash under running water; remove blood and mucus.",
+        "Open hollow organs and clean contents gently.",
+        "Immerse in labelled containers with at least three times the organ volume of fluid.",
+        "Change fluid after the first week and then as needed."
+      ]
+    },
+    {
+      "id": "storage-and-records",
+      "heading": "Storage and Records",
+      "bullets": [
+        "Store in a cool, dark place.",
+        "Label with the body number, organ and date.",
+        "Keep a register of preserved organs and their use.",
+        "Discard old or unusable material as per biomedical waste rules."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Hollow organs should be filled or packed so that they keep their shape.",
+        "Colour fades with light; store in the dark."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Preservation of viscera is keeping dissected organs in fixative for later teaching.",
     "keyFacts": [
       "Fluid must cover the organ.",
-      "Labelling avoids mix-ups."
+      "Labelling avoids mix-ups.",
+      "Use a volume of fluid at least three times the organ volume.",
+      "Light fades colour in specimens."
     ],
     "keyTerms": [
       "Viscera",
       "Formalin",
       "Label"
+    ],
+    "commonConfusion": [
+      "Fixation vs preservation.",
+      "Wet vs dry organ preservation."
     ]
   },
   "examFocus": {
@@ -44,6 +110,13 @@
     ],
     "mustRemember": [
       "Wash, fix, label, store."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Formalin fixation",
+        "termB": "Kaiserling method",
+        "distinction": "Formalin fixes tissue but loses colour; the Kaiserling method restores and preserves natural colour."
+      }
     ]
   },
   "sources": [

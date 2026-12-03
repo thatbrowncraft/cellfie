@@ -33,6 +33,85 @@
       "bullets": [
         "Scan at low power, then increase magnification, noting layers and cell types."
       ]
+    },
+    {
+      "id": "labelling-and-record-keeping",
+      "heading": "Labelling and Record Keeping",
+      "bullets": [
+        "Use a frosted-end slide labelled with a graphite pencil or printed label with the case number, block letter and stain.",
+        "Keep a slide register and file slides in order in slide boxes.",
+        "Store slides away from light and moisture; retain blocks and slides for the legal period (often 10–20 years).",
+        "Cross-check slide label with the request form to avoid mix-ups."
+      ]
+    },
+    {
+      "id": "recognising-slides-key-features",
+      "heading": "Recognising Slides: Key Features",
+      "table": {
+        "columnHeaders": [
+          "Identifying features"
+        ],
+        "rows": [
+          [
+            "Skin (thick)",
+            "Keratinised stratified squamous epidermis, dermal papillae, hair follicles and sweat glands"
+          ],
+          [
+            "Liver",
+            "Hepatic lobules with central vein, radiating cords of hepatocytes, sinusoids, portal triads (bile duct, hepatic artery, portal vein)"
+          ],
+          [
+            "Kidney cortex",
+            "Renal corpuscles (glomerulus and Bowman's capsule), proximal and distal convoluted tubules"
+          ],
+          [
+            "Small intestine",
+            "Villi, crypts of Lieberkühn, goblet cells; Brunner's glands (duodenum), Peyer's patches (ileum)"
+          ],
+          [
+            "Stomach",
+            "Gastric pits, glands with parietal and chief cells"
+          ],
+          [
+            "Lung",
+            "Thin-walled alveoli, bronchioles and blood vessels"
+          ],
+          [
+            "Thyroid",
+            "Follicles filled with pink colloid"
+          ],
+          [
+            "Cerebellum",
+            "Molecular, Purkinje and granular layers"
+          ],
+          [
+            "Spinal cord",
+            "Butterfly-shaped grey matter with central canal"
+          ],
+          [
+            "Testis",
+            "Seminiferous tubules with spermatogenic cells and Sertoli cells"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "approach-to-a-spotter-slide",
+      "heading": "Approach to a Spotter Slide",
+      "bullets": [
+        "View at low power to see the overall pattern of layers.",
+        "Move to high power for cell types and details.",
+        "Note epithelium, connective tissue, glands, vessels and muscle.",
+        "Name the tissue or organ, and mention two or three identifying features and stain."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Glomerulus = kidney; villi = small intestine; Purkinje cells = cerebellum; follicles with colloid = thyroid.",
+        "Portal triad = branch of the portal vein, hepatic artery and bile duct."
+      ]
     }
   ],
   "quickRevision": {
@@ -40,7 +119,9 @@
     "keyFacts": [
       "Always begin identification at low magnification.",
       "Villi indicate the small intestine.",
-      "Glomeruli indicate the kidney cortex."
+      "Glomeruli indicate the kidney cortex.",
+      "Brunner's glands are in the duodenal submucosa.",
+      "Peyer's patches are in the ileum."
     ],
     "keyTerms": [
       "Frosted slide",
@@ -48,6 +129,10 @@
       "Glomerulus",
       "Purkinje cell",
       "Low power"
+    ],
+    "commonConfusion": [
+      "Duodenum vs ileum histology.",
+      "Ureter vs bladder vs oesophagus."
     ]
   },
   "examFocus": {
@@ -59,6 +144,13 @@
     ],
     "mustRemember": [
       "Scan low, identify pattern, then confirm at high power."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Proximal convoluted tubule",
+        "termB": "Distal convoluted tubule",
+        "distinction": "The proximal tubule has a brush border and acidophilic cells with narrow lumen; the distal tubule has a wider lumen and no brush border."
+      }
     ]
   },
   "sources": [

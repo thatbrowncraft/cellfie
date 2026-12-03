@@ -33,6 +33,92 @@
         "Ascites — excess fluid in the peritoneal cavity.",
         "Retroperitoneal organs: kidneys, ureters, aorta, IVC, most of duodenum and pancreas."
       ]
+    },
+    {
+      "id": "peritoneal-folds-and-spaces",
+      "heading": "Peritoneal Folds and Spaces",
+      "table": {
+        "columnHeaders": [
+          "Attachments and role"
+        ],
+        "rows": [
+          [
+            "Greater omentum",
+            "From the greater curvature of the stomach and first part of duodenum, hangs over the intestines; contains fat; walls off inflammation"
+          ],
+          [
+            "Lesser omentum",
+            "Lesser curvature of stomach and first part of duodenum to the liver; has the hepatogastric and hepatoduodenal ligaments (portal triad)"
+          ],
+          [
+            "Mesentery of small intestine",
+            "Fan-shaped fold from the posterior abdominal wall carrying vessels and nerves"
+          ],
+          [
+            "Transverse mesocolon",
+            "Attaches the transverse colon"
+          ],
+          [
+            "Falciform ligament",
+            "Anterior abdominal wall to the liver; ligamentum teres inside"
+          ],
+          [
+            "Greater sac",
+            "Main peritoneal cavity"
+          ],
+          [
+            "Lesser sac (omental bursa)",
+            "Behind the stomach; communicates through the epiploic foramen (of Winslow)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peritoneal-recesses-and-spaces",
+      "heading": "Peritoneal Recesses and Spaces",
+      "bullets": [
+        "Hepatorenal pouch (Morison's pouch): the most dependent part of the peritoneal cavity in the supine position; fluid collects here.",
+        "Rectouterine pouch (pouch of Douglas) in females and rectovesical pouch in males: lowest points in the erect position.",
+        "Paracolic gutters allow fluid movement between the upper and lower abdomen.",
+        "Subphrenic spaces lie between the diaphragm and liver."
+      ]
+    },
+    {
+      "id": "intraperitoneal-and-retroperitoneal-orga",
+      "heading": "Intraperitoneal and Retroperitoneal Organs",
+      "table": {
+        "columnHeaders": [
+          "Organs"
+        ],
+        "rows": [
+          [
+            "Intraperitoneal (completely covered)",
+            "Stomach, first part of the duodenum, jejunum, ileum, transverse and sigmoid colon, liver, spleen, gallbladder"
+          ],
+          [
+            "Retroperitoneal (behind the peritoneum)",
+            "Kidneys, suprarenal glands, ureters, aorta, inferior vena cava, second to fourth parts of the duodenum, pancreas (except tail), ascending and descending colon, rectum (upper part)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clinical-points",
+      "heading": "Clinical Points",
+      "bullets": [
+        "Peritonitis: inflammation, causes rigidity and guarding of the abdominal wall; perforated ulcer and appendicitis are common causes.",
+        "Ascites: accumulation of fluid in the peritoneal cavity in cirrhosis; paracentesis drains it.",
+        "Peritoneal dialysis uses the peritoneum as a semipermeable membrane.",
+        "Adhesions after surgery can cause intestinal obstruction."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Remember SAD PUCKER for retroperitoneal organs: Suprarenal, Aorta/IVC, Duodenum (2–4), Pancreas, Ureters, Colon (ascending and descending), Kidneys, Esophagus, Rectum.",
+        "The greater omentum is the 'policeman of the abdomen'."
+      ]
     }
   ],
   "quickRevision": {
@@ -40,7 +126,9 @@
     "keyFacts": [
       "Peritoneum is a serous membrane made of mesothelium.",
       "Greater omentum is called the 'policeman of the abdomen'.",
-      "Mesentery carries vessels and nerves to the small intestine."
+      "Mesentery carries vessels and nerves to the small intestine.",
+      "Morison's pouch is the most dependent part in the supine position.",
+      "Lesser sac opens through the epiploic foramen."
     ],
     "keyTerms": [
       "Parietal peritoneum",
@@ -49,6 +137,10 @@
       "Mesentery",
       "Retroperitoneal",
       "Ascites"
+    ],
+    "commonConfusion": [
+      "Peritoneum vs peritoneal cavity.",
+      "Greater sac vs lesser sac."
     ]
   },
   "examFocus": {
@@ -60,6 +152,13 @@
     ],
     "mustRemember": [
       "Parietal = wall; visceral = organ."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Parietal peritoneum",
+        "termB": "Visceral peritoneum",
+        "distinction": "Parietal peritoneum lines the abdominal wall (pain-sensitive); visceral peritoneum covers the organs."
+      }
     ]
   },
   "sources": [

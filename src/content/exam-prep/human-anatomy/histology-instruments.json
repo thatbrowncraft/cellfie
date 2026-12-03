@@ -25,6 +25,99 @@
       "bullets": [
         "Forceps, scalpels, slides and coverslips, Coplin jars, slide racks."
       ]
+    },
+    {
+      "id": "equipment-along-the-workflow",
+      "heading": "Equipment Along the Workflow",
+      "table": {
+        "columnHeaders": [
+          "Function"
+        ],
+        "rows": [
+          [
+            "Specimen containers and cassettes",
+            "Hold tissue during fixation and processing"
+          ],
+          [
+            "Grossing station with exhaust",
+            "Cut-up area with formalin vapour extraction"
+          ],
+          [
+            "Automatic tissue processor (carousel or enclosed)",
+            "Moves cassettes through fixative, alcohol grades, clearing agents and wax"
+          ],
+          [
+            "Paraffin wax oven",
+            "Keeps wax molten at about 58–60 °C"
+          ],
+          [
+            "Embedding centre (wax dispenser, hot and cold plates)",
+            "Orientation and casting of blocks"
+          ],
+          [
+            "Rotary microtome and blades",
+            "Section cutting"
+          ],
+          [
+            "Water bath",
+            "Floating-out sections at 45–50 °C"
+          ],
+          [
+            "Slide drying oven or hot plate",
+            "Fixes sections to slides (56–60 °C)"
+          ],
+          [
+            "Staining jars, racks or automatic stainer",
+            "H&E and special stains"
+          ],
+          [
+            "Coverslipper",
+            "Mounts coverslips"
+          ],
+          [
+            "Cryostat",
+            "Frozen sections"
+          ],
+          [
+            "Knife sharpener",
+            "Honing of steel knives"
+          ],
+          [
+            "Light and fluorescence microscopes",
+            "Examination"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "maintenance-and-safety",
+      "heading": "Maintenance and Safety",
+      "bullets": [
+        "Daily wax cleaning; change processor solutions as per schedule.",
+        "Check temperature of the oven and water bath using a thermometer.",
+        "Use formalin and xylene in a well-ventilated hood and wear PPE.",
+        "Calibrate and service equipment annually; keep logs.",
+        "Dispose of waste solvents as hazardous waste."
+      ]
+    },
+    {
+      "id": "small-items-and-consumables",
+      "heading": "Small Items and Consumables",
+      "bullets": [
+        "Forceps, scalpel blades, scissors, brushes.",
+        "Embedding moulds, cassettes, slides (positively charged or albumin-coated) and coverslips.",
+        "Pipettes, measuring cylinders and timers.",
+        "Bar-code labels and printers for tracking."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Tissue processor sequence: fixative, graded alcohols, clearing agent, wax.",
+        "Never mix incompatible solvents; label reagent bottles with date.",
+        "Floating-out bath temperature 5–10 °C below the melting point of wax."
+      ]
     }
   ],
   "quickRevision": {
@@ -32,13 +125,19 @@
     "keyFacts": [
       "Automatic processors run overnight in routine labs.",
       "Water bath temperature is just below wax melting point.",
-      "Cryostat is a microtome in a refrigerated chamber."
+      "Cryostat is a microtome in a refrigerated chamber.",
+      "Wax oven temperature: about 58–60 °C.",
+      "Slides are dried at about 56–60 °C."
     ],
     "keyTerms": [
       "Tissue processor",
       "Embedding centre",
       "Cryostat",
       "Coplin jar"
+    ],
+    "commonConfusion": [
+      "Embedding centre vs tissue processor.",
+      "Hot plate vs water bath."
     ]
   },
   "examFocus": {
@@ -50,6 +149,13 @@
     ],
     "mustRemember": [
       "Process, embed, cut, float, stain, mount."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Tissue processor",
+        "termB": "Embedding centre",
+        "distinction": "The processor infiltrates tissue with wax; the embedding centre casts the infiltrated tissue into a block."
+      }
     ]
   },
   "sources": [

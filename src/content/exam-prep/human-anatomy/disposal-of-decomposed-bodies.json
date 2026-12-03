@@ -21,18 +21,87 @@
       "bullets": [
         "Disinfect transport trolleys and area afterwards."
       ]
+    },
+    {
+      "id": "principles-of-safe-disposal",
+      "heading": "Principles of Safe Disposal",
+      "bullets": [
+        "Follow institutional rules and state laws on handling of cadavers.",
+        "Decomposed or unusable bodies and body parts are disposed of by cremation or burial with proper records.",
+        "Use full personal protective equipment and universal precautions.",
+        "Disinfect the body, container and transport equipment before disposal.",
+        "Obtain required authorisations and keep the register updated."
+      ]
+    },
+    {
+      "id": "steps-in-the-process",
+      "heading": "Steps in the Process",
+      "table": {
+        "columnHeaders": [
+          "Details"
+        ],
+        "rows": [
+          [
+            "Identification",
+            "Verify the body number and record"
+          ],
+          [
+            "Packing",
+            "Seal in leak-proof bags or coffins with disinfectant"
+          ],
+          [
+            "Transport",
+            "Authorised vehicle, with documents"
+          ],
+          [
+            "Cremation or burial",
+            "At approved site; ashes handled respectfully"
+          ],
+          [
+            "Documentation",
+            "Date, location, person responsible, certificate"
+          ],
+          [
+            "Cleaning",
+            "Disinfect the area and equipment after disposal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "respect-and-ethics",
+      "heading": "Respect and Ethics",
+      "bullets": [
+        "Treat all remains with dignity; hold a short respectful ceremony where practiced.",
+        "Do not use bodies for non-educational purposes.",
+        "Maintain confidentiality about donor identity."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Every disposal must be documented.",
+        "Biomedical waste rules apply to human anatomical waste (yellow category)."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Disposal of decomposed bodies is the lawful, safe and respectful final handling of unusable remains.",
     "keyFacts": [
       "Documentation is mandatory.",
-      "Biohazard precautions apply."
+      "Biohazard precautions apply.",
+      "Human anatomical waste falls in the yellow category.",
+      "Documentation is mandatory."
     ],
     "keyTerms": [
       "Cremation",
       "Biohazard",
       "Documentation"
+    ],
+    "commonConfusion": [
+      "Burial vs cremation.",
+      "Biomedical waste vs ordinary waste."
     ]
   },
   "examFocus": {
@@ -44,6 +113,13 @@
     ],
     "mustRemember": [
       "Rules, PPE, dignity."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Disposal",
+        "termB": "Storage",
+        "distinction": "Disposal is final removal of remains; storage is temporary preservation."
+      }
     ]
   },
   "sources": [

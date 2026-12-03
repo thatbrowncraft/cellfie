@@ -52,6 +52,96 @@
           ]
         ]
       }
+    },
+    {
+      "id": "principles-of-staining",
+      "heading": "Principles of Staining",
+      "bullets": [
+        "Dyes contain a chromophore (colour-carrying group) and an auxochrome.",
+        "Basic dyes (haematoxylin, methylene blue, toluidine blue) stain acidic (basophilic) structures such as nuclei and RNA.",
+        "Acidic dyes (eosin, orange G, acid fuchsin) stain basic (acidophilic) structures such as cytoplasm and collagen.",
+        "Progressive staining stops when the desired intensity is reached; regressive staining over-stains and then differentiates with acid alcohol.",
+        "A mordant (alum in haematoxylin) binds dye to tissue."
+      ]
+    },
+    {
+      "id": "special-stains-and-their-targets",
+      "heading": "Special Stains and Their Targets",
+      "table": {
+        "columnHeaders": [
+          "Result"
+        ],
+        "rows": [
+          [
+            "PAS (periodic acid–Schiff)",
+            "Glycogen, mucins, basement membranes, fungi: magenta"
+          ],
+          [
+            "Reticulin (silver impregnation)",
+            "Reticular fibres: black"
+          ],
+          [
+            "Perls' Prussian blue",
+            "Haemosiderin (iron): blue"
+          ],
+          [
+            "Congo red",
+            "Amyloid: salmon pink with apple-green birefringence under polarised light"
+          ],
+          [
+            "Oil Red O and Sudan black",
+            "Neutral fats in frozen sections: red or black"
+          ],
+          [
+            "Verhoeff's and orcein",
+            "Elastic fibres: black or brown"
+          ],
+          [
+            "Alcian blue",
+            "Acid mucins: blue"
+          ],
+          [
+            "Giemsa",
+            "Blood cells, parasites, bone marrow, Helicobacter"
+          ],
+          [
+            "Toluidine blue",
+            "Mast cells (metachromasia), Nissl substance"
+          ],
+          [
+            "Gram stain",
+            "Bacteria in tissue sections"
+          ],
+          [
+            "Ziehl–Neelsen",
+            "Acid-fast bacilli"
+          ],
+          [
+            "Immunohistochemistry",
+            "Specific proteins using labelled antibodies"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "staining-methods",
+      "heading": "Staining Methods",
+      "bullets": [
+        "Direct vs indirect staining (use of mordant).",
+        "Vital staining (neutral red, Janus green) uses living cells; supravital stains are applied to cells freshly removed.",
+        "Metachromatic staining: the dye stains a tissue in a colour different from itself (toluidine blue on mast cells: purple).",
+        "Histochemical and enzyme methods demonstrate function.",
+        "Fluorescent stains and immunofluorescence need a fluorescence microscope."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "H&E: nuclei blue, cytoplasm pink.",
+        "Congo red + polarised light = apple-green birefringence (amyloid).",
+        "Perls' = Prussian blue = iron; Oil Red O needs frozen sections."
+      ]
     }
   ],
   "quickRevision": {
@@ -59,7 +149,9 @@
     "keyFacts": [
       "H&E is the routine stain.",
       "PAS stains glycogen magenta.",
-      "Perls' stain demonstrates iron."
+      "Perls' stain demonstrates iron.",
+      "PAS stains glycogen magenta.",
+      "Toluidine blue demonstrates metachromasia."
     ],
     "keyTerms": [
       "Basophilic",
@@ -67,6 +159,10 @@
       "PAS",
       "Perls' stain",
       "Congo red"
+    ],
+    "commonConfusion": [
+      "Basophilic vs acidophilic.",
+      "Progressive vs regressive staining."
     ]
   },
   "examFocus": {
@@ -78,6 +174,13 @@
     ],
     "mustRemember": [
       "Hematoxylin blue nuclei; eosin pink cytoplasm."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Vital stain",
+        "termB": "Supravital stain",
+        "distinction": "Vital stains are injected into living animals; supravital stains are applied to living cells outside the body."
+      }
     ]
   },
   "sources": [

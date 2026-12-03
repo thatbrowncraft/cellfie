@@ -22,18 +22,65 @@
       "bullets": [
         "Articulated (movable joints) and disarticulated (separate bones)."
       ]
+    },
+    {
+      "id": "preparation-and-materials",
+      "heading": "Preparation and Materials",
+      "bullets": [
+        "Bones: complete, side-determined and cleaned.",
+        "Hardware: steel wires, screws, nuts, hooks, springs, rods and a stand.",
+        "Tools: drill, pliers, hacksaw, screwdrivers, adhesive and wire cutters.",
+        "Plan of assembly: layout of bones in anatomical position."
+      ]
+    },
+    {
+      "id": "step-by-step-articulation",
+      "heading": "Step-by-Step Articulation",
+      "bullets": [
+        "Assemble the vertebral column on a central rod threaded through the vertebral foramina with spacers for discs.",
+        "Attach the skull to the atlas and the mandible to the temporal bones using springs for movement.",
+        "Join ribs to thoracic vertebrae and sternum with wires or rubber bands.",
+        "Attach upper limbs by drilling and joining the scapula and clavicle to the thorax.",
+        "Articulate the pelvis with the sacrum and lower limbs with wire hinges.",
+        "Fit hand and foot bones on wires with small steel pins.",
+        "Mount on a stand and check posture."
+      ]
+    },
+    {
+      "id": "types-of-articulated-skeletons",
+      "heading": "Types of Articulated Skeletons",
+      "bullets": [
+        "Fully articulated: all joints movable.",
+        "Partially articulated: limbs or hands only.",
+        "Disarticulated: separate bones in a box (teaching sets).",
+        "Half-skeleton display or regional sets (skull, hand, foot)."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Always check side and sequence of vertebrae.",
+        "The vertebral column has four curves: cervical and lumbar (lordosis), thoracic and sacral (kyphosis)."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Articulation is the assembly of individual bones into a mounted skeleton using wires and fixtures.",
     "keyFacts": [
       "Wires and screws replace ligaments.",
-      "Stand supports the skeleton upright."
+      "Stand supports the skeleton upright.",
+      "Springs allow jaw movement.",
+      "Four curves of the vertebral column."
     ],
     "keyTerms": [
       "Articulated skeleton",
       "Disarticulated skeleton",
       "Wire"
+    ],
+    "commonConfusion": [
+      "Rod vs wire for vertebral column.",
+      "Articulated vs mounted skeleton."
     ]
   },
   "examFocus": {
@@ -45,6 +92,13 @@
     ],
     "mustRemember": [
       "Order, join, mount, check."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Lordosis",
+        "termB": "Kyphosis",
+        "distinction": "Lordosis is a forward (convex anterior) curve in the neck and lumbar spine; kyphosis is a backward curve in the thoracic and sacral regions."
+      }
     ]
   },
   "sources": [

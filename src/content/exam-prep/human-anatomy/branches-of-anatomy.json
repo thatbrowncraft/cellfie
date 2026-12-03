@@ -34,6 +34,118 @@
         "Clinical (applied) anatomy — anatomy in relation to diagnosis and treatment.",
         "Pathological anatomy — structural changes caused by disease."
       ]
+    },
+    {
+      "id": "branches-in-detail",
+      "heading": "Branches in Detail",
+      "table": {
+        "columnHeaders": [
+          "What it studies",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Gross (macroscopic) anatomy",
+            "Structures visible to the naked eye",
+            "Dissection of the heart"
+          ],
+          [
+            "Regional anatomy",
+            "Body divided into regions (head, neck, thorax, abdomen, limbs)",
+            "All structures of the upper limb together"
+          ],
+          [
+            "Systemic anatomy",
+            "Body divided into systems",
+            "Skeletal system, nervous system"
+          ],
+          [
+            "Surface anatomy",
+            "Landmarks visible or palpable on the surface",
+            "Locating the apex beat"
+          ],
+          [
+            "Radiological anatomy",
+            "Structures seen in X-ray, CT, MRI, ultrasound",
+            "Chest X-ray"
+          ],
+          [
+            "Histology",
+            "Microscopic structure of tissues",
+            "Liver lobule under microscope"
+          ],
+          [
+            "Cytology",
+            "Structure of cells",
+            "Nucleus and organelles"
+          ],
+          [
+            "Embryology",
+            "Prenatal development from zygote to birth",
+            "Development of the heart"
+          ],
+          [
+            "Developmental anatomy",
+            "Development from fertilisation to adulthood",
+            "Ossification"
+          ],
+          [
+            "Neuroanatomy",
+            "Brain and nervous system",
+            "Spinal tracts"
+          ],
+          [
+            "Comparative anatomy",
+            "Structure compared among species",
+            "Human vs animal skeleton"
+          ],
+          [
+            "Applied (clinical) anatomy",
+            "Anatomy applied to medical practice",
+            "Landmarks for injections"
+          ],
+          [
+            "Pathological anatomy",
+            "Structural changes in disease",
+            "Cirrhosis of the liver"
+          ],
+          [
+            "Forensic anatomy and anthropology",
+            "Identification of remains",
+            "Age and sex from bones"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "approaches-to-studying-anatomy",
+      "heading": "Approaches to Studying Anatomy",
+      "bullets": [
+        "Dissection of cadavers is the traditional method of gross anatomy.",
+        "Models, plastinated specimens, radiographs and living anatomy supplement dissection.",
+        "Digital tools (3D software and virtual dissection) help revision.",
+        "Learning order: structure, relations, blood supply, nerve supply, functions and clinical correlation."
+      ]
+    },
+    {
+      "id": "historical-landmarks",
+      "heading": "Historical Landmarks",
+      "bullets": [
+        "Hippocrates (father of medicine) and Aristotle laid early foundations.",
+        "Andreas Vesalius wrote De Humani Corporis Fabrica (1543), the first accurate anatomy text, and is the father of modern anatomy.",
+        "William Harvey described the circulation of blood.",
+        "Anton van Leeuwenhoek and Robert Hooke opened the microscopic world.",
+        "Gray's Anatomy (1858) is among the best-known textbooks."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Regional = region wise; systemic = system wise.",
+        "Developmental anatomy covers the whole life; embryology only the prenatal period.",
+        "Anatomy is the foundation for physiology, pathology, surgery and radiology."
+      ]
     }
   ],
   "quickRevision": {
@@ -41,7 +153,9 @@
     "keyFacts": [
       "Gross anatomy is studied with the naked eye; histology and cytology need a microscope.",
       "Regional = by body part; systemic = by organ system.",
-      "Embryology deals with prenatal development."
+      "Embryology deals with prenatal development.",
+      "Vesalius is the father of modern anatomy.",
+      "Embryology covers prenatal development."
     ],
     "keyTerms": [
       "Gross anatomy",
@@ -51,6 +165,10 @@
       "Regional anatomy",
       "Systemic anatomy",
       "Surface anatomy"
+    ],
+    "commonConfusion": [
+      "Regional vs systemic anatomy.",
+      "Histology vs cytology."
     ]
   },
   "examFocus": {
@@ -63,6 +181,13 @@
     ],
     "mustRemember": [
       "Gross, microscopic, developmental, applied — the four families of anatomy."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Histology",
+        "termB": "Cytology",
+        "distinction": "Histology studies tissues; cytology studies individual cells."
+      }
     ]
   },
   "sources": [

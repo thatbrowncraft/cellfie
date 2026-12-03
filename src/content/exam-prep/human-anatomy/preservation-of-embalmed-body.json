@@ -22,19 +22,80 @@
         "Check periodically for mould, drying and leakage.",
         "Keep records of each body's storage and use."
       ]
+    },
+    {
+      "id": "storage-methods-2",
+      "heading": "Storage Methods",
+      "table": {
+        "columnHeaders": [
+          "Description"
+        ],
+        "rows": [
+          [
+            "Cold storage (cold room or cabinet)",
+            "Bodies kept at about 4 °C in trays covered with cloth soaked in preservative"
+          ],
+          [
+            "Tank storage",
+            "Bodies immersed in preservative solution (formalin with phenol and glycerine) in covered tanks"
+          ],
+          [
+            "Wrapped storage",
+            "Bodies wrapped in cloth or plastic sheets with moist packs"
+          ],
+          [
+            "Individual body bags",
+            "Prevents contamination and drying"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "maintenance-schedule",
+      "heading": "Maintenance Schedule",
+      "bullets": [
+        "Check bodies weekly for mould, leaks and drying.",
+        "Top up tank fluids and change when dirty or weak.",
+        "Keep the room ventilated, clean and at a stable temperature.",
+        "Replace plastic wrapping and moist cloths regularly.",
+        "Remove and treat any body showing mould or decomposition; use phenol or thymol solutions."
+      ]
+    },
+    {
+      "id": "fluids-used-in-tanks",
+      "heading": "Fluids Used in Tanks",
+      "bullets": [
+        "Typical tank fluid: 5–10% formalin with phenol, glycerine and water.",
+        "Glycerine keeps the body supple.",
+        "Adding antifungal agents (thymol) reduces mould."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Tanks should be covered to limit evaporation of formalin vapours.",
+        "Cold storage slows microbial growth but does not stop it."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Preservation of embalmed bodies is the ongoing storage and care that keeps them usable over time.",
     "keyFacts": [
       "Drying and mould are the main long-term enemies.",
-      "Cold storage slows microbial growth."
+      "Cold storage slows microbial growth.",
+      "Typical cold storage temperature is about 4 °C.",
+      "Phenol and thymol inhibit mould."
     ],
     "keyTerms": [
       "Tank storage",
       "Cold room",
       "Mould",
       "Desiccation"
+    ],
+    "commonConfusion": [
+      "Cold storage vs tank storage.",
+      "Mould vs desiccation."
     ]
   },
   "examFocus": {
@@ -46,6 +107,13 @@
     ],
     "mustRemember": [
       "Cold, moist, covered, checked."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Cold room storage",
+        "termB": "Tank storage",
+        "distinction": "Cold rooms store bodies dry at low temperature; tanks keep them immersed in preservative fluid."
+      }
     ]
   },
   "sources": [

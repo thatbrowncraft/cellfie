@@ -24,6 +24,80 @@
         "Glycerine — keeps tissues supple.",
         "Alcohol/methanol — carrier and preservative; water as the diluent."
       ]
+    },
+    {
+      "id": "history-and-types",
+      "heading": "History and Types",
+      "bullets": [
+        "Ancient Egyptians developed mummification; modern arterial embalming began in the 19th century with formaldehyde-based fluids.",
+        "Anatomical embalming (for dissection) uses a higher concentration of formaldehyde than funeral embalming.",
+        "Types: arterial, cavity, hypodermic, surface and immersion; methods include open and closed circulation."
+      ]
+    },
+    {
+      "id": "embalming-fluid-components-in-detail",
+      "heading": "Embalming Fluid Components in Detail",
+      "table": {
+        "columnHeaders": [
+          "Role"
+        ],
+        "rows": [
+          [
+            "Formaldehyde (formalin, 37–40% gas in water)",
+            "Fixes proteins by cross-linking; preservative and disinfectant"
+          ],
+          [
+            "Phenol",
+            "Bactericidal and fungicidal; prevents mould"
+          ],
+          [
+            "Glycerine",
+            "Humectant; keeps tissues soft and moist"
+          ],
+          [
+            "Alcohol (ethanol or methanol)",
+            "Carrier and dehydrating agent; helps penetration"
+          ],
+          [
+            "Thymol",
+            "Antifungal"
+          ],
+          [
+            "Water",
+            "Diluent"
+          ],
+          [
+            "Dyes and perfumes",
+            "In funeral embalming for colour"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fluid-strength-and-index",
+      "heading": "Fluid Strength and Index",
+      "bullets": [
+        "Fluid index is the percentage of formaldehyde in the final fluid; anatomical fluid often has 2–5% formaldehyde with additional preservatives.",
+        "Typical anatomical mixtures: formalin, phenol, glycerine, alcohol and water in defined proportions.",
+        "Volumes: about 1 litre of arterial fluid per 10 kg body weight is a typical guideline; more for emaciated or oedematous bodies."
+      ]
+    },
+    {
+      "id": "safety-points",
+      "heading": "Safety Points",
+      "bullets": [
+        "Formaldehyde is toxic and carcinogenic: use PPE, fume cupboards and ventilation.",
+        "Exposure limits are strict; monitor the air.",
+        "Spills must be neutralised and cleaned as per the safety manual."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Formaldehyde = fixative; phenol = antimicrobial; glycerine = moisture; alcohol = carrier.",
+        "The aim in anatomy departments is long-term preservation with a natural look and feel."
+      ]
     }
   ],
   "quickRevision": {
@@ -31,7 +105,9 @@
     "keyFacts": [
       "Formalin is about 37–40% formaldehyde solution.",
       "Arterial injection is the commonest route in anatomy departments.",
-      "Glycerine helps prevent excessive hardening."
+      "Glycerine helps prevent excessive hardening.",
+      "Formalin is a 37–40% formaldehyde solution.",
+      "Glycerine prevents drying of tissues."
     ],
     "keyTerms": [
       "Embalming",
@@ -39,6 +115,10 @@
       "Phenol",
       "Glycerine",
       "Arterial injection"
+    ],
+    "commonConfusion": [
+      "Anatomical vs funeral embalming.",
+      "Formaldehyde vs formalin."
     ]
   },
   "examFocus": {
@@ -50,6 +130,13 @@
     ],
     "mustRemember": [
       "Preserve, disinfect, firm, soften with glycerine."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Formaldehyde",
+        "termB": "Formalin",
+        "distinction": "Formaldehyde is the gas; formalin is its aqueous solution (37–40%)."
+      }
     ]
   },
   "sources": [

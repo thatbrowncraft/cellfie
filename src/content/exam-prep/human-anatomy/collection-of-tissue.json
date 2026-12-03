@@ -24,6 +24,79 @@
         "Label the container with identity details before leaving the table.",
         "Handle gently — avoid crushing or drying."
       ]
+    },
+    {
+      "id": "types-of-specimens",
+      "heading": "Types of Specimens",
+      "table": {
+        "columnHeaders": [
+          "How collected"
+        ],
+        "rows": [
+          [
+            "Incisional biopsy",
+            "Part of a lesion removed for diagnosis"
+          ],
+          [
+            "Excisional biopsy",
+            "Whole lesion removed"
+          ],
+          [
+            "Needle (core) biopsy",
+            "Core of tissue with a cutting needle (liver, breast, prostate)"
+          ],
+          [
+            "Punch biopsy",
+            "Skin; circular cutting instrument"
+          ],
+          [
+            "Endoscopic biopsy",
+            "Small forceps samples from the GI tract, bronchus or bladder"
+          ],
+          [
+            "Curettage",
+            "Scraping (endometrium)"
+          ],
+          [
+            "Resection specimen",
+            "Organ or part of an organ removed at surgery"
+          ],
+          [
+            "Autopsy tissue",
+            "Taken after death with consent and legal permission"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "handling-and-transport",
+      "heading": "Handling and Transport",
+      "bullets": [
+        "Place the tissue in fixative (10% neutral buffered formalin) immediately; fixative volume 10–20 times the tissue.",
+        "Large organs should be sliced or opened (for example hollow organs cut open and pinned) to allow fixative penetration; the brain is fixed by suspension.",
+        "Label the container (not the lid) with patient name, ID, site, date and fixative; fill the request form with clinical details.",
+        "Fresh tissue is sent for frozen section, microbiology (without fixative) or special studies (immunofluorescence in Michel's medium).",
+        "Transport in leak-proof containers with universal precautions."
+      ]
+    },
+    {
+      "id": "gross-examination",
+      "heading": "Gross Examination",
+      "bullets": [
+        "Describe size, weight, colour, consistency, and surface features.",
+        "Measure and note the relation of any lesion to the margins.",
+        "Section at thin intervals (3–5 mm) and select representative blocks.",
+        "Mark margins with ink for orientation."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Fixative penetrates only about 1 mm per hour; thick pieces fix poorly in the centre.",
+        "Never place specimens for frozen section or culture in formalin.",
+        "Cold ischaemia time should be as short as possible for molecular studies."
+      ]
     }
   ],
   "quickRevision": {
@@ -31,13 +104,19 @@
     "keyFacts": [
       "10% neutral buffered formalin is the routine fixative.",
       "Delay in fixation causes autolysis.",
-      "Specimen volume should be much smaller than fixative volume."
+      "Specimen volume should be much smaller than fixative volume.",
+      "Formalin volume should be 10–20 times that of tissue.",
+      "Fixative penetration is about 1 mm per hour."
     ],
     "keyTerms": [
       "Biopsy",
       "Autolysis",
       "Fixative",
       "Neutral buffered formalin"
+    ],
+    "commonConfusion": [
+      "Incisional vs excisional biopsy.",
+      "Fresh vs fixed specimen."
     ]
   },
   "examFocus": {
@@ -49,6 +128,13 @@
     ],
     "mustRemember": [
       "Right fixative, right volume, right label, right now."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Biopsy",
+        "termB": "Autopsy",
+        "distinction": "A biopsy takes tissue from a living patient; an autopsy examines the body after death."
+      }
     ]
   },
   "sources": [

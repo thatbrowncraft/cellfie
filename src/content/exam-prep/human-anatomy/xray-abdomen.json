@@ -23,6 +23,91 @@
         "Supine AP film — standard.",
         "Erect film — shows air-fluid levels and free air under the diaphragm."
       ]
+    },
+    {
+      "id": "what-to-look-for-on-a-plain-film",
+      "heading": "What to Look For on a Plain Film",
+      "bullets": [
+        "Gas pattern: normal gas in the stomach, scattered in the small bowel and colon; dilated loops suggest obstruction.",
+        "Soft-tissue outlines: liver edge, spleen, kidneys and psoas muscle shadows.",
+        "Calcifications: renal stones, gallstones (only a minority are radio-opaque), phleboliths in the pelvis, calcified aorta.",
+        "Bones: lower ribs, lumbar spine, sacrum and pelvis.",
+        "Foreign bodies and tubes."
+      ]
+    },
+    {
+      "id": "views-and-their-uses",
+      "heading": "Views and Their Uses",
+      "table": {
+        "columnHeaders": [
+          "Purpose"
+        ],
+        "rows": [
+          [
+            "Supine AP",
+            "Standard view; shows the gas pattern and calcification"
+          ],
+          [
+            "Erect AP",
+            "Air-fluid levels in obstruction"
+          ],
+          [
+            "Erect chest film",
+            "Free gas under the diaphragm (pneumoperitoneum)"
+          ],
+          [
+            "Lateral decubitus",
+            "For patients unable to stand; free air rises"
+          ],
+          [
+            "KUB (kidney, ureter, bladder)",
+            "Urinary tract stones"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "common-findings",
+      "heading": "Common Findings",
+      "table": {
+        "columnHeaders": [
+          "Appearance"
+        ],
+        "rows": [
+          [
+            "Small bowel obstruction",
+            "Dilated loops in a stepladder pattern with air-fluid levels; valvulae conniventes cross the whole lumen"
+          ],
+          [
+            "Large bowel obstruction",
+            "Peripheral dilated colon with haustra"
+          ],
+          [
+            "Perforation",
+            "Free gas under the diaphragm (Rigler's sign if both sides of the bowel wall are visible)"
+          ],
+          [
+            "Renal calculus",
+            "Radio-opaque shadow along the line of the urinary tract"
+          ],
+          [
+            "Toxic megacolon",
+            "Dilated colon above 6 cm in colitis"
+          ],
+          [
+            "Ascites",
+            "Ground-glass appearance with centralised bowel loops"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Rule of 3s for bowel size: small bowel up to 3 cm, large bowel up to 6 cm, caecum up to 9 cm.",
+        "Right-sided stones are traced along the line of the transverse processes of the lumbar vertebrae."
+      ]
     }
   ],
   "quickRevision": {
@@ -30,13 +115,19 @@
     "keyFacts": [
       "Free air under the diaphragm suggests a perforated hollow viscus.",
       "Kidney stones are often radio-opaque.",
-      "Psoas shadows are seen on either side of the lumbar spine."
+      "Psoas shadows are seen on either side of the lumbar spine.",
+      "Free gas under the diaphragm indicates perforation.",
+      "Normal small bowel diameter is up to 3 cm."
     ],
     "keyTerms": [
       "Plain film",
       "Air-fluid level",
       "Psoas shadow",
       "Radio-opaque stone"
+    ],
+    "commonConfusion": [
+      "Small vs large bowel obstruction.",
+      "Plain film vs contrast study."
     ]
   },
   "examFocus": {
@@ -49,6 +140,13 @@
     ],
     "mustRemember": [
       "Bones, gas, outlines, calcifications."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Valvulae conniventes",
+        "termB": "Haustra",
+        "distinction": "Valvulae conniventes cross the full width of the small bowel; haustra cross only part of the width of the colon."
+      }
     ]
   },
   "sources": [

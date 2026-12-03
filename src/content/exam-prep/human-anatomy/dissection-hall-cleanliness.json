@@ -21,18 +21,90 @@
       "bullets": [
         "Good airflow reduces formalin fumes."
       ]
+    },
+    {
+      "id": "daily-and-periodic-cleaning",
+      "heading": "Daily and Periodic Cleaning",
+      "table": {
+        "columnHeaders": [
+          "Practice"
+        ],
+        "rows": [
+          [
+            "Dissection tables",
+            "Wash with detergent and disinfectant after each session; dry the table"
+          ],
+          [
+            "Floors and drains",
+            "Mop with disinfectant; keep drains clear; avoid slippery areas"
+          ],
+          [
+            "Tanks",
+            "Change preservative fluid, scrub inside, and keep covered"
+          ],
+          [
+            "Instruments",
+            "Clean, disinfect and dry after use"
+          ],
+          [
+            "Waste",
+            "Segregated into biomedical waste bags and containers"
+          ],
+          [
+            "Fumigation",
+            "Periodic room fumigation and pest control"
+          ],
+          [
+            "Ventilation",
+            "Exhaust fans, fume extractors and air conditioning to remove formalin vapours"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "formalin-safety",
+      "heading": "Formalin Safety",
+      "bullets": [
+        "Permissible exposure limit for formaldehyde is very low (about 0.75 ppm over 8 hours in many standards).",
+        "Use gloves, aprons, masks and eye protection.",
+        "Provide eyewash stations and showers.",
+        "Spills are cleaned with neutralising agents (ammonia based) and ventilation."
+      ]
+    },
+    {
+      "id": "discipline-and-hygiene",
+      "heading": "Discipline and Hygiene",
+      "bullets": [
+        "Dress code: apron and closed shoes; no food or drinks.",
+        "Hand washing after dissection.",
+        "Respect for cadavers: no photography or misuse."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Good ventilation reduces formalin exposure and odour.",
+        "Keep tanks covered and tables clean to prevent infection and pests."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Dissection hall cleanliness is the routine cleaning of tanks, tables and floors to keep the hall safe.",
     "keyFacts": [
       "Fumes need ventilation.",
-      "Daily cleaning prevents odour and infection."
+      "Daily cleaning prevents odour and infection.",
+      "Eyewash stations are essential.",
+      "Tanks must be kept covered."
     ],
     "keyTerms": [
       "Disinfectant",
       "Ventilation",
       "Tank"
+    ],
+    "commonConfusion": [
+      "Disinfection vs sterilisation.",
+      "Formalin vs formaldehyde exposure."
     ]
   },
   "examFocus": {
@@ -44,6 +116,13 @@
     ],
     "mustRemember": [
       "Tanks, tables, floors, air."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Cleaning",
+        "termB": "Disinfection",
+        "distinction": "Cleaning removes dirt and organic matter; disinfection reduces microorganisms on the clean surface."
+      }
     ]
   },
   "sources": [

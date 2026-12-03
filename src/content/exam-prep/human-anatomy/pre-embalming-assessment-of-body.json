@@ -23,6 +23,82 @@
         "Infectious disease status and precautions needed.",
         "Body weight to decide fluid volume."
       ]
+    },
+    {
+      "id": "documentation-and-legal-checks",
+      "heading": "Documentation and Legal Checks",
+      "bullets": [
+        "Verify the body, identification tag and donor consent or legal certificate.",
+        "Check the death certificate with time and cause of death.",
+        "Record the date and time of receipt and the condition on receipt.",
+        "Check that no police or medico-legal restriction exists."
+      ]
+    },
+    {
+      "id": "examination-of-the-body",
+      "heading": "Examination of the Body",
+      "table": {
+        "columnHeaders": [
+          "Significance"
+        ],
+        "rows": [
+          [
+            "Time since death",
+            "Preservation quality falls with time; embalm preferably within 24–48 hours"
+          ],
+          [
+            "Rigor mortis",
+            "Muscles stiff; may need massage and slow injection"
+          ],
+          [
+            "Livor mortis",
+            "Colour change; fixes with time"
+          ],
+          [
+            "Decomposition",
+            "Greenish discolouration, swelling, odour: needs stronger fluid and extra treatment"
+          ],
+          [
+            "Oedema or ascites",
+            "Dilutes the fluid; needs stronger fluid and drainage"
+          ],
+          [
+            "Emaciation or obesity",
+            "Alters fluid volume"
+          ],
+          [
+            "Injuries or surgery",
+            "Possible leaks and vessel damage"
+          ],
+          [
+            "Infectious disease",
+            "Apply strict precautions"
+          ],
+          [
+            "Previous treatment (for example embalmed elsewhere)",
+            "Alters technique"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "planning-the-embalming",
+      "heading": "Planning the Embalming",
+      "bullets": [
+        "Select the site of injection (femoral or common carotid).",
+        "Choose the fluid strength, volume and pressure.",
+        "Set up equipment: pump, cannula, trocar, instruments and drainage.",
+        "Prepare special solutions for oedema, jaundice or decomposition.",
+        "Wear PPE and use standard precautions."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Early embalming gives the best preservation; refrigerate the body at 4 °C until embalming.",
+        "Always document: no record, no specimen."
+      ]
     }
   ],
   "quickRevision": {
@@ -30,13 +106,19 @@
     "keyFacts": [
       "Embalm as soon as possible after death.",
       "Weight and condition guide fluid strength and volume.",
-      "Universal precautions apply to every body."
+      "Universal precautions apply to every body.",
+      "Refrigeration at about 4 °C delays decomposition.",
+      "Consent and legal documents must be verified first."
     ],
     "keyTerms": [
       "Rigor mortis",
       "Livor mortis",
       "Consent",
       "Universal precautions"
+    ],
+    "commonConfusion": [
+      "Rigor mortis vs livor mortis.",
+      "Pre-embalming vs post-embalming care."
     ]
   },
   "examFocus": {
@@ -48,6 +130,13 @@
     ],
     "mustRemember": [
       "Assess identity, legal papers, condition, infection risk."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Rigor mortis",
+        "termB": "Livor mortis",
+        "distinction": "Rigor mortis is stiffening of muscles; livor mortis is settling of blood causing purple discolouration."
+      }
     ]
   },
   "sources": [

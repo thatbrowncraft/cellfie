@@ -22,18 +22,81 @@
       "bullets": [
         "Very dry, hot or cold conditions dehydrate the body."
       ]
+    },
+    {
+      "id": "egyptian-method-steps",
+      "heading": "Egyptian Method Steps",
+      "bullets": [
+        "Brain removed through the nose with a hook.",
+        "Incision on the left flank; internal organs removed (liver, lungs, stomach and intestines placed in canopic jars); heart usually left.",
+        "Body washed with palm wine and packed with natron for about 40 days.",
+        "Dried body stuffed with linen, sawdust or resin; skin rubbed with oils and resin.",
+        "Wrapped in linen strips with amulets and covered with a mask.",
+        "Placed in a coffin or sarcophagus."
+      ]
+    },
+    {
+      "id": "modern-dehydration-methods",
+      "heading": "Modern Dehydration Methods",
+      "table": {
+        "columnHeaders": [
+          "Description"
+        ],
+        "rows": [
+          [
+            "Freeze-drying",
+            "Body or tissue frozen and dried under vacuum"
+          ],
+          [
+            "Plastination",
+            "Water and fat replaced with polymers"
+          ],
+          [
+            "Silica gel desiccation",
+            "Drying agent used for small specimens"
+          ],
+          [
+            "Salting",
+            "Use of salts to draw out water"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "natural-mummification",
+      "heading": "Natural Mummification",
+      "bullets": [
+        "Hot dry deserts: rapid dehydration.",
+        "Cold dry caves or ice: freezing.",
+        "Peat bogs: acids and tannins tan the skin.",
+        "Salt mines: dehydration by salt."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Organs were removed because they decay fastest.",
+        "Natron removes water without dissolving tissues."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Mummification methods preserve bodies by dehydration and chemical treatment.",
     "keyFacts": [
       "Removal of viscera and natron drying are the key steps.",
-      "Linen wrapping protects the body."
+      "Linen wrapping protects the body.",
+      "Egyptians removed the brain through the nose.",
+      "Plastination replaces water with polymer."
     ],
     "keyTerms": [
       "Natron",
       "Resin",
       "Linen wrapping"
+    ],
+    "commonConfusion": [
+      "Canopic jars vs sarcophagus.",
+      "Desiccation vs tanning."
     ]
   },
   "examFocus": {
@@ -45,6 +108,13 @@
     ],
     "mustRemember": [
       "Remove organs, dry, treat, wrap."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Freeze-drying",
+        "termB": "Natron drying",
+        "distinction": "Freeze-drying removes water by sublimation under vacuum; natron absorbs water chemically."
+      }
     ]
   },
   "sources": [

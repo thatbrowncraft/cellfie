@@ -24,18 +24,94 @@
         "Avoid boiling — it can damage bone structure.",
         "Degrease and dry bones thoroughly."
       ]
+    },
+    {
+      "id": "methods-of-maceration-in-detail",
+      "heading": "Methods of Maceration in Detail",
+      "table": {
+        "columnHeaders": [
+          "Procedure",
+          "Advantages and cautions"
+        ],
+        "rows": [
+          [
+            "Cold water maceration",
+            "Immerse the cleaned specimen in water for weeks to months; bacteria digest soft tissue; change water regularly",
+            "Gentle, preserves small bones; odorous and slow"
+          ],
+          [
+            "Warm (hot) water maceration",
+            "Water at 40–50 °C; faster (days)",
+            "Avoid boiling to prevent damage and fixing of grease in bones"
+          ],
+          [
+            "Chemical maceration",
+            "Sodium hydroxide, potassium hydroxide, sodium hypochlorite, enzyme detergents",
+            "Fast but can damage bones if prolonged"
+          ],
+          [
+            "Enzymatic",
+            "Pancreatin or trypsin solutions",
+            "Gentle with good results"
+          ],
+          [
+            "Insect (dermestid beetle) colonies",
+            "Beetles feed on soft tissue",
+            "Excellent for delicate bones; needs beetle colony"
+          ],
+          [
+            "Burial or natural decay",
+            "Allows tissue to decay in soil",
+            "Not controlled"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "post-maceration-treatment",
+      "heading": "Post-Maceration Treatment",
+      "bullets": [
+        "Degreasing in solvents (acetone, ether or warm detergent) to remove fat.",
+        "Bleaching with hydrogen peroxide (3–6%) to whiten the bone.",
+        "Drying in shade or air and then labelling.",
+        "Repair of fractures and articulation if required."
+      ]
+    },
+    {
+      "id": "safety-precautions",
+      "heading": "Safety Precautions",
+      "bullets": [
+        "Wear gloves and masks; maceration produces odour and pathogens.",
+        "Dispose of waste as biomedical waste.",
+        "Avoid sun-drying fast, which causes cracks.",
+        "Never use strong acids on bones."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Do not boil bones: boiling cooks grease into the bone and makes it brittle.",
+        "Degreasing is needed to prevent yellowing and odour."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Maceration removes soft tissue from bone using water, chemicals or insects.",
     "keyFacts": [
       "Cold water maceration is gentle but slow.",
-      "Hydrogen peroxide whitens clean bone."
+      "Hydrogen peroxide whitens clean bone.",
+      "Dermestid beetles clean small delicate bones.",
+      "Hydrogen peroxide is used for whitening bones."
     ],
     "keyTerms": [
       "Maceration",
       "Degreasing",
       "Dermestid beetle"
+    ],
+    "commonConfusion": [
+      "Maceration vs dissection.",
+      "Degreasing vs bleaching."
     ]
   },
   "examFocus": {
@@ -47,6 +123,13 @@
     ],
     "mustRemember": [
       "Macerate, degrease, bleach, dry."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Maceration",
+        "termB": "Boiling",
+        "distinction": "Maceration uses gentle decay; boiling can damage bones and fix grease in them."
+      }
     ]
   },
   "sources": [

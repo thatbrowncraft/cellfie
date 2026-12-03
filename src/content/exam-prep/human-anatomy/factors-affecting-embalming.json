@@ -24,19 +24,94 @@
         "Injection pressure and rate.",
         "Temperature and cannulation site."
       ]
+    },
+    {
+      "id": "factors-related-to-the-body",
+      "heading": "Factors Related to the Body",
+      "table": {
+        "columnHeaders": [
+          "Effect"
+        ],
+        "rows": [
+          [
+            "Time since death",
+            "Longer interval leads to clotting, rigor and decomposition; poorer fluid distribution"
+          ],
+          [
+            "Body weight",
+            "Larger bodies need more fluid and time"
+          ],
+          [
+            "Vascular condition",
+            "Arteriosclerosis and clots limit flow"
+          ],
+          [
+            "Oedema or dehydration",
+            "Alters absorption of fluid"
+          ],
+          [
+            "Cause of death and disease",
+            "Infection, cancer, kidney or liver failure change tissue chemistry"
+          ],
+          [
+            "Medications",
+            "Drugs such as chemotherapy and antibiotics can affect tissue"
+          ],
+          [
+            "Environmental temperature",
+            "Heat speeds decomposition"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factors-related-to-technique-and-fluid",
+      "heading": "Factors Related to Technique and Fluid",
+      "bullets": [
+        "Fluid strength (index), volume and mixture (buffers, humectants).",
+        "Pressure, rate of injection and use of intermittent injection.",
+        "Choice of injection site and use of multiple sites.",
+        "Skill of the embalmer and equipment.",
+        "Use of pre-injection fluids (to flush clots)."
+      ]
+    },
+    {
+      "id": "optimising-results",
+      "heading": "Optimising Results",
+      "bullets": [
+        "Embalm early and keep the body cold until then.",
+        "Select fluid for the case and avoid overfilling.",
+        "Massage and manipulate limbs to remove blockages.",
+        "Add supplementary injections for poor areas.",
+        "Keep detailed records for review."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Early embalming, correct fluid, right pressure, good vessels = good result.",
+        "High pressure can burst small vessels; low pressure can fail to reach the periphery."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Embalming quality depends on the state of the body, the fluid used and how it is delivered.",
     "keyFacts": [
       "Early embalming gives better results.",
-      "Higher pressure is not always better — it can damage vessels."
+      "Higher pressure is not always better — it can damage vessels.",
+      "Time since death is a key factor.",
+      "Clots and atherosclerosis hinder distribution."
     ],
     "keyTerms": [
       "Fluid index",
       "Vascular patency",
       "Decomposition",
       "Pressure"
+    ],
+    "commonConfusion": [
+      "Fluid index vs fluid volume.",
+      "Pressure vs rate."
     ]
   },
   "examFocus": {
@@ -48,6 +123,13 @@
     ],
     "mustRemember": [
       "Body, fluid, technique."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Pressure",
+        "termB": "Rate of injection",
+        "distinction": "Pressure is the force of fluid in the vessels; rate is the volume delivered per unit time."
+      }
     ]
   },
   "sources": [

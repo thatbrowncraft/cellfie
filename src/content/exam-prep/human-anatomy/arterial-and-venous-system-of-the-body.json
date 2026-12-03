@@ -33,6 +33,104 @@
       "bullets": [
         "Radial at the wrist, carotid at the neck, femoral at the groin, dorsalis pedis on the foot."
       ]
+    },
+    {
+      "id": "branches-of-the-aorta",
+      "heading": "Branches of the Aorta",
+      "table": {
+        "columnHeaders": [
+          "Level and branches"
+        ],
+        "rows": [
+          [
+            "Ascending aorta",
+            "Right and left coronary arteries"
+          ],
+          [
+            "Arch of aorta",
+            "Brachiocephalic trunk (right common carotid and right subclavian), left common carotid, left subclavian"
+          ],
+          [
+            "Descending thoracic aorta",
+            "Intercostal, bronchial, oesophageal arteries"
+          ],
+          [
+            "Abdominal aorta (unpaired)",
+            "Coeliac trunk (T12), superior mesenteric (L1), inferior mesenteric (L3)"
+          ],
+          [
+            "Abdominal aorta (paired)",
+            "Inferior phrenic, suprarenal, renal, gonadal (testicular or ovarian), lumbar arteries"
+          ],
+          [
+            "Termination",
+            "Common iliac arteries at L4, dividing into internal and external iliac arteries"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "arteries-of-head-neck-and-limbs",
+      "heading": "Arteries of Head, Neck and Limbs",
+      "bullets": [
+        "Common carotid divides into the external carotid (face, scalp) and internal carotid (brain) at C4.",
+        "Circle of Willis supplies the brain: from the internal carotids and vertebral–basilar system.",
+        "Upper limb: subclavian → axillary → brachial (bifurcates into radial and ulnar in the cubital fossa) → palmar arches.",
+        "Lower limb: external iliac → femoral (at the mid-inguinal point) → popliteal → anterior and posterior tibial → dorsalis pedis and plantar arteries."
+      ]
+    },
+    {
+      "id": "venous-system",
+      "heading": "Venous System",
+      "table": {
+        "columnHeaders": [
+          "Details"
+        ],
+        "rows": [
+          [
+            "Superior vena cava",
+            "Formed by the two brachiocephalic veins; drains head, neck, upper limbs and thorax (azygos vein enters)"
+          ],
+          [
+            "Inferior vena cava",
+            "Formed at L5 by the common iliac veins; drains lower limbs, abdomen and pelvis"
+          ],
+          [
+            "Hepatic portal vein",
+            "Formed behind the neck of the pancreas by the superior mesenteric and splenic veins; carries blood from the gut to the liver"
+          ],
+          [
+            "Superficial veins of upper limb",
+            "Cephalic (lateral), basilic (medial), median cubital (venepuncture)"
+          ],
+          [
+            "Great saphenous vein",
+            "Longest vein; starts at the medial side of the dorsal venous arch, passes in front of the medial malleolus, drains into the femoral vein; used for bypass grafts"
+          ],
+          [
+            "Dural venous sinuses",
+            "Drain the brain into the internal jugular veins"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "special-circulations",
+      "heading": "Special Circulations",
+      "bullets": [
+        "Portal circulation: gut → portal vein → liver sinusoids → hepatic veins → IVC; portosystemic anastomoses at the lower oesophagus, rectum, umbilicus and retroperitoneum open up in portal hypertension (oesophageal varices, haemorrhoids, caput medusae).",
+        "Fetal circulation: ductus venosus, foramen ovale and ductus arteriosus bypass the liver and lungs.",
+        "Pulmonary circulation: right ventricle → pulmonary trunk → lungs → four pulmonary veins → left atrium."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Pulse points: radial, brachial, carotid, femoral, popliteal, posterior tibial, dorsalis pedis, facial and superficial temporal.",
+        "Median cubital vein is the usual site for venepuncture; great saphenous vein at the medial malleolus is used for cut-down.",
+        "Coeliac trunk supplies the foregut; SMA the midgut; IMA the hindgut."
+      ]
     }
   ],
   "quickRevision": {
@@ -40,7 +138,9 @@
     "keyFacts": [
       "Great saphenous vein is the longest vein.",
       "Median cubital vein is commonly used for blood collection.",
-      "Pulmonary artery carries deoxygenated blood; pulmonary veins carry oxygenated blood."
+      "Pulmonary artery carries deoxygenated blood; pulmonary veins carry oxygenated blood.",
+      "Aortic bifurcation: L4.",
+      "Great saphenous vein is the longest vein."
     ],
     "keyTerms": [
       "Aorta",
@@ -49,6 +149,10 @@
       "Saphenous vein",
       "Median cubital vein",
       "Coeliac trunk"
+    ],
+    "commonConfusion": [
+      "Portal vein vs inferior vena cava.",
+      "Arteries (away from the heart) vs veins (towards the heart)."
     ]
   },
   "examFocus": {
@@ -61,6 +165,13 @@
     ],
     "mustRemember": [
       "Arteries = away from heart; veins = towards heart, regardless of oxygen content."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Cephalic vein",
+        "termB": "Basilic vein",
+        "distinction": "Cephalic runs on the lateral side of the arm; basilic runs on the medial side."
+      }
     ]
   },
   "sources": [

@@ -23,19 +23,80 @@
         "Avoid trapped air bubbles.",
         "Use inert materials for supports and sealants."
       ]
+    },
+    {
+      "id": "stages-in-detail",
+      "heading": "Stages in Detail",
+      "table": {
+        "columnHeaders": [
+          "What is done"
+        ],
+        "rows": [
+          [
+            "Selection",
+            "Choose a specimen of suitable size and quality; choose a jar slightly larger than the specimen"
+          ],
+          [
+            "Mounting",
+            "Fix the specimen on a glass plate or acrylic sheet with thread or clips; show important features facing forward"
+          ],
+          [
+            "Filling",
+            "Add the preservative fluid slowly down the side of the jar to avoid bubbles; the specimen must be fully covered"
+          ],
+          [
+            "Sealing",
+            "Close the lid with sealant (for example gelatin, rubber cement, or special adhesives) so that fluid does not evaporate"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "techniques-of-mounting",
+      "heading": "Techniques of Mounting",
+      "bullets": [
+        "Thread mounting: thread passed through the specimen at points and tied to holes in the glass plate.",
+        "Pinning on a perforated plate and covering with fluid.",
+        "Wax or gel mounting for delicate structures.",
+        "Dry mounting of bones with wires and rods."
+      ]
+    },
+    {
+      "id": "common-problems",
+      "heading": "Common Problems",
+      "bullets": [
+        "Air bubbles: fill slowly and tilt the jar.",
+        "Floating specimens: add weights or tie properly.",
+        "Cloudy fluid: bacterial growth or protein leakage; change fluid and re-fix.",
+        "Leakage: poor sealing; reseal with fresh sealant."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Use clean glass jars and non-metallic fixings.",
+        "Display the most important surface facing the viewer."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Mounting prepares a specimen for display by positioning, filling and sealing it in a jar.",
     "keyFacts": [
       "Sealing prevents evaporation of the fluid.",
-      "Air bubbles spoil appearance."
+      "Air bubbles spoil appearance.",
+      "Specimens are mounted on glass plates.",
+      "Sealing prevents evaporation."
     ],
     "keyTerms": [
       "Mounting",
       "Filling",
       "Sealing",
       "Jar"
+    ],
+    "commonConfusion": [
+      "Wet vs dry mounting.",
+      "Sealing vs filling."
     ]
   },
   "examFocus": {
@@ -47,6 +108,13 @@
     ],
     "mustRemember": [
       "Selection, mounting, filling, sealing."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Mounting",
+        "termB": "Filling",
+        "distinction": "Mounting positions the specimen on a support; filling adds the preservative fluid in the jar."
+      }
     ]
   },
   "sources": [

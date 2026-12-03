@@ -56,6 +56,82 @@
       "bullets": [
         "Mitosis — somatic cells; Meiosis — gametes."
       ]
+    },
+    {
+      "id": "plasma-membrane-and-cytoplasm",
+      "heading": "Plasma Membrane and Cytoplasm",
+      "bullets": [
+        "Fluid mosaic model: phospholipid bilayer with embedded proteins and cholesterol.",
+        "Functions: selective permeability, receptor sites, cell recognition and transport.",
+        "Transport: passive (diffusion, osmosis, facilitated diffusion) and active (sodium–potassium pump); endocytosis and exocytosis for bulk transport.",
+        "Cytoplasm: cytosol with organelles and cytoskeleton (microtubules, microfilaments, intermediate filaments)."
+      ]
+    },
+    {
+      "id": "organelles-in-detail",
+      "heading": "Organelles in Detail",
+      "table": {
+        "columnHeaders": [
+          "Structure and function"
+        ],
+        "rows": [
+          [
+            "Nucleus",
+            "Double membrane with pores; contains chromatin and nucleolus (ribosome synthesis); directs cell activities"
+          ],
+          [
+            "Mitochondria",
+            "Double membrane with cristae; oxidative phosphorylation and ATP; own circular DNA; inherited from the mother"
+          ],
+          [
+            "Rough endoplasmic reticulum",
+            "Ribosome-studded; protein synthesis for secretion"
+          ],
+          [
+            "Smooth endoplasmic reticulum",
+            "Lipid and steroid synthesis, detoxification, calcium storage"
+          ],
+          [
+            "Golgi apparatus",
+            "Modifies, sorts and packages proteins; forms lysosomes and secretory vesicles"
+          ],
+          [
+            "Lysosomes",
+            "Hydrolytic enzymes for intracellular digestion; autolysis"
+          ],
+          [
+            "Peroxisomes",
+            "Oxidative enzymes; break down hydrogen peroxide with catalase"
+          ],
+          [
+            "Ribosomes",
+            "Protein synthesis (free and bound)"
+          ],
+          [
+            "Centrioles",
+            "Form the spindle during cell division; basal bodies of cilia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cell-division-and-the-cell-cycle",
+      "heading": "Cell Division and the Cell Cycle",
+      "bullets": [
+        "Interphase (G1, S, G2) and mitosis (prophase, metaphase, anaphase, telophase) followed by cytokinesis.",
+        "Mitosis produces two identical diploid daughter cells; meiosis produces four haploid gametes in two divisions.",
+        "Chromosome number: 46 (23 pairs) in human somatic cells; 22 pairs of autosomes and one pair of sex chromosomes.",
+        "Apoptosis is programmed cell death; necrosis is injurious cell death."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Mitochondria = powerhouse; lysosome = suicide bag; Golgi = post office; ribosome = protein factory.",
+        "Nucleolus is rich in RNA and not surrounded by a membrane.",
+        "Cells that lack a nucleus: mature red blood cells."
+      ]
     }
   ],
   "quickRevision": {
@@ -63,7 +139,9 @@
     "keyFacts": [
       "Human somatic cells have 46 chromosomes; gametes have 23.",
       "Mitochondria have their own DNA.",
-      "Lysosomes contain hydrolytic enzymes."
+      "Lysosomes contain hydrolytic enzymes.",
+      "Human somatic cells have 46 chromosomes.",
+      "Mitochondrial DNA is maternally inherited."
     ],
     "keyTerms": [
       "Plasma membrane",
@@ -71,6 +149,10 @@
       "Mitochondria",
       "Golgi apparatus",
       "Lysosome"
+    ],
+    "commonConfusion": [
+      "Rough vs smooth ER.",
+      "Mitosis vs meiosis."
     ]
   },
   "examFocus": {
@@ -82,6 +164,13 @@
     ],
     "mustRemember": [
       "Mitosis 46 → 46; meiosis 46 → 23."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Lysosome",
+        "termB": "Peroxisome",
+        "distinction": "Lysosomes contain hydrolytic enzymes; peroxisomes contain oxidative enzymes such as catalase."
+      }
     ]
   },
   "sources": [

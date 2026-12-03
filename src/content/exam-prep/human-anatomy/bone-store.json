@@ -22,18 +22,87 @@
         "Dry, ventilated room with pest control.",
         "Regular inventory check and cleaning."
       ]
+    },
+    {
+      "id": "design-and-organisation",
+      "heading": "Design and Organisation",
+      "table": {
+        "columnHeaders": [
+          "Practice"
+        ],
+        "rows": [
+          [
+            "Room",
+            "Dry, well ventilated, free from dampness and direct sunlight"
+          ],
+          [
+            "Shelving",
+            "Labelled by region (skull, upper limb, lower limb, vertebrae, ribs)"
+          ],
+          [
+            "Boxes or trays",
+            "Right and left sets in separate boxes"
+          ],
+          [
+            "Complete sets",
+            "Packed for practical and dissection classes"
+          ],
+          [
+            "Labels",
+            "Number each bone with permanent ink"
+          ],
+          [
+            "Records",
+            "Register of bones, damage and issue"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "care-and-security",
+      "heading": "Care and Security",
+      "bullets": [
+        "Protect from rodents, termites and insects with regular pest control.",
+        "Control humidity with silica gel or dehumidifiers.",
+        "Issue and receive bones against a register; count after each class.",
+        "Clean and repair damaged bones; remove mouldy bones for treatment.",
+        "Lock the store and restrict access."
+      ]
+    },
+    {
+      "id": "handling-rules-for-students",
+      "heading": "Handling Rules for Students",
+      "bullets": [
+        "Handle with care, avoid marking with ink and return all bones.",
+        "Do not take bones outside the department without permission.",
+        "Respect for human remains must be maintained."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "A bone store is the library of osteology: organised and recorded.",
+        "Moisture and pests are the main threats."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "The bone store is a structured storage area for bones used in teaching.",
     "keyFacts": [
       "Inventory records prevent loss.",
-      "Dry storage prevents mould."
+      "Dry storage prevents mould.",
+      "Right and left bones are stored separately.",
+      "Records and inventory prevent loss."
     ],
     "keyTerms": [
       "Bone set",
       "Inventory",
       "Pest control"
+    ],
+    "commonConfusion": [
+      "Bone store vs museum.",
+      "Complete set vs partial set."
     ]
   },
   "examFocus": {
@@ -45,6 +114,13 @@
     ],
     "mustRemember": [
       "Label, shelf, count, protect."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Bone store",
+        "termB": "Museum",
+        "distinction": "The bone store holds teaching sets for students; the museum displays selected specimens."
+      }
     ]
   },
   "sources": [

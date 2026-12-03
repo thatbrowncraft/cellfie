@@ -22,18 +22,87 @@
         "Keep bones clean, dry and free of fat.",
         "Avoid damp storage that causes mould or flaking."
       ]
+    },
+    {
+      "id": "sorting-and-identification",
+      "heading": "Sorting and Identification",
+      "bullets": [
+        "Separate the bones by region: skull, vertebrae, ribs, upper limb, lower limb, hands and feet.",
+        "Identify each bone and its side using landmarks (see side determination).",
+        "Place bones in labelled trays or boxes by side and region.",
+        "Check that a complete set is present before articulating."
+      ]
+    },
+    {
+      "id": "preparing-bones-for-articulation",
+      "heading": "Preparing Bones for Articulation",
+      "bullets": [
+        "Cleaned and degreased bones (maceration) dried in shade.",
+        "Repair broken bones with adhesives.",
+        "Mark right and left with a small label or pencil number.",
+        "Bleach with hydrogen peroxide if required."
+      ]
+    },
+    {
+      "id": "maintenance-of-bones",
+      "heading": "Maintenance of Bones",
+      "table": {
+        "columnHeaders": [
+          "Practice"
+        ],
+        "rows": [
+          [
+            "Storage",
+            "Dry, ventilated cupboards or trays"
+          ],
+          [
+            "Handling",
+            "Hold at robust parts; avoid dropping"
+          ],
+          [
+            "Cleaning",
+            "Soft brush and mild detergent when needed"
+          ],
+          [
+            "Protection",
+            "Pest control and dust protection"
+          ],
+          [
+            "Labels",
+            "Numbered for inventory"
+          ],
+          [
+            "Inventory",
+            "Regular checking for missing bones"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Identify side before articulation: wrong side means wrong skeleton.",
+        "Bones must be dry and degreased to avoid odour and deterioration."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Arrangement and maintenance of bones is sorting, identifying and storing bones so they can be articulated.",
     "keyFacts": [
       "Side determination is the first step.",
-      "Clean, degreased bones last longer."
+      "Clean, degreased bones last longer.",
+      "Right and left bones are labelled separately.",
+      "Dry storage prevents mould."
     ],
     "keyTerms": [
       "Side determination",
       "Degreasing",
       "Bone tray"
+    ],
+    "commonConfusion": [
+      "Articulated vs disarticulated bones.",
+      "Degreasing vs bleaching."
     ]
   },
   "examFocus": {
@@ -45,6 +114,13 @@
     ],
     "mustRemember": [
       "Sort, identify side, store dry."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Disarticulated bone set",
+        "termB": "Articulated skeleton",
+        "distinction": "A disarticulated set contains separate bones; an articulated skeleton has them connected."
+      }
     ]
   },
   "sources": [
