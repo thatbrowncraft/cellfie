@@ -49,19 +49,136 @@
           ]
         ]
       }
+    },
+    {
+      "id": "formation-and-function-of-csf",
+      "heading": "Formation and Function of CSF",
+      "body": "CSF is formed mainly by the choroid plexuses of the lateral, third and fourth ventricles at about 500 mL per day; total volume is about 150 mL in adults, so it is replaced several times daily. It circulates through the ventricles and subarachnoid space and is reabsorbed by the arachnoid villi into the venous sinuses. It cushions the brain, provides buoyancy, removes waste and maintains the chemical environment of the CNS. The blood–brain barrier restricts the entry of substances into CSF."
+    },
+    {
+      "id": "normal-values",
+      "heading": "Normal Values",
+      "table": {
+        "columnHeaders": [
+          "Normal"
+        ],
+        "rows": [
+          [
+            "Appearance",
+            "Clear and colourless"
+          ],
+          [
+            "Opening pressure",
+            "70–200 mm of CSF (lateral decubitus position)"
+          ],
+          [
+            "Cells",
+            "0–5 lymphocytes per microlitre"
+          ],
+          [
+            "Protein",
+            "15–45 mg/dL"
+          ],
+          [
+            "Glucose",
+            "50–80 mg/dL (about 60% of plasma value)"
+          ],
+          [
+            "Chloride",
+            "120–130 mmol/L (higher than plasma)"
+          ],
+          [
+            "Specific gravity",
+            "1.005–1.007"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "patterns-in-disease",
+      "heading": "Patterns in Disease",
+      "table": {
+        "columnHeaders": [
+          "Cells",
+          "Protein",
+          "Glucose"
+        ],
+        "rows": [
+          [
+            "Bacterial meningitis",
+            "Many neutrophils",
+            "High",
+            "Very low"
+          ],
+          [
+            "Viral meningitis",
+            "Lymphocytes (moderately raised)",
+            "Normal to mildly high",
+            "Normal"
+          ],
+          [
+            "Tuberculous meningitis",
+            "Lymphocytes",
+            "Very high; cobweb clot on standing",
+            "Low"
+          ],
+          [
+            "Fungal meningitis",
+            "Lymphocytes",
+            "High",
+            "Low"
+          ],
+          [
+            "Guillain–Barré syndrome",
+            "Normal",
+            "Very high (albuminocytological dissociation)",
+            "Normal"
+          ],
+          [
+            "Subarachnoid haemorrhage",
+            "Red cells; xanthochromia",
+            "High",
+            "Normal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "collection-and-handling",
+      "heading": "Collection and Handling",
+      "bullets": [
+        "Lumbar puncture at L3–L4 or L4–L5 under strict asepsis after checking for raised intracranial pressure.",
+        "Collect in three sterile tubes: chemistry, microbiology and cell count.",
+        "Process immediately; cells lyse in about an hour; protein glucose should be done promptly (glycolysis by cells lowers glucose).",
+        "Compare CSF glucose with plasma glucose drawn at the same time."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Bacterial = 'Pus cells, Protein up, Glucose down'; viral = 'Lymphocytes with normal glucose'.",
+        "Xanthochromia (yellow colour of CSF) suggests earlier bleeding or high protein or bilirubin."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "CSF chemistry examines protein, glucose and other constituents of cerebrospinal fluid to diagnose CNS disease.",
     "keyFacts": [
       "CSF glucose is compared with simultaneous blood glucose.",
-      "Bacterial meningitis shows many neutrophils."
+      "Bacterial meningitis shows many neutrophils.",
+      "CSF formed about 500 mL/day by choroid plexus.",
+      "Normal CSF glucose is about 60% of plasma glucose."
     ],
     "keyTerms": [
       "CSF",
       "Lumbar puncture",
       "Meningitis",
       "Pleocytosis"
+    ],
+    "commonConfusion": [
+      "Traumatic tap (blood clears in successive tubes) vs subarachnoid haemorrhage (blood uniform, xanthochromia).",
+      "CSF glucose vs plasma glucose."
     ]
   },
   "examFocus": {
@@ -73,6 +190,13 @@
     ],
     "mustRemember": [
       "Protein up, glucose down = bacterial/TB."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Bacterial meningitis",
+        "termB": "Viral meningitis",
+        "distinction": "Bacterial: neutrophils, high protein, low glucose; viral: lymphocytes with normal glucose."
+      }
     ]
   },
   "sources": [

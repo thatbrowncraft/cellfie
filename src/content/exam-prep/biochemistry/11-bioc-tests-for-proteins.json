@@ -49,6 +49,85 @@
       "bullets": [
         "Heat and acetic acid; trichloroacetic acid; sulfosalicylic acid."
       ]
+    },
+    {
+      "id": "principles-of-each-test",
+      "heading": "Principles of Each Test",
+      "table": {
+        "columnHeaders": [
+          "Group detected",
+          "Observation"
+        ],
+        "rows": [
+          [
+            "Biuret",
+            "Peptide bonds (at least two) form a copper complex in alkali",
+            "Violet or purple"
+          ],
+          [
+            "Ninhydrin",
+            "Alpha-amino acids give Ruhemann's purple",
+            "Deep blue-purple; proline gives yellow"
+          ],
+          [
+            "Xanthoproteic",
+            "Nitration of aromatic rings (tyrosine, phenylalanine, tryptophan)",
+            "Yellow, orange with alkali"
+          ],
+          [
+            "Millon's",
+            "Phenolic group of tyrosine",
+            "Red precipitate or colour"
+          ],
+          [
+            "Hopkins–Cole (glyoxylic acid)",
+            "Indole ring of tryptophan",
+            "Violet ring"
+          ],
+          [
+            "Sakaguchi",
+            "Guanidine group of arginine",
+            "Red colour"
+          ],
+          [
+            "Lead acetate",
+            "Sulphur in cysteine and cystine",
+            "Black precipitate of lead sulphide"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "precipitation-and-denaturation",
+      "heading": "Precipitation and Denaturation",
+      "bullets": [
+        "Heat and acetic acid: coagulation of protein near the isoelectric point.",
+        "Strong acids (nitric acid in Heller's test), trichloroacetic acid and sulphosalicylic acid precipitate proteins.",
+        "Heavy metals such as mercuric chloride precipitate protein from solution.",
+        "Salting out with ammonium sulphate precipitates proteins without denaturing them."
+      ]
+    },
+    {
+      "id": "biuret-method-for-quantitation",
+      "heading": "Biuret Method for Quantitation",
+      "body": "The biuret reaction is the basis of total serum protein estimation. Alkaline copper sulphate with potassium sodium tartrate forms a violet complex with peptide nitrogens; colour intensity at 540 nm is proportional to protein concentration. It is not affected by amino acids and has good reproducibility, though it is less sensitive than the Lowry or Bradford methods."
+    },
+    {
+      "id": "practical-notes",
+      "heading": "Practical Notes",
+      "bullets": [
+        "Free amino acids give a negative biuret test.",
+        "Dipeptides give a negative biuret test; at least two peptide bonds are required.",
+        "Ninhydrin is used on paper and thin-layer chromatograms to visualise amino acids."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Millon = tyrosine; Hopkins–Cole = tryptophan; Sakaguchi = arginine; Xanthoproteic = aromatic amino acids.",
+        "Biuret test is named for biuret (a compound of two urea molecules) though protein does not contain biuret."
+      ]
     }
   ],
   "quickRevision": {
@@ -56,13 +135,19 @@
     "keyFacts": [
       "Biuret needs at least two peptide bonds.",
       "Ninhydrin reacts with free amino groups.",
-      "Millon's reagent is specific for tyrosine."
+      "Millon's reagent is specific for tyrosine.",
+      "Biuret total protein is read at 540 nm.",
+      "Lead acetate test detects cysteine."
     ],
     "keyTerms": [
       "Biuret test",
       "Ninhydrin",
       "Xanthoproteic",
       "Millon's test"
+    ],
+    "commonConfusion": [
+      "Ninhydrin (free amino groups) vs biuret (peptide bonds).",
+      "Denaturation (loss of structure) vs coagulation (precipitation)."
     ]
   },
   "examFocus": {
@@ -74,6 +159,13 @@
     ],
     "mustRemember": [
       "Biuret violet; ninhydrin purple."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Millon's test",
+        "termB": "Hopkins–Cole test",
+        "distinction": "Millon's detects tyrosine; Hopkins–Cole detects tryptophan."
+      }
     ]
   },
   "sources": [

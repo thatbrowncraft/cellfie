@@ -22,6 +22,64 @@
         "Rises within hours of pancreatitis and returns to normal in days.",
         "Serum or heparinised plasma; avoid EDTA and oxalate (bind calcium)."
       ]
+    },
+    {
+      "id": "clinical-significance",
+      "heading": "Clinical Significance",
+      "body": "Amylase hydrolyses starch to maltose. Serum amylase is mainly pancreatic (P-type) and salivary (S-type). In acute pancreatitis it rises within 2–12 hours, peaks at 12–72 hours and returns to normal in 3–5 days. Because it is cleared by the kidney, a raised amylase is also found in renal failure. Lipase rises similarly but remains elevated longer (up to 8–14 days) and is more specific."
+    },
+    {
+      "id": "causes-of-raised-amylase",
+      "heading": "Causes of Raised Amylase",
+      "table": {
+        "columnHeaders": [
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Pancreatic",
+            "Acute pancreatitis, pancreatic pseudocyst, pancreatic cancer"
+          ],
+          [
+            "Salivary",
+            "Mumps, parotitis, salivary calculi"
+          ],
+          [
+            "Other abdominal",
+            "Perforated ulcer, intestinal obstruction, ectopic pregnancy"
+          ],
+          [
+            "Reduced clearance",
+            "Renal failure, macroamylasaemia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "principles-of-assay",
+      "heading": "Principles of Assay",
+      "bullets": [
+        "Iodometric (starch–iodine) method: the amount of starch hydrolysed is measured by the loss of blue colour with iodine.",
+        "Saccharogenic method: reducing sugars formed are measured.",
+        "Chromogenic substrate methods (for example CNPG3): amylase releases a coloured product measured at 405 nm; fast and suitable for analysers."
+      ]
+    },
+    {
+      "id": "precautions",
+      "heading": "Precautions",
+      "bullets": [
+        "Use serum or heparinised plasma; avoid EDTA, citrate and oxalate because they bind calcium needed for activity.",
+        "Avoid saliva contamination (do not talk or breathe over the sample).",
+        "Urine amylase is raised after the serum level has fallen, so a urine test is useful in late presentations."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Amylase is one of the few enzymes that is excreted in urine because of its small size.",
+        "Lipase is preferred for diagnosis of acute pancreatitis because it is more specific."
+      ]
     }
   ],
   "quickRevision": {
@@ -29,12 +87,18 @@
     "keyFacts": [
       "Amylase requires calcium for activity.",
       "Lipase stays raised longer than amylase.",
-      "Saliva contamination can raise results."
+      "Saliva contamination can raise results.",
+      "Amylase needs calcium and chloride ions for activity.",
+      "Peak in pancreatitis: 12–72 hours."
     ],
     "keyTerms": [
       "Amylase",
       "Pancreatitis",
       "Chromogenic substrate"
+    ],
+    "commonConfusion": [
+      "Amylase (rises early, falls early) vs lipase (stays raised longer).",
+      "Pancreatic vs salivary isoenzyme."
     ]
   },
   "examFocus": {
@@ -46,6 +110,13 @@
     ],
     "mustRemember": [
       "Amylase: early; lipase: specific and longer-lasting."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Amylase",
+        "termB": "Lipase",
+        "distinction": "Amylase rises early and normalises sooner; lipase is more specific and stays high longer."
+      }
     ]
   },
   "sources": [

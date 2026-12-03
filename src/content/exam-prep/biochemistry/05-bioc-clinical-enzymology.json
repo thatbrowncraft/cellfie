@@ -52,6 +52,114 @@
         "Activity is measured as rate of reaction and reported in U/L.",
         "Temperature, pH and substrate must be controlled."
       ]
+    },
+    {
+      "id": "why-enzymes-are-measured",
+      "heading": "Why Enzymes Are Measured",
+      "body": "Most enzymes work inside cells; their levels in plasma are very low. When cells are damaged or the cell membrane becomes leaky, enzymes escape into the blood and their activity rises. Some enzymes are also raised by increased synthesis (for example ALP in cholestasis) or reduced clearance. The pattern of rise, the peak time and the specific isoenzyme help identify the diseased organ."
+    },
+    {
+      "id": "enzymes-and-their-diagnostic-use",
+      "heading": "Enzymes and Their Diagnostic Use",
+      "table": {
+        "columnHeaders": [
+          "Source",
+          "Raised in"
+        ],
+        "rows": [
+          [
+            "AST (SGOT)",
+            "Liver, heart, muscle, red cells",
+            "Hepatitis, myocardial infarction, muscle injury"
+          ],
+          [
+            "ALT (SGPT)",
+            "Mainly liver",
+            "Hepatocellular damage"
+          ],
+          [
+            "ALP",
+            "Liver, bone, placenta",
+            "Obstructive jaundice, bone disease, pregnancy"
+          ],
+          [
+            "GGT",
+            "Liver, biliary tract",
+            "Cholestasis, alcohol intake"
+          ],
+          [
+            "Amylase",
+            "Pancreas, salivary glands",
+            "Acute pancreatitis, mumps"
+          ],
+          [
+            "Lipase",
+            "Pancreas",
+            "Acute pancreatitis"
+          ],
+          [
+            "CK-MB",
+            "Heart",
+            "Myocardial infarction"
+          ],
+          [
+            "LDH",
+            "Many tissues",
+            "Infarction, haemolysis, tumours"
+          ],
+          [
+            "Acid phosphatase",
+            "Prostate",
+            "Prostate cancer"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "enzyme-assays",
+      "heading": "Enzyme Assays",
+      "bullets": [
+        "Activity is measured by the rate of change of substrate or product, usually by kinetic spectrophotometry (rate of NADH oxidation at 340 nm).",
+        "Results are expressed in international units per litre (U/L): micromoles of substrate converted per minute.",
+        "Reaction conditions — temperature (usually 37 °C), pH, substrate concentration and cofactors — must be standardised.",
+        "Haemolysed samples falsely raise AST, LDH and potassium."
+      ]
+    },
+    {
+      "id": "isoenzymes",
+      "heading": "Isoenzymes",
+      "table": {
+        "columnHeaders": [
+          "Isoenzymes",
+          "Clinical use"
+        ],
+        "rows": [
+          [
+            "CK",
+            "CK-MM (muscle), CK-MB (heart), CK-BB (brain)",
+            "CK-MB for myocardial infarction"
+          ],
+          [
+            "LDH",
+            "LDH1 to LDH5",
+            "LDH1 raised in myocardial infarction; LDH5 in liver and muscle disease"
+          ],
+          [
+            "ALP",
+            "Bone, liver, intestinal and placental",
+            "Identified by heat stability and electrophoresis"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "AST/ALT ratio above 2 suggests alcoholic liver disease.",
+        "ALT is the more specific marker of liver injury; AST is less specific.",
+        "GGT helps to decide whether a raised ALP is from liver (GGT also high) or bone (GGT normal)."
+      ]
     }
   ],
   "quickRevision": {
@@ -59,7 +167,9 @@
     "keyFacts": [
       "ALT is more specific to liver than AST.",
       "CK-MB is a marker of cardiac muscle damage.",
-      "Isoenzymes help locate the tissue source."
+      "Isoenzymes help locate the tissue source.",
+      "GGT helps differentiate liver from bone ALP.",
+      "Enzyme activity is measured at 37 °C in U/L."
     ],
     "keyTerms": [
       "Isoenzyme",
@@ -67,6 +177,10 @@
       "CK-MB",
       "GGT",
       "Enzyme activity"
+    ],
+    "commonConfusion": [
+      "AST (liver, heart, muscle) vs ALT (mainly liver).",
+      "Enzyme activity (U/L) vs enzyme concentration (mass)."
     ]
   },
   "examFocus": {
@@ -78,6 +192,13 @@
     ],
     "mustRemember": [
       "ALT liver, CK-MB heart, ALP bone/bile, amylase pancreas."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "AST",
+        "termB": "ALT",
+        "distinction": "ALT is more specific to liver; AST is also found in heart and muscle."
+      }
     ]
   },
   "sources": [

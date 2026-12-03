@@ -28,19 +28,76 @@
         "Raised in gout, renal failure, tumour lysis and high-purine diet.",
         "Reference range slightly higher in men than women."
       ]
+    },
+    {
+      "id": "metabolism-of-uric-acid",
+      "heading": "Metabolism of Uric Acid",
+      "body": "Purines (adenine and guanine) from nucleic acids and the diet are broken down to hypoxanthine and xanthine, then to uric acid by xanthine oxidase. About two-thirds of uric acid is excreted by the kidneys and one-third through the gut. Humans lack uricase, so uric acid is the end product; in most mammals it is converted to the more soluble allantoin."
+    },
+    {
+      "id": "principle-of-the-uricase-method",
+      "heading": "Principle of the Uricase Method",
+      "body": "Uricase oxidises uric acid to allantoin and hydrogen peroxide; in the presence of peroxidase, hydrogen peroxide reacts with a chromogen to give a coloured product measured at about 520 nm. The older phosphotungstic acid method is based on reduction of the reagent by uric acid, but it is less specific because other reducing substances also react."
+    },
+    {
+      "id": "reference-intervals-and-causes-of-change",
+      "heading": "Reference Intervals and Causes of Change",
+      "table": {
+        "columnHeaders": [
+          "Causes"
+        ],
+        "rows": [
+          [
+            "Reference range",
+            "Men 3.5–7.2 mg/dL; women 2.6–6.0 mg/dL"
+          ],
+          [
+            "Increased (hyperuricaemia)",
+            "Primary gout, renal failure, leukaemia and chemotherapy (tumour lysis), psoriasis, diuretics, alcohol, high-purine diet, Lesch–Nyhan syndrome"
+          ],
+          [
+            "Decreased",
+            "Wilson's disease, Fanconi syndrome, allopurinol therapy, SIADH"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gout-in-brief",
+      "heading": "Gout in Brief",
+      "bullets": [
+        "Deposition of monosodium urate crystals in joints, causing acute arthritis (often the big toe, called podagra).",
+        "Synovial fluid shows needle-shaped negatively birefringent crystals under polarised light.",
+        "Treatment: NSAIDs or colchicine in an acute attack; allopurinol or febuxostat (xanthine oxidase inhibitors) for prevention; avoid aspirin in low doses.",
+        "Tophi are deposits of urate under the skin."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Uric acid is the end product of purine metabolism; allantoin in other mammals.",
+        "Lesch–Nyhan syndrome: HGPRT deficiency, self-mutilation and severe hyperuricaemia."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Uric acid estimation measures the end product of purine breakdown, mainly to diagnose gout.",
     "keyFacts": [
       "Gout is caused by monosodium urate crystals.",
-      "Allopurinol lowers uric acid by inhibiting xanthine oxidase."
+      "Allopurinol lowers uric acid by inhibiting xanthine oxidase.",
+      "Xanthine oxidase converts xanthine to uric acid.",
+      "Gout crystals are negatively birefringent."
     ],
     "keyTerms": [
       "Uric acid",
       "Purine",
       "Gout",
       "Uricase"
+    ],
+    "commonConfusion": [
+      "Hyperuricaemia (high level) vs gout (disease with crystals).",
+      "Pseudogout (calcium pyrophosphate) vs gout (urate)."
     ]
   },
   "examFocus": {
@@ -52,6 +109,13 @@
     ],
     "mustRemember": [
       "Purines to uric acid to gout."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Gout",
+        "termB": "Pseudogout",
+        "distinction": "Gout is caused by urate crystals (negatively birefringent); pseudogout by calcium pyrophosphate (positively birefringent)."
+      }
     ]
   },
   "sources": [

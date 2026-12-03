@@ -21,18 +21,97 @@
       "bullets": [
         "Fasting glucose, OGTT and HbA1c."
       ]
+    },
+    {
+      "id": "exocrine-pancreas-tests-in-detail",
+      "heading": "Exocrine Pancreas Tests in Detail",
+      "table": {
+        "columnHeaders": [
+          "Principle",
+          "Comment"
+        ],
+        "rows": [
+          [
+            "Secretin–CCK test",
+            "Duodenal fluid is collected after stimulation; bicarbonate and enzymes are measured",
+            "Most accurate but invasive and rarely done"
+          ],
+          [
+            "Faecal elastase-1",
+            "Elastase is stable in stool; low in exocrine insufficiency",
+            "Simple, non-invasive; not affected by enzyme therapy"
+          ],
+          [
+            "Faecal fat estimation",
+            "Qualitative Sudan III stain; quantitative van de Kamer method (normal below 7 g/day)",
+            "Steatorrhoea suggests malabsorption"
+          ],
+          [
+            "Serum trypsinogen",
+            "Low in chronic pancreatitis",
+            "Supportive"
+          ],
+          [
+            "Bentiromide / pancreolauryl test",
+            "Urinary excretion of a substance split by chymotrypsin or esterase",
+            "Indirect function test"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "acute-pancreatitis-markers",
+      "heading": "Acute Pancreatitis Markers",
+      "bullets": [
+        "Serum lipase and amylase: three times above the upper limit supports the diagnosis.",
+        "CRP and other markers help judge severity.",
+        "Serum calcium falls in severe cases; blood glucose may rise.",
+        "Imaging (ultrasound, CT) confirms the diagnosis."
+      ]
+    },
+    {
+      "id": "endocrine-pancreas",
+      "heading": "Endocrine Pancreas",
+      "bullets": [
+        "Fasting glucose, OGTT and HbA1c assess beta-cell function indirectly.",
+        "C-peptide measures endogenous insulin secretion and distinguishes type 1 (low) from type 2 (normal or high) diabetes, and factitious insulin use.",
+        "Insulin levels and glucagon are measured in special situations such as insulinoma."
+      ]
+    },
+    {
+      "id": "causes-of-exocrine-insufficiency",
+      "heading": "Causes of Exocrine Insufficiency",
+      "bullets": [
+        "Chronic pancreatitis (alcohol).",
+        "Cystic fibrosis: raised sweat chloride is diagnostic.",
+        "Pancreatic carcinoma and post-surgical states."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Steatorrhoea = pale, bulky, foul-smelling, floating stools.",
+        "Elastase-1 is of human pancreas origin and is not affected by pancreatic enzyme supplements."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Pancreatic function tests assess enzyme secretion and glucose regulation by the pancreas.",
     "keyFacts": [
       "Faecal elastase-1 is a convenient non-invasive test.",
-      "Secretin test is the reference test for exocrine function."
+      "Secretin test is the reference test for exocrine function.",
+      "Sweat chloride test for cystic fibrosis.",
+      "Normal faecal fat is below 7 g/day."
     ],
     "keyTerms": [
       "Secretin test",
       "Faecal elastase",
       "Steatorrhoea"
+    ],
+    "commonConfusion": [
+      "Direct tests (secretin) vs indirect tests (elastase, faecal fat).",
+      "Acute vs chronic pancreatic disease markers."
     ]
   },
   "examFocus": {
@@ -44,6 +123,13 @@
     ],
     "mustRemember": [
       "Exocrine: secretin, elastase; endocrine: glucose."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Serum amylase and lipase",
+        "termB": "Faecal elastase",
+        "distinction": "Amylase and lipase diagnose acute pancreatitis; faecal elastase assesses chronic exocrine insufficiency."
+      }
     ]
   },
   "sources": [

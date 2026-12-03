@@ -49,6 +49,100 @@
         "Metabolic acidosis: low pH, low HCO3-.",
         "Respiratory acidosis: low pH, high PaCO2."
       ]
+    },
+    {
+      "id": "collecting-and-handling-the-sample",
+      "heading": "Collecting and Handling the Sample",
+      "bullets": [
+        "Use a pre-heparinised syringe; radial artery is the usual site, after an Allen test to check collateral ulnar circulation.",
+        "Remove air bubbles immediately and cap the syringe; air contamination raises PO2 and lowers PCO2.",
+        "Mix gently, label with time, FiO2 and temperature.",
+        "Analyse within 15 minutes at room temperature, or within 1 hour if the syringe is kept in ice slurry (plastic syringes).",
+        "Excess heparin dilutes the sample and falsely lowers the PCO2 and bicarbonate."
+      ]
+    },
+    {
+      "id": "electrodes-in-the-analyzer",
+      "heading": "Electrodes in the Analyzer",
+      "table": {
+        "columnHeaders": [
+          "Principle"
+        ],
+        "rows": [
+          [
+            "pH electrode",
+            "Glass electrode measures H+ activity"
+          ],
+          [
+            "PCO2 electrode (Severinghaus)",
+            "Changes in pH of a bicarbonate solution behind a CO2-permeable membrane"
+          ],
+          [
+            "PO2 electrode (Clark)",
+            "Reduction of oxygen at a platinum cathode produces a current"
+          ],
+          [
+            "Calculated values",
+            "Bicarbonate, base excess and oxygen saturation are derived from the measured values"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "interpreting-acid-base-disorders",
+      "heading": "Interpreting Acid–Base Disorders",
+      "table": {
+        "columnHeaders": [
+          "pH",
+          "Primary change",
+          "Compensation"
+        ],
+        "rows": [
+          [
+            "Respiratory acidosis",
+            "Low",
+            "High PCO2",
+            "Kidney retains bicarbonate"
+          ],
+          [
+            "Respiratory alkalosis",
+            "High",
+            "Low PCO2",
+            "Kidney excretes bicarbonate"
+          ],
+          [
+            "Metabolic acidosis",
+            "Low",
+            "Low HCO3-",
+            "Lungs blow off CO2"
+          ],
+          [
+            "Metabolic alkalosis",
+            "High",
+            "High HCO3-",
+            "Lungs retain CO2"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "step-by-step-interpretation",
+      "heading": "Step-by-Step Interpretation",
+      "bullets": [
+        "Look at the pH: acidaemia (below 7.35) or alkalaemia (above 7.45).",
+        "Check PCO2 to see if the respiratory component explains the change.",
+        "Check bicarbonate to see if the metabolic component explains the change.",
+        "Look for compensation and calculate the anion gap if there is metabolic acidosis.",
+        "Examine PaO2 and saturation for hypoxaemia."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "ROME: Respiratory Opposite, Metabolic Equal — in respiratory disorders pH and PCO2 move in opposite directions; in metabolic disorders pH and HCO3- move together.",
+        "Examples: vomiting causes metabolic alkalosis; diarrhoea and diabetic ketoacidosis cause metabolic acidosis; COPD causes respiratory acidosis; hyperventilation causes respiratory alkalosis."
+      ]
     }
   ],
   "quickRevision": {
@@ -56,7 +150,9 @@
     "keyFacts": [
       "Air bubbles alter the pO2 and pCO2.",
       "Heparin is the anticoagulant of choice.",
-      "Respiratory problems change PaCO2; metabolic problems change HCO3-."
+      "Respiratory problems change PaCO2; metabolic problems change HCO3-.",
+      "Normal anion gap is about 8–12 mmol/L.",
+      "Blood gas samples are analysed within 15 minutes if not iced."
     ],
     "keyTerms": [
       "ABG",
@@ -64,6 +160,10 @@
       "PaCO2",
       "Bicarbonate",
       "Acidosis"
+    ],
+    "commonConfusion": [
+      "Acidosis/alkalosis (process) vs acidaemia/alkalaemia (blood pH).",
+      "Respiratory vs metabolic compensation."
     ]
   },
   "examFocus": {
@@ -75,6 +175,13 @@
     ],
     "mustRemember": [
       "Arterial sample, no air, quick analysis."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Respiratory acidosis",
+        "termB": "Metabolic acidosis",
+        "distinction": "Respiratory acidosis has high PCO2; metabolic acidosis has low bicarbonate."
+      }
     ]
   },
   "sources": [

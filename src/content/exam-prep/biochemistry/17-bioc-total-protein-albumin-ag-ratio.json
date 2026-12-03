@@ -30,19 +30,89 @@
         "Low albumin in liver disease and nephrotic syndrome.",
         "A:G reversal (below 1) in cirrhosis and myeloma."
       ]
+    },
+    {
+      "id": "principles-of-the-methods",
+      "heading": "Principles of the Methods",
+      "body": "Total protein is measured by the biuret reaction (peptide bonds with alkaline copper give a violet complex read at 540 nm). Albumin is measured by dye binding: bromocresol green binds to albumin at pH 4.2, changing from yellow-green to blue-green, read at 630 nm. Globulin is calculated by subtracting albumin from total protein, and the A:G ratio is albumin divided by globulin."
+    },
+    {
+      "id": "reference-intervals-and-changes",
+      "heading": "Reference Intervals and Changes",
+      "table": {
+        "columnHeaders": [
+          "Reference",
+          "Main causes of decrease / increase"
+        ],
+        "rows": [
+          [
+            "Total protein",
+            "6.0–8.3 g/dL",
+            "Decreased: malnutrition, liver disease, nephrotic syndrome, protein-losing enteropathy; increased: dehydration, myeloma, chronic infection"
+          ],
+          [
+            "Albumin",
+            "3.5–5.0 g/dL",
+            "Decreased: cirrhosis, nephrotic syndrome, malnutrition, burns, inflammation"
+          ],
+          [
+            "Globulin",
+            "2.3–3.5 g/dL",
+            "Increased: chronic inflammation, myeloma, liver cirrhosis"
+          ],
+          [
+            "A:G ratio",
+            "1.2–2.2",
+            "Reversal (below 1): cirrhosis, myeloma, nephrotic syndrome, chronic infection"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "serum-protein-electrophoresis",
+      "heading": "Serum Protein Electrophoresis",
+      "bullets": [
+        "Albumin migrates fastest toward the anode, followed by alpha-1, alpha-2, beta and gamma globulins.",
+        "A narrow monoclonal spike (M band) in the gamma region suggests multiple myeloma.",
+        "Polyclonal increase in gamma globulins is seen in chronic infection and cirrhosis.",
+        "Nephrotic syndrome shows low albumin with a raised alpha-2 band."
+      ]
+    },
+    {
+      "id": "clinical-importance-of-albumin",
+      "heading": "Clinical Importance of Albumin",
+      "bullets": [
+        "Maintains plasma oncotic pressure; low albumin causes oedema and ascites.",
+        "Carries calcium, bilirubin and drugs; total calcium is corrected for low albumin.",
+        "Has a half-life of about 20 days, so it is a poor marker of acute change but a good marker of chronic liver function and nutrition."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Globulin = total protein − albumin.",
+        "Albumin is made only by the liver; falling levels reflect chronic liver disease."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Total protein, albumin and the A:G ratio indicate nutritional, liver and kidney status.",
     "keyFacts": [
       "Albumin is made by the liver.",
-      "Reversed A:G ratio indicates increased globulins or decreased albumin."
+      "Reversed A:G ratio indicates increased globulins or decreased albumin.",
+      "Albumin half-life about 20 days.",
+      "Albumin migrates fastest on electrophoresis."
     ],
     "keyTerms": [
       "Biuret",
       "Bromocresol green",
       "A:G ratio",
       "Globulin"
+    ],
+    "commonConfusion": [
+      "Total protein vs albumin vs globulin.",
+      "Biuret method (total protein) vs bromocresol green (albumin)."
     ]
   },
   "examFocus": {
@@ -54,6 +124,13 @@
     ],
     "mustRemember": [
       "Total protein minus albumin = globulin."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Albumin",
+        "termB": "Globulin",
+        "distinction": "Albumin is made in the liver and maintains oncotic pressure; globulins include antibodies and transport proteins."
+      }
     ]
   },
   "sources": [

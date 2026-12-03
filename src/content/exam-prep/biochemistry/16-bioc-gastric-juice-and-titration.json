@@ -31,6 +31,63 @@
         "Absent acid (achlorhydria) is seen in pernicious anaemia.",
         "Very high acid output suggests Zollinger–Ellison syndrome."
       ]
+    },
+    {
+      "id": "gastric-analysis-procedure",
+      "heading": "Gastric Analysis Procedure",
+      "bullets": [
+        "Patient fasts for 12 hours; a Ryle's tube is passed into the stomach under correct position.",
+        "Fasting residual juice is aspirated and discarded.",
+        "Basal secretion is collected every 15 minutes for one hour (basal acid output, BAO).",
+        "Maximal stimulation with pentagastrin (6 micrograms per kg subcutaneously) or histamine, followed by four 15-minute samples to calculate the maximal acid output (MAO).",
+        "Each sample is titrated and results expressed in mEq per hour."
+      ]
+    },
+    {
+      "id": "titration-in-detail",
+      "heading": "Titration in Detail",
+      "body": "Gastric juice is titrated against 0.1 N sodium hydroxide. Topfer's reagent (dimethylaminoazobenzene) changes from red to orange-yellow at pH 3.5, indicating the free hydrochloric acid. Phenolphthalein changes to pink at pH about 8.3 and indicates total acidity. Combined acid (acid bound to protein and mucin) is total acidity minus free acid.\n\nCalculation: acidity (mEq/L) = (volume of NaOH × normality × 1000) ÷ volume of gastric juice."
+    },
+    {
+      "id": "interpretation-2",
+      "heading": "Interpretation",
+      "table": {
+        "columnHeaders": [
+          "Condition"
+        ],
+        "rows": [
+          [
+            "Achlorhydria",
+            "No acid even after stimulation: pernicious anaemia, atrophic gastritis, gastric carcinoma"
+          ],
+          [
+            "Hypochlorhydria",
+            "Reduced acid: chronic gastritis, older age"
+          ],
+          [
+            "Hyperchlorhydria",
+            "Duodenal ulcer, Zollinger–Ellison syndrome (BAO above 15 mEq/h)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "other-tests-of-gastric-function",
+      "heading": "Other Tests of Gastric Function",
+      "bullets": [
+        "Fractional test meal is obsolete.",
+        "Serum gastrin and gastric pH measurement assess Zollinger–Ellison syndrome.",
+        "Urea breath test and stool antigen detect Helicobacter pylori.",
+        "Schilling test evaluates vitamin B12 absorption in pernicious anaemia."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Topfer's = free HCl (endpoint orange-yellow); phenolphthalein = total acidity (pink).",
+        "Histamine or pentagastrin is used to test the maximum capacity of parietal cells, while insulin-induced hypoglycaemia tests vagal integrity (Hollander test)."
+      ]
     }
   ],
   "quickRevision": {
@@ -38,7 +95,9 @@
     "keyFacts": [
       "Topfer's reagent indicates free HCl.",
       "Phenolphthalein indicates total acidity.",
-      "Achlorhydria means no free HCl."
+      "Achlorhydria means no free HCl.",
+      "Topfer's reagent changes at pH 3.5.",
+      "Zollinger–Ellison: very high BAO."
     ],
     "keyTerms": [
       "Ryle's tube",
@@ -46,6 +105,10 @@
       "Free HCl",
       "Total acidity",
       "Achlorhydria"
+    ],
+    "commonConfusion": [
+      "Free HCl vs total acidity vs combined acid.",
+      "Basal acid output vs maximal acid output."
     ]
   },
   "examFocus": {
@@ -57,6 +120,13 @@
     ],
     "mustRemember": [
       "Collect, titrate, compare free and total."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Free acid",
+        "termB": "Total acidity",
+        "distinction": "Free acid is unbound HCl measured with Topfer's reagent; total acidity includes free, combined and organic acids measured with phenolphthalein."
+      }
     ]
   },
   "sources": [

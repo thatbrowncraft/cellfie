@@ -22,6 +22,68 @@
         "Separate serum quickly and keep at acid pH or freeze, as activity is lost on standing.",
         "Avoid haemolysis."
       ]
+    },
+    {
+      "id": "background-and-clinical-use",
+      "heading": "Background and Clinical Use",
+      "body": "Acid phosphatases hydrolyse phosphate esters at an acidic pH (about 5). They are present in prostate (very high), red cells, platelets, bone (osteoclasts), liver and spleen. The prostatic fraction was historically used to diagnose prostate cancer that had spread beyond the capsule, and also in forensic medicine to identify seminal stains. Today prostate-specific antigen (PSA) is preferred for screening and monitoring."
+    },
+    {
+      "id": "common-causes-of-raised-levels",
+      "heading": "Common Causes of Raised Levels",
+      "table": {
+        "columnHeaders": [
+          "Source"
+        ],
+        "rows": [
+          [
+            "Prostate carcinoma with metastasis",
+            "Prostatic"
+          ],
+          [
+            "Paget's disease and bone metastases",
+            "Bone"
+          ],
+          [
+            "Gaucher's disease",
+            "Macrophage"
+          ],
+          [
+            "Haemolysis or thrombocytosis",
+            "Red cell and platelet"
+          ],
+          [
+            "After prostatic massage or rectal examination",
+            "Prostatic"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "assay-method",
+      "heading": "Assay Method",
+      "bullets": [
+        "Substrate: p-nitrophenyl phosphate (or alpha-naphthyl phosphate).",
+        "Incubate serum with substrate at 37 °C at an acid pH; the product p-nitrophenol is yellow in alkali and read at 405 nm.",
+        "Parallel tubes with L-tartrate: prostatic acid phosphatase is inhibited by tartrate; the difference gives the prostatic (tartrate-labile) fraction."
+      ]
+    },
+    {
+      "id": "precautions",
+      "heading": "Precautions",
+      "bullets": [
+        "Prostatic acid phosphatase is unstable at neutral pH, so serum should be separated promptly and stored at acid pH (add citrate or acetate buffer) or frozen.",
+        "Avoid haemolysis because red cell enzyme falsely raises the total.",
+        "Do not collect the sample within 48 hours after a rectal examination or prostatic massage."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Tartrate-labile = prostatic; tartrate-resistant = bone and red cells.",
+        "Acid phosphatase works at acid pH, alkaline phosphatase at alkaline pH (about 9–10)."
+      ]
     }
   ],
   "quickRevision": {
@@ -29,12 +91,18 @@
     "keyFacts": [
       "Tartrate-labile fraction is prostatic.",
       "Raised in metastatic prostate cancer.",
-      "PSA is now preferred for prostate screening."
+      "PSA is now preferred for prostate screening.",
+      "Prostate cancer marker today: PSA.",
+      "Prostatic fraction is inhibited by tartrate."
     ],
     "keyTerms": [
       "Acid phosphatase",
       "Tartrate inhibition",
       "Prostate"
+    ],
+    "commonConfusion": [
+      "Acid phosphatase (pH about 5) vs alkaline phosphatase (pH about 9–10).",
+      "Prostatic (tartrate-labile) vs red cell and bone (tartrate-resistant)."
     ]
   },
   "examFocus": {
@@ -46,6 +114,13 @@
     ],
     "mustRemember": [
       "Prostatic ACP: tartrate-labile; handle fast."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Tartrate-labile fraction",
+        "termB": "Tartrate-resistant fraction",
+        "distinction": "Labile (inhibited by tartrate) is prostatic; resistant is from bone and red cells."
+      }
     ]
   },
   "sources": [

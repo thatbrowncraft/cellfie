@@ -25,6 +25,77 @@
         "Keep patient information confidential.",
         "Dispose of waste correctly and report errors honestly."
       ]
+    },
+    {
+      "id": "responsibilities-step-by-step",
+      "heading": "Responsibilities Step by Step",
+      "bullets": [
+        "Pre-analytical: identify the patient, collect the specimen with the correct tube, label at the bedside, and transport safely.",
+        "Analytical: prepare reagents and standards, check calibration, run QC before patient samples, perform the test as per the SOP.",
+        "Post-analytical: record results, check for impossible or critical values, and report to the supervisor.",
+        "Maintenance: clean and service instruments daily, weekly and monthly as per the schedule.",
+        "Stores: monitor reagent stock, expiry dates and storage temperatures."
+      ]
+    },
+    {
+      "id": "safety-and-infection-control",
+      "heading": "Safety and Infection Control",
+      "bullets": [
+        "Treat every sample as potentially infectious (standard precautions).",
+        "Wear gloves, a lab coat and, where needed, mask and eye protection; wash hands after removing gloves.",
+        "Never recap needles; discard sharps in a puncture-proof container.",
+        "Disinfect spills with fresh sodium hypochlorite (1%) and follow biomedical waste colour codes.",
+        "Report needle-stick injuries immediately and start post-exposure prophylaxis if advised."
+      ]
+    },
+    {
+      "id": "professional-ethics",
+      "heading": "Professional Ethics",
+      "bullets": [
+        "Maintain patient confidentiality and release reports only to authorised persons.",
+        "Do not alter or fabricate results; report errors and near misses honestly.",
+        "Work within one's scope and seek supervision for abnormal findings.",
+        "Treat patients with respect and obtain consent for collection."
+      ]
+    },
+    {
+      "id": "documentation",
+      "heading": "Documentation",
+      "table": {
+        "columnHeaders": [
+          "Purpose"
+        ],
+        "rows": [
+          [
+            "Sample register",
+            "Traceability from receipt to report"
+          ],
+          [
+            "Instrument log",
+            "Maintenance and breakdown history"
+          ],
+          [
+            "QC chart",
+            "Detects shifts and trends in results"
+          ],
+          [
+            "Reagent log",
+            "Lot numbers, opening dates and expiry"
+          ],
+          [
+            "Incident report",
+            "Records errors, spills and injuries"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Run QC before patient samples and after any calibration or reagent change.",
+        "A technician does not diagnose; the pathologist or doctor interprets."
+      ]
     }
   ],
   "quickRevision": {
@@ -32,12 +103,18 @@
     "keyFacts": [
       "Confidentiality is a core duty.",
       "Instruments need daily maintenance and logs.",
-      "Errors must be reported, not hidden."
+      "Errors must be reported, not hidden.",
+      "Needles are not recapped.",
+      "Spills of blood are disinfected with 1% sodium hypochlorite."
     ],
     "keyTerms": [
       "Confidentiality",
       "PPE",
       "Maintenance log"
+    ],
+    "commonConfusion": [
+      "Calibration (adjusts the instrument to a standard) vs quality control (checks whether the system is working).",
+      "Standard precautions vs transmission-based precautions."
     ]
   },
   "examFocus": {
@@ -49,6 +126,13 @@
     ],
     "mustRemember": [
       "Test, maintain, document, protect confidentiality."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Calibration",
+        "termB": "Quality control",
+        "distinction": "Calibration sets the instrument response using standards; QC verifies performance using control samples."
+      }
     ]
   },
   "sources": [

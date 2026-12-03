@@ -49,6 +49,76 @@
         "Lithium or caesium often used as internal standard.",
         "Used for serum and urine sodium and potassium."
       ]
+    },
+    {
+      "id": "how-the-instrument-works",
+      "heading": "How the Instrument Works",
+      "body": "In a flame photometer the sample is drawn through a capillary, converted into a fine mist (aerosol) by the atomiser and carried into a flame of propane or LPG mixed with air. The heat evaporates the solvent and excites the metal atoms. When they return to the ground state, they emit light of a characteristic wavelength. An optical filter selects the wavelength for each metal, and a photodetector measures its intensity, which is proportional to concentration.\n\nBecause only a small fraction of atoms are excited, the technique works well for easily excited alkali metals such as sodium, potassium and lithium."
+    },
+    {
+      "id": "components",
+      "heading": "Components",
+      "table": {
+        "columnHeaders": [
+          "Function"
+        ],
+        "rows": [
+          [
+            "Fuel and air supply",
+            "Produces a stable flame of constant temperature"
+          ],
+          [
+            "Atomiser and mixing chamber",
+            "Converts sample to aerosol"
+          ],
+          [
+            "Burner",
+            "Produces the flame"
+          ],
+          [
+            "Optical filter",
+            "Selects the emission wavelength"
+          ],
+          [
+            "Photodetector",
+            "Converts light to electrical signal"
+          ],
+          [
+            "Readout",
+            "Displays concentration"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "procedure",
+      "heading": "Procedure",
+      "bullets": [
+        "Switch on the instrument and let the flame stabilise.",
+        "Aspirate deionised water to set zero.",
+        "Aspirate the standard solutions (for example 140 mmol/L sodium and 5 mmol/L potassium) and adjust.",
+        "Dilute the serum (usually 1 in 100 or 1 in 200) and aspirate.",
+        "Read the display; check controls and recalibrate if necessary."
+      ]
+    },
+    {
+      "id": "sources-of-error",
+      "heading": "Sources of Error",
+      "bullets": [
+        "Fluctuation in fuel or air pressure.",
+        "Unequal viscosity of sample and standard.",
+        "Interference between sodium and potassium; use of lithium internal standard corrects for dilution and flame variations.",
+        "Dirty capillary or burner; contaminated glassware."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Flame photometry is based on emission; atomic absorption spectroscopy is based on absorption.",
+        "Lithium monitoring in patients treated for bipolar disorder is done by flame photometry.",
+        "Ion-selective electrodes (indirect or direct) are the modern replacement."
+      ]
     }
   ],
   "quickRevision": {
@@ -56,13 +126,19 @@
     "keyFacts": [
       "Normal serum sodium is about 135–145 mmol/L; potassium about 3.5–5.0 mmol/L.",
       "Filters select the metal's wavelength.",
-      "Ion-selective electrodes have largely replaced flame photometers."
+      "Ion-selective electrodes have largely replaced flame photometers.",
+      "Normal serum Na+ 135–145 mmol/L, K+ 3.5–5.0 mmol/L.",
+      "Lithium is used as an internal standard."
     ],
     "keyTerms": [
       "Emission",
       "Atomiser",
       "Internal standard",
       "Filter"
+    ],
+    "commonConfusion": [
+      "Emission (flame photometer) vs absorption (spectrophotometer).",
+      "Direct ISE (undiluted) vs indirect ISE (diluted)."
     ]
   },
   "examFocus": {
@@ -74,6 +150,13 @@
     ],
     "mustRemember": [
       "Excite, emit, filter, detect."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Flame photometry",
+        "termB": "Atomic absorption spectroscopy",
+        "distinction": "Flame photometry measures emitted light; atomic absorption measures light absorbed by ground-state atoms."
+      }
     ]
   },
   "sources": [

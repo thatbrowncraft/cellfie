@@ -39,19 +39,101 @@
       "bullets": [
         "Serial troponin measurements are the standard in suspected MI."
       ]
+    },
+    {
+      "id": "timeline-of-cardiac-markers",
+      "heading": "Timeline of Cardiac Markers",
+      "table": {
+        "columnHeaders": [
+          "Starts to rise",
+          "Peak",
+          "Returns to normal"
+        ],
+        "rows": [
+          [
+            "Myoglobin",
+            "1–3 hours",
+            "6–9 hours",
+            "Within 24 hours"
+          ],
+          [
+            "CK-MB",
+            "3–6 hours",
+            "12–24 hours",
+            "48–72 hours"
+          ],
+          [
+            "Troponin I / T",
+            "3–6 hours",
+            "12–24 hours",
+            "7–14 days"
+          ],
+          [
+            "LDH",
+            "12–24 hours",
+            "2–3 days",
+            "7–10 days"
+          ],
+          [
+            "AST",
+            "6–12 hours",
+            "24–48 hours",
+            "3–5 days"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "why-troponin-is-preferred",
+      "heading": "Why Troponin Is Preferred",
+      "body": "Troponins I and T are structural proteins of cardiac muscle with isoforms specific to the heart. They are highly sensitive and specific, and a rising or falling pattern on serial measurements (at presentation and 3–6 hours later) supports the diagnosis of myocardial infarction. High-sensitivity troponin assays allow earlier diagnosis. Because they remain elevated for 7–14 days, troponin is useful for late presenters, but reinfarction is better detected with CK-MB."
+    },
+    {
+      "id": "other-cardiac-biomarkers",
+      "heading": "Other Cardiac Biomarkers",
+      "bullets": [
+        "BNP and NT-proBNP: released by ventricular stretch; raised in heart failure.",
+        "High-sensitivity CRP: inflammation and cardiovascular risk.",
+        "Lipid profile: LDL, HDL, triglycerides for risk assessment.",
+        "Homocysteine, lipoprotein(a): special risk markers."
+      ]
+    },
+    {
+      "id": "causes-of-raised-troponin-other-than-mi",
+      "heading": "Causes of Raised Troponin Other Than MI",
+      "bullets": [
+        "Myocarditis, pulmonary embolism, heart failure.",
+        "Renal failure, sepsis and severe exertion.",
+        "Cardiac contusion and cardioversion."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Reinfarction: CK-MB (returns to normal in 2–3 days, so a second rise is visible).",
+        "Myoglobin is the earliest but least specific marker.",
+        "ECG plus clinical history plus troponin form the diagnostic triad of MI."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Cardiac function tests measure biomarkers released during myocardial injury or heart strain.",
     "keyFacts": [
       "Troponin is the preferred marker for MI.",
-      "BNP is raised in heart failure."
+      "BNP is raised in heart failure.",
+      "Troponin stays raised 7–14 days.",
+      "CK-MB normalises in 48–72 hours."
     ],
     "keyTerms": [
       "Troponin",
       "CK-MB",
       "Myoglobin",
       "BNP"
+    ],
+    "commonConfusion": [
+      "Troponin (specific, stays long) vs CK-MB (shorter, useful for reinfarction).",
+      "BNP (heart failure) vs troponin (myocardial injury)."
     ]
   },
   "examFocus": {
@@ -63,6 +145,13 @@
     ],
     "mustRemember": [
       "Troponin for MI; BNP for failure."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Troponin",
+        "termB": "CK-MB",
+        "distinction": "Troponin is more sensitive and specific and stays elevated longer; CK-MB falls sooner so it detects reinfarction."
+      }
     ]
   },
   "sources": [

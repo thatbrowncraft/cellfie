@@ -29,6 +29,72 @@
         "Fasting 70–99 mg/dL.",
         "Random value of 200 mg/dL or more with symptoms suggests diabetes."
       ]
+    },
+    {
+      "id": "principle-of-the-god-pod-method",
+      "heading": "Principle of the GOD-POD Method",
+      "body": "Glucose oxidase converts glucose and oxygen to gluconic acid and hydrogen peroxide. In the presence of peroxidase, hydrogen peroxide oxidises a chromogen (such as 4-aminophenazone with phenol) to a coloured quinoneimine, with absorbance read at about 505 nm. The intensity of the colour is proportional to glucose concentration. Because glucose oxidase is specific for beta-D-glucose, the method is specific for glucose, but strong reducing substances such as ascorbic acid can interfere."
+    },
+    {
+      "id": "procedure-outline",
+      "heading": "Procedure Outline",
+      "bullets": [
+        "Prepare blank, standard (100 mg/dL), test and control tubes.",
+        "Add working reagent to each and sample or standard to the correct tubes.",
+        "Incubate at 37 °C for 10 minutes (or room temperature for 15–20 minutes).",
+        "Read absorbance against the reagent blank.",
+        "Calculate: glucose (mg/dL) = (absorbance of test ÷ absorbance of standard) × 100."
+      ]
+    },
+    {
+      "id": "samples-and-reference-intervals",
+      "heading": "Samples and Reference Intervals",
+      "table": {
+        "columnHeaders": [
+          "Range"
+        ],
+        "rows": [
+          [
+            "Fasting plasma glucose",
+            "70–99 mg/dL"
+          ],
+          [
+            "Post-prandial (2 hour)",
+            "Below 140 mg/dL"
+          ],
+          [
+            "Random plasma glucose",
+            "Below 140 mg/dL; 200 or more with symptoms suggests diabetes"
+          ],
+          [
+            "Capillary whole blood",
+            "About 10–15% lower than plasma"
+          ],
+          [
+            "Hypoglycaemia",
+            "Below 70 mg/dL (clinically significant below 54 mg/dL)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sources-of-error",
+      "heading": "Sources of Error",
+      "bullets": [
+        "Delay in separating plasma (glycolysis lowers glucose about 5–7% per hour); use fluoride-oxalate.",
+        "Lipaemia, haemolysis and high bilirubin.",
+        "Capillary vs venous differences; fasting status.",
+        "Point-of-care glucometers are less accurate than laboratory methods."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Glucose oxidase is specific for glucose; the older o-toluidine and Folin–Wu methods react with other sugars.",
+        "Hexokinase is the reference method.",
+        "Sodium fluoride inhibits enolase; oxalate prevents clotting."
+      ]
     }
   ],
   "quickRevision": {
@@ -36,13 +102,19 @@
     "keyFacts": [
       "Glycolysis in the tube lowers glucose over time.",
       "Grey-top tube contains fluoride.",
-      "HbA1c reflects the past 2–3 months."
+      "HbA1c reflects the past 2–3 months.",
+      "Hexokinase is the reference method.",
+      "Capillary blood glucose is slightly lower than plasma."
     ],
     "keyTerms": [
       "GOD-POD",
       "Hexokinase",
       "Fluoride",
       "Glycolysis"
+    ],
+    "commonConfusion": [
+      "Plasma glucose vs whole blood glucose.",
+      "Fasting vs random vs post-prandial values."
     ]
   },
   "examFocus": {
@@ -54,6 +126,13 @@
     ],
     "mustRemember": [
       "Enzymatic method, fluoride tube, fasting 70–99."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Glucose oxidase method",
+        "termB": "Hexokinase method",
+        "distinction": "Both are enzymatic; hexokinase is the reference method and less affected by interfering substances."
+      }
     ]
   },
   "sources": [

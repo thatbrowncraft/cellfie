@@ -31,6 +31,76 @@
         "Report contains patient identity, test, result, unit, reference range and signature.",
         "Critical values are informed to the doctor immediately."
       ]
+    },
+    {
+      "id": "departments-of-a-clinical-laboratory",
+      "heading": "Departments of a Clinical Laboratory",
+      "table": {
+        "columnHeaders": [
+          "Typical tests"
+        ],
+        "rows": [
+          [
+            "Clinical biochemistry",
+            "Glucose, urea, creatinine, electrolytes, liver and lipid profiles, enzymes, hormones"
+          ],
+          [
+            "Haematology",
+            "Complete blood count, ESR, coagulation tests, blood films"
+          ],
+          [
+            "Microbiology",
+            "Culture and sensitivity, staining, serology"
+          ],
+          [
+            "Histopathology and cytology",
+            "Tissue sections, Pap smears, FNAC"
+          ],
+          [
+            "Blood bank",
+            "Grouping, cross-matching, screening"
+          ],
+          [
+            "Serology and immunology",
+            "HIV, hepatitis markers, widal, CRP"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "total-testing-process",
+      "heading": "Total Testing Process",
+      "body": "Laboratory work is divided into three phases. The pre-analytical phase (test ordering, patient preparation, sample collection, labelling and transport) is where most laboratory errors arise. The analytical phase is the actual measurement on the instrument, controlled by calibration and quality control. The post-analytical phase includes result verification, interpretation against reference ranges, reporting and archiving.\n\nA good laboratory also follows standard operating procedures (SOPs) for each test and keeps records of instrument maintenance, reagent lot numbers and quality control charts so that every result can be traced."
+    },
+    {
+      "id": "what-a-report-must-contain",
+      "heading": "What a Report Must Contain",
+      "bullets": [
+        "Patient name, age, sex and unique ID.",
+        "Date and time of collection and reporting.",
+        "Name of the test, result, units and biological reference interval.",
+        "Flags for abnormal results and comments where relevant.",
+        "Signature of the authorised person."
+      ]
+    },
+    {
+      "id": "quality-and-accreditation",
+      "heading": "Quality and Accreditation",
+      "bullets": [
+        "Internal quality control runs control samples with each batch.",
+        "External quality assessment (proficiency testing) compares results with other laboratories.",
+        "NABL accreditation in India follows ISO 15189 for medical laboratories.",
+        "Critical or panic values (for example very low potassium) are phoned immediately to the clinician."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Most laboratory errors occur in the pre-analytical phase.",
+        "Reference range is usually the central 95% of a healthy population.",
+        "Turnaround time is the time from receipt of the sample to release of the report."
+      ]
     }
   ],
   "quickRevision": {
@@ -38,13 +108,19 @@
     "keyFacts": [
       "Reports must carry units and reference ranges.",
       "Critical values need immediate communication.",
-      "Records are kept for traceability."
+      "Records are kept for traceability.",
+      "NABL accreditation uses ISO 15189.",
+      "Pre-analytical errors are the commonest."
     ],
     "keyTerms": [
       "Reference range",
       "Critical value",
       "Turnaround time",
       "Registration"
+    ],
+    "commonConfusion": [
+      "Reference range (healthy population) vs therapeutic range (drug levels).",
+      "Accuracy (closeness to the true value) vs precision (reproducibility)."
     ]
   },
   "examFocus": {
@@ -56,6 +132,13 @@
     ],
     "mustRemember": [
       "Register, analyse, verify, report, store."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Accuracy",
+        "termB": "Precision",
+        "distinction": "Accuracy is closeness to the true value; precision is agreement between repeated measurements."
+      }
     ]
   },
   "sources": [

@@ -49,6 +49,84 @@
       "bullets": [
         "Sucrose is non-reducing, so Benedict's is negative until hydrolysed."
       ]
+    },
+    {
+      "id": "principles-of-each-test",
+      "heading": "Principles of Each Test",
+      "table": {
+        "columnHeaders": [
+          "Principle",
+          "Observation"
+        ],
+        "rows": [
+          [
+            "Molisch test",
+            "Strong acid dehydrates sugars to furfural derivatives which condense with alpha-naphthol",
+            "Purple or violet ring at the junction"
+          ],
+          [
+            "Benedict's test",
+            "Reducing sugars reduce Cu2+ to Cu+ in alkaline medium",
+            "Blue → green → yellow → orange → brick red"
+          ],
+          [
+            "Fehling's test",
+            "Same principle as Benedict's, using tartrate",
+            "Red precipitate of cuprous oxide"
+          ],
+          [
+            "Barfoed's test",
+            "Monosaccharides reduce copper in acid medium faster than disaccharides",
+            "Red precipitate within 2 minutes (monosaccharides)"
+          ],
+          [
+            "Seliwanoff's test",
+            "Ketoses dehydrate faster than aldoses in hot HCl",
+            "Cherry red colour in 1–2 minutes"
+          ],
+          [
+            "Bial's test",
+            "Pentoses form furfural that reacts with orcinol",
+            "Blue-green colour"
+          ],
+          [
+            "Iodine test",
+            "Iodine fits in the helix of starch",
+            "Blue-black; red-brown for glycogen and dextrins"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reducing-and-non-reducing-sugars",
+      "heading": "Reducing and Non-Reducing Sugars",
+      "bullets": [
+        "Reducing: glucose, fructose, galactose, maltose, lactose (free anomeric carbon).",
+        "Non-reducing: sucrose and starch (anomeric carbons involved in the glycosidic bond).",
+        "Boiling sucrose with dilute acid hydrolyses it to glucose and fructose, which then give a positive Benedict's test."
+      ]
+    },
+    {
+      "id": "osazone-formation",
+      "heading": "Osazone Formation",
+      "body": "Reducing sugars react with phenylhydrazine on heating to form yellow crystals called osazones. Glucose, fructose and mannose give the same needle-shaped (broomstick) crystals; lactose gives powder-puff crystals; maltose gives sunflower-shaped crystals."
+    },
+    {
+      "id": "practical-notes",
+      "heading": "Practical Notes",
+      "bullets": [
+        "Use a clean test tube and a boiling water bath for the Benedict's test.",
+        "Benedict's reagent can give false positives with other reducing substances (vitamin C, homogentisic acid, salicylates).",
+        "Barfoed's test is positive only in the acid medium; prolonged boiling hydrolyses disaccharides and gives false results."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Molisch = all carbohydrates; Seliwanoff = ketoses (fructose); Bial = pentoses; Barfoed = monosaccharides; Iodine = starch.",
+        "Cherry red with Seliwanoff means fructose; sucrose also gives a positive result because it contains fructose."
+      ]
     }
   ],
   "quickRevision": {
@@ -56,13 +134,19 @@
     "keyFacts": [
       "Benedict's reagent contains copper sulphate.",
       "Iodine turns starch blue-black.",
-      "Seliwanoff's distinguishes ketoses."
+      "Seliwanoff's distinguishes ketoses.",
+      "Osazones of glucose, fructose and mannose are identical.",
+      "Iodine gives red-brown with glycogen."
     ],
     "keyTerms": [
       "Molisch",
       "Benedict's",
       "Barfoed's",
       "Seliwanoff's"
+    ],
+    "commonConfusion": [
+      "Fehling's vs Benedict's reagent (tartrate vs citrate, strong vs weaker alkali).",
+      "Aldoses vs ketoses."
     ]
   },
   "examFocus": {
@@ -74,6 +158,13 @@
     ],
     "mustRemember": [
       "Molisch general; Benedict reducing; Seliwanoff ketose."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Benedict's test",
+        "termB": "Barfoed's test",
+        "distinction": "Benedict's detects all reducing sugars in alkali; Barfoed's distinguishes monosaccharides in acid."
+      }
     ]
   },
   "sources": [

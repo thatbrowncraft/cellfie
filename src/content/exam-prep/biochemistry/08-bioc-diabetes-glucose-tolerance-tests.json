@@ -45,6 +45,76 @@
           ]
         ]
       }
+    },
+    {
+      "id": "types-of-glucose-tolerance-tests",
+      "heading": "Types of Glucose Tolerance Tests",
+      "bullets": [
+        "Oral glucose tolerance test (OGTT): the standard test; 75 g anhydrous glucose in 250–300 mL water drunk within 5 minutes; blood at 0 and 2 hours (sometimes also 30, 60, 90 minutes).",
+        "Intravenous GTT: used in research or malabsorption.",
+        "Pregnancy: screening at 24–28 weeks using a 75 g (or 50 g challenge, 100 g diagnostic) load with lower cut-offs.",
+        "Children: glucose dose of 1.75 g per kg body weight (maximum 75 g)."
+      ]
+    },
+    {
+      "id": "diagnostic-criteria-who-ada",
+      "heading": "Diagnostic Criteria (WHO/ADA)",
+      "table": {
+        "columnHeaders": [
+          "Fasting plasma glucose",
+          "2-hour OGTT"
+        ],
+        "rows": [
+          [
+            "Normal",
+            "Below 100 mg/dL",
+            "Below 140 mg/dL"
+          ],
+          [
+            "Impaired fasting glucose",
+            "100–125 mg/dL",
+            "—"
+          ],
+          [
+            "Impaired glucose tolerance",
+            "—",
+            "140–199 mg/dL"
+          ],
+          [
+            "Diabetes mellitus",
+            "126 mg/dL or more",
+            "200 mg/dL or more"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "typical-curves",
+      "heading": "Typical Curves",
+      "bullets": [
+        "Normal: peak at 30–60 minutes below 180 mg/dL, returns to fasting level by 2 hours.",
+        "Diabetes: fasting raised; peak much higher and slow return.",
+        "Lag-storage (rapid absorption) curve: high early peak and low later values (after gastrectomy).",
+        "Flat curve: seen in malabsorption and hypothyroidism."
+      ]
+    },
+    {
+      "id": "conditions-and-precautions",
+      "heading": "Conditions and Precautions",
+      "bullets": [
+        "Patient must be ambulatory, not smoking, and should not be ill or under stress.",
+        "Drugs such as steroids, thiazides and oral contraceptives affect results.",
+        "Urine glucose may also be tested for each sample.",
+        "Other diagnostic tools include HbA1c (6.5% or higher) and random glucose of 200 mg/dL or more with symptoms."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "'126 and 200': fasting 126 and 2-hour 200 diagnose diabetes.",
+        "Impaired glucose tolerance is a risk factor for developing type 2 diabetes and cardiovascular disease."
+      ]
     }
   ],
   "quickRevision": {
@@ -52,12 +122,18 @@
     "keyFacts": [
       "Fasting glucose of 126 mg/dL or more indicates diabetes.",
       "Pregnancy GTT uses different cut-offs.",
-      "Smoking and exercise should be avoided during the test."
+      "Smoking and exercise should be avoided during the test.",
+      "Glucose load: 75 g in adults; 1.75 g/kg in children.",
+      "HbA1c 6.5% or higher indicates diabetes."
     ],
     "keyTerms": [
       "OGTT",
       "Impaired glucose tolerance",
       "Fasting glucose"
+    ],
+    "commonConfusion": [
+      "Impaired fasting glucose vs impaired glucose tolerance.",
+      "OGTT vs HbA1c."
     ]
   },
   "examFocus": {
@@ -69,6 +145,13 @@
     ],
     "mustRemember": [
       "Fast, 75 g load, 2-hour reading."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Impaired fasting glucose",
+        "termB": "Impaired glucose tolerance",
+        "distinction": "IFG is based on fasting level 100–125; IGT is based on 2-hour OGTT 140–199."
+      }
     ]
   },
   "sources": [

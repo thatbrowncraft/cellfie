@@ -49,19 +49,102 @@
         "Morning sample preferred (diurnal variation).",
         "Avoid haemolysis and use iron-free glassware."
       ]
+    },
+    {
+      "id": "iron-metabolism-in-brief",
+      "heading": "Iron Metabolism in Brief",
+      "body": "Dietary iron is absorbed in the duodenum and upper jejunum, helped by vitamin C and gastric acid. In the enterocyte it is stored as ferritin or transported across the membrane by ferroportin, regulated by hepcidin from the liver. In plasma, iron is carried by transferrin (made by the liver), which delivers it to the bone marrow for haemoglobin synthesis. Excess iron is stored as ferritin and haemosiderin in the liver, spleen and marrow."
+    },
+    {
+      "id": "test-principle-ferrozine-method",
+      "heading": "Test Principle (Ferrozine Method)",
+      "body": "Transferrin-bound iron is released at an acid pH using a reducing agent (ascorbate), which also reduces Fe3+ to Fe2+. Ferrozine reacts with Fe2+ to form a magenta complex measured at 560 nm. For TIBC, excess iron is added to saturate transferrin; the unbound excess is removed (magnesium carbonate or resin) and the iron bound is measured. Unsaturated iron-binding capacity (UIBC) = TIBC − serum iron."
+    },
+    {
+      "id": "reference-values-and-patterns",
+      "heading": "Reference Values and Patterns",
+      "table": {
+        "columnHeaders": [
+          "Serum iron",
+          "TIBC",
+          "Transferrin saturation",
+          "Ferritin"
+        ],
+        "rows": [
+          [
+            "Normal",
+            "60–170 µg/dL",
+            "240–450 µg/dL",
+            "20–50%",
+            "Men 30–400 ng/mL"
+          ],
+          [
+            "Iron deficiency anaemia",
+            "Low",
+            "High",
+            "Low",
+            "Low"
+          ],
+          [
+            "Anaemia of chronic disease",
+            "Low",
+            "Low or normal",
+            "Low to normal",
+            "Normal to high"
+          ],
+          [
+            "Iron overload (haemochromatosis)",
+            "High",
+            "Normal to low",
+            "Above 45–50%",
+            "High"
+          ],
+          [
+            "Thalassaemia trait",
+            "Normal or high",
+            "Normal",
+            "Normal or high",
+            "Normal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "precautions-2",
+      "heading": "Precautions",
+      "bullets": [
+        "Collect fasting morning sample because of diurnal variation (highest in the morning).",
+        "Avoid haemolysis, which falsely raises iron.",
+        "Use acid-washed, iron-free glassware and avoid EDTA tubes.",
+        "Iron supplements should be stopped 24 hours before blood is drawn."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Serum ferritin is the best single test for iron stores.",
+        "Iron deficiency: iron low, TIBC high (the body is trying to bind more iron); chronic disease: both low."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Iron studies measure circulating iron and transport capacity to classify anaemia.",
     "keyFacts": [
       "Transferrin carries iron in plasma.",
-      "TIBC rises in iron deficiency."
+      "TIBC rises in iron deficiency.",
+      "Transferrin saturation = iron ÷ TIBC × 100.",
+      "Hepcidin regulates iron absorption."
     ],
     "keyTerms": [
       "Serum iron",
       "TIBC",
       "Transferrin saturation",
       "Ferrozine"
+    ],
+    "commonConfusion": [
+      "Serum iron vs ferritin (stores) vs TIBC (transferrin).",
+      "Iron deficiency anaemia vs anaemia of chronic disease."
     ]
   },
   "examFocus": {
@@ -73,6 +156,13 @@
     ],
     "mustRemember": [
       "Iron/TIBC pattern separates deficiency from chronic disease."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Iron deficiency anaemia",
+        "termB": "Anaemia of chronic disease",
+        "distinction": "In iron deficiency TIBC is high; in chronic disease TIBC is low or normal."
+      }
     ]
   },
   "sources": [
