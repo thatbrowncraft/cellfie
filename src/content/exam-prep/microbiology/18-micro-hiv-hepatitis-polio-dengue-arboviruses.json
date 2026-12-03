@@ -35,19 +35,106 @@
         "Aedes-borne dengue; NS1 antigen early and IgM later.",
         "Other arboviruses: chikungunya, Japanese encephalitis."
       ]
+    },
+    {
+      "id": "hiv-in-detail",
+      "heading": "HIV in Detail",
+      "bullets": [
+        "Retrovirus (RNA, reverse transcriptase, integrase, protease); HIV-1 is the commonest type; targets CD4 T cells, macrophages and dendritic cells via CD4 and CCR5/CXCR4 receptors.",
+        "Transmission: sexual contact, blood and blood products, sharing needles, mother to child.",
+        "Stages: acute infection, clinical latency, AIDS (CD4 count below 200 cells per microlitre or AIDS-defining illness such as Pneumocystis pneumonia, TB, cryptococcal meningitis, Kaposi sarcoma).",
+        "Diagnosis: ELISA or rapid tests (screening), confirmatory by western blot or additional tests as per NACO algorithm, p24 antigen, PCR for viral load and early infant diagnosis.",
+        "Treatment: lifelong antiretroviral therapy (tenofovir, lamivudine or emtricitabine, dolutegravir); prevention by safe practices, PrEP and PEP."
+      ]
+    },
+    {
+      "id": "hepatitis-viruses-compared",
+      "heading": "Hepatitis Viruses Compared",
+      "table": {
+        "columnHeaders": [
+          "Genome",
+          "Transmission",
+          "Key markers and notes"
+        ],
+        "rows": [
+          [
+            "Hepatitis A",
+            "RNA, naked",
+            "Faecal–oral",
+            "Anti-HAV IgM in acute infection; vaccine; self-limiting"
+          ],
+          [
+            "Hepatitis B",
+            "DNA, enveloped",
+            "Blood, sexual, vertical",
+            "HBsAg (infection), anti-HBs (immunity), HBeAg (high infectivity), anti-HBc IgM (acute); chronic infection, cirrhosis, hepatocellular carcinoma; vaccine"
+          ],
+          [
+            "Hepatitis C",
+            "RNA, enveloped",
+            "Blood",
+            "Anti-HCV, HCV RNA; most become chronic; cured by direct-acting antivirals"
+          ],
+          [
+            "Hepatitis D",
+            "Defective RNA",
+            "Needs HBsAg",
+            "Co-infection or superinfection with HBV"
+          ],
+          [
+            "Hepatitis E",
+            "RNA, naked",
+            "Faecal–oral",
+            "Epidemics; high mortality in pregnancy"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "polio-and-dengue",
+      "heading": "Polio and Dengue",
+      "bullets": [
+        "Poliovirus (three serotypes): faecal–oral; paralytic poliomyelitis from anterior horn cell destruction; diagnosis by stool culture and PCR; prevented by OPV and IPV; India was certified polio-free in 2014.",
+        "Dengue virus (four serotypes) spread by Aedes aegypti; dengue fever, dengue haemorrhagic fever and shock syndrome after secondary infection (antibody-dependent enhancement); thrombocytopenia and haemoconcentration; NS1 antigen in the first days, IgM from day 5; supportive treatment with fluids."
+      ]
+    },
+    {
+      "id": "other-arboviruses",
+      "heading": "Other Arboviruses",
+      "bullets": [
+        "Chikungunya (Aedes): fever, severe joint pain.",
+        "Japanese encephalitis (Culex; pigs are amplifying hosts): encephalitis; vaccine available.",
+        "Kyasanur forest disease (tick), yellow fever (Aedes), West Nile and Zika viruses.",
+        "Prevention: vector control and personal protection."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "HBsAg appears first and indicates infection; anti-HBs indicates immunity (after recovery or vaccination).",
+        "Window period in hepatitis B: HBsAg gone but anti-HBs not yet present; anti-HBc IgM positive.",
+        "Dengue: 'break-bone fever' with falling platelets."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "These important viruses are diagnosed by serology and molecular tests and spread by blood, faecal-oral or insect routes.",
     "keyFacts": [
       "HBsAg indicates hepatitis B infection.",
-      "Dengue NS1 antigen is detectable in the early phase."
+      "Dengue NS1 antigen is detectable in the early phase.",
+      "HIV AIDS stage: CD4 below 200 cells/µL.",
+      "Hepatitis A and E are faecal–oral."
     ],
     "keyTerms": [
       "Retrovirus",
       "HBsAg",
       "NS1 antigen",
       "Arbovirus"
+    ],
+    "commonConfusion": [
+      "HBsAg vs anti-HBs.",
+      "Dengue fever vs dengue haemorrhagic fever."
     ]
   },
   "examFocus": {
@@ -59,6 +146,13 @@
     ],
     "mustRemember": [
       "HIV CD4; HBsAg first; dengue Aedes."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Hepatitis A",
+        "termB": "Hepatitis B",
+        "distinction": "Hepatitis A is faecal–oral and never chronic; hepatitis B is bloodborne and may become chronic."
+      }
     ]
   },
   "sources": [

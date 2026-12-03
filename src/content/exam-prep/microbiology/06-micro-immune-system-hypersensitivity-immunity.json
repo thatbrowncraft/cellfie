@@ -46,19 +46,123 @@
           ]
         ]
       }
+    },
+    {
+      "id": "components-of-the-immune-system",
+      "heading": "Components of the Immune System",
+      "table": {
+        "columnHeaders": [
+          "Role"
+        ],
+        "rows": [
+          [
+            "Primary lymphoid organs",
+            "Bone marrow (B cells) and thymus (T cell maturation)"
+          ],
+          [
+            "Secondary lymphoid organs",
+            "Lymph nodes, spleen, mucosa-associated lymphoid tissue (MALT)"
+          ],
+          [
+            "Innate immunity",
+            "Skin and mucosa, phagocytes (neutrophils and macrophages), NK cells, complement, interferons, inflammation"
+          ],
+          [
+            "Adaptive immunity",
+            "B cells (humoral) and T cells (cell-mediated): CD4+ helper T cells and CD8+ cytotoxic T cells"
+          ],
+          [
+            "Antigen presenting cells",
+            "Dendritic cells, macrophages, B cells with MHC molecules"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "types-of-immunity",
+      "heading": "Types of Immunity",
+      "bullets": [
+        "Natural active: after infection.",
+        "Natural passive: maternal IgG across placenta and IgA in milk.",
+        "Artificial active: vaccines.",
+        "Artificial passive: antisera and immunoglobulins.",
+        "Herd immunity: indirect protection when a large part of the population is immune."
+      ]
+    },
+    {
+      "id": "hypersensitivity-reactions-in-detail",
+      "heading": "Hypersensitivity Reactions in Detail",
+      "table": {
+        "columnHeaders": [
+          "Mediator",
+          "Time",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Type I (anaphylactic)",
+            "IgE on mast cells; histamine",
+            "Minutes",
+            "Anaphylaxis, hay fever, asthma, food allergy"
+          ],
+          [
+            "Type II (cytotoxic)",
+            "IgG or IgM on cell surface antigens",
+            "Minutes to hours",
+            "Blood transfusion reaction, haemolytic disease of the newborn, Goodpasture's syndrome, myasthenia gravis"
+          ],
+          [
+            "Type III (immune complex)",
+            "Antigen–antibody complexes deposit in tissues",
+            "3–10 hours",
+            "Serum sickness, SLE, post-streptococcal glomerulonephritis, Arthus reaction"
+          ],
+          [
+            "Type IV (delayed)",
+            "Sensitised T cells",
+            "24–72 hours",
+            "Mantoux test, contact dermatitis, graft rejection, TB granuloma"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "other-immunological-disorders",
+      "heading": "Other Immunological Disorders",
+      "bullets": [
+        "Autoimmunity: rheumatoid arthritis, type 1 diabetes, Graves' disease, Hashimoto's thyroiditis.",
+        "Immunodeficiency: primary (Bruton's agammaglobulinaemia, DiGeorge syndrome) and secondary (HIV, malnutrition, steroids).",
+        "Transplant rejection: hyperacute, acute and chronic; prevented by HLA matching and immunosuppressants.",
+        "Tumour immunity and immunotherapy."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "'ACID': Type I Allergic (anaphylactic), Type II Cytotoxic, Type III Immune complex, Type IV Delayed.",
+        "All hypersensitivity types need prior exposure (sensitisation); type I reactions then occur within minutes and type IV in 1–3 days.",
+        "Adrenaline is the first-line drug for anaphylaxis."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "The immune system defends against infection; hypersensitivity is an exaggerated or harmful immune response.",
     "keyFacts": [
       "Type IV is delayed and does not involve antibody.",
-      "Type I is the commonest allergy."
+      "Type I is the commonest allergy.",
+      "Mantoux test is a type IV reaction.",
+      "T cells mature in the thymus."
     ],
     "keyTerms": [
       "Innate immunity",
       "Adaptive immunity",
       "Anaphylaxis",
       "Hypersensitivity"
+    ],
+    "commonConfusion": [
+      "Innate vs adaptive immunity.",
+      "Type II vs type III hypersensitivity."
     ]
   },
   "examFocus": {
@@ -70,6 +174,13 @@
     ],
     "mustRemember": [
       "I immediate, II cytotoxic, III complex, IV delayed."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Type II hypersensitivity",
+        "termB": "Type III hypersensitivity",
+        "distinction": "Type II involves antibodies against cell-surface antigens; type III involves circulating immune complexes depositing in tissues."
+      }
     ]
   },
   "sources": [

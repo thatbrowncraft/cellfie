@@ -27,19 +27,101 @@
       "bullets": [
         "Microscopy (inclusion bodies), cell culture, antigen and antibody detection (ELISA), PCR."
       ]
+    },
+    {
+      "id": "structure-of-a-virus",
+      "heading": "Structure of a Virus",
+      "bullets": [
+        "Nucleic acid (DNA or RNA, single or double stranded) surrounded by a protein capsid made of capsomeres; together the nucleocapsid.",
+        "Envelope (lipid bilayer from host membrane with glycoprotein spikes) in enveloped viruses; naked viruses lack it.",
+        "Symmetry: icosahedral, helical or complex.",
+        "Size: smallest poliovirus (about 25 nm); largest poxvirus (about 300 nm)."
+      ]
+    },
+    {
+      "id": "replication-cycle",
+      "heading": "Replication Cycle",
+      "bullets": [
+        "Attachment to specific receptors (for example CD4 for HIV).",
+        "Penetration and uncoating.",
+        "Synthesis of viral nucleic acid and proteins using host machinery (RNA viruses use RNA-dependent polymerases; retroviruses use reverse transcriptase).",
+        "Assembly of new virions and release by lysis or budding."
+      ]
+    },
+    {
+      "id": "classification-summary",
+      "heading": "Classification Summary",
+      "table": {
+        "columnHeaders": [
+          "Examples"
+        ],
+        "rows": [
+          [
+            "DNA viruses",
+            "Herpesviruses, adenovirus, hepatitis B, papillomavirus, poxvirus, parvovirus"
+          ],
+          [
+            "RNA viruses",
+            "Poliovirus, influenza, measles, rabies, HIV (retrovirus), hepatitis A, C and E, dengue, rotavirus (double-stranded), coronavirus"
+          ],
+          [
+            "Enveloped",
+            "Herpes, influenza, HIV, hepatitis B"
+          ],
+          [
+            "Naked",
+            "Poliovirus, adenovirus, hepatitis A, rotavirus"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "laboratory-diagnosis-of-viral-infections",
+      "heading": "Laboratory Diagnosis of Viral Infections",
+      "bullets": [
+        "Direct detection: electron microscopy, immunofluorescence, inclusion bodies in histology (Negri bodies in rabies, owl's eye inclusion in CMV).",
+        "Isolation: cell culture (cytopathic effects), embryonated hen's egg, laboratory animals.",
+        "Serology: ELISA for IgM and IgG; neutralisation and haemagglutination inhibition tests.",
+        "Molecular: PCR and real-time PCR for viral load and detection.",
+        "Antigen detection: rapid tests (NS1 for dengue, HBsAg)."
+      ]
+    },
+    {
+      "id": "control-of-viral-infections",
+      "heading": "Control of Viral Infections",
+      "bullets": [
+        "Vaccines (live attenuated, inactivated, subunit).",
+        "Antivirals: acyclovir (herpes), oseltamivir (influenza), antiretrovirals (HIV), direct-acting antivirals for hepatitis C.",
+        "Interferons and immunoglobulins; vector control and hygiene."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Viruses cannot be grown on ordinary culture media, only in living cells.",
+        "Enveloped viruses are fragile and easily inactivated by detergents and lipid solvents; naked viruses survive well in the environment.",
+        "Retroviruses carry reverse transcriptase to make DNA from RNA."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Viruses are obligate intracellular agents classified by genome and structure and diagnosed by culture, serology and molecular methods.",
     "keyFacts": [
       "Antibiotics do not act on viruses.",
-      "PCR is a sensitive viral diagnostic tool."
+      "PCR is a sensitive viral diagnostic tool.",
+      "Smallest virus: poliovirus (about 25 nm).",
+      "Cell culture shows cytopathic effect."
     ],
     "keyTerms": [
       "Capsid",
       "Envelope",
       "Inclusion body",
       "Cell culture"
+    ],
+    "commonConfusion": [
+      "Enveloped vs naked viruses.",
+      "DNA vs RNA virus replication site."
     ]
   },
   "examFocus": {
@@ -51,6 +133,13 @@
     ],
     "mustRemember": [
       "Genome, capsid, envelope, host."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Capsid",
+        "termB": "Envelope",
+        "distinction": "The capsid is the protein coat around the nucleic acid; the envelope is an outer lipid layer taken from the host cell."
+      }
     ]
   },
   "sources": [

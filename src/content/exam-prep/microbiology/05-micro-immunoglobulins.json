@@ -43,19 +43,130 @@
           ]
         ]
       }
+    },
+    {
+      "id": "structure-of-an-antibody",
+      "heading": "Structure of an Antibody",
+      "bullets": [
+        "Y-shaped molecule with two identical heavy chains and two identical light chains (kappa or lambda) linked by disulphide bonds.",
+        "Fab (antigen-binding fragment) has variable regions that bind antigen; Fc (crystallisable fragment) has constant regions that determine biological function.",
+        "Hinge region gives flexibility.",
+        "Papain cleaves above the hinge to give two Fab and one Fc; pepsin gives F(ab')2."
+      ]
+    },
+    {
+      "id": "properties-of-immunoglobulin-classes",
+      "heading": "Properties of Immunoglobulin Classes",
+      "table": {
+        "columnHeaders": [
+          "Structure",
+          "Serum level",
+          "Key functions"
+        ],
+        "rows": [
+          [
+            "IgG",
+            "Monomer",
+            "Highest (75–80%)",
+            "Secondary response; crosses placenta; opsonisation; complement activation; four subclasses"
+          ],
+          [
+            "IgM",
+            "Pentamer (with J chain)",
+            "About 10%",
+            "First antibody in primary response; best agglutinin; complement activation; indicates recent infection"
+          ],
+          [
+            "IgA",
+            "Monomer in serum; dimer secretory with secretory piece",
+            "15%",
+            "Mucosal defence in saliva, tears, milk, colostrum"
+          ],
+          [
+            "IgE",
+            "Monomer",
+            "Very low",
+            "Mast cell sensitisation, type I hypersensitivity and defence against helminths"
+          ],
+          [
+            "IgD",
+            "Monomer",
+            "Trace",
+            "B-cell surface receptor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "antibody-responses-and-clinical-uses",
+      "heading": "Antibody Responses and Clinical Uses",
+      "bullets": [
+        "Primary response: lag phase of 5–10 days, mainly IgM, low titre.",
+        "Secondary (anamnestic) response: faster, higher titre, mainly IgG.",
+        "Monoclonal antibodies are produced by hybridoma technology for diagnosis and therapy.",
+        "Electrophoresis shows immunoglobulins in the gamma region; a monoclonal spike indicates myeloma.",
+        "Presence of IgM against an organism indicates acute infection; IgG indicates past infection or immunisation."
+      ]
+    },
+    {
+      "id": "diagnostic-interpretation",
+      "heading": "Diagnostic Interpretation",
+      "table": {
+        "columnHeaders": [
+          "IgM",
+          "IgG"
+        ],
+        "rows": [
+          [
+            "Recent infection",
+            "Positive",
+            "Negative or rising titre"
+          ],
+          [
+            "Past infection or vaccination",
+            "Negative",
+            "Positive"
+          ],
+          [
+            "Congenital infection (newborn)",
+            "IgM positive indicates foetal infection (does not cross placenta)",
+            "May be maternal"
+          ],
+          [
+            "Hepatitis B example",
+            "Anti-HBc IgM in acute infection",
+            "Anti-HBs in immunity"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "'GAMED': IgG, IgA, IgM, IgE, IgD in order of serum concentration (roughly).",
+        "IgG is the only immunoglobulin that crosses the placenta; IgA gives passive immunity through breast milk.",
+        "IgE is raised in allergy and parasitic infection."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Immunoglobulins are antibody proteins produced by plasma cells that bind specific antigens.",
     "keyFacts": [
       "IgG is the only class to cross the placenta.",
-      "IgM indicates recent infection."
+      "IgM indicates recent infection.",
+      "IgM is a pentamer.",
+      "Secretory IgA has a secretory piece and J chain."
     ],
     "keyTerms": [
       "Antibody",
       "Fab",
       "Fc",
       "Plasma cell"
+    ],
+    "commonConfusion": [
+      "Primary vs secondary immune response.",
+      "IgG vs IgM in diagnosis."
     ]
   },
   "examFocus": {
@@ -67,6 +178,13 @@
     ],
     "mustRemember": [
       "G placenta, M first, A secretions, E allergy."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Fab fragment",
+        "termB": "Fc fragment",
+        "distinction": "Fab binds the antigen; Fc mediates biological functions such as complement activation and binding to cells."
+      }
     ]
   },
   "sources": [

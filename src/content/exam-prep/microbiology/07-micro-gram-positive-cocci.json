@@ -29,19 +29,107 @@
         "S. pneumoniae: lancet-shaped diplococci; pneumonia and meningitis; optochin sensitive.",
         "Enterococcus: bile-esculin positive; urinary infections."
       ]
+    },
+    {
+      "id": "staphylococcus-in-detail",
+      "heading": "Staphylococcus in Detail",
+      "table": {
+        "columnHeaders": [
+          "Features"
+        ],
+        "rows": [
+          [
+            "S. aureus",
+            "Golden-yellow colonies; coagulase, catalase and DNase positive; ferments mannitol; protein A and toxins"
+          ],
+          [
+            "Diseases",
+            "Boils, carbuncles, impetigo, wound infection, osteomyelitis, endocarditis, pneumonia, toxic shock syndrome, scalded skin syndrome, food poisoning (preformed enterotoxin; onset 1–6 hours)"
+          ],
+          [
+            "S. epidermidis",
+            "Coagulase-negative; infects catheters and prosthetic devices"
+          ],
+          [
+            "S. saprophyticus",
+            "Urinary tract infection in young women; novobiocin resistant"
+          ],
+          [
+            "MRSA",
+            "Methicillin resistance via mecA gene (PBP2a); treated with vancomycin or linezolid"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "streptococci-classification",
+      "heading": "Streptococci Classification",
+      "table": {
+        "columnHeaders": [
+          "Examples and diseases"
+        ],
+        "rows": [
+          [
+            "Beta-haemolytic Group A (S. pyogenes)",
+            "Pharyngitis, scarlet fever, erysipelas, impetigo, necrotising fasciitis; complications rheumatic fever and glomerulonephritis; bacitracin sensitive; ASO titre"
+          ],
+          [
+            "Group B (S. agalactiae)",
+            "Neonatal sepsis and meningitis; CAMP test positive; hippurate hydrolysis"
+          ],
+          [
+            "Alpha-haemolytic S. pneumoniae",
+            "Lobar pneumonia, otitis media, meningitis; optochin-sensitive, bile soluble, capsule (quellung reaction)"
+          ],
+          [
+            "Viridans streptococci",
+            "Dental caries (S. mutans), subacute bacterial endocarditis; optochin-resistant"
+          ],
+          [
+            "Enterococcus faecalis",
+            "Urinary infection, endocarditis; grows in 6.5% NaCl and bile; vancomycin-resistant enterococci (VRE)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "laboratory-diagnosis",
+      "heading": "Laboratory Diagnosis",
+      "bullets": [
+        "Gram stain: gram-positive cocci in clusters (staph) or chains (strep).",
+        "Catalase test: staphylococci positive, streptococci negative.",
+        "Coagulase test: tube and slide methods identify S. aureus.",
+        "Blood agar: haemolysis pattern (alpha partial, beta complete, gamma none).",
+        "Antibiotic susceptibility including cefoxitin disc for MRSA; ASO titre for rheumatic fever."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Streptococcus pyogenes = Group A, bacitracin sensitive; S. agalactiae = Group B, CAMP positive.",
+        "Pneumococcus: lancet-shaped diplococci with capsule; quellung reaction; optochin sensitive; bile soluble.",
+        "Staphylococcus aureus food poisoning is due to a heat-stable preformed enterotoxin, so cooking does not make food safe."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "These cocci stain gram-positive and cause a wide range of pyogenic and systemic infections.",
     "keyFacts": [
       "Catalase separates staphylococci from streptococci.",
-      "Pneumococcus is optochin sensitive."
+      "Pneumococcus is optochin sensitive.",
+      "MRSA carries the mecA gene.",
+      "Group B streptococci cause neonatal meningitis."
     ],
     "keyTerms": [
       "Catalase",
       "Coagulase",
       "Beta-haemolysis",
       "Optochin"
+    ],
+    "commonConfusion": [
+      "Catalase (staph +) vs coagulase (S. aureus +).",
+      "S. pneumoniae (optochin sensitive) vs viridans (resistant)."
     ]
   },
   "examFocus": {
@@ -53,6 +141,13 @@
     ],
     "mustRemember": [
       "Clusters staph; chains strep."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Staphylococcus aureus",
+        "termB": "Staphylococcus epidermidis",
+        "distinction": "S. aureus is coagulase-positive and a major pathogen; S. epidermidis is coagulase-negative and infects devices."
+      }
     ]
   },
   "sources": [

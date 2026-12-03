@@ -30,18 +30,92 @@
         "Löwenstein–Jensen medium; colonies appear in 2–8 weeks.",
         "Liquid culture and molecular tests such as CBNAAT are also used."
       ]
+    },
+    {
+      "id": "mycobacterium-tuberculosis-in-detail",
+      "heading": "Mycobacterium tuberculosis in Detail",
+      "bullets": [
+        "Slender, straight or slightly curved acid-fast bacilli (AFB), non-motile and non-spore-forming; high lipid (mycolic acid) wall makes it resistant to drying and disinfectants.",
+        "Obligate aerobe with a generation time of about 18–24 hours.",
+        "Transmission: airborne droplet nuclei from pulmonary TB.",
+        "Pathogenesis: primary infection forms the Ghon complex; granuloma with caseation; type IV hypersensitivity; reactivation in immunosuppression.",
+        "Clinical forms: pulmonary, lymph node, pleural, bone and joint, meningeal, abdominal, miliary.",
+        "Diagnosis: sputum smear (Ziehl–Neelsen or auramine stain), culture on Löwenstein–Jensen medium (2–8 weeks) or liquid culture (MGIT), CBNAAT (GeneXpert) detects MTB and rifampicin resistance within hours, chest X-ray, Mantoux test (10 mm or more positive) and IGRA."
+      ]
+    },
+    {
+      "id": "other-mycobacteria",
+      "heading": "Other Mycobacteria",
+      "table": {
+        "columnHeaders": [
+          "Disease",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "M. leprae",
+            "Leprosy",
+            "Cannot be cultured on artificial media; grown in armadillo footpads; skin smear from ear lobe and lesions; paucibacillary vs multibacillary; treatment by multidrug therapy (dapsone, rifampicin, clofazimine)"
+          ],
+          [
+            "M. bovis",
+            "Bovine tuberculosis",
+            "Pasteurisation prevents milk transmission; BCG is an attenuated strain"
+          ],
+          [
+            "M. avium complex",
+            "Disseminated infection in AIDS",
+            "Non-tuberculous mycobacteria (NTM)"
+          ],
+          [
+            "M. ulcerans",
+            "Buruli ulcer",
+            "Skin infection"
+          ],
+          [
+            "M. marinum",
+            "Fish tank granuloma",
+            "Skin infection from water"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "treatment-and-control-of-tb",
+      "heading": "Treatment and Control of TB",
+      "bullets": [
+        "Standard regimen for drug-sensitive TB: 2 months of isoniazid, rifampicin, pyrazinamide and ethambutol (HRZE), then 4 months of isoniazid, rifampicin and ethambutol.",
+        "Directly observed treatment (DOTS) and fixed-dose combinations improve adherence.",
+        "Multidrug-resistant TB (resistance to isoniazid and rifampicin) is treated with second-line drugs for longer.",
+        "Prevention: BCG vaccination at birth, case finding, isolation, preventive therapy for contacts."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Acid-fast bacilli retain carbolfuchsin after decolourisation with acid-alcohol: red bacilli on blue background in Ziehl–Neelsen stain.",
+        "LJ medium contains egg, glycerol, asparagine and malachite green; colonies are rough, tough and buff (like breadcrumbs).",
+        "Mantoux test: 0.1 mL of 5 TU PPD intradermally; read after 48–72 hours."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Mycobacteria are acid-fast bacilli causing tuberculosis, leprosy and other chronic infections.",
     "keyFacts": [
       "M. leprae is not cultivable on artificial media.",
-      "LJ medium contains egg and malachite green."
+      "LJ medium contains egg and malachite green.",
+      "CBNAAT detects rifampicin resistance.",
+      "M. leprae cannot be cultured in vitro."
     ],
     "keyTerms": [
       "Acid-fast bacillus",
       "Mycolic acid",
       "Löwenstein–Jensen medium"
+    ],
+    "commonConfusion": [
+      "Primary vs reactivation TB.",
+      "Mantoux test (infection exposure) vs active disease."
     ]
   },
   "examFocus": {
@@ -53,6 +127,13 @@
     ],
     "mustRemember": [
       "Waxy, slow, acid-fast."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "M. tuberculosis",
+        "termB": "M. leprae",
+        "distinction": "M. tuberculosis grows on LJ medium; M. leprae cannot be cultured on artificial media."
+      }
     ]
   },
   "sources": [

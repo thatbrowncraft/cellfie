@@ -41,19 +41,107 @@
       "bullets": [
         "Branching filaments; Actinomyces causes actinomycosis with sulphur granules."
       ]
+    },
+    {
+      "id": "spirochaetes-2",
+      "heading": "Spirochaetes",
+      "table": {
+        "columnHeaders": [
+          "Disease",
+          "Diagnosis"
+        ],
+        "rows": [
+          [
+            "Treponema pallidum",
+            "Syphilis (primary chancre, secondary rash, tertiary gumma, congenital)",
+            "Dark-field microscopy in primary lesions; VDRL and RPR (non-treponemal); TPHA and FTA-ABS (treponemal); cannot be cultured"
+          ],
+          [
+            "Leptospira interrogans",
+            "Leptospirosis (Weil's disease)",
+            "Dark-field, microscopic agglutination test; spread by rat urine"
+          ],
+          [
+            "Borrelia recurrentis",
+            "Relapsing fever (louse-borne)",
+            "Giemsa-stained blood film during fever"
+          ],
+          [
+            "Borrelia burgdorferi",
+            "Lyme disease (tick-borne)",
+            "Serology"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mycoplasma-chlamydia-rickettsiae-and-act",
+      "heading": "Mycoplasma, Chlamydia, Rickettsiae and Actinomycetes",
+      "bullets": [
+        "Mycoplasma pneumoniae: primary atypical (walking) pneumonia; no cell wall; fried-egg colonies on PPLO agar; cold agglutinin test; treated with macrolides or doxycycline (not beta-lactams).",
+        "Chlamydia trachomatis: trachoma, inclusion conjunctivitis, lymphogranuloma venereum and urethritis; obligate intracellular with elementary and reticulate bodies; diagnosed by NAAT; Chlamydia psittaci causes psittacosis and C. pneumoniae causes pneumonia.",
+        "Rickettsiae: obligate intracellular, arthropod-borne; epidemic typhus (louse), scrub typhus (mite; Orientia tsutsugamushi), Rocky Mountain spotted fever; Weil–Felix test uses Proteus antigens (OX-19, OX-2, OX-K); treated with doxycycline.",
+        "Actinomyces israelii: cervicofacial actinomycosis with sulphur granules; anaerobic; Nocardia is aerobic and partially acid-fast."
+      ]
+    },
+    {
+      "id": "special-features-table",
+      "heading": "Special Features Table",
+      "table": {
+        "columnHeaders": [
+          "Key feature"
+        ],
+        "rows": [
+          [
+            "Spirochaetes",
+            "Spiral, motile; do not stain well with Gram stain; seen by dark-field or silver stains"
+          ],
+          [
+            "Mycoplasma",
+            "Smallest free-living bacteria; no cell wall"
+          ],
+          [
+            "Chlamydia",
+            "Energy parasites; cannot make their own ATP"
+          ],
+          [
+            "Rickettsia",
+            "Need arthropod vectors; vasculitis with rash"
+          ],
+          [
+            "Actinomyces",
+            "Branching filamentous bacteria resembling fungi"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Weil–Felix test is an agglutination test with Proteus OX-19, OX-2 and OX-K antigens.",
+        "VDRL is a flocculation test using cardiolipin antigen; it can give biological false positives (SLE, pregnancy, malaria).",
+        "Mycoplasma pneumonia produces cold agglutinins and is unresponsive to penicillin."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "This group includes bacteria with unusual structure or lifestyle that require special diagnostic approaches.",
     "keyFacts": [
       "Mycoplasma lacks a cell wall so penicillin is ineffective.",
-      "Syphilis spirochaete is not seen with Gram stain."
+      "Syphilis spirochaete is not seen with Gram stain.",
+      "Treponema pallidum cannot be cultured.",
+      "Mycoplasma has no cell wall."
     ],
     "keyTerms": [
       "Spirochaete",
       "Dark-field microscopy",
       "Weil–Felix test",
       "Sulphur granule"
+    ],
+    "commonConfusion": [
+      "VDRL (non-specific) vs TPHA (specific).",
+      "Epidemic vs scrub typhus."
     ]
   },
   "examFocus": {
@@ -65,6 +153,13 @@
     ],
     "mustRemember": [
       "Spiral, wall-less, intracellular, branching."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "VDRL",
+        "termB": "TPHA",
+        "distinction": "VDRL is a non-treponemal test used for screening and monitoring; TPHA is a specific treponemal confirmatory test."
+      }
     ]
   },
   "sources": [

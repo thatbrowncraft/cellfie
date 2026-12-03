@@ -24,19 +24,100 @@
         "Corynebacterium diphtheriae — non-spore-forming; Chinese-letter arrangement.",
         "Toxin causes pseudomembrane; Albert stain shows granules; Loeffler's serum slope used."
       ]
+    },
+    {
+      "id": "clostridium-species-summary",
+      "heading": "Clostridium Species Summary",
+      "table": {
+        "columnHeaders": [
+          "Disease",
+          "Key facts"
+        ],
+        "rows": [
+          [
+            "C. tetani",
+            "Tetanus",
+            "Terminal drumstick spores; tetanospasmin blocks inhibitory neurotransmitters (glycine and GABA); lockjaw (trismus), risus sardonicus, opisthotonos; treatment with TIG, metronidazole, muscle relaxants and vaccination"
+          ],
+          [
+            "C. botulinum",
+            "Botulism",
+            "Preformed neurotoxin blocks acetylcholine release; flaccid paralysis; types A, B, E; honey and canned food; antitoxin"
+          ],
+          [
+            "C. perfringens",
+            "Gas gangrene and food poisoning",
+            "Alpha toxin (lecithinase); Nagler reaction; stormy fermentation of milk; double zone of haemolysis"
+          ],
+          [
+            "C. difficile",
+            "Pseudomembranous colitis",
+            "After clindamycin or broad-spectrum antibiotics; toxins A and B; treated with oral vancomycin or fidaxomicin"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "corynebacterium-diphtheriae",
+      "heading": "Corynebacterium diphtheriae",
+      "bullets": [
+        "Gram-positive club-shaped bacilli arranged in Chinese letters; metachromatic granules (Albert's stain).",
+        "Spreads by droplets; membrane forms in the throat (greyish adherent pseudomembrane), bull neck, myocarditis and neuropathy from exotoxin (inhibits protein synthesis by ADP-ribosylation of elongation factor 2).",
+        "Toxigenicity requires lysogenic phage carrying the tox gene; tested by Elek's gel precipitation test.",
+        "Culture on Loeffler's serum slope and tellurite blood agar (black colonies); biotypes gravis, intermedius, mitis.",
+        "Treatment: antitoxin (ADS) and penicillin or erythromycin; prevention by DPT vaccine (diphtheria toxoid)."
+      ]
+    },
+    {
+      "id": "spore-forming-vs-non-spore-forming-bacil",
+      "heading": "Spore-Forming vs Non-Spore-Forming Bacilli",
+      "table": {
+        "columnHeaders": [
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Spore-forming gram-positive bacilli",
+            "Bacillus anthracis, Bacillus cereus, Clostridium species"
+          ],
+          [
+            "Non-spore-forming",
+            "Corynebacterium, Listeria, Lactobacillus"
+          ],
+          [
+            "Acid-fast",
+            "Mycobacterium, Nocardia (partially)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Tetanus spores: terminal and round, giving a drumstick or tennis-racket look.",
+        "Anaerobic culture methods: Robertson's cooked meat medium, McIntosh–Fildes jar.",
+        "Clostridia are gram-positive, anaerobic, spore-forming; diphtheria bacilli are aerobic, non-spore-forming."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Clostridia and diphtheria bacilli are gram-positive rods whose toxins cause serious disease.",
     "keyFacts": [
       "Tetanus spores have a drumstick appearance.",
-      "Diphtheria toxin inhibits protein synthesis."
+      "Diphtheria toxin inhibits protein synthesis.",
+      "Elek's test detects diphtheria toxin.",
+      "Botulinum toxin blocks acetylcholine release."
     ],
     "keyTerms": [
       "Tetanospasmin",
       "Pseudomembrane",
       "Albert's stain",
       "Loeffler's serum slope"
+    ],
+    "commonConfusion": [
+      "Tetanus (spastic paralysis) vs botulism (flaccid paralysis).",
+      "Spore-forming vs non-spore-forming gram-positive bacilli."
     ]
   },
   "examFocus": {
@@ -48,6 +129,13 @@
     ],
     "mustRemember": [
       "Toxins make the disease."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Tetanus",
+        "termB": "Botulism",
+        "distinction": "Tetanus toxin blocks inhibitory neurons causing spastic paralysis; botulinum toxin blocks acetylcholine release causing flaccid paralysis."
+      }
     ]
   },
   "sources": [

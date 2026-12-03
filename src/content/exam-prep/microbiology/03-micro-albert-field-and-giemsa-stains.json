@@ -27,18 +27,100 @@
       "bullets": [
         "Romanowsky stain for blood parasites, Borrelia, chlamydial inclusions and fungi like Histoplasma."
       ]
+    },
+    {
+      "id": "albert-s-stain-procedure",
+      "heading": "Albert's Stain Procedure",
+      "bullets": [
+        "Fix a smear of Corynebacterium diphtheriae from Loeffler's serum slope.",
+        "Flood with Albert's stain (toluidine blue and malachite green in acetic acid, alcohol and water) for 3–5 minutes; wash.",
+        "Flood with Albert's iodine for 1 minute; wash and blot dry.",
+        "Result: bacilli stain green, metachromatic (volutin or Babes–Ernst) granules stain bluish-black, and bacilli lie in Chinese letter or palisade arrangement."
+      ]
+    },
+    {
+      "id": "field-s-stain-procedure-thick-film",
+      "heading": "Field's Stain Procedure (Thick Film)",
+      "bullets": [
+        "Make a thick film from the finger-prick blood, dry and do not fix.",
+        "Dip in Field's stain A (methylene blue and azure) for 5 seconds, wash gently in water.",
+        "Dip in Field's stain B (eosin) for 3 seconds, wash and air dry.",
+        "Examine for malaria parasites under oil immersion; results are rapid (about 1 minute) and the stain lyses the red cells to concentrate the parasites."
+      ]
+    },
+    {
+      "id": "giemsa-stain-2",
+      "heading": "Giemsa Stain",
+      "bullets": [
+        "Romanowsky stain containing azure, methylene blue and eosin; stock is diluted 1 in 10 with buffered water (pH 7.2).",
+        "Thin films need methanol fixation for 30 seconds; thick films are not fixed.",
+        "Stain for 20–30 minutes (thin) or 30–45 minutes (thick); wash and dry.",
+        "Uses: malaria and other blood parasites (Trypanosoma, Leishmania, Babesia), Borrelia, bone marrow smears, chlamydial inclusions, Pneumocystis and Histoplasma."
+      ]
+    },
+    {
+      "id": "comparison-of-special-stains",
+      "heading": "Comparison of Special Stains",
+      "table": {
+        "columnHeaders": [
+          "Target organism",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Albert's",
+            "Corynebacterium diphtheriae",
+            "Green bacilli with bluish-black granules"
+          ],
+          [
+            "Field's",
+            "Malaria parasites",
+            "Blue cytoplasm and red chromatin"
+          ],
+          [
+            "Giemsa",
+            "Blood parasites and others",
+            "Blue cytoplasm, red or purple chromatin"
+          ],
+          [
+            "Ziehl–Neelsen",
+            "Mycobacteria",
+            "Red bacilli on a blue background"
+          ],
+          [
+            "India ink",
+            "Cryptococcus",
+            "Clear halo (capsule) against black background"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Metachromatic granules show a colour different from the stain; Albert's stain shows them bluish-black.",
+        "Thick film = detection of parasites; thin film = species identification and parasite counting.",
+        "Field's stain gives a quick result (in about a minute); Giemsa gives better detail."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Albert, Field and Giemsa are special stains that reveal granules, blood parasites and intracellular organisms.",
     "keyFacts": [
       "Albert's stain shows diphtheria granules.",
-      "Field's stain is fast and used for malaria."
+      "Field's stain is fast and used for malaria.",
+      "Giemsa buffer pH is 7.2.",
+      "Albert's granules are called volutin or metachromatic granules."
     ],
     "keyTerms": [
       "Metachromatic granules",
       "Romanowsky stain",
       "Thick film"
+    ],
+    "commonConfusion": [
+      "Thick film vs thin film.",
+      "Albert's stain vs Ziehl–Neelsen stain."
     ]
   },
   "examFocus": {
@@ -50,6 +132,13 @@
     ],
     "mustRemember": [
       "Albert granules; Field and Giemsa parasites."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Thick film",
+        "termB": "Thin film",
+        "distinction": "A thick film detects parasites with high sensitivity; a thin film shows parasite morphology for species identification."
+      }
     ]
   },
   "sources": [

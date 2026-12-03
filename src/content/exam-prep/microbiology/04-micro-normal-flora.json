@@ -41,18 +41,106 @@
         "Vitamin K synthesis in the gut.",
         "Opportunistic infections when flora is disturbed."
       ]
+    },
+    {
+      "id": "distribution-of-normal-flora",
+      "heading": "Distribution of Normal Flora",
+      "table": {
+        "columnHeaders": [
+          "Common organisms"
+        ],
+        "rows": [
+          [
+            "Skin",
+            "Staphylococcus epidermidis, Corynebacterium, Propionibacterium acnes, Candida"
+          ],
+          [
+            "Nose and nasopharynx",
+            "Staphylococcus aureus (carriers), Streptococcus pneumoniae, Neisseria, Haemophilus"
+          ],
+          [
+            "Mouth and oropharynx",
+            "Viridans streptococci, Actinomyces, Fusobacterium, Candida"
+          ],
+          [
+            "Stomach",
+            "Few organisms (acid); Helicobacter pylori in some"
+          ],
+          [
+            "Small intestine",
+            "Lactobacillus, Enterococcus (few)"
+          ],
+          [
+            "Colon",
+            "Bacteroides, Escherichia coli, Clostridium, Enterococcus, Bifidobacterium (more than 10^11 per gram)"
+          ],
+          [
+            "Vagina",
+            "Lactobacillus (acid pH 4–4.5), Candida"
+          ],
+          [
+            "Urethra",
+            "Staphylococcus, Corynebacterium"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "beneficial-roles",
+      "heading": "Beneficial Roles",
+      "bullets": [
+        "Colonisation resistance: compete with pathogens for nutrients and attachment sites and produce inhibitory substances.",
+        "Vitamin synthesis: vitamin K and some B vitamins in the gut.",
+        "Immune system priming and maturation.",
+        "Digestion of complex carbohydrates and production of short-chain fatty acids.",
+        "Lactobacilli maintain vaginal acidity."
+      ]
+    },
+    {
+      "id": "when-normal-flora-cause-problems",
+      "heading": "When Normal Flora Cause Problems",
+      "bullets": [
+        "Opportunistic infection after immune suppression or damage to barriers (for example Staphylococcus epidermidis infecting prosthetic valves).",
+        "Translocation: E. coli from the gut causing urinary tract infection or septicaemia; Bacteroides in intra-abdominal abscess.",
+        "Overgrowth after antibiotics: Candida (thrush), Clostridioides difficile colitis.",
+        "Dental caries by Streptococcus mutans; endocarditis by viridans streptococci after dental procedures."
+      ]
+    },
+    {
+      "id": "germ-free-and-probiotics",
+      "heading": "Germ-Free and Probiotics",
+      "bullets": [
+        "Newborns acquire flora during birth and feeding; breast milk promotes Bifidobacterium.",
+        "Probiotics (Lactobacillus, Bifidobacterium) and prebiotics aim to restore balance; faecal microbiota transplant treats recurrent C. difficile infection.",
+        "Transient flora are temporary visitors; resident flora are permanent."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Sterile sites: blood, CSF, joint fluid, urine in the bladder.",
+        "Viridans streptococci are the commonest cause of subacute bacterial endocarditis after dental procedures.",
+        "The colon has the highest number of normal flora, mostly anaerobes."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Normal flora are resident microorganisms that colonise the body without causing disease under healthy conditions.",
     "keyFacts": [
       "Most gut bacteria are anaerobes.",
-      "Antibiotics can disrupt flora and cause overgrowth."
+      "Antibiotics can disrupt flora and cause overgrowth.",
+      "Colon flora are mostly anaerobes.",
+      "Lactobacilli maintain vaginal acidity."
     ],
     "keyTerms": [
       "Normal flora",
       "Commensal",
       "Colonisation resistance"
+    ],
+    "commonConfusion": [
+      "Resident vs transient flora.",
+      "Probiotics vs prebiotics."
     ]
   },
   "examFocus": {
@@ -64,6 +152,13 @@
     ],
     "mustRemember": [
       "Skin, mouth, gut, vagina each have their own residents."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Commensal",
+        "termB": "Opportunist",
+        "distinction": "A commensal is harmless in its normal site; an opportunist causes disease when defences are weak or it reaches a sterile site."
+      }
     ]
   },
   "sources": [

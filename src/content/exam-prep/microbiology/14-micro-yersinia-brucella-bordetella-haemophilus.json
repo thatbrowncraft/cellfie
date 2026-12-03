@@ -33,19 +33,93 @@
       "bullets": [
         "H. influenzae — meningitis and respiratory infection; needs factors X and V; satellitism around Staphylococcus."
       ]
+    },
+    {
+      "id": "yersinia-pestis-plague",
+      "heading": "Yersinia pestis (Plague)",
+      "bullets": [
+        "Gram-negative coccobacillus with bipolar staining (safety-pin appearance), non-motile.",
+        "Transmitted by rat fleas (Xenopsylla cheopis); forms: bubonic (painful buboes), pneumonic (person-to-person droplet spread; most dangerous) and septicaemic.",
+        "Diagnosis: smear and culture of bubo aspirate or sputum under strict biosafety; treatment with streptomycin, gentamicin or doxycycline; rodent control and prophylaxis."
+      ]
+    },
+    {
+      "id": "brucella-2",
+      "heading": "Brucella",
+      "bullets": [
+        "Small gram-negative coccobacilli: B. melitensis (goat), B. abortus (cattle), B. suis (pig).",
+        "Brucellosis: undulant fever, sweating, arthritis; acquired from unpasteurised milk or occupational contact.",
+        "Diagnosis: blood culture (Castaneda method; slow growth), serum agglutination test (SAT), ELISA.",
+        "Treatment: doxycycline plus rifampicin or streptomycin for several weeks."
+      ]
+    },
+    {
+      "id": "bordetella-pertussis",
+      "heading": "Bordetella pertussis",
+      "bullets": [
+        "Small gram-negative coccobacilli, strict aerobes; cultured on Bordet–Gengou or Regan–Lowe medium.",
+        "Whooping cough: catarrhal, paroxysmal (whoop) and convalescent stages; lymphocytosis; toxins include pertussis toxin and adenylate cyclase toxin.",
+        "Diagnosis: nasopharyngeal swab culture, PCR; treatment with macrolides; prevention with DPT vaccine."
+      ]
+    },
+    {
+      "id": "haemophilus-influenzae",
+      "heading": "Haemophilus influenzae",
+      "table": {
+        "columnHeaders": [
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Culture",
+            "Chocolate agar (needs X factor (haemin) and V factor (NAD)); satellitism around S. aureus streaks"
+          ],
+          [
+            "Capsular type b (Hib)",
+            "Meningitis in children, epiglottitis, pneumonia; prevented by Hib conjugate vaccine"
+          ],
+          [
+            "Non-typable strains",
+            "Otitis media, sinusitis, exacerbations of COPD"
+          ],
+          [
+            "H. ducreyi",
+            "Chancroid (soft painful genital ulcer)"
+          ],
+          [
+            "Treatment",
+            "Ceftriaxone for serious infection; amoxicillin-clavulanate for mild"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Haemophilus influenzae is named from the mistaken belief that it caused influenza.",
+        "'Bordet–Gengou for Bordetella'.",
+        "Brucella species are intracellular pathogens and cause relapsing, undulating fever."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "These small gram-negative bacteria cause zoonoses and respiratory disease.",
     "keyFacts": [
       "Plague is transmitted by rat fleas.",
-      "Haemophilus grows on chocolate agar."
+      "Haemophilus grows on chocolate agar.",
+      "Hib vaccine prevents H. influenzae type b disease.",
+      "Bordetella grows on Bordet–Gengou medium."
     ],
     "keyTerms": [
       "Safety-pin appearance",
       "Undulant fever",
       "Bordet–Gengou medium",
       "Satellitism"
+    ],
+    "commonConfusion": [
+      "Bubonic vs pneumonic plague.",
+      "X factor vs V factor."
     ]
   },
   "examFocus": {
@@ -57,6 +131,13 @@
     ],
     "mustRemember": [
       "Plague, brucella, pertussis, Haemophilus."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "X factor",
+        "termB": "V factor",
+        "distinction": "X factor is haemin (heat-stable); V factor is NAD (heat-labile) provided by S. aureus in satellitism."
+      }
     ]
   },
   "sources": [

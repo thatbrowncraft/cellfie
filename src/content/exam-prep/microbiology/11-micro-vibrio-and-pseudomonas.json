@@ -23,19 +23,94 @@
         "Blue-green pigment (pyocyanin) with fruity odour.",
         "Hospital-acquired infections, burns, drug resistant."
       ]
+    },
+    {
+      "id": "vibrio-cholerae-in-detail",
+      "heading": "Vibrio cholerae in Detail",
+      "bullets": [
+        "Comma-shaped, highly motile (darting) gram-negative bacilli with a single polar flagellum.",
+        "Serogroups O1 (classical and El Tor biotypes; Ogawa, Inaba and Hikojima serotypes) and O139 cause epidemic cholera.",
+        "Cholera toxin (A–B toxin) activates adenylate cyclase through ADP-ribosylation of Gs protein, raising cAMP and causing secretion of chloride and water; rice-water stools up to 1 litre per hour.",
+        "Transmission through contaminated water; incubation of hours to 5 days.",
+        "Diagnosis: hanging drop for darting motility, alkaline peptone water enrichment, TCBS agar (yellow colonies), gelatin agar, oxidase test, serogrouping.",
+        "Treatment: rapid rehydration with ORS or intravenous fluids; doxycycline or azithromycin shortens illness; vaccines (oral)."
+      ]
+    },
+    {
+      "id": "pseudomonas-aeruginosa-in-detail",
+      "heading": "Pseudomonas aeruginosa in Detail",
+      "bullets": [
+        "Aerobic, motile, gram-negative bacilli with polar flagellum; oxidase-positive, non-lactose fermenter.",
+        "Pigments: pyocyanin (blue-green) and pyoverdin (fluorescent yellow-green); sweet grape-like odour.",
+        "Opportunistic infections: burns, ear infection (swimmer's ear), UTI, ventilator pneumonia, cystic fibrosis lung infection, endocarditis in drug users.",
+        "Virulence: exotoxin A, elastase, biofilm and endotoxin; intrinsically resistant to many antibiotics.",
+        "Treatment: antipseudomonal penicillins, ceftazidime, carbapenems, aminoglycosides, ciprofloxacin."
+      ]
+    },
+    {
+      "id": "comparison",
+      "heading": "Comparison",
+      "table": {
+        "columnHeaders": [
+          "Vibrio cholerae",
+          "Pseudomonas aeruginosa"
+        ],
+        "rows": [
+          [
+            "Shape",
+            "Comma-shaped",
+            "Straight rods"
+          ],
+          [
+            "Oxidase",
+            "Positive",
+            "Positive"
+          ],
+          [
+            "Special medium",
+            "TCBS (yellow)",
+            "Cetrimide agar; MacConkey (pale)"
+          ],
+          [
+            "Habitat",
+            "Water and humans",
+            "Moist environments and hospitals"
+          ],
+          [
+            "Main disease",
+            "Cholera",
+            "Opportunistic hospital infections"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "'Rice-water stool' = cholera; 'blue-green pus' = Pseudomonas.",
+        "Cholera enteric symptoms are caused by toxin, not invasion; the stool has no blood or pus.",
+        "Related vibrios: V. parahaemolyticus (seafood gastroenteritis) and V. vulnificus (wound infection)."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Vibrio and Pseudomonas are oxidase-positive gram-negative rods with distinct disease patterns.",
     "keyFacts": [
       "Cholera toxin raises cAMP.",
-      "Pseudomonas is intrinsically resistant to many antibiotics."
+      "Pseudomonas is intrinsically resistant to many antibiotics.",
+      "TCBS agar gives yellow colonies for V. cholerae.",
+      "Pseudomonas is oxidase-positive."
     ],
     "keyTerms": [
       "TCBS agar",
       "Cholera toxin",
       "Pyocyanin",
       "Oxidase"
+    ],
+    "commonConfusion": [
+      "Cholera toxin (cAMP) vs heat-labile toxin of ETEC (similar).",
+      "Pyocyanin vs pyoverdin pigment."
     ]
   },
   "examFocus": {
@@ -47,6 +122,13 @@
     ],
     "mustRemember": [
       "Vibrio comma; Pseudomonas blue-green."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Classical biotype",
+        "termB": "El Tor biotype",
+        "distinction": "El Tor is hardier, more often causes asymptomatic carriers and produces haemolysin; classical causes severe disease."
+      }
     ]
   },
   "sources": [

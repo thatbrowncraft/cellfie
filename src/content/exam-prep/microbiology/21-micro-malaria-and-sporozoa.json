@@ -29,19 +29,109 @@
       "bullets": [
         "Toxoplasma, Cryptosporidium."
       ]
+    },
+    {
+      "id": "malaria-parasites-compared",
+      "heading": "Malaria Parasites Compared",
+      "table": {
+        "columnHeaders": [
+          "Incubation",
+          "Fever pattern",
+          "Key features"
+        ],
+        "rows": [
+          [
+            "P. vivax",
+            "12–17 days",
+            "Tertian (48 h)",
+            "Enlarged red cells with Schüffner's dots; relapses from hypnozoites"
+          ],
+          [
+            "P. falciparum",
+            "9–14 days",
+            "Malignant tertian (irregular)",
+            "Banana-shaped gametocytes, ring forms with double chromatin dots, no schizonts in peripheral blood; cerebral malaria and severe disease"
+          ],
+          [
+            "P. malariae",
+            "18–40 days",
+            "Quartan (72 h)",
+            "Band forms; nephrotic syndrome"
+          ],
+          [
+            "P. ovale",
+            "16–18 days",
+            "Tertian",
+            "Oval red cells with fimbriated edges; hypnozoites"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "life-cycle",
+      "heading": "Life Cycle",
+      "bullets": [
+        "Sporozoites are injected by the female Anopheles mosquito and invade liver cells (pre-erythrocytic stage).",
+        "Liver schizonts release merozoites that invade red cells (erythrocytic cycle: ring, trophozoite, schizont, rupture with fever).",
+        "Some merozoites develop into gametocytes, which are taken up by the mosquito and undergo sexual reproduction (sporogony) in the mosquito gut.",
+        "P. vivax and P. ovale form dormant hypnozoites in the liver causing relapse."
+      ]
+    },
+    {
+      "id": "laboratory-diagnosis",
+      "heading": "Laboratory Diagnosis",
+      "bullets": [
+        "Peripheral blood films stained with Giemsa, Leishman or Field's stain (thick film for detection, thin film for species).",
+        "Rapid diagnostic tests detect HRP-2 (falciparum) or pLDH antigens.",
+        "QBC and PCR for low parasitaemia; serology is not useful for acute diagnosis.",
+        "Complications of severe malaria: cerebral malaria, severe anaemia, hypoglycaemia, renal failure, ARDS."
+      ]
+    },
+    {
+      "id": "treatment-and-prevention",
+      "heading": "Treatment and Prevention",
+      "bullets": [
+        "Chloroquine for sensitive vivax; artemisinin-based combination therapy (ACT) for falciparum; primaquine (radical cure; test for G6PD deficiency); IV artesunate for severe malaria.",
+        "Vector control: insecticide-treated bed nets, residual spraying, larval control.",
+        "Chemoprophylaxis for travellers: doxycycline, mefloquine, atovaquone–proguanil."
+      ]
+    },
+    {
+      "id": "other-sporozoa-2",
+      "heading": "Other Sporozoa",
+      "bullets": [
+        "Toxoplasma gondii: cats are definitive hosts; congenital toxoplasmosis and encephalitis in AIDS.",
+        "Cryptosporidium: chronic diarrhoea in AIDS; oocysts are acid-fast.",
+        "Cyclospora and Isospora: diarrhoea; also acid-fast oocysts."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Female Anopheles mosquito is the definitive host and vector.",
+        "Schüffner's dots = vivax; banana-shaped gametocytes = falciparum.",
+        "Thick film detects; thin film identifies species."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Malaria is a mosquito-borne sporozoan infection diagnosed mainly by blood film examination.",
     "keyFacts": [
       "Falciparum malaria is the most severe.",
-      "Thick film detects; thin film identifies species."
+      "Thick film detects; thin film identifies species.",
+      "P. falciparum has banana-shaped gametocytes.",
+      "Primaquine gives radical cure of vivax."
     ],
     "keyTerms": [
       "Plasmodium",
       "Anopheles",
       "Thick film",
       "Thin film"
+    ],
+    "commonConfusion": [
+      "Relapse (hypnozoites) vs recrudescence.",
+      "Definitive host vs intermediate host."
     ]
   },
   "examFocus": {
@@ -53,6 +143,13 @@
     ],
     "mustRemember": [
       "Mosquito, liver, red cell, film."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "P. vivax",
+        "termB": "P. falciparum",
+        "distinction": "P. vivax shows Schüffner's dots and relapses; P. falciparum shows banana-shaped gametocytes and causes severe disease."
+      }
     ]
   },
   "sources": [

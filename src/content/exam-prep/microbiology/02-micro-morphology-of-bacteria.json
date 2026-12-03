@@ -26,13 +26,135 @@
       "bullets": [
         "Cell wall (peptidoglycan), capsule, flagella (motility), pili/fimbriae (adhesion), spores (resistance), plasmids."
       ]
+    },
+    {
+      "id": "bacterial-cell-structure-in-detail",
+      "heading": "Bacterial Cell Structure in Detail",
+      "table": {
+        "columnHeaders": [
+          "Function"
+        ],
+        "rows": [
+          [
+            "Cell wall (peptidoglycan)",
+            "Shape and protection; target of penicillins; gram-positive thick, gram-negative thin with outer membrane (LPS endotoxin)"
+          ],
+          [
+            "Cell membrane",
+            "Selective permeability, respiration and synthesis"
+          ],
+          [
+            "Cytoplasm and ribosomes (70S)",
+            "Protein synthesis; target of aminoglycosides and macrolides"
+          ],
+          [
+            "Nucleoid",
+            "Single circular chromosome"
+          ],
+          [
+            "Plasmids",
+            "Extra-chromosomal DNA with resistance and virulence genes"
+          ],
+          [
+            "Capsule",
+            "Anti-phagocytic; Streptococcus pneumoniae, Klebsiella"
+          ],
+          [
+            "Flagella",
+            "Motility; classified as monotrichous, lophotrichous, amphitrichous and peritrichous"
+          ],
+          [
+            "Pili (fimbriae)",
+            "Attachment; sex pili transfer DNA in conjugation"
+          ],
+          [
+            "Spores",
+            "Resistant dormant form in Bacillus and Clostridium"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shapes-and-arrangements",
+      "heading": "Shapes and Arrangements",
+      "bullets": [
+        "Cocci: single, diplococci (Neisseria, pneumococcus), chains (Streptococcus), tetrads, sarcinae, clusters (Staphylococcus).",
+        "Bacilli: single, streptobacilli, palisades (Corynebacterium).",
+        "Curved: vibrios (comma), spirilla and spirochaetes.",
+        "Pleomorphic forms such as Mycoplasma.",
+        "Size is measured in micrometres (1 micrometre = 1/1000 mm)."
+      ]
+    },
+    {
+      "id": "gram-positive-vs-gram-negative-cell-wall",
+      "heading": "Gram-Positive vs Gram-Negative Cell Walls",
+      "table": {
+        "columnHeaders": [
+          "Gram-positive",
+          "Gram-negative"
+        ],
+        "rows": [
+          [
+            "Peptidoglycan",
+            "Thick (up to 90% of wall)",
+            "Thin (5–10%)"
+          ],
+          [
+            "Teichoic acid",
+            "Present",
+            "Absent"
+          ],
+          [
+            "Outer membrane and LPS",
+            "Absent",
+            "Present"
+          ],
+          [
+            "Periplasmic space",
+            "Narrow",
+            "Wide"
+          ],
+          [
+            "Gram stain",
+            "Purple (crystal violet retained)",
+            "Pink or red (counterstain)"
+          ],
+          [
+            "Penicillin susceptibility",
+            "Generally susceptible",
+            "Generally less susceptible"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bacterial-growth-and-reproduction",
+      "heading": "Bacterial Growth and Reproduction",
+      "bullets": [
+        "Reproduce by binary fission; generation time of E. coli is about 20 minutes.",
+        "Growth curve: lag, log (exponential), stationary and death phases.",
+        "Oxygen needs: obligate aerobes, obligate anaerobes, facultative anaerobes and microaerophiles.",
+        "Temperature: mesophiles (37 °C), psychrophiles, thermophiles.",
+        "Genetic exchange: transformation, transduction and conjugation."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Spores are formed under harsh conditions and are destroyed only by autoclaving at 121 °C.",
+        "Endotoxin = lipopolysaccharide of gram-negative bacteria; exotoxins are proteins secreted by bacteria.",
+        "Flagella are the basis of the H antigen and capsule the basis of K antigen in Enterobacteriaceae."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Bacterial morphology describes the size, shape, arrangement and structures of bacteria.",
     "keyFacts": [
       "Gram-positive walls have thick peptidoglycan.",
-      "Spores are highly resistant forms."
+      "Spores are highly resistant forms.",
+      "Generation time of E. coli is about 20 minutes.",
+      "Spores are destroyed by autoclaving."
     ],
     "keyTerms": [
       "Coccus",
@@ -40,6 +162,10 @@
       "Capsule",
       "Flagella",
       "Spore"
+    ],
+    "commonConfusion": [
+      "Endotoxin vs exotoxin.",
+      "Gram-positive vs gram-negative cell wall."
     ]
   },
   "examFocus": {
@@ -51,6 +177,13 @@
     ],
     "mustRemember": [
       "Shape, arrangement, structures."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Capsule",
+        "termB": "Slime layer",
+        "distinction": "A capsule is a well-defined layer firmly attached to the cell; a slime layer is loosely attached and diffuse."
+      }
     ]
   },
   "sources": [

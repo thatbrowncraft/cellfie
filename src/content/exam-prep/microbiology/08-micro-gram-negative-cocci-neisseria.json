@@ -27,18 +27,102 @@
       "bullets": [
         "Chocolate agar; Thayer–Martin selective medium; grown in CO2."
       ]
+    },
+    {
+      "id": "neisseria-gonorrhoeae",
+      "heading": "Neisseria gonorrhoeae",
+      "bullets": [
+        "Gram-negative intracellular diplococci inside polymorphs in urethral pus.",
+        "Transmission: sexual contact; neonatal ophthalmia neonatorum at birth.",
+        "Disease: urethritis, cervicitis, pelvic inflammatory disease, epididymitis, arthritis, disseminated infection.",
+        "Virulence: pili, outer membrane proteins (Opa), IgA protease, endotoxin.",
+        "Culture: chocolate agar or Thayer–Martin (VCN) medium in 5–10% CO2 at 35–37 °C; oxidase-positive; ferments glucose only.",
+        "Treatment: ceftriaxone (injection) with doxycycline or azithromycin for chlamydial co-infection; resistance to penicillin and quinolones is widespread."
+      ]
+    },
+    {
+      "id": "neisseria-meningitidis",
+      "heading": "Neisseria meningitidis",
+      "bullets": [
+        "Capsulated diplococci in CSF; serogroups A, B, C, W-135, Y.",
+        "Spreads by respiratory droplets; carriers in the nasopharynx.",
+        "Meningitis with petechial rash and Waterhouse–Friderichsen syndrome (adrenal haemorrhage) in meningococcaemia.",
+        "Culture on blood or chocolate agar; ferments glucose and maltose.",
+        "Treatment: ceftriaxone or benzylpenicillin; prophylaxis with rifampicin or ciprofloxacin; vaccines (conjugate and polysaccharide)."
+      ]
+    },
+    {
+      "id": "differences-between-the-two-species",
+      "heading": "Differences Between the Two Species",
+      "table": {
+        "columnHeaders": [
+          "N. gonorrhoeae",
+          "N. meningitidis"
+        ],
+        "rows": [
+          [
+            "Capsule",
+            "Absent",
+            "Present"
+          ],
+          [
+            "Sugar fermentation",
+            "Glucose only",
+            "Glucose and maltose"
+          ],
+          [
+            "Site",
+            "Genital tract, eye",
+            "Nasopharynx, blood, CSF"
+          ],
+          [
+            "Specimen",
+            "Urethral or cervical swab",
+            "CSF, blood"
+          ],
+          [
+            "Vaccine",
+            "None",
+            "Available"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "handling-in-the-laboratory",
+      "heading": "Handling in the Laboratory",
+      "bullets": [
+        "Specimens must be inoculated immediately (organisms are fragile) or transported in Amies or Stuart medium.",
+        "Do not refrigerate swabs for gonococci.",
+        "CSF is centrifuged; Gram stain of sediment and culture; latex agglutination for capsular antigen."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Neisseria are oxidase-positive diplococci.",
+        "'Meningococcus loves Maltose'.",
+        "Thayer–Martin medium contains vancomycin, colistin and nystatin to suppress other organisms."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Neisseria are fastidious gram-negative diplococci causing gonorrhoea and meningitis.",
     "keyFacts": [
       "Neisseria are oxidase-positive.",
-      "Meningococci ferment maltose; gonococci do not."
+      "Meningococci ferment maltose; gonococci do not.",
+      "Thayer–Martin is a selective medium for Neisseria.",
+      "Waterhouse–Friderichsen syndrome is adrenal haemorrhage in meningococcaemia."
     ],
     "keyTerms": [
       "Diplococci",
       "Oxidase",
       "Thayer–Martin medium"
+    ],
+    "commonConfusion": [
+      "Gonococcus vs meningococcus.",
+      "Ophthalmia neonatorum prevention."
     ]
   },
   "examFocus": {
@@ -50,6 +134,13 @@
     ],
     "mustRemember": [
       "Kidney-bean, oxidase-positive."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "N. gonorrhoeae",
+        "termB": "N. meningitidis",
+        "distinction": "Gonococcus ferments only glucose and lacks a capsule; meningococcus ferments glucose and maltose and has a capsule."
+      }
     ]
   },
   "sources": [

@@ -28,18 +28,97 @@
         "India ink for Cryptococcus capsule.",
         "Culture on Sabouraud dextrose agar."
       ]
+    },
+    {
+      "id": "classification-of-mycoses",
+      "heading": "Classification of Mycoses",
+      "table": {
+        "columnHeaders": [
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Superficial",
+            "Pityriasis versicolor (Malassezia furfur), tinea nigra"
+          ],
+          [
+            "Cutaneous",
+            "Dermatophytes: Trichophyton, Microsporum, Epidermophyton — tinea capitis, corporis, cruris, pedis, unguium"
+          ],
+          [
+            "Subcutaneous",
+            "Sporotrichosis, mycetoma (Madura foot), chromoblastomycosis"
+          ],
+          [
+            "Systemic (endemic)",
+            "Histoplasma, Coccidioides, Blastomyces (dimorphic fungi)"
+          ],
+          [
+            "Opportunistic",
+            "Candida, Aspergillus, Cryptococcus, Mucor, Pneumocystis jirovecii"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "important-fungi-in-detail",
+      "heading": "Important Fungi in Detail",
+      "bullets": [
+        "Candida albicans: yeast with pseudohyphae; oral thrush, vaginitis, oesophagitis, candidaemia; germ tube test positive in serum at 37 °C; chlamydospores on cornmeal agar.",
+        "Cryptococcus neoformans: encapsulated yeast; meningitis in AIDS; India ink shows a halo; latex agglutination for capsular antigen; pigeon droppings.",
+        "Aspergillus: septate hyphae with acute-angle branching; aspergilloma, invasive aspergillosis, allergic bronchopulmonary aspergillosis; A. flavus produces aflatoxin.",
+        "Mucor and Rhizopus: broad non-septate hyphae with right-angle branching; mucormycosis in diabetics (rhinocerebral).",
+        "Histoplasma capsulatum: dimorphic; intracellular yeast in macrophages; bird or bat droppings.",
+        "Dermatophytes: keratinophilic; produce hair, skin and nail infection; Wood's lamp fluorescence in some tinea capitis."
+      ]
+    },
+    {
+      "id": "laboratory-diagnosis",
+      "heading": "Laboratory Diagnosis",
+      "bullets": [
+        "Direct microscopy: 10–20% KOH mount (skin, nail, hair), India ink (CSF), Gram stain (yeasts), lactophenol cotton blue for moulds.",
+        "Culture on Sabouraud dextrose agar (pH 5.6) at 25 °C and 37 °C for 1–4 weeks.",
+        "Identification: colony morphology and microscopy; germ tube test; dimorphism (mould at 25 °C, yeast at 37 °C).",
+        "Serology and antigen tests (cryptococcal antigen, galactomannan for Aspergillus, beta-D-glucan); histopathology with PAS and GMS stains."
+      ]
+    },
+    {
+      "id": "antifungal-drugs",
+      "heading": "Antifungal Drugs",
+      "bullets": [
+        "Polyenes: amphotericin B, nystatin (bind ergosterol).",
+        "Azoles: fluconazole, itraconazole, voriconazole (inhibit ergosterol synthesis).",
+        "Allylamines: terbinafine for dermatophytes.",
+        "Echinocandins: caspofungin (inhibit cell wall glucan synthesis).",
+        "Griseofulvin for dermatophyte infections of hair and nails; flucytosine in combination."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Dimorphic fungi: 'Mould in the cold (25 °C), yeast in the heat (37 °C)'.",
+        "Candida infections follow antibiotic therapy, diabetes, steroids and HIV.",
+        "Fungal cell membranes contain ergosterol (not cholesterol); this is the target of polyenes and azoles."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Medical mycology covers pathogenic fungi, their classification and the laboratory methods used to identify them.",
     "keyFacts": [
       "Dermatophytes are keratin-loving fungi.",
-      "India ink shows a halo around Cryptococcus."
+      "India ink shows a halo around Cryptococcus.",
+      "Sabouraud dextrose agar is the standard fungal medium.",
+      "Cryptococcus is identified by India ink."
     ],
     "keyTerms": [
       "Dermatophyte",
       "KOH mount",
       "Dimorphic fungus"
+    ],
+    "commonConfusion": [
+      "Yeast vs mould vs dimorphic fungus.",
+      "Septate vs non-septate hyphae."
     ]
   },
   "examFocus": {
@@ -51,6 +130,13 @@
     ],
     "mustRemember": [
       "KOH, India ink, Sabouraud."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Aspergillus",
+        "termB": "Mucor",
+        "distinction": "Aspergillus has septate hyphae with acute-angle branching; Mucor has broad non-septate hyphae with right-angle branching."
+      }
     ]
   },
   "sources": [

@@ -21,19 +21,84 @@
         "Trichomonas vaginalis — sexually transmitted.",
         "Leishmania — kala-azar via sandfly; Trypanosoma — sleeping sickness and Chagas disease."
       ]
+    },
+    {
+      "id": "entamoeba-histolytica-in-detail",
+      "heading": "Entamoeba histolytica in Detail",
+      "bullets": [
+        "Life cycle: ingestion of mature quadrinucleate cysts in contaminated food or water; excystation in the small intestine; trophozoites colonise the colon; encystation and passage of cysts in stool.",
+        "Pathogenesis: flask-shaped ulcers in the colon; invasion of portal blood causes liver abscess (anchovy sauce pus).",
+        "Forms: trophozoite (ingested red cells, directional motility); cyst (1–4 nuclei, chromatoid bodies).",
+        "Diagnosis: stool microscopy (saline and iodine mounts), antigen detection, serology (indirect haemagglutination), ultrasound for liver abscess.",
+        "Treatment: metronidazole or tinidazole followed by a luminal agent such as diloxanide furoate."
+      ]
+    },
+    {
+      "id": "other-flagellates",
+      "heading": "Other Flagellates",
+      "table": {
+        "columnHeaders": [
+          "Features"
+        ],
+        "rows": [
+          [
+            "Giardia lamblia",
+            "Pear-shaped trophozoite with 'face' (two nuclei and sucking disc) and falling-leaf motility; cyst oval; causes foul fatty diarrhoea (steatorrhoea); diagnosed by stool microscopy or antigen; treated with metronidazole or tinidazole"
+          ],
+          [
+            "Trichomonas vaginalis",
+            "Pear-shaped, jerky motility; no cyst; sexually transmitted; frothy discharge and strawberry cervix; wet mount; metronidazole for both partners"
+          ],
+          [
+            "Leishmania donovani",
+            "Kala-azar: LD bodies (amastigotes) in macrophages; sandfly vector; hepatosplenomegaly and pancytopenia; diagnosis by bone marrow or splenic aspirate, rK39 test; treatment liposomal amphotericin B, miltefosine"
+          ],
+          [
+            "Trypanosoma brucei",
+            "African sleeping sickness; tsetse fly"
+          ],
+          [
+            "Trypanosoma cruzi",
+            "Chagas disease; reduviid bug"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "free-living-amoebae",
+      "heading": "Free-Living Amoebae",
+      "bullets": [
+        "Naegleria fowleri: primary amoebic meningoencephalitis after swimming in warm fresh water; fatal.",
+        "Acanthamoeba: keratitis in contact lens wearers and granulomatous encephalitis."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Cyst = infective stage and passed in stool; trophozoite = motile feeding stage.",
+        "Quadrinucleate cysts = Entamoeba histolytica; 'falling leaf' motility = Giardia.",
+        "Metronidazole is effective against Entamoeba, Giardia, Trichomonas and anaerobes."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Amoebae and flagellates are protozoa that cause intestinal, genital and systemic disease.",
     "keyFacts": [
       "Cysts are the infective form of intestinal protozoa.",
-      "Leishmania is transmitted by sandflies."
+      "Leishmania is transmitted by sandflies.",
+      "Entamoeba histolytica cysts have up to four nuclei.",
+      "Kala-azar is caused by Leishmania donovani."
     ],
     "keyTerms": [
       "Entamoeba",
       "Giardia",
       "Trichomonas",
       "Leishmania"
+    ],
+    "commonConfusion": [
+      "Entamoeba histolytica vs Entamoeba coli.",
+      "Trophozoite vs cyst."
     ]
   },
   "examFocus": {
@@ -45,6 +110,13 @@
     ],
     "mustRemember": [
       "Cyst infects; trophozoite causes disease."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "E. histolytica",
+        "termB": "Giardia lamblia",
+        "distinction": "E. histolytica causes bloody dysentery and liver abscess; Giardia causes watery fatty diarrhoea."
+      }
     ]
   },
   "sources": [

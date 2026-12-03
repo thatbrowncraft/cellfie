@@ -35,19 +35,104 @@
       "bullets": [
         "Stool microscopy for eggs; blood film for microfilariae; concentration methods."
       ]
+    },
+    {
+      "id": "nematodes-roundworms",
+      "heading": "Nematodes (Roundworms)",
+      "table": {
+        "columnHeaders": [
+          "Infective stage and route",
+          "Disease and diagnosis"
+        ],
+        "rows": [
+          [
+            "Ascaris lumbricoides",
+            "Embryonated egg ingested",
+            "Loeffler's pneumonia, intestinal obstruction; fertilised eggs in stool"
+          ],
+          [
+            "Hookworm (Ancylostoma, Necator)",
+            "Filariform larva penetrates skin",
+            "Iron deficiency anaemia; eggs with segmented ovum in stool"
+          ],
+          [
+            "Enterobius vermicularis",
+            "Egg ingestion",
+            "Perianal itching; cellophane tape test"
+          ],
+          [
+            "Trichuris trichiura",
+            "Egg ingestion",
+            "Rectal prolapse; barrel-shaped eggs"
+          ],
+          [
+            "Strongyloides stercoralis",
+            "Filariform larva",
+            "Larvae in stool; hyperinfection in immunosuppressed"
+          ],
+          [
+            "Wuchereria bancrofti",
+            "Mosquito (Culex) bite",
+            "Lymphatic filariasis and elephantiasis; microfilariae in night blood"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cestodes-tapeworms",
+      "heading": "Cestodes (Tapeworms)",
+      "bullets": [
+        "Taenia solium (pork tapeworm): cysticercosis when eggs are ingested; neurocysticercosis causes seizures.",
+        "Taenia saginata (beef tapeworm): intestinal infection only.",
+        "Echinococcus granulosus (hydatid disease): dog is the definitive host; cyst in liver or lung; Casoni's test; treated with albendazole and surgery.",
+        "Hymenolepis nana (dwarf tapeworm) and Diphyllobothrium latum (fish tapeworm, B12 deficiency)."
+      ]
+    },
+    {
+      "id": "trematodes-flukes",
+      "heading": "Trematodes (Flukes)",
+      "bullets": [
+        "Schistosoma haematobium (urinary bilharziasis with terminal-spined eggs in urine), S. mansoni, S. japonicum.",
+        "Fasciola hepatica (liver fluke): sheep liver rot; fascioliasis.",
+        "Paragonimus westermani (lung fluke)."
+      ]
+    },
+    {
+      "id": "treatment",
+      "heading": "Treatment",
+      "bullets": [
+        "Albendazole or mebendazole for most intestinal nematodes; pyrantel for roundworm, ivermectin for strongyloides and onchocerciasis, diethylcarbamazine for filariasis.",
+        "Praziquantel for tapeworms and flukes.",
+        "Preventive measures: hand washing, safe disposal of faeces, wearing footwear, safe water, cooking meat properly, mass drug administration."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Hookworm causes anaemia by chronic blood loss; Ascaris causes malnutrition and obstruction.",
+        "Pinworm eggs are collected by the Graham cellophane tape method in the morning.",
+        "Taenia solium eggs can cause cysticercosis in humans (a human can be an intermediate host)."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Helminthology is the study of parasitic worms affecting humans.",
     "keyFacts": [
       "Enterobius is diagnosed by the cellophane tape method.",
-      "Microfilariae are found in blood."
+      "Microfilariae are found in blood.",
+      "Filariasis: microfilariae are found in night blood.",
+      "Praziquantel treats tapeworms and flukes."
     ],
     "keyTerms": [
       "Nematode",
       "Cestode",
       "Trematode",
       "Microfilaria"
+    ],
+    "commonConfusion": [
+      "Cysticercosis vs taeniasis.",
+      "Nematode vs cestode vs trematode."
     ]
   },
   "examFocus": {
@@ -59,6 +144,13 @@
     ],
     "mustRemember": [
       "Round, flat, fluke."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Taenia solium",
+        "termB": "Taenia saginata",
+        "distinction": "T. solium (pork) can cause cysticercosis; T. saginata (beef) causes only intestinal infection."
+      }
     ]
   },
   "sources": [

@@ -23,18 +23,91 @@
         "Many are vaccine preventable.",
         "Rabies is prevented by post-exposure prophylaxis."
       ]
+    },
+    {
+      "id": "herpesviruses",
+      "heading": "Herpesviruses",
+      "table": {
+        "columnHeaders": [
+          "Disease"
+        ],
+        "rows": [
+          [
+            "HSV-1",
+            "Cold sores (herpes labialis), gingivostomatitis, keratitis, encephalitis; latent in trigeminal ganglion"
+          ],
+          [
+            "HSV-2",
+            "Genital herpes; neonatal herpes; latent in sacral ganglia"
+          ],
+          [
+            "Varicella zoster (VZV)",
+            "Chickenpox; shingles (herpes zoster) on reactivation; latent in dorsal root ganglia"
+          ],
+          [
+            "Epstein–Barr virus",
+            "Infectious mononucleosis, Burkitt's lymphoma, nasopharyngeal carcinoma; Paul–Bunnell test"
+          ],
+          [
+            "Cytomegalovirus",
+            "Congenital infection; retinitis and colitis in AIDS; owl's-eye inclusion bodies"
+          ],
+          [
+            "HHV-8",
+            "Kaposi sarcoma"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "respiratory-and-childhood-viruses",
+      "heading": "Respiratory and Childhood Viruses",
+      "bullets": [
+        "Influenza A, B, C: antigenic shift and drift; fever, myalgia; diagnosis by PCR; oseltamivir and annual vaccine.",
+        "Measles (rubeola): Koplik's spots, maculopapular rash, complications pneumonia and SSPE; vaccine at 9 months.",
+        "Mumps: parotitis, orchitis, meningitis.",
+        "Rubella: mild rash but congenital rubella syndrome (cataract, deafness, heart defects).",
+        "Respiratory syncytial virus: bronchiolitis in infants.",
+        "Coronaviruses including SARS-CoV-2 (COVID-19): respiratory infection diagnosed by RT-PCR and antigen tests."
+      ]
+    },
+    {
+      "id": "zoonotic-and-enteric-viruses",
+      "heading": "Zoonotic and Enteric Viruses",
+      "bullets": [
+        "Rabies virus: bullet-shaped, neurotropic; transmitted by bites of dogs and other animals; hydrophobia; Negri bodies; post-exposure prophylaxis with wound washing, vaccine and immunoglobulin; nearly always fatal after symptoms.",
+        "Rotavirus: leading cause of diarrhoea in children; double-stranded RNA wheel-shaped; vaccine available.",
+        "Norovirus: outbreaks of vomiting and diarrhoea.",
+        "Adenovirus: respiratory, conjunctival and gastroenteric infections.",
+        "Human papillomavirus: warts and cervical cancer (types 16 and 18); vaccine."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Koplik's spots (white spots on the buccal mucosa) appear before the measles rash.",
+        "Latent viruses: herpes viruses persist in nerve ganglia and reactivate with stress.",
+        "Rabies: category III exposure (bites, scratches with bleeding) needs vaccine plus rabies immunoglobulin."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Miscellaneous viruses include many common respiratory, childhood and zoonotic infections.",
     "keyFacts": [
       "Rabies has Negri bodies.",
-      "Rotavirus is the main cause of viral diarrhoea in children."
+      "Rotavirus is the main cause of viral diarrhoea in children.",
+      "Negri bodies are diagnostic of rabies.",
+      "HPV types 16 and 18 cause most cervical cancers."
     ],
     "keyTerms": [
       "Herpesvirus",
       "Negri body",
       "Rotavirus"
+    ],
+    "commonConfusion": [
+      "Chickenpox (primary VZV) vs shingles (reactivation).",
+      "MMR vaccine viruses."
     ]
   },
   "examFocus": {
@@ -46,6 +119,13 @@
     ],
     "mustRemember": [
       "Herpes, respiratory, childhood, zoonotic."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "HSV-1",
+        "termB": "HSV-2",
+        "distinction": "HSV-1 mostly causes oral and facial lesions; HSV-2 mostly causes genital herpes."
+      }
     ]
   },
   "sources": [

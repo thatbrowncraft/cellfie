@@ -30,19 +30,122 @@
       "bullets": [
         "Lactose fermenters: E. coli, Klebsiella; non-fermenters: Salmonella, Shigella, Proteus."
       ]
+    },
+    {
+      "id": "characters-common-to-the-family",
+      "heading": "Characters Common to the Family",
+      "bullets": [
+        "Gram-negative, non-spore-forming bacilli; facultative anaerobes.",
+        "Ferment glucose with acid (and gas in some); oxidase-negative; reduce nitrate to nitrite.",
+        "Grow on MacConkey agar: lactose fermenters (pink colonies) and non-lactose fermenters (colourless).",
+        "Antigens: O (somatic), H (flagellar), K or Vi (capsular)."
+      ]
+    },
+    {
+      "id": "biochemical-identification",
+      "heading": "Biochemical Identification",
+      "table": {
+        "columnHeaders": [
+          "Lactose",
+          "Indole",
+          "Citrate",
+          "Urease",
+          "H2S"
+        ],
+        "rows": [
+          [
+            "E. coli",
+            "Ferments",
+            "Positive",
+            "Negative",
+            "Negative",
+            "Negative"
+          ],
+          [
+            "Klebsiella",
+            "Ferments",
+            "Negative",
+            "Positive",
+            "Positive",
+            "Negative"
+          ],
+          [
+            "Salmonella",
+            "No",
+            "Negative",
+            "Positive (S. Typhi negative)",
+            "Negative",
+            "Positive (weak in S. Typhi)"
+          ],
+          [
+            "Shigella",
+            "No",
+            "Variable",
+            "Negative",
+            "Negative",
+            "Negative"
+          ],
+          [
+            "Proteus",
+            "No",
+            "Variable (vulgaris positive)",
+            "Variable",
+            "Positive",
+            "Positive"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "important-diseases",
+      "heading": "Important Diseases",
+      "bullets": [
+        "E. coli: UTI, diarrhoea (ETEC traveller's diarrhoea, EHEC with haemolytic uraemic syndrome, EPEC in infants), neonatal meningitis, septicaemia.",
+        "Salmonella Typhi and Paratyphi: enteric (typhoid) fever with step-ladder fever, rose spots, relative bradycardia; diagnosis by blood culture (first week), Widal test (second week onward), stool and urine culture later.",
+        "Non-typhoidal Salmonella: food poisoning.",
+        "Shigella: bacillary dysentery with bloody mucus stools; S. dysenteriae type 1 produces Shiga toxin.",
+        "Klebsiella pneumoniae: pneumonia with currant jelly sputum, UTI.",
+        "Proteus: urinary infection and stones (urease); Weil–Felix test for rickettsiae."
+      ]
+    },
+    {
+      "id": "laboratory-diagnosis-of-typhoid",
+      "heading": "Laboratory Diagnosis of Typhoid",
+      "bullets": [
+        "Week 1: blood culture (bile broth) is the most reliable.",
+        "Week 2: Widal test (agglutination against O and H antigens; fourfold rise or high titre significant).",
+        "Week 3: stool culture; later urine.",
+        "Bone marrow culture is highly sensitive even after antibiotics.",
+        "Treatment: ceftriaxone, azithromycin; chronic carriers harbour bacteria in the gallbladder."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Salmonella and Shigella are non-lactose fermenters, so appear colourless on MacConkey agar; they are distinguished by SS agar (H2S producing Salmonella with black centres).",
+        "Triple sugar iron (TSI) agar patterns separate members of the family.",
+        "IMViC reactions: Indole, Methyl red, Voges–Proskauer, Citrate."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Enterobacteriaceae are a large family of gram-negative rods inhabiting the gut and causing enteric and urinary infections.",
     "keyFacts": [
       "Salmonella Typhi causes enteric fever.",
-      "Proteus is urease-positive and swarms on blood agar."
+      "Proteus is urease-positive and swarms on blood agar.",
+      "Salmonella Typhi is diagnosed by blood culture in the first week.",
+      "IMViC tests help identify Enterobacteriaceae."
     ],
     "keyTerms": [
       "Lactose fermenter",
       "Swarming",
       "Typhoid",
       "Dysentery"
+    ],
+    "commonConfusion": [
+      "Lactose fermenters vs non-lactose fermenters.",
+      "Widal test vs blood culture in typhoid."
     ]
   },
   "examFocus": {
@@ -54,6 +157,13 @@
     ],
     "mustRemember": [
       "Ferment lactose or not — the first sorting question."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Salmonella",
+        "termB": "Shigella",
+        "distinction": "Salmonella produces H2S and is motile; Shigella is non-motile, does not produce H2S and causes dysentery."
+      }
     ]
   },
   "sources": [

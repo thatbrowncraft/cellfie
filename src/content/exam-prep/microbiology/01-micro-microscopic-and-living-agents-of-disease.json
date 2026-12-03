@@ -49,19 +49,169 @@
       "bullets": [
         "Pathogen causes disease; commensal lives harmlessly; opportunist causes disease when defences are weak."
       ]
+    },
+    {
+      "id": "classification-of-microorganisms-in-deta",
+      "heading": "Classification of Microorganisms in Detail",
+      "table": {
+        "columnHeaders": [
+          "Size",
+          "Genetic material",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Prions",
+            "Infectious proteins",
+            "No nucleic acid",
+            "Creutzfeldt–Jakob disease, kuru"
+          ],
+          [
+            "Viruses",
+            "20–300 nm",
+            "DNA or RNA",
+            "HIV, hepatitis B, influenza"
+          ],
+          [
+            "Bacteria",
+            "0.2–5 micrometres",
+            "DNA (no nucleus), plasmids",
+            "Staphylococcus, Salmonella"
+          ],
+          [
+            "Fungi",
+            "Yeasts 3–5 micrometres; moulds larger",
+            "DNA in nucleus",
+            "Candida, Aspergillus"
+          ],
+          [
+            "Protozoa",
+            "10–50 micrometres",
+            "DNA in nucleus",
+            "Plasmodium, Entamoeba"
+          ],
+          [
+            "Helminths",
+            "Visible to the naked eye",
+            "DNA",
+            "Ascaris, Taenia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prokaryotes-vs-eukaryotes",
+      "heading": "Prokaryotes vs Eukaryotes",
+      "table": {
+        "columnHeaders": [
+          "Prokaryote (bacteria)",
+          "Eukaryote (fungi, protozoa)"
+        ],
+        "rows": [
+          [
+            "Nucleus",
+            "No true nucleus; nucleoid",
+            "Membrane-bound nucleus"
+          ],
+          [
+            "Organelles",
+            "Absent (ribosomes 70S)",
+            "Present (ribosomes 80S)"
+          ],
+          [
+            "Cell wall",
+            "Peptidoglycan",
+            "Chitin in fungi; none in protozoa"
+          ],
+          [
+            "Division",
+            "Binary fission",
+            "Mitosis"
+          ],
+          [
+            "Size",
+            "Small",
+            "Larger"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "host-parasite-relationships",
+      "heading": "Host–Parasite Relationships",
+      "bullets": [
+        "Normal flora (commensals) live harmlessly on and in the body.",
+        "Pathogens cause disease in healthy hosts; opportunists cause disease when defences are impaired (HIV, diabetes, steroids).",
+        "Infection is the entry and multiplication of a microbe; disease is damage with symptoms.",
+        "Virulence is the degree of pathogenicity; infective dose, toxins and invasiveness determine it.",
+        "Carrier: a person who harbours the pathogen without symptoms (typhoid carrier)."
+      ]
+    },
+    {
+      "id": "modes-of-transmission",
+      "heading": "Modes of Transmission",
+      "table": {
+        "columnHeaders": [
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Contact (direct and indirect)",
+            "Staphylococcus, scabies, fomites"
+          ],
+          [
+            "Airborne and droplet",
+            "Tuberculosis, measles, influenza"
+          ],
+          [
+            "Faecal–oral",
+            "Cholera, typhoid, hepatitis A"
+          ],
+          [
+            "Vector-borne",
+            "Malaria (Anopheles), dengue (Aedes), plague (flea)"
+          ],
+          [
+            "Blood and body fluids",
+            "HIV, hepatitis B and C"
+          ],
+          [
+            "Vertical",
+            "Rubella, syphilis, toxoplasma"
+          ],
+          [
+            "Zoonotic",
+            "Rabies, brucellosis, anthrax"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Koch's postulates link a specific organism to a specific disease.",
+        "Louis Pasteur: germ theory and vaccines; Robert Koch: culture methods and TB; Joseph Lister: antisepsis; Alexander Fleming: penicillin."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Agents of disease are microorganisms and parasites capable of causing infection in humans.",
     "keyFacts": [
       "Viruses are obligate intracellular parasites.",
-      "Fungal cell wall contains chitin."
+      "Fungal cell wall contains chitin.",
+      "Bacterial ribosomes are 70S; eukaryotic are 80S.",
+      "Prions lack nucleic acid."
     ],
     "keyTerms": [
       "Pathogen",
       "Commensal",
       "Opportunist",
       "Obligate parasite"
+    ],
+    "commonConfusion": [
+      "Infection vs disease.",
+      "Pathogen vs opportunist."
     ]
   },
   "examFocus": {
@@ -73,6 +223,13 @@
     ],
     "mustRemember": [
       "Bacteria, virus, fungus, protozoa, helminth."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Prokaryote",
+        "termB": "Eukaryote",
+        "distinction": "Prokaryotes have no nucleus or membrane-bound organelles; eukaryotes have both."
+      }
     ]
   },
   "sources": [
