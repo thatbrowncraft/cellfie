@@ -21,18 +21,60 @@
         "Orient tissue correctly in the mould.",
         "Record block details in a register."
       ]
+    },
+    {
+      "id": "why-marking-and-orientation-are-importan",
+      "heading": "Why Marking and Orientation Are Important",
+      "body": "A single laboratory number may cover many pieces of tissue from the same patient. Without a clear system of numbering, tissue pieces and blocks can be confused and a patient could receive another patient's diagnosis. Block marking assigns a unique accession number and a block identifier at the time of grossing, which then follows the tissue through processing, embedding, sectioning and staining. The orientation of tissue (for example the skin epidermis, epithelial surface or margin) is also recorded because the pathologist must interpret layers correctly."
+    },
+    {
+      "id": "practical-steps",
+      "heading": "Practical Steps",
+      "bullets": [
+        "Assign a laboratory accession number (year/serial number) when the specimen is received.",
+        "At grossing, describe the specimen, select representative sections and label cassettes with the accession number and block letter (A, B, C ...) using a pencil or solvent-resistant ink.",
+        "Place the tissue in the cassette with the correct orientation; mark resection margins with inks.",
+        "At embedding, orient the tissue so that the cut surface lies flat on the bottom of the mould and place the cassette on top.",
+        "Check that the block label matches the cassette and the request form; record the details in the block register.",
+        "After sectioning, label the slide with the same number; blocks and slides are filed in order and retained for years."
+      ]
+    },
+    {
+      "id": "quality-and-safety-points",
+      "heading": "Quality and Safety Points",
+      "bullets": [
+        "Use two identifiers (patient name and number).",
+        "Avoid carrying over tissue fragments from one case to the next (floaters); clean forceps and moulds.",
+        "Use of barcodes and laboratory information systems reduces errors.",
+        "Retain wet tissue after processing as per policy (usually 4–6 weeks)."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Block number = specimen number + block letter.",
+        "Labels written in ordinary pen or marker may dissolve in processing solvents; use pencil or solvent-resistant ink.",
+        "Tissue orientation errors can cause misinterpretation of skin and gut biopsies."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Block marking is the labelling and tracking of tissue blocks through histology processing.",
     "keyFacts": [
       "Mix-ups are among the most serious histology errors.",
-      "Cassettes are labelled in solvent-resistant ink or pencil."
+      "Cassettes are labelled in solvent-resistant ink or pencil.",
+      "Cassettes are labelled in pencil or solvent-resistant ink.",
+      "Each block has a unique number linked to the case."
     ],
     "keyTerms": [
       "Cassette",
       "Block number",
       "Orientation"
+    ],
+    "commonConfusion": [
+      "Accession number vs block number vs slide number.",
+      "Grossing vs embedding."
     ]
   },
   "examFocus": {
@@ -44,6 +86,13 @@
     ],
     "mustRemember": [
       "Number, orient, record."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Accession number",
+        "termB": "Block number",
+        "distinction": "The accession number identifies the case; the block number identifies a particular piece of tissue within it."
+      }
     ]
   },
   "sources": [

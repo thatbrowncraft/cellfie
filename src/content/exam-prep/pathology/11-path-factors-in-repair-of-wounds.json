@@ -35,19 +35,121 @@
       "bullets": [
         "Healing by primary intention (clean, closed) and secondary intention (gaping, granulation)."
       ]
+    },
+    {
+      "id": "phases-of-wound-healing-in-detail",
+      "heading": "Phases of Wound Healing in Detail",
+      "table": {
+        "columnHeaders": [
+          "Timing",
+          "Events"
+        ],
+        "rows": [
+          [
+            "Haemostasis",
+            "Minutes",
+            "Platelet plug and fibrin clot form; vasoconstriction"
+          ],
+          [
+            "Inflammation",
+            "Day 0–3 (up to 5)",
+            "Neutrophils then macrophages clear debris; cytokines and growth factors released"
+          ],
+          [
+            "Proliferation",
+            "Day 3 to about 3 weeks",
+            "Fibroblasts lay down collagen type III; angiogenesis; granulation tissue; epithelial migration; wound contraction by myofibroblasts"
+          ],
+          [
+            "Remodelling (maturation)",
+            "Weeks to 1–2 years",
+            "Type III collagen replaced by type I; scar strength increases to about 70–80% of normal skin"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "primary-and-secondary-intention",
+      "heading": "Primary and Secondary Intention",
+      "table": {
+        "columnHeaders": [
+          "Primary intention",
+          "Secondary intention"
+        ],
+        "rows": [
+          [
+            "Wound edges",
+            "Clean, apposed (sutured)",
+            "Gaping with tissue loss"
+          ],
+          [
+            "Granulation tissue",
+            "Minimal",
+            "Abundant"
+          ],
+          [
+            "Healing time",
+            "Short",
+            "Prolonged"
+          ],
+          [
+            "Scar",
+            "Thin",
+            "Large; contracture possible"
+          ],
+          [
+            "Example",
+            "Surgical incision",
+            "Large ulcer, burns, pressure sore"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factors-delaying-healing",
+      "heading": "Factors Delaying Healing",
+      "bullets": [
+        "Local: infection, foreign body, poor blood supply or ischaemia, tension on wound edges, haematoma, movement, radiation, necrotic tissue.",
+        "Systemic: old age, malnutrition (protein, vitamin C and zinc deficiency), diabetes mellitus, anaemia, uraemia, obesity, smoking, alcoholism, steroids and immunosuppressants, chemotherapy, jaundice."
+      ]
+    },
+    {
+      "id": "complications-of-wound-healing",
+      "heading": "Complications of Wound Healing",
+      "bullets": [
+        "Wound dehiscence and infection.",
+        "Hypertrophic scar (stays within the wound) and keloid (extends beyond the wound; more common in people with dark skin).",
+        "Contracture, adhesions, incisional hernia.",
+        "Excessive granulation tissue ('proud flesh'), chronic ulcer, squamous cell carcinoma in chronic wounds (Marjolin's ulcer)."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Vitamin C is required for hydroxylation of proline and lysine during collagen synthesis.",
+        "Granulation tissue consists of new capillaries, fibroblasts and inflammatory cells.",
+        "Scar tissue never regains the full strength of the original skin."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Wound repair is the replacement of damaged tissue by regeneration and scar formation, influenced by local and systemic factors.",
     "keyFacts": [
       "Vitamin C is needed for collagen synthesis.",
-      "Infection is the commonest cause of delayed healing."
+      "Infection is the commonest cause of delayed healing.",
+      "Type III collagen is replaced by type I during remodelling.",
+      "Keloids extend beyond the original wound margins."
     ],
     "keyTerms": [
       "Granulation tissue",
       "Primary intention",
       "Collagen",
       "Scar"
+    ],
+    "commonConfusion": [
+      "Hypertrophic scar vs keloid.",
+      "Regeneration vs repair."
     ]
   },
   "examFocus": {
@@ -59,6 +161,13 @@
     ],
     "mustRemember": [
       "Clean, close, nourish, protect."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Hypertrophic scar",
+        "termB": "Keloid",
+        "distinction": "A hypertrophic scar stays within the wound boundary and may regress; a keloid grows beyond it and persists."
+      }
     ]
   },
   "sources": [

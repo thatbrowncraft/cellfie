@@ -23,19 +23,98 @@
         "Honing — removes nicks and forms an edge using hones or abrasive-coated glass plates.",
         "Stropping — polishes and removes the burr on a leather strop."
       ]
+    },
+    {
+      "id": "knife-profiles-and-their-uses",
+      "heading": "Knife Profiles and Their Uses",
+      "table": {
+        "columnHeaders": [
+          "Profile",
+          "Use"
+        ],
+        "rows": [
+          [
+            "Plane wedge (profile C and D)",
+            "Wedge-shaped with flat sides",
+            "Frozen sections, resin and hard tissues, very hard blocks"
+          ],
+          [
+            "Biconcave (profile A)",
+            "Both sides concave",
+            "Paraffin sections of soft tissue; very sharp but delicate"
+          ],
+          [
+            "Plano-concave (profile B)",
+            "One flat side and one concave side",
+            "Celloidin and paraffin sections; used for large tissue"
+          ],
+          [
+            "Tool-edge (profile D)",
+            "Heavy knife with a small edge",
+            "Hard tissue such as bone and resin"
+          ],
+          [
+            "Disposable blades",
+            "Low and high profile",
+            "Routine laboratory use, no sharpening; glass and diamond knives for electron microscopy"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "knife-angles-and-settings",
+      "heading": "Knife Angles and Settings",
+      "bullets": [
+        "Bevel angle (the angle of the cutting edge): about 15–35 degrees depending on knife type.",
+        "Clearance angle (between the tissue block and the facet): about 3–10 degrees; too small a clearance angle compresses and smears the section; too large a clearance angle causes chatter.",
+        "Tilt the knife correctly and clamp it tightly to prevent vibration."
+      ]
+    },
+    {
+      "id": "sharpening-techniques",
+      "heading": "Sharpening Techniques",
+      "bullets": [
+        "Honing: the knife is moved over a hone (Belgian yellow stone, Arkansas stone or a glass plate coated with abrasive paste) with the heel first and the edge leading backwards; removes nicks and creates the bevel.",
+        "Stropping: polishing the edge on a leather strop with the knife moved with the back leading; removes the fine wire edge (burr) and gives a keen edge.",
+        "Automatic knife sharpeners use rotating glass plates with abrasives and give consistent results.",
+        "Test sharpness by cutting sections or examining the edge with a magnifier."
+      ]
+    },
+    {
+      "id": "care-of-knives",
+      "heading": "Care of Knives",
+      "bullets": [
+        "Never touch the cutting edge with fingers; use a knife guard when not in use.",
+        "Clean with xylene after use and store in a dry place; apply a little oil to prevent rust.",
+        "Use only the brush to remove sections and wax."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Honing = coarse sharpening on hone; stropping = polishing on leather.",
+        "Chatter (alternating thick and thin) or scoring (vertical lines) indicates a bad blade or incorrect settings."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Microtome knives cut thin sections and must be kept sharp by honing and stropping.",
     "keyFacts": [
       "Honing is coarse sharpening; stropping is fine finishing.",
-      "Disposable blades remove the need for sharpening."
+      "Disposable blades remove the need for sharpening.",
+      "Disposable blades remove the need for sharpening.",
+      "Biconcave knives are used for soft paraffin sections."
     ],
     "keyTerms": [
       "Biconcave knife",
       "Honing",
       "Stropping",
       "Disposable blade"
+    ],
+    "commonConfusion": [
+      "Honing vs stropping.",
+      "Clearance angle vs bevel angle."
     ]
   },
   "examFocus": {
@@ -47,6 +126,13 @@
     ],
     "mustRemember": [
       "Match knife to tissue; hone, then strop."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Biconcave knife",
+        "termB": "Plane wedge knife",
+        "distinction": "Biconcave knives cut soft paraffin sections; plane wedge knives are for hard tissue and frozen sections."
+      }
     ]
   },
   "sources": [

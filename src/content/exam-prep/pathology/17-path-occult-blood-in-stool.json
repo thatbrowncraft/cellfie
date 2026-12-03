@@ -28,19 +28,94 @@
       "bullets": [
         "Red meat and peroxidase-rich vegetables can cause false positives; vitamin C can cause false negatives."
       ]
+    },
+    {
+      "id": "chemical-tests",
+      "heading": "Chemical Tests",
+      "table": {
+        "columnHeaders": [
+          "Principle",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Guaiac test (Hemoccult)",
+            "Peroxidase-like activity of haemoglobin oxidises guaiac in the presence of hydrogen peroxide",
+            "Blue colour; most widely used chemical test; affected by diet"
+          ],
+          [
+            "Benzidine and orthotolidine",
+            "Same principle; very sensitive",
+            "Benzidine is carcinogenic and no longer used"
+          ],
+          [
+            "Immunochemical test (FIT)",
+            "Antibodies detect human globin",
+            "More specific for lower GI bleeding; no dietary restriction"
+          ],
+          [
+            "Haem-porphyrin (HemoQuant)",
+            "Fluorescence",
+            "Quantitative"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "patient-preparation-for-guaiac-test",
+      "heading": "Patient Preparation for Guaiac Test",
+      "bullets": [
+        "For 3 days avoid red meat, fish, turnips, radish, horseradish, broccoli and raw fruits and vegetables with peroxidase activity.",
+        "Avoid vitamin C (more than 250 mg daily), aspirin, NSAIDs and iron may be stopped if advised.",
+        "Collect samples from three consecutive stools, taking a small sample from two different areas of each."
+      ]
+    },
+    {
+      "id": "interpretation-and-clinical-value",
+      "heading": "Interpretation and Clinical Value",
+      "bullets": [
+        "Normal blood loss in stool is below 2 mL per day (less than 2 mg Hb/g stool).",
+        "Positive result suggests gastrointestinal bleeding: peptic ulcer, polyps, colorectal cancer, haemorrhoids, hookworm, inflammatory bowel disease, oesophageal varices.",
+        "Screening for colorectal cancer in adults aged 50 and above: annual FIT or guaiac test.",
+        "A positive test needs further investigation such as colonoscopy."
+      ]
+    },
+    {
+      "id": "sources-of-error",
+      "heading": "Sources of Error",
+      "bullets": [
+        "False positives: red meat, peroxidase-containing vegetables, oral iron (rarely), bleeding gums, menstrual blood.",
+        "False negatives: vitamin C, delay in testing, intermittent bleeding, bleeding in the upper GI tract may be degraded (FIT is less sensitive for this).",
+        "Use fresh specimens; do not store for long periods."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Occult blood = hidden blood not visible to the naked eye.",
+        "Black tarry stool (melaena) indicates upper GI bleeding of 50–100 mL or more.",
+        "FIT detects human globin and needs no diet restriction."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Occult blood testing detects small amounts of blood in stool that are not visible.",
     "keyFacts": [
       "Occult blood may signal GI bleeding or colorectal cancer.",
-      "FIT is more specific than guaiac."
+      "FIT is more specific than guaiac.",
+      "Normal blood loss in stool is below 2 mL/day.",
+      "Benzidine test is obsolete because it is carcinogenic."
     ],
     "keyTerms": [
       "Occult blood",
       "Guaiac",
       "FIT",
       "Peroxidase"
+    ],
+    "commonConfusion": [
+      "Occult blood vs melaena vs haematochezia.",
+      "Guaiac test vs FIT."
     ]
   },
   "examFocus": {
@@ -52,6 +127,13 @@
     ],
     "mustRemember": [
       "Peroxidase, colour, diet precautions."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Melaena",
+        "termB": "Occult blood",
+        "distinction": "Melaena is visible black tarry stool; occult blood is invisible and detected only by tests."
+      }
     ]
   },
   "sources": [

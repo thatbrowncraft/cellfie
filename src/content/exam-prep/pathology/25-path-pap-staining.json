@@ -28,19 +28,126 @@
       "bullets": [
         "Superficial squamous cells pink; intermediate cells blue-green; keratinised cells orange; nuclei blue-black."
       ]
+    },
+    {
+      "id": "staining-components",
+      "heading": "Staining Components",
+      "table": {
+        "columnHeaders": [
+          "Role"
+        ],
+        "rows": [
+          [
+            "Harris haematoxylin",
+            "Nuclear stain; progressive; blue-black nuclei"
+          ],
+          [
+            "OG-6 (Orange G)",
+            "Stains keratin and mature squamous cells orange"
+          ],
+          [
+            "EA-36 or EA-50 (eosin azure)",
+            "Polychromatic counterstain; eosin Y, light green SF yellowish, Bismarck brown; stains cytoplasm pink to blue-green"
+          ],
+          [
+            "Scott's tap water substitute or ammonia water",
+            "Blueing agent"
+          ],
+          [
+            "Ethanol",
+            "Dehydration; also used for fixing"
+          ],
+          [
+            "Xylene",
+            "Clearing agent"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "steps-in-the-pap-method",
+      "heading": "Steps in the Pap Method",
+      "bullets": [
+        "Fix smears in 95% ethanol for at least 15 minutes.",
+        "Hydrate through 80%, 70% and 50% ethanol to water.",
+        "Stain in Harris haematoxylin for 3–5 minutes; rinse; differentiate in 0.5% acid alcohol; blue in running tap water or Scott's solution.",
+        "Dehydrate in 50%, 70%, 80%, 95% ethanol; stain in OG-6 for 1.5 minutes; rinse in 95% ethanol.",
+        "Stain in EA-50 for 2–3 minutes; dehydrate in 95% ethanol and absolute ethanol; clear in xylene.",
+        "Mount with DPX and a coverslip."
+      ]
+    },
+    {
+      "id": "results-and-clinical-use",
+      "heading": "Results and Clinical Use",
+      "table": {
+        "columnHeaders": [
+          "Colour"
+        ],
+        "rows": [
+          [
+            "Nuclei",
+            "Blue-black with fine chromatin detail"
+          ],
+          [
+            "Superficial squamous cells",
+            "Pink to orange (eosinophilic)"
+          ],
+          [
+            "Intermediate and parabasal cells",
+            "Blue-green (cyanophilic)"
+          ],
+          [
+            "Keratinised cells",
+            "Orange"
+          ],
+          [
+            "Red blood cells",
+            "Orange-red"
+          ],
+          [
+            "Inflammatory cells",
+            "Nuclei dark; cytoplasm pale"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reporting-systems-and-screening",
+      "heading": "Reporting Systems and Screening",
+      "bullets": [
+        "The Bethesda system reports cervical cytology as negative, ASC-US, LSIL, HSIL, squamous cell carcinoma and glandular abnormalities.",
+        "Pap smear is a screening test for cervical cancer; HPV testing complements it.",
+        "Liquid-based cytology reduces unsatisfactory smears.",
+        "Maturation index (percentage of parabasal, intermediate and superficial cells) reflects hormonal status."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Pap stain = polychrome method needing wet-fixed smears.",
+        "Superficial cells are eosinophilic (pink); intermediate cells are cyanophilic (blue-green).",
+        "Pap smear was introduced by George Papanicolaou."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "The Pap stain is a polychrome method that gives fine nuclear and cytoplasmic detail in cytology smears.",
     "keyFacts": [
       "Pap smear screens for cervical cancer.",
-      "Wet fixation is essential."
+      "Wet fixation is essential.",
+      "Bethesda system is used for cervical cytology reporting.",
+      "Intermediate cells are cyanophilic."
     ],
     "keyTerms": [
       "Papanicolaou stain",
       "OG-6",
       "EA",
       "Pap smear"
+    ],
+    "commonConfusion": [
+      "Eosinophilic vs cyanophilic cells.",
+      "Pap stain vs Romanowsky stain."
     ]
   },
   "examFocus": {
@@ -52,6 +159,13 @@
     ],
     "mustRemember": [
       "Fix wet, haematoxylin, OG-6, EA."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Pap stain",
+        "termB": "Giemsa stain",
+        "distinction": "Pap needs wet fixation and shows fine nuclear detail; Giemsa is a Romanowsky stain used on air-dried smears."
+      }
     ]
   },
   "sources": [

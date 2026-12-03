@@ -29,19 +29,100 @@
         "Anaemias, leukaemias and marrow failure.",
         "Assess cellularity and myeloid:erythroid ratio."
       ]
+    },
+    {
+      "id": "indications-and-sites-of-aspiration",
+      "heading": "Indications and Sites of Aspiration",
+      "bullets": [
+        "Unexplained anaemia, pancytopenia, leukaemia, lymphoma staging, myeloma, suspected marrow infiltration and storage diseases.",
+        "Adults: posterior superior iliac spine (preferred), sternum (manubrium and body, above the 2nd–3rd rib).",
+        "Children below 2 years: upper tibia; older children: iliac crest.",
+        "Contraindications: severe bleeding disorders, local infection (relative)."
+      ]
+    },
+    {
+      "id": "making-and-staining-smears",
+      "heading": "Making and Staining Smears",
+      "bullets": [
+        "Aspirate 0.5–1 mL of marrow by a Salah or Klima needle with a syringe and place immediately on a slide or watch glass.",
+        "Select spicules (fragments with fat and cells) with a pipette and make smears by the pull or squash method.",
+        "Air-dry quickly, fix in methanol for 10 minutes, stain with Leishman, Giemsa or May–Grünwald–Giemsa.",
+        "Perls' Prussian blue stain (iron) is done on a separate smear; cytochemical stains (myeloperoxidase, Sudan black, PAS, non-specific esterase) classify leukaemias.",
+        "Trephine biopsy complements aspiration and shows architecture and cellularity."
+      ]
+    },
+    {
+      "id": "marrow-examination",
+      "heading": "Marrow Examination",
+      "table": {
+        "columnHeaders": [
+          "Normal finding"
+        ],
+        "rows": [
+          [
+            "Cellularity",
+            "About 50% in adults (decreases with age)"
+          ],
+          [
+            "Myeloid:erythroid (M:E) ratio",
+            "2:1 to 4:1"
+          ],
+          [
+            "Blasts",
+            "Below 5%"
+          ],
+          [
+            "Megakaryocytes",
+            "2–7 per low-power field"
+          ],
+          [
+            "Plasma cells",
+            "Below 5%"
+          ],
+          [
+            "Iron stores",
+            "Present in macrophages (Perls')"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diagnostic-patterns",
+      "heading": "Diagnostic Patterns",
+      "bullets": [
+        "Iron deficiency: absent stainable iron.",
+        "Megaloblastic anaemia: hypercellular marrow with large megaloblasts and giant metamyelocytes.",
+        "Aplastic anaemia: hypocellular marrow with fat replacement.",
+        "Acute leukaemia: blasts 20% or more.",
+        "Multiple myeloma: increased plasma cells (10% or more) with abnormal morphology."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "The posterior iliac crest is the safest and preferred site in adults.",
+        "Haemodilution of aspirates reduces cellularity and spicules; dry tap suggests marrow fibrosis or packed marrow."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Bone marrow smears are thin films of aspirated marrow stained to examine blood-forming cells.",
     "keyFacts": [
       "Marrow clots quickly, so smears are made fast.",
-      "Perls' stain shows iron."
+      "Perls' stain shows iron.",
+      "Normal M:E ratio is 2:1 to 4:1.",
+      "Acute leukaemia is defined by 20% or more blasts."
     ],
     "keyTerms": [
       "Aspirate",
       "Spicule",
       "M:E ratio",
       "Perls' stain"
+    ],
+    "commonConfusion": [
+      "Bone marrow aspiration vs trephine biopsy.",
+      "Normoblast vs megaloblast."
     ]
   },
   "examFocus": {
@@ -53,6 +134,13 @@
     ],
     "mustRemember": [
       "Aspirate, smear, fix, stain."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Aspiration",
+        "termB": "Trephine biopsy",
+        "distinction": "Aspiration gives cytology of cells; trephine biopsy gives a solid core showing architecture and cellularity."
+      }
     ]
   },
   "sources": [

@@ -28,18 +28,88 @@
       "bullets": [
         "Ice-crystal artefacts and poorer morphology compared with paraffin sections."
       ]
+    },
+    {
+      "id": "procedure-step-by-step",
+      "heading": "Procedure Step by Step",
+      "bullets": [
+        "Receive the fresh, unfixed tissue immediately from the operating theatre with full clinical details.",
+        "Gross the specimen quickly and select a small representative piece (about 5 mm).",
+        "Embed in OCT compound on a chuck and freeze rapidly in the cryostat at about −20 to −30 °C (or with liquid nitrogen or CO2).",
+        "Cut sections of 5–10 micrometres with a cryostat microtome; pick up on slides.",
+        "Stain rapidly with haematoxylin and eosin (about 5 minutes) or toluidine blue; mount and examine.",
+        "Report verbally to the surgeon (turnaround about 15–20 minutes) and confirm later on permanent sections."
+      ]
+    },
+    {
+      "id": "applications",
+      "heading": "Applications",
+      "table": {
+        "columnHeaders": [
+          "Use"
+        ],
+        "rows": [
+          [
+            "Intra-operative diagnosis",
+            "Benign or malignant nature of a lesion to decide the extent of surgery"
+          ],
+          [
+            "Margin assessment",
+            "Whether resection margins are free of tumour"
+          ],
+          [
+            "Lymph node or metastasis check",
+            "Staging during surgery"
+          ],
+          [
+            "Adequacy of biopsy",
+            "Confirm that lesional tissue has been obtained"
+          ],
+          [
+            "Special techniques",
+            "Lipids (Oil Red O), enzyme histochemistry, immunofluorescence, nerve and muscle biopsies"
+          ],
+          [
+            "Mohs micrographic surgery",
+            "Skin cancer surgery"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "advantages-and-disadvantages",
+      "heading": "Advantages and Disadvantages",
+      "bullets": [
+        "Advantages: speed; preserves enzymes and lipids; no need for processing.",
+        "Disadvantages: ice-crystal artefact, poorer cellular detail, difficulty with fatty tissue and small samples, risk of sampling error; not suitable for bone or calcified tissue; potential biohazard (aerosols from cryostat, especially TB and prion disease risk).",
+        "Permanent paraffin sections remain the gold standard."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Fixatives like formalin dissolve neither lipids nor enzymes, but the alcohol and xylene of paraffin processing remove fat; therefore frozen sections are used for fat stains.",
+        "Use a cryostat with the blade at a negative temperature and decontaminate it regularly."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Frozen section is a rapid technique that cuts frozen unfixed tissue for immediate microscopic study.",
     "keyFacts": [
       "Fat stains such as Oil Red O need frozen sections.",
-      "Final diagnosis is confirmed on paraffin sections."
+      "Final diagnosis is confirmed on paraffin sections.",
+      "Frozen sections are cut at 5–10 µm.",
+      "OCT is an embedding medium for frozen tissue."
     ],
     "keyTerms": [
       "Cryostat",
       "OCT",
       "Frozen section"
+    ],
+    "commonConfusion": [
+      "Frozen section (rapid) vs paraffin section (permanent).",
+      "Cryostat vs rotary microtome."
     ]
   },
   "examFocus": {
@@ -51,6 +121,13 @@
     ],
     "mustRemember": [
       "Freeze, cut, stain, report quickly."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Frozen section",
+        "termB": "Paraffin section",
+        "distinction": "Frozen sections are rapid but have lower quality; paraffin sections give better detail and are the final diagnostic standard."
+      }
     ]
   },
   "sources": [

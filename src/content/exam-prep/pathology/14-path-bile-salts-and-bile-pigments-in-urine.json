@@ -28,19 +28,97 @@
       "bullets": [
         "Positive in obstructive and hepatocellular jaundice."
       ]
+    },
+    {
+      "id": "tests-for-bile-pigments-bilirubin",
+      "heading": "Tests for Bile Pigments (Bilirubin)",
+      "table": {
+        "columnHeaders": [
+          "Principle",
+          "Positive result"
+        ],
+        "rows": [
+          [
+            "Fouchet's test",
+            "Bilirubin is adsorbed onto barium sulphate precipitate; ferric chloride oxidises it to biliverdin",
+            "Green or blue spot on the filter paper"
+          ],
+          [
+            "Gmelin's test",
+            "Nitric acid oxidises bilirubin through coloured stages",
+            "Layers of green, blue, violet, red and yellow at the junction"
+          ],
+          [
+            "Smith's iodine test",
+            "Iodine oxidises bilirubin to biliverdin",
+            "Emerald green ring at the junction"
+          ],
+          [
+            "Ictotest tablet",
+            "Diazo reaction",
+            "Blue or purple mat"
+          ],
+          [
+            "Reagent strip",
+            "Diazonium salt coupling",
+            "Pink to violet"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tests-for-bile-salts",
+      "heading": "Tests for Bile Salts",
+      "bullets": [
+        "Hay's sulphur test: sprinkle powdered sulphur on the surface of urine at room temperature; bile salts lower the surface tension, so the sulphur sinks; in normal urine it floats.",
+        "Pettenkofer's test: sucrose and concentrated sulphuric acid give a purple-red colour.",
+        "Bile salts are present in obstructive jaundice together with bile pigments."
+      ]
+    },
+    {
+      "id": "clinical-significance",
+      "heading": "Clinical Significance",
+      "bullets": [
+        "Bilirubinuria (conjugated bilirubin) occurs in obstructive and hepatocellular jaundice and indicates a post-hepatic problem or liver cell damage; unconjugated bilirubin is bound to albumin and is not filtered by the kidney.",
+        "Urine darkens and shows yellow foam on shaking when bilirubin is present.",
+        "Bile salts in urine suggest biliary obstruction."
+      ]
+    },
+    {
+      "id": "precautions",
+      "heading": "Precautions",
+      "bullets": [
+        "Use fresh urine and protect from light because bilirubin is oxidised to biliverdin.",
+        "Chlorpromazine, high concentrations of ascorbic acid and some drugs interfere with strip tests.",
+        "Do not use preservatives that destroy bilirubin."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Hay's = salts (sulphur sinks); Fouchet's, Gmelin's, Smith's = bilirubin.",
+        "Haemolytic jaundice is 'acholuric': no bilirubin in urine."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "These tests detect bile salts and bilirubin in urine, reflecting hepatobiliary disease.",
     "keyFacts": [
       "Bile salts reduce surface tension.",
-      "Bilirubin in urine is conjugated bilirubin."
+      "Bilirubin in urine is conjugated bilirubin.",
+      "Hay's sulphur sinks when bile salts are present.",
+      "Bilirubinuria indicates conjugated hyperbilirubinaemia."
     ],
     "keyTerms": [
       "Hay's test",
       "Fouchet's test",
       "Gmelin's test",
       "Bilirubin"
+    ],
+    "commonConfusion": [
+      "Bile pigments vs bile salts.",
+      "Conjugated vs unconjugated bilirubin."
     ]
   },
   "examFocus": {
@@ -52,6 +130,13 @@
     ],
     "mustRemember": [
       "Salts: Hay; pigments: Fouchet, Gmelin."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Hay's test",
+        "termB": "Fouchet's test",
+        "distinction": "Hay's detects bile salts by lowering surface tension; Fouchet's detects bile pigment by oxidising bilirubin to biliverdin."
+      }
     ]
   },
   "sources": [

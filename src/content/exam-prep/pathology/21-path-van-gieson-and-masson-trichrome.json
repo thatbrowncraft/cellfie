@@ -27,19 +27,104 @@
       "bullets": [
         "Demonstrate fibrosis in liver, heart and kidney."
       ]
+    },
+    {
+      "id": "van-gieson-staining-procedure",
+      "heading": "Van Gieson Staining Procedure",
+      "bullets": [
+        "Deparaffinise sections and bring to water.",
+        "Stain nuclei with Weigert's iron haematoxylin for 10 minutes (resists the acid of the next solution).",
+        "Wash and stain with Van Gieson's solution (1% acid fuchsin and saturated picric acid) for 3–5 minutes.",
+        "Dehydrate rapidly (the picric acid is lost in water), clear and mount.",
+        "Results: collagen red or pink, muscle, cytoplasm and red cells yellow, nuclei black or blue-black."
+      ]
+    },
+    {
+      "id": "masson-s-trichrome-procedure",
+      "heading": "Masson's Trichrome Procedure",
+      "bullets": [
+        "Fix tissue in Bouin's fluid (preferred) or formalin followed by mordanting.",
+        "Stain with Weigert's haematoxylin (nuclei) then Biebrich scarlet–acid fuchsin (cytoplasm, muscle and keratin).",
+        "Treat with phosphomolybdic/phosphotungstic acid to decolourise collagen.",
+        "Counterstain with aniline blue or light green to stain collagen.",
+        "Results: nuclei black, cytoplasm, muscle and keratin red, collagen blue (or green)."
+      ]
+    },
+    {
+      "id": "comparison-and-uses",
+      "heading": "Comparison and Uses",
+      "table": {
+        "columnHeaders": [
+          "Van Gieson",
+          "Masson's trichrome"
+        ],
+        "rows": [
+          [
+            "Collagen",
+            "Red",
+            "Blue or green"
+          ],
+          [
+            "Muscle and cytoplasm",
+            "Yellow",
+            "Red"
+          ],
+          [
+            "Nuclei",
+            "Black",
+            "Black"
+          ],
+          [
+            "Advantages",
+            "Simple and quick",
+            "Differentiates collagen from muscle better; shows fine fibres"
+          ],
+          [
+            "Uses",
+            "Fibrosis, vascular lesions",
+            "Liver cirrhosis, myocardial infarct, kidney disease, muscle biopsy, nerve damage"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "other-connective-tissue-stains",
+      "heading": "Other Connective Tissue Stains",
+      "bullets": [
+        "Reticulin (silver impregnation): reticular fibres appear black.",
+        "Verhoeff's: elastic fibres black.",
+        "Orcein: elastic fibres brown.",
+        "Phosphotungstic acid haematoxylin (PTAH): muscle striations and fibrin.",
+        "Periodic acid–Schiff (PAS): basement membranes, glycogen and fungi."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Van Gieson = picric acid + acid fuchsin; collagen red.",
+        "Masson's trichrome = three colours: red, blue/green and black.",
+        "Weigert's haematoxylin is used because ordinary haematoxylin fades in the presence of acid stains."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Van Gieson and Masson's trichrome are connective tissue stains that highlight collagen.",
     "keyFacts": [
       "Masson's trichrome is more colourful and used for fibrosis.",
-      "Weigert's haematoxylin is resistant to acid counterstains."
+      "Weigert's haematoxylin is resistant to acid counterstains.",
+      "Van Gieson contains picric acid and acid fuchsin.",
+      "Masson's trichrome stains collagen blue or green."
     ],
     "keyTerms": [
       "Van Gieson",
       "Trichrome",
       "Collagen",
       "Fibrosis"
+    ],
+    "commonConfusion": [
+      "Van Gieson vs Masson's trichrome colour of collagen.",
+      "Weigert's iron haematoxylin vs Harris haematoxylin."
     ]
   },
   "examFocus": {
@@ -51,6 +136,13 @@
     ],
     "mustRemember": [
       "Collagen red (VG) or blue/green (MT)."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Van Gieson",
+        "termB": "Masson's trichrome",
+        "distinction": "Van Gieson stains collagen red; Masson's trichrome stains it blue or green."
+      }
     ]
   },
   "sources": [

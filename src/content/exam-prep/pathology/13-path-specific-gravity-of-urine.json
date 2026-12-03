@@ -31,18 +31,85 @@
         "Temperature correction as per the instrument.",
         "Subtract about 0.003 per g/dL protein and 0.004 per g/dL glucose."
       ]
+    },
+    {
+      "id": "principle-and-methods",
+      "heading": "Principle and Methods",
+      "bullets": [
+        "Specific gravity (SG) is the ratio of the weight of urine to the weight of an equal volume of distilled water; it reflects the number and weight of solute particles.",
+        "Urinometer: a weighted float is read at the lowest point of the meniscus in a cylinder of about 25–30 mL of urine at the calibration temperature (usually 15 °C or 20 °C); correct for temperature (add 0.001 for each 3 °C above calibration), protein (subtract 0.003 per g/dL) and glucose (subtract 0.004 per g/dL).",
+        "Refractometer: a drop of urine is placed on the prism; the refractive index is converted to SG; requires only a few drops.",
+        "Reagent strip: measures ionic concentration through pKa change of a polyelectrolyte; unreliable with protein and glucose."
+      ]
+    },
+    {
+      "id": "interpretation",
+      "heading": "Interpretation",
+      "table": {
+        "columnHeaders": [
+          "SG",
+          "Causes"
+        ],
+        "rows": [
+          [
+            "Normal range",
+            "1.003–1.030 (typical first morning 1.020–1.030)",
+            "Varies with fluid intake"
+          ],
+          [
+            "High (hypersthenuria)",
+            "Above 1.030",
+            "Dehydration, diabetes mellitus (glucose), proteinuria, contrast agents, SIADH"
+          ],
+          [
+            "Low (hyposthenuria)",
+            "Below 1.010",
+            "Diabetes insipidus, high fluid intake, chronic kidney disease, hypercalcaemia"
+          ],
+          [
+            "Isosthenuria",
+            "Fixed at about 1.010",
+            "Advanced renal failure (loss of concentrating ability)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "practical-points",
+      "heading": "Practical Points",
+      "bullets": [
+        "Make sure there is enough urine so that the urinometer floats freely and does not touch the sides.",
+        "Remove air bubbles and foam before reading.",
+        "Allow urine to reach room temperature.",
+        "Osmolality is a more accurate measure of urine concentration than SG."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Fixed SG of 1.010 = same as glomerular filtrate.",
+        "The concentration test (water deprivation) measures the ability to produce SG of 1.025 or more.",
+        "Each 1 g/dL of glucose raises SG by about 0.004; protein by about 0.003."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Urine specific gravity expresses the concentration of solutes in urine compared with water.",
     "keyFacts": [
       "Urinometer needs enough urine to float freely.",
-      "Glucose and protein raise specific gravity."
+      "Glucose and protein raise specific gravity.",
+      "Normal urine SG: 1.003–1.030.",
+      "Isosthenuria: fixed SG of about 1.010."
     ],
     "keyTerms": [
       "Urinometer",
       "Isosthenuria",
       "Refractometer"
+    ],
+    "commonConfusion": [
+      "Specific gravity vs osmolality.",
+      "Hypersthenuria vs hyposthenuria."
     ]
   },
   "examFocus": {
@@ -54,6 +121,13 @@
     ],
     "mustRemember": [
       "Float, read, correct."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Diabetes mellitus",
+        "termB": "Diabetes insipidus",
+        "distinction": "Diabetes mellitus gives high SG (glucose) and diabetes insipidus gives low SG (dilute urine)."
+      }
     ]
   },
   "sources": [

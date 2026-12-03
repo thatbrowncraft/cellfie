@@ -30,19 +30,103 @@
         "Red cells pink; nuclei purple; eosinophil granules orange-red; basophil granules blue-black.",
         "Used for differential counts and malaria parasite detection."
       ]
+    },
+    {
+      "id": "composition-and-preparation",
+      "heading": "Composition and Preparation",
+      "body": "Leishman's stain is a Romanowsky stain made from methylene blue (a basic dye) and eosin (an acidic dye) dissolved in methanol. Methylene blue is oxidised ('polychromed') to form azures, and the combination of azure and eosin gives the Romanowsky effect: purple colour to the nucleus and chromatin. Leishman's powder (0.15 g) is dissolved in 100 mL of pure acetone-free methanol and matured for at least a few days. Methanol fixes the film, so a separate fixative is not needed."
+    },
+    {
+      "id": "staining-procedure",
+      "heading": "Staining Procedure",
+      "bullets": [
+        "Place an air-dried thin film on a staining rack.",
+        "Cover with undiluted Leishman's stain for 1–2 minutes (fixation).",
+        "Add double the volume of buffered distilled water (pH 6.8) and mix by blowing gently; stain for 10–15 minutes (a metallic scum may form).",
+        "Wash with buffered water until the film appears pinkish; drain and air-dry.",
+        "Examine under the oil immersion lens."
+      ]
+    },
+    {
+      "id": "expected-staining-reactions",
+      "heading": "Expected Staining Reactions",
+      "table": {
+        "columnHeaders": [
+          "Colour"
+        ],
+        "rows": [
+          [
+            "Red cells",
+            "Pink or pinkish-orange"
+          ],
+          [
+            "Nucleus of white cells",
+            "Purple"
+          ],
+          [
+            "Neutrophil granules",
+            "Fine pink-lilac"
+          ],
+          [
+            "Eosinophil granules",
+            "Bright orange-red"
+          ],
+          [
+            "Basophil granules",
+            "Dark blue-purple"
+          ],
+          [
+            "Lymphocyte cytoplasm",
+            "Sky blue"
+          ],
+          [
+            "Platelets",
+            "Purple granules"
+          ],
+          [
+            "Malaria parasite",
+            "Blue cytoplasm with red chromatin dot"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "problems-and-corrections",
+      "heading": "Problems and Corrections",
+      "bullets": [
+        "Too blue film: stain too long, buffer too alkaline, thick film.",
+        "Too pink film: buffer too acidic, insufficient staining, over-washing.",
+        "Precipitate: unfiltered stain or drying during staining.",
+        "Always use buffered water at pH 6.8; unbuffered water gives poor results."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Other Romanowsky stains: Giemsa, Wright, Field, Jenner and May–Grünwald.",
+        "Leishman = single-step stain with buffer; Giemsa needs separate methanol fixation before staining.",
+        "Leishman stain is used for peripheral blood films, bone marrow, malaria and Leishmania parasites."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Leishman's stain is a Romanowsky-type stain that differentiates blood cells and parasites.",
     "keyFacts": [
       "Buffer pH 6.8 is critical.",
-      "Methanol in the stain fixes the cells."
+      "Methanol in the stain fixes the cells.",
+      "Buffer pH for Romanowsky stains is 6.8.",
+      "Methanol in Leishman stain fixes the film."
     ],
     "keyTerms": [
       "Romanowsky stain",
       "Buffer",
       "Eosinophil",
       "Differential count"
+    ],
+    "commonConfusion": [
+      "Leishman (methanolic) vs Giemsa (aqueous) staining.",
+      "Basic (blue) vs acidic (pink) dye affinity."
     ]
   },
   "examFocus": {
@@ -54,6 +138,13 @@
     ],
     "mustRemember": [
       "Stain, dilute with buffer, wash, dry."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Leishman's stain",
+        "termB": "Giemsa stain",
+        "distinction": "Leishman's stain combines fixing and staining in methanol; Giemsa requires a separate fixation step and is diluted in buffer."
+      }
     ]
   },
   "sources": [

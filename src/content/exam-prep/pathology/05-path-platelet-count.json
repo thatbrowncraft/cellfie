@@ -22,18 +22,89 @@
         "About 1.5–4.5 lakh per microlitre.",
         "Count below 1.5 lakh is thrombocytopenia."
       ]
+    },
+    {
+      "id": "direct-method-using-rees-ecker-fluid",
+      "heading": "Direct Method Using Rees–Ecker Fluid",
+      "bullets": [
+        "Rees–Ecker diluting fluid contains brilliant cresyl blue (stains platelets), trisodium citrate (anticoagulant) and formalin (preservative).",
+        "Blood is diluted 1 in 200 (20 microlitres in 4 mL), mixed for 5 minutes and charged into a Neubauer chamber.",
+        "Allow platelets to settle for 15 minutes in a moist chamber; count in the central square (5 of the 25 small squares in the central large square; 80 small squares total are used in some methods).",
+        "Platelets appear as small bluish granules, 2–4 micrometres.",
+        "Platelet count per microlitre = platelets counted × dilution factor × depth factor ÷ area counted."
+      ]
+    },
+    {
+      "id": "indirect-methods-and-automated-counters",
+      "heading": "Indirect Methods and Automated Counters",
+      "bullets": [
+        "Fonio's method: platelets and red cells are counted in a stained film and platelets expressed per 1000 red cells; platelet count = (platelets per RBC) × RBC count.",
+        "Phase-contrast microscopy allows an unstained direct count.",
+        "Automated counters use electrical impedance or optical methods; the mean platelet volume (MPV) and platelet distribution width are also reported."
+      ]
+    },
+    {
+      "id": "interpretation",
+      "heading": "Interpretation",
+      "table": {
+        "columnHeaders": [
+          "Count / cause"
+        ],
+        "rows": [
+          [
+            "Normal",
+            "1.5–4.5 lakh per microlitre (150–450 × 10^9/L)"
+          ],
+          [
+            "Thrombocytopenia",
+            "Below 1.5 lakh: immune thrombocytopenia, dengue, aplastic anaemia, leukaemia, drugs, hypersplenism, DIC"
+          ],
+          [
+            "Bleeding risk",
+            "Spontaneous bleeding usually below 20,000 per microlitre"
+          ],
+          [
+            "Thrombocytosis",
+            "Above 4.5 lakh: reactive (iron deficiency, infection, post-splenectomy), essential thrombocythaemia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sources-of-error",
+      "heading": "Sources of Error",
+      "bullets": [
+        "EDTA-induced platelet clumping gives falsely low automated counts; repeat in citrate and check the film.",
+        "Giant platelets may be missed or counted as red cells.",
+        "Poor mixing or clotted samples.",
+        "Contaminated diluting fluid with dirt or crystals can be mistaken for platelets."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Rees–Ecker = direct count; Fonio = indirect count.",
+        "Always check the peripheral smear for clumps when a low platelet count is unexpected."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "A platelet count measures the number of platelets per unit volume of blood.",
     "keyFacts": [
       "Rees–Ecker fluid stains and preserves platelets.",
-      "EDTA clumping can falsely lower counts."
+      "EDTA clumping can falsely lower counts.",
+      "Rees–Ecker fluid contains brilliant cresyl blue, sodium citrate and formalin.",
+      "Spontaneous bleeding risk rises below 20,000/µL."
     ],
     "keyTerms": [
       "Rees–Ecker fluid",
       "Fonio's method",
       "Thrombocytopenia"
+    ],
+    "commonConfusion": [
+      "Pseudothrombocytopenia (clumping) vs true thrombocytopenia.",
+      "Direct vs indirect platelet count."
     ]
   },
   "examFocus": {
@@ -45,6 +116,13 @@
     ],
     "mustRemember": [
       "Dilute, count, report per µL."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Rees–Ecker method",
+        "termB": "Fonio's method",
+        "distinction": "Rees–Ecker is a direct count with a chamber; Fonio's is an indirect count from a stained film."
+      }
     ]
   },
   "sources": [

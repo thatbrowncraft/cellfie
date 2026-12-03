@@ -21,18 +21,65 @@
         "Prepare a clean glass plate or frame of a suitable size.",
         "Secure the specimen to the plate with thread or clips before placing in the jar."
       ]
+    },
+    {
+      "id": "cutting-the-specimen-for-mounting",
+      "heading": "Cutting the Specimen for Mounting",
+      "bullets": [
+        "Fix the specimen in 10% formalin for 2–3 days (or more for large organs) before cutting; fix hollow organs by filling them with formalin.",
+        "Cut into slices of about 0.5–1 cm using a long, sharp knife in a single stroke to give smooth cut surfaces.",
+        "Choose the plane that shows the lesion and the relationship with normal tissue (for example a sagittal or horizontal cut of the brain, a cut through the centre of a tumour).",
+        "Wash gently under running water to remove blood and fluid before restoring colour.",
+        "Photograph the specimen before cutting if needed."
+      ]
+    },
+    {
+      "id": "preparing-the-glass-frame-or-plate",
+      "heading": "Preparing the Glass Frame or Plate",
+      "bullets": [
+        "Select a clean glass plate or acrylic frame slightly shorter than the internal width of the jar.",
+        "Fix the specimen on the plate using fine nylon thread through drilled holes, strips of glass or special adhesives.",
+        "Place the plate so that the lesion is facing the front of the jar.",
+        "Do not use metal fixings that corrode in fluid.",
+        "Test fit before adding fluid and ensure the specimen is fully immersed."
+      ]
+    },
+    {
+      "id": "rules-and-tips",
+      "heading": "Rules and Tips",
+      "bullets": [
+        "Use enough preservative fluid (about three times the volume of the specimen).",
+        "Avoid contact of the specimen with the walls and lid of the jar.",
+        "Pathologists may mark the area of interest with a small label.",
+        "Labels should include the specimen number, name of lesion and brief description."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Fixation always comes before cutting for display.",
+        "A good display specimen shows the lesion clearly and has a smooth cut surface.",
+        "Formalin fixation alone loses the colour; colour restoration can be done by Kaiserling's method."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Cutting and frame-making prepares gross specimens for display in the pathology museum.",
     "keyFacts": [
       "Cut after fixation, not before.",
-      "Smooth cut surfaces show lesions better."
+      "Smooth cut surfaces show lesions better.",
+      "Cut slices of about 0.5–1 cm.",
+      "Use non-corrodible materials for the frame."
     ],
     "keyTerms": [
       "Gross specimen",
       "Glass plate",
       "Slicing"
+    ],
+    "commonConfusion": [
+      "Cutting before vs after fixation.",
+      "Museum specimen vs histology specimen."
     ]
   },
   "examFocus": {
@@ -44,6 +91,13 @@
     ],
     "mustRemember": [
       "Slice, secure, frame."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Glass plate",
+        "termB": "Glass jar",
+        "distinction": "The plate supports the specimen inside the jar; the jar holds the fluid and plate."
+      }
     ]
   },
   "sources": [

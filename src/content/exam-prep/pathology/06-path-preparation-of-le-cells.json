@@ -28,18 +28,75 @@
       "bullets": [
         "Seen in systemic lupus erythematosus; now largely replaced by ANA testing."
       ]
+    },
+    {
+      "id": "mechanism-of-le-cell-formation",
+      "heading": "Mechanism of LE Cell Formation",
+      "body": "In systemic lupus erythematosus (SLE) patients have antinuclear antibodies, particularly against deoxyribonucleoprotein (histone–DNA complex). When damaged white cells are exposed to the patient's serum, antibodies bind to the nuclear material, which swells and becomes a homogeneous mass called the LE body (haematoxylin body). Phagocytes (usually neutrophils) engulf this mass, pushing their own nucleus to the periphery. The resulting cell is the LE cell. A 'tart cell' is a phagocyte that has engulfed an intact nucleus and is not specific."
+    },
+    {
+      "id": "methods-of-preparation",
+      "heading": "Methods of Preparation",
+      "bullets": [
+        "Clot method (Zimmer, Hargraves): allow blood to clot in a tube and incubate at 37 °C for 1–2 hours; the clot is squeezed through a sieve to rupture cells, then incubated again.",
+        "Rotary or bead method: heparinised blood is rotated with glass beads to rupture cells and incubated.",
+        "Buffy coat method: centrifuge the mixture and make smears from the buffy coat.",
+        "Stain with Leishman or Giemsa and examine under oil immersion; at least 2 typical LE cells must be found in 2–3 films for a positive test."
+      ]
+    },
+    {
+      "id": "diagnostic-value",
+      "heading": "Diagnostic Value",
+      "table": {
+        "columnHeaders": [
+          "Comment"
+        ],
+        "rows": [
+          [
+            "LE cell positive",
+            "Seen in about 70% of SLE patients but also in some drug-induced lupus and other autoimmune diseases"
+          ],
+          [
+            "Antinuclear antibody (ANA)",
+            "More sensitive; screening test of choice"
+          ],
+          [
+            "Anti-dsDNA and anti-Smith",
+            "Highly specific for SLE"
+          ],
+          [
+            "Complement C3 and C4",
+            "Low in active disease"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "LE cell = neutrophil with a large homogeneous round purple-pink inclusion pushing the nucleus aside.",
+        "Drugs causing lupus: hydralazine, procainamide, isoniazid.",
+        "LE cell test has been replaced by ANA and specific antibody tests."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "The LE cell test demonstrates a phenomenon produced by antinuclear antibodies in lupus.",
     "keyFacts": [
       "LE cells are seen in SLE.",
-      "ANA and anti-dsDNA tests are preferred today."
+      "ANA and anti-dsDNA tests are preferred today.",
+      "Anti-dsDNA and anti-Smith are specific for SLE.",
+      "LE body is also called a haematoxylin body."
     ],
     "keyTerms": [
       "LE cell",
       "SLE",
       "Antinuclear antibody"
+    ],
+    "commonConfusion": [
+      "LE cell vs tart cell.",
+      "SLE (autoimmune) vs drug-induced lupus."
     ]
   },
   "examFocus": {
@@ -51,6 +108,13 @@
     ],
     "mustRemember": [
       "Clot, incubate, crush, smear, stain."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "LE cell",
+        "termB": "Tart cell",
+        "distinction": "An LE cell engulfs a homogeneous (denatured) nuclear mass; a tart cell engulfs an intact nucleus with visible chromatin."
+      }
     ]
   },
   "sources": [

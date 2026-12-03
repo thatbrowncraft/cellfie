@@ -28,18 +28,79 @@
         "Sickle-shaped cells indicate sickle cell trait or disease.",
         "Confirm with haemoglobin electrophoresis."
       ]
+    },
+    {
+      "id": "principle-and-procedure",
+      "heading": "Principle and Procedure",
+      "body": "In sickle cell disease (HbSS) and trait (HbAS), haemoglobin S polymerises when deoxygenated and distorts the red cell into a sickle shape. Sodium metabisulphite (2%) is a reducing agent that removes oxygen from the blood. A drop of blood is mixed with a drop of freshly prepared 2% sodium metabisulphite on a slide, covered with a coverslip and sealed at the edges with petroleum jelly or wax to exclude air. The slide is examined under the microscope after 15 minutes, 1 hour and up to 24 hours for sickle-shaped cells.\n\nThe solubility test (dithionite tube test) is another screening test: haemoglobin S is insoluble in a reduced phosphate buffer and gives a turbid solution, while normal haemoglobin gives a clear red solution."
+    },
+    {
+      "id": "interpretation-2",
+      "heading": "Interpretation",
+      "table": {
+        "columnHeaders": [
+          "Result"
+        ],
+        "rows": [
+          [
+            "Sickle cell disease (HbSS)",
+            "Many sickle cells within 15 minutes; severe anaemia"
+          ],
+          [
+            "Sickle cell trait (HbAS)",
+            "Sickling develops slowly (after hours); person is usually asymptomatic"
+          ],
+          [
+            "Normal",
+            "No sickling even after 24 hours"
+          ],
+          [
+            "False negative",
+            "Old reagent, high HbF in infants (below 6 months), severe anaemia, improper sealing"
+          ],
+          [
+            "False positive",
+            "Other conditions with abnormal haemoglobin (rare) or not enough sealing"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "confirmation-and-further-tests",
+      "heading": "Confirmation and Further Tests",
+      "bullets": [
+        "Haemoglobin electrophoresis (alkaline cellulose acetate) at pH 8.6 or HPLC separates HbS, HbA, HbF and HbC and gives quantification.",
+        "Peripheral smear shows sickle cells, target cells and Howell–Jolly bodies (hyposplenism).",
+        "Genetic testing and prenatal diagnosis are used for family counselling.",
+        "Hydroxyurea increases HbF and reduces crises."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Sickle cell: point mutation, glutamic acid replaced by valine at position 6 of the beta chain.",
+        "Sickling test needs a fresh reducing agent (sodium metabisulphite deteriorates on storage).",
+        "Sickle trait confers protection against falciparum malaria."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "The sickling test induces sickling of HbS-containing red cells using a reducing agent.",
     "keyFacts": [
       "Sodium metabisulphite is the reducing agent.",
-      "Both trait and disease give a positive test."
+      "Both trait and disease give a positive test.",
+      "Valine replaces glutamic acid at position 6 of the beta chain.",
+      "Sodium metabisulphite is a reducing agent."
     ],
     "keyTerms": [
       "Sickling",
       "Sodium metabisulphite",
       "Haemoglobin S"
+    ],
+    "commonConfusion": [
+      "Sickle cell trait vs disease.",
+      "Screening test (sickling) vs confirmatory test (electrophoresis)."
     ]
   },
   "examFocus": {
@@ -51,6 +112,13 @@
     ],
     "mustRemember": [
       "Reduce oxygen, seal, observe, confirm."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Sickling test",
+        "termB": "Haemoglobin electrophoresis",
+        "distinction": "The sickling test screens for HbS; electrophoresis confirms and distinguishes trait from disease."
+      }
     ]
   },
   "sources": [

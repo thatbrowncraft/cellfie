@@ -22,18 +22,81 @@
         "Viscera for chemical analysis are preserved according to forensic rules, not in formalin.",
         "Keep cool and document chain of custody."
       ]
+    },
+    {
+      "id": "histology-samples-2",
+      "heading": "Histology Samples",
+      "bullets": [
+        "Take samples of each major organ and any lesion with margins to normal tissue; slices should be no more than 3–5 mm thick and about 2 × 2 cm in surface area.",
+        "Fix in 10% neutral buffered formalin using 10–20 times the volume of tissue; the brain needs fixation for 1–2 weeks (suspended by the basilar artery) before cutting.",
+        "Place in labelled containers; label with the autopsy number, organ and date.",
+        "Process routinely (dehydration, clearing, paraffin embedding) for sections and stains.",
+        "Retain wet tissue and blocks as per the legal retention period."
+      ]
+    },
+    {
+      "id": "medico-legal-and-toxicology-specimens",
+      "heading": "Medico-Legal and Toxicology Specimens",
+      "table": {
+        "columnHeaders": [
+          "Preservative"
+        ],
+        "rows": [
+          [
+            "Stomach and contents, intestine, liver, kidney, spleen (viscera) in suspected poisoning",
+            "Saturated sodium chloride solution (not formalin) in separate bottles; rectified spirit for viscera when alcohol or certain poisons are not suspected"
+          ],
+          [
+            "Blood for alcohol analysis",
+            "Sodium fluoride and potassium oxalate"
+          ],
+          [
+            "Urine",
+            "No preservative or fluoride"
+          ],
+          [
+            "Preserve control preservative",
+            "Send a sample of the preservative as a control"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "procedure-and-documentation",
+      "heading": "Procedure and Documentation",
+      "bullets": [
+        "Maintain the chain of custody: seal, label and sign each container.",
+        "Record the details in the autopsy report and the property register.",
+        "Photographs and sketches complement written notes.",
+        "Handle bodies and tissues with universal precautions."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Never use formalin for toxicology viscera because it interferes with chemical analysis.",
+        "Tissue autolysis starts soon after death; refrigeration at 4 °C slows it.",
+        "Ten volumes of fixative to one of tissue is the standard rule."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Autopsy tissue preservation ensures that samples remain suitable for later microscopic and chemical examination.",
     "keyFacts": [
       "Autolysis begins soon after death, so fix promptly.",
-      "Labelling and chain of custody are essential for legal cases."
+      "Labelling and chain of custody are essential for legal cases.",
+      "Viscera for chemical analysis are preserved in saturated salt solution.",
+      "Standard fixative volume is 10–20 times tissue volume."
     ],
     "keyTerms": [
       "Autolysis",
       "Formalin",
       "Chain of custody"
+    ],
+    "commonConfusion": [
+      "Histopathology tissue (formalin) vs viscera for toxicology (saturated salt).",
+      "Autolysis vs putrefaction."
     ]
   },
   "examFocus": {
@@ -45,6 +108,13 @@
     ],
     "mustRemember": [
       "Cut thin, fix well, label, document."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Autolysis",
+        "termB": "Putrefaction",
+        "distinction": "Autolysis is self-digestion by tissue enzymes; putrefaction is breakdown by bacteria."
+      }
     ]
   },
   "sources": [

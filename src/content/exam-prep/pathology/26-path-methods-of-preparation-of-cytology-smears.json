@@ -23,19 +23,106 @@
         "Select blood-stained or purulent flecks in sputum.",
         "Make thin, even films."
       ]
+    },
+    {
+      "id": "smear-techniques",
+      "heading": "Smear Techniques",
+      "table": {
+        "columnHeaders": [
+          "How done",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "Direct smear",
+            "Material spread gently on a slide with another slide or the collecting device",
+            "Cervical scrapes, nipple discharge, FNAC from soft tissue"
+          ],
+          [
+            "Pull-apart (two-slide) method",
+            "Drop of material between two slides, pulled apart",
+            "Viscous aspirates, FNAC"
+          ],
+          [
+            "Squash smear",
+            "Material crushed between two slides",
+            "Small tissue fragments, brain biopsies"
+          ],
+          [
+            "Streak or smear from sediment",
+            "Centrifuged fluid sediment spread thinly",
+            "Urine, effusions, CSF, sputum"
+          ],
+          [
+            "Cytocentrifugation (cytospin)",
+            "Cells are spun onto a small area of a slide",
+            "Low cellularity fluids such as CSF"
+          ],
+          [
+            "Membrane filter",
+            "Fluid passes through a filter that traps cells",
+            "Dilute fluids, bronchial washings"
+          ],
+          [
+            "Cell block",
+            "Cell pellet is clotted and processed as tissue",
+            "Effusions; allows immunohistochemistry"
+          ],
+          [
+            "Liquid-based cytology",
+            "Sample is collected in preservative fluid and a thin layer is prepared",
+            "Cervical samples (ThinPrep, SurePath)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparing-fluids",
+      "heading": "Preparing Fluids",
+      "bullets": [
+        "Add equal volume of 50% alcohol for fixation if the specimen will be delayed.",
+        "Centrifuge at about 1500 rpm for 5–10 minutes and discard the supernatant.",
+        "Make smears from the sediment and fix immediately.",
+        "Blood-stained fluids can be treated with lysing agents to remove red cells."
+      ]
+    },
+    {
+      "id": "preparation-of-the-sampled-area-sites",
+      "heading": "Preparation of the Sampled Area (Sites)",
+      "bullets": [
+        "Cervix: remove excess mucus gently; do not use antiseptic or lubricant before sampling.",
+        "Skin or lump for FNAC: clean the surface with alcohol and fix the lump with fingers.",
+        "Sputum: ask the patient to rinse the mouth with water before coughing.",
+        "Document site, laterality and clinical details."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Thin even smears allow cell details to be seen; thick smears obscure cells.",
+        "Cytospin concentrates the cells and gives a defined area for staining.",
+        "Cell blocks provide material for special stains and immunohistochemistry."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Cytology slide preparation spreads sample cells in a thin, even layer for staining and examination.",
     "keyFacts": [
       "Cytospin concentrates cells onto the slide.",
-      "Liquid-based cytology reduces obscuring material."
+      "Liquid-based cytology reduces obscuring material.",
+      "Cytospin deposits cells onto a slide by centrifugation.",
+      "Liquid-based cytology reduces obscuring blood and mucus."
     ],
     "keyTerms": [
       "Direct smear",
       "Cytospin",
       "Cell block",
       "Liquid-based cytology"
+    ],
+    "commonConfusion": [
+      "Smear vs cell block.",
+      "Conventional vs liquid-based cytology."
     ]
   },
   "examFocus": {
@@ -47,6 +134,13 @@
     ],
     "mustRemember": [
       "Sample, spread thin, fix, stain."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Smear",
+        "termB": "Cell block",
+        "distinction": "A smear spreads cells on a slide; a cell block clots the cell pellet and processes it like tissue."
+      }
     ]
   },
   "sources": [

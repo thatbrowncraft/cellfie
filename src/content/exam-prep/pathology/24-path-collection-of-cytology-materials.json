@@ -23,19 +23,93 @@
         "Spread thinly and fix immediately for wet-fixed smears (to avoid drying artefact).",
         "Air-dry smears intended for Romanowsky stains."
       ]
+    },
+    {
+      "id": "types-of-cytology-specimens-and-collecti",
+      "heading": "Types of Cytology Specimens and Collection",
+      "table": {
+        "columnHeaders": [
+          "Method of collection"
+        ],
+        "rows": [
+          [
+            "Cervical (Pap) smear",
+            "Ayre's wooden spatula or cytobrush from the squamocolumnar junction; rotate 360 degrees; spread on a slide immediately and fix"
+          ],
+          [
+            "Sputum",
+            "Early morning deep cough specimen; select bloody or purulent flecks; or three consecutive mornings"
+          ],
+          [
+            "Urine",
+            "Fresh midstream, 50–100 mL; centrifuge and prepare smear"
+          ],
+          [
+            "Body fluids (pleural, peritoneal, CSF, pericardial)",
+            "Collect in a clean container with anticoagulant (heparin); centrifuge and smear the sediment"
+          ],
+          [
+            "Fine needle aspiration (FNAC)",
+            "22–25 gauge needle with 10 mL syringe; multiple passes; smear on slides"
+          ],
+          [
+            "Brushings and washings",
+            "Endoscopic bronchial, oesophageal, gastric, colonic samples"
+          ],
+          [
+            "Nipple discharge and imprints",
+            "Direct smears"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fixation-choices",
+      "heading": "Fixation Choices",
+      "bullets": [
+        "Wet fixation: immediately drop the smear into 95% ethyl alcohol (or coat with a spray fixative) for at least 15–20 minutes; used for the Pap stain.",
+        "Air drying: smears are dried quickly and stained with Romanowsky stains (Leishman, Giemsa, MGG); used for FNAC and fluids.",
+        "Carnoy's fixative and 50% alcohol for urine and watery samples where cells do not stick well."
+      ]
+    },
+    {
+      "id": "rules-for-good-collection",
+      "heading": "Rules for Good Collection",
+      "bullets": [
+        "Label the slide in pencil with the patient name or number on the frosted end before collecting.",
+        "Do not use lubricant jelly for cervical examination (use warm water).",
+        "Spread thinly and quickly to avoid drying artefact or cell clumping.",
+        "Transport fluids immediately or refrigerate (4 °C).",
+        "Provide clinical information on the request form."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Exfoliative cytology studies shed cells; FNAC aspirates cells from solid lesions.",
+        "Wet fixation preserves nuclear details; air drying enlarges cells and is best for Romanowsky stains.",
+        "A negative Pap result is not absolute; repeat screening at intervals."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Cytology collection obtains cells from body surfaces, fluids or lesions for microscopic study.",
     "keyFacts": [
       "FNAC uses a fine needle of about 22–25 gauge.",
-      "Immediate fixation preserves nuclear detail."
+      "Immediate fixation preserves nuclear detail.",
+      "FNAC uses a 22–25 gauge needle.",
+      "Slides are labelled in pencil."
     ],
     "keyTerms": [
       "Exfoliative cytology",
       "FNAC",
       "Wet fixation",
       "Air drying"
+    ],
+    "commonConfusion": [
+      "Exfoliative cytology vs aspiration cytology.",
+      "Wet-fixed vs air-dried smears."
     ]
   },
   "examFocus": {
@@ -47,6 +121,13 @@
     ],
     "mustRemember": [
       "Collect, spread thin, fix right away."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Wet fixation",
+        "termB": "Air drying",
+        "distinction": "Wet fixation preserves detail for Pap stain; air drying is used for Romanowsky stains."
+      }
     ]
   },
   "sources": [

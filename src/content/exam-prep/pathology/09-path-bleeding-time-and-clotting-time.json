@@ -30,18 +30,106 @@
       "bullets": [
         "Normal ranges are method-dependent; use the laboratory's reference values."
       ]
+    },
+    {
+      "id": "bleeding-time-methods",
+      "heading": "Bleeding Time Methods",
+      "table": {
+        "columnHeaders": [
+          "Method",
+          "Approximate normal"
+        ],
+        "rows": [
+          [
+            "Duke's",
+            "Prick the ear lobe 3–4 mm deep; blot blood every 30 seconds without touching the wound",
+            "1–5 minutes"
+          ],
+          [
+            "Ivy's",
+            "BP cuff at 40 mmHg on the arm; standard incision on the forearm",
+            "2–7 minutes (up to about 9)"
+          ],
+          [
+            "Template",
+            "Standardised incision with a template device",
+            "2.5–9.5 minutes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clotting-time-methods",
+      "heading": "Clotting Time Methods",
+      "table": {
+        "columnHeaders": [
+          "Method",
+          "Approximate normal"
+        ],
+        "rows": [
+          [
+            "Lee–White (venous)",
+            "Blood in glass tubes at 37 °C, tilted every 30 seconds",
+            "5–11 minutes"
+          ],
+          [
+            "Capillary tube (Wright's)",
+            "Break the tube every 30 seconds to see fibrin strands",
+            "3–8 minutes"
+          ],
+          [
+            "Activated clotting time (ACT)",
+            "Used during heparin therapy",
+            "100–140 seconds"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "interpretation-and-related-tests",
+      "heading": "Interpretation and Related Tests",
+      "bullets": [
+        "Prolonged bleeding time with normal clotting time: platelet disorders, von Willebrand disease, aspirin, vascular defects.",
+        "Prolonged clotting time: haemophilia, heparin therapy, severe liver disease, vitamin K deficiency.",
+        "More specific tests: platelet count, PT, aPTT, thrombin time, fibrinogen and factor assays.",
+        "BT and CT are not sensitive screening tests; PT and aPTT are preferred for coagulation."
+      ]
+    },
+    {
+      "id": "precautions",
+      "heading": "Precautions",
+      "bullets": [
+        "BT: do not squeeze the site; use a standard puncture depth; avoid scars and hair; do not test in patients with known bleeding disorders without precautions.",
+        "CT: use clean dry glassware at constant temperature; avoid contamination with tissue fluid or bubbles.",
+        "Report values with the method used because normal ranges differ."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "BT = platelet plug; CT = coagulation cascade.",
+        "In haemophilia, bleeding time is normal but clotting time (and aPTT) is prolonged.",
+        "In thrombocytopenia, bleeding time is prolonged with normal clotting time."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "BT measures platelet-dependent haemostasis; CT measures the overall time for blood to clot.",
     "keyFacts": [
       "BT is normal in haemophilia; CT may be prolonged.",
-      "Do not touch the wound while blotting in Duke's method."
+      "Do not touch the wound while blotting in Duke's method.",
+      "Duke's method uses the ear lobe.",
+      "Ivy's method uses a BP cuff at 40 mmHg."
     ],
     "keyTerms": [
       "Duke's method",
       "Ivy's method",
       "Lee–White method"
+    ],
+    "commonConfusion": [
+      "Bleeding time (platelets) vs clotting time (factors).",
+      "Duke's vs Ivy's method."
     ]
   },
   "examFocus": {
@@ -53,6 +141,13 @@
     ],
     "mustRemember": [
       "BT platelets; CT clotting factors."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Bleeding time",
+        "termB": "Clotting time",
+        "distinction": "Bleeding time tests platelet plug formation; clotting time tests fibrin clot formation by clotting factors."
+      }
     ]
   },
   "sources": [

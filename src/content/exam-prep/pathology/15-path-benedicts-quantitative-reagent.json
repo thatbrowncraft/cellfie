@@ -28,18 +28,93 @@
         "25 mL of reagent is reduced by 50 mg of glucose.",
         "Glucose (g/dL) = 5 ÷ titre volume (mL) for undiluted urine; multiply by the dilution factor."
       ]
+    },
+    {
+      "id": "composition-of-the-reagent",
+      "heading": "Composition of the Reagent",
+      "table": {
+        "columnHeaders": [
+          "Role"
+        ],
+        "rows": [
+          [
+            "Copper sulphate",
+            "Source of Cu2+ that is reduced by glucose"
+          ],
+          [
+            "Sodium carbonate",
+            "Provides the alkaline medium"
+          ],
+          [
+            "Sodium citrate",
+            "Keeps cupric ions in solution"
+          ],
+          [
+            "Potassium thiocyanate",
+            "Converts cuprous ions to white cuprous thiocyanate, which makes the end point (disappearance of blue colour) sharp"
+          ],
+          [
+            "Potassium ferrocyanide",
+            "Prevents the formation of red cuprous oxide so the end point is white"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "procedure-step-by-step",
+      "heading": "Procedure Step by Step",
+      "bullets": [
+        "Dilute the urine 1 in 10 if sugar is high (test first with a qualitative method).",
+        "Measure 25 mL of Benedict's quantitative reagent into a flask; add 10–20 g of anhydrous sodium carbonate and a few pieces of porcelain.",
+        "Heat to boiling and run in the diluted urine from a burette slowly with continuous boiling.",
+        "The end point is the disappearance of the blue colour, leaving a chalky white precipitate.",
+        "Record the volume of urine used (V mL) and calculate."
+      ]
+    },
+    {
+      "id": "calculation-2",
+      "heading": "Calculation",
+      "bullets": [
+        "25 mL of the reagent is reduced by exactly 50 mg of glucose.",
+        "Urine volume V contains 50 mg of glucose; glucose in 100 mL = (50 ÷ V) × 100 mg = 5000 ÷ V mg/100 mL = 5 ÷ V g/100 mL (undiluted).",
+        "If urine was diluted 1 in 10, multiply by 10.",
+        "Example: if 10 mL of 1 in 10 diluted urine gave the end point, glucose = (5 ÷ 10) × 10 = 5 g/100 mL."
+      ]
+    },
+    {
+      "id": "limitations",
+      "heading": "Limitations",
+      "bullets": [
+        "It measures all reducing substances (galactose, lactose, fructose, vitamin C, salicylates, homogentisic acid), not only glucose.",
+        "The end point is difficult to see in coloured urine.",
+        "Enzymatic glucose oxidase methods are more specific and have replaced the older methods."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Quantitative reagent has thiocyanate, so the end point is white; qualitative reagent has no thiocyanate and gives coloured precipitate.",
+        "Titrate while the mixture is boiling; do not stop heating."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Benedict's quantitative method measures reducing sugar in urine by titration.",
     "keyFacts": [
       "Thiocyanate gives a white precipitate instead of red cuprous oxide.",
-      "Dilute very sugary urine first."
+      "Dilute very sugary urine first.",
+      "25 mL reagent equals 50 mg glucose.",
+      "Thiocyanate gives a white end point."
     ],
     "keyTerms": [
       "Cuprous thiocyanate",
       "Titration",
       "Reducing sugar"
+    ],
+    "commonConfusion": [
+      "Benedict's qualitative vs quantitative reagent.",
+      "Reducing substances vs glucose-specific test."
     ]
   },
   "examFocus": {
@@ -51,6 +126,13 @@
     ],
     "mustRemember": [
       "Boil, titrate, white precipitate, calculate."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Qualitative reagent",
+        "termB": "Quantitative reagent",
+        "distinction": "The quantitative reagent contains thiocyanate and ferrocyanide to give a clear white end point; the qualitative one gives colour changes from green to red."
+      }
     ]
   },
   "sources": [

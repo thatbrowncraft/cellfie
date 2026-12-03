@@ -21,19 +21,97 @@
         "Refractive index close to glass (about 1.52).",
         "Colourless, non-fading and non-reacting with the stain."
       ]
+    },
+    {
+      "id": "types-of-mounting-media",
+      "heading": "Types of Mounting Media",
+      "table": {
+        "columnHeaders": [
+          "Examples",
+          "Use"
+        ],
+        "rows": [
+          [
+            "Resinous (natural)",
+            "Canada balsam",
+            "Traditional; turns yellowish and acidic over time (fades haematoxylin)"
+          ],
+          [
+            "Synthetic resin",
+            "DPX (distrene, plasticiser, xylene), Permount, Entellan",
+            "Standard for permanent mounting; refractive index about 1.52; inert and colourless"
+          ],
+          [
+            "Aqueous media",
+            "Glycerine jelly, Farrant's medium (gum arabic with glycerol), Apathy's medium",
+            "For stains that dissolve in alcohol and xylene such as fat stains (Sudan, Oil Red O) and some enzyme stains"
+          ],
+          [
+            "Fluorescent media",
+            "Glycerol with anti-fading agents (for example DABCO)",
+            "Immunofluorescence"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "properties-of-an-ideal-mountant",
+      "heading": "Properties of an Ideal Mountant",
+      "bullets": [
+        "Refractive index close to that of glass and tissue (1.52–1.54).",
+        "Colourless and transparent; does not fade or react with the stain.",
+        "Dries hard without shrinking or crystallising.",
+        "Miscible with the clearing agent used (xylene for resinous media).",
+        "Inexpensive and easy to use without bubbles."
+      ]
+    },
+    {
+      "id": "mounting-technique",
+      "heading": "Mounting Technique",
+      "bullets": [
+        "Remove excess xylene from the slide and place a drop of mountant on the section.",
+        "Lower a clean coverslip at an angle to avoid air bubbles and press gently.",
+        "Allow to dry flat for a day; clean excess mountant with xylene.",
+        "Label the slide with the case number and date.",
+        "For aqueous mountants, seal the edges of the coverslip with nail varnish or paraffin wax."
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "bullets": [
+        "Bubbles: too little mountant or the coverslip was applied too quickly.",
+        "Cloudy section: water carried into the xylene; return to absolute alcohol.",
+        "Fading of stain: acidic mountant or exposure to light.",
+        "Crystals: moisture contamination or poor mountant quality."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Aqueous mounting media are needed for fats because xylene would dissolve them.",
+        "DPX is miscible with xylene; slides must be completely cleared before mounting."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "A mounting medium attaches the coverslip and preserves the stained section for microscopy.",
     "keyFacts": [
       "DPX is the commonest synthetic mountant.",
-      "Aqueous mountants are used for fat stains."
+      "Aqueous mountants are used for fat stains.",
+      "DPX contains distrene, a plasticiser and xylene.",
+      "Aqueous media are used for fat stains."
     ],
     "keyTerms": [
       "DPX",
       "Canada balsam",
       "Glycerine jelly",
       "Refractive index"
+    ],
+    "commonConfusion": [
+      "Resinous vs aqueous mountant.",
+      "Canada balsam vs DPX."
     ]
   },
   "examFocus": {
@@ -45,6 +123,13 @@
     ],
     "mustRemember": [
       "Resinous after xylene; aqueous for alcohol-sensitive stains."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Canada balsam",
+        "termB": "DPX",
+        "distinction": "Canada balsam is natural and acidic (fades stains); DPX is synthetic, neutral and the usual choice."
+      }
     ]
   },
   "sources": [

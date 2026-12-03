@@ -28,18 +28,87 @@
         "Increased in haemolytic and hepatocellular jaundice.",
         "Absent in complete obstructive jaundice."
       ]
+    },
+    {
+      "id": "bilirubin-metabolism-relevance",
+      "heading": "Bilirubin Metabolism Relevance",
+      "body": "Red cell breakdown produces unconjugated bilirubin, which is conjugated in the liver, excreted in bile and converted by gut bacteria to urobilinogen. About 10–20% of urobilinogen is reabsorbed into the portal blood (enterohepatic circulation); most is re-excreted by the liver, and a small amount appears in urine. Urobilinogen in urine therefore depends on the production of bilirubin, bacterial action in the gut and liver function."
+    },
+    {
+      "id": "ehrlich-s-test",
+      "heading": "Ehrlich's Test",
+      "bullets": [
+        "Principle: urobilinogen reacts with p-dimethylaminobenzaldehyde (Ehrlich's reagent) in acid to form a cherry-red coloured compound.",
+        "Method: mix fresh urine with Ehrlich's reagent, wait 3–5 minutes and observe the colour; chloroform extraction or the Watson–Schwartz test differentiates urobilinogen from porphobilinogen (urobilinogen is soluble in chloroform; porphobilinogen is not).",
+        "Reagent strips use the same principle."
+      ]
+    },
+    {
+      "id": "interpretation-in-jaundice",
+      "heading": "Interpretation in Jaundice",
+      "table": {
+        "columnHeaders": [
+          "Urine urobilinogen",
+          "Urine bilirubin",
+          "Stool colour"
+        ],
+        "rows": [
+          [
+            "Haemolytic (pre-hepatic)",
+            "Increased",
+            "Absent (unconjugated bilirubin is not filtered)",
+            "Dark"
+          ],
+          [
+            "Hepatocellular",
+            "Variable (normal or increased; reduced in severe cholestasis)",
+            "Present",
+            "Pale or normal"
+          ],
+          [
+            "Obstructive (post-hepatic)",
+            "Reduced or absent",
+            "Present",
+            "Pale (clay-coloured)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "precautions",
+      "heading": "Precautions",
+      "bullets": [
+        "Use fresh urine (preferably a 2-hour afternoon specimen when excretion is highest) and test immediately because urobilinogen is oxidised to urobilin on standing and in light.",
+        "Avoid drugs and substances that interfere (for example sulphonamides, p-aminosalicylic acid).",
+        "Normal value: up to 1 Ehrlich unit per dL (about 1 mg/dL)."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Absent urinary urobilinogen with bilirubinuria means complete obstruction (obstructive jaundice).",
+        "Raised urobilinogen with absent bilirubin points to haemolysis.",
+        "Urobilin is the oxidised, brownish product that gives urine its colour on standing."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Urobilinogen testing detects bilirubin metabolites in urine to help classify jaundice.",
     "keyFacts": [
       "Normal urine contains a small amount of urobilinogen.",
-      "Obstruction prevents bile pigments reaching the gut."
+      "Obstruction prevents bile pigments reaching the gut.",
+      "Normal urobilinogen: up to 1 Ehrlich unit/dL.",
+      "Haemolytic jaundice shows no bilirubin in urine."
     ],
     "keyTerms": [
       "Urobilinogen",
       "Ehrlich's reagent",
       "Jaundice"
+    ],
+    "commonConfusion": [
+      "Urobilinogen (colourless) vs urobilin (brown).",
+      "Conjugated vs unconjugated bilirubin."
     ]
   },
   "examFocus": {
@@ -51,6 +120,13 @@
     ],
     "mustRemember": [
       "Ehrlich: cherry red."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Urobilinogen",
+        "termB": "Bilirubin in urine",
+        "distinction": "Bilirubin appears in urine in obstructive and hepatocellular disease; urobilinogen is increased in haemolysis and reduced in obstruction."
+      }
     ]
   },
   "sources": [

@@ -30,19 +30,116 @@
         "Normal excretion is below about 150 mg/day.",
         "Bence Jones protein precipitates at 50–60 °C and redissolves on boiling."
       ]
+    },
+    {
+      "id": "qualitative-tests-2",
+      "heading": "Qualitative Tests",
+      "table": {
+        "columnHeaders": [
+          "Principle",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Heat and acetic acid",
+            "Heat coagulates protein; acid dissolves phosphates",
+            "Cloudiness persisting after acid indicates protein; classic confirmatory test"
+          ],
+          [
+            "Sulphosalicylic acid (SSA)",
+            "Precipitates albumin, globulin and Bence Jones protein",
+            "Detects 5–10 mg/dL; false positive with contrast agents and some drugs"
+          ],
+          [
+            "Heller's nitric acid ring",
+            "Nitric acid layered under urine",
+            "White ring at the junction"
+          ],
+          [
+            "Reagent strip (tetrabromophenol blue)",
+            "Protein error of indicator",
+            "Mainly albumin; misses globulins and Bence Jones protein"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "quantitative-estimation",
+      "heading": "Quantitative Estimation",
+      "bullets": [
+        "Esbach's albuminometer: urine and Esbach's reagent (picric and citric acid) are mixed in a graduated tube and left for 24 hours; the height of the precipitate gives g/L.",
+        "24-hour urine protein: normal below 150 mg/day.",
+        "Spot urine protein:creatinine ratio (below 0.2 mg/mg is normal) is a convenient alternative.",
+        "Biuret and turbidimetric (benzethonium chloride) methods in the laboratory analyser.",
+        "Albumin:creatinine ratio detects microalbuminuria (30–300 mg/g) in diabetic nephropathy."
+      ]
+    },
+    {
+      "id": "types-of-proteinuria",
+      "heading": "Types of Proteinuria",
+      "table": {
+        "columnHeaders": [
+          "Cause"
+        ],
+        "rows": [
+          [
+            "Pre-renal (overflow)",
+            "Bence Jones protein in myeloma, haemoglobin and myoglobin"
+          ],
+          [
+            "Glomerular",
+            "Glomerulonephritis, nephrotic syndrome (above 3.5 g/day), diabetic nephropathy"
+          ],
+          [
+            "Tubular",
+            "Low molecular weight proteins in tubulointerstitial disease"
+          ],
+          [
+            "Post-renal",
+            "Urinary tract infection or bleeding"
+          ],
+          [
+            "Functional and orthostatic",
+            "Fever, exercise; orthostatic is benign in adolescents"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bence-jones-protein",
+      "heading": "Bence Jones Protein",
+      "bullets": [
+        "Free light chains of immunoglobulin excreted in urine in multiple myeloma.",
+        "Heat test: precipitates at 40–60 °C, dissolves at boiling and reappears on cooling.",
+        "Dipstick is usually negative; SSA is positive; confirm by urine protein electrophoresis and immunofixation."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Nephrotic syndrome: proteinuria more than 3.5 g/day, hypoalbuminaemia, oedema and hyperlipidaemia.",
+        "Collect a clean-catch midstream urine to avoid contamination with vaginal secretions, which can cause false positives."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Urinary protein estimation detects and measures protein loss through the kidneys.",
     "keyFacts": [
       "Dipsticks detect albumin better than globulins.",
-      "Persistent proteinuria indicates kidney disease."
+      "Persistent proteinuria indicates kidney disease.",
+      "Normal proteinuria is below 150 mg/day.",
+      "Nephrotic range is above 3.5 g/day."
     ],
     "keyTerms": [
       "Proteinuria",
       "Esbach's test",
       "Sulphosalicylic acid",
       "Bence Jones protein"
+    ],
+    "commonConfusion": [
+      "Albuminuria vs proteinuria vs microalbuminuria.",
+      "Glomerular vs tubular proteinuria."
     ]
   },
   "examFocus": {
@@ -54,6 +151,13 @@
     ],
     "mustRemember": [
       "Heat with acid, or SSA, or strip; measure 24 h."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Dipstick",
+        "termB": "Sulphosalicylic acid test",
+        "distinction": "Dipsticks detect albumin mainly; SSA detects all proteins including globulins and Bence Jones protein."
+      }
     ]
   },
   "sources": [

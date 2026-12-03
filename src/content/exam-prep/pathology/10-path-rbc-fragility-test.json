@@ -29,18 +29,80 @@
         "Increased fragility: hereditary spherocytosis.",
         "Decreased fragility: thalassaemia, iron deficiency, sickle cell disease."
       ]
+    },
+    {
+      "id": "procedure-of-the-osmotic-fragility-test",
+      "heading": "Procedure of the Osmotic Fragility Test",
+      "bullets": [
+        "Prepare 12–14 tubes with sodium chloride solutions decreasing in concentration from 0.85% down to 0.1–0.2% (in steps of 0.05%) by mixing buffered saline stock and distilled water.",
+        "Add a fixed volume (for example 0.02 mL) of heparinised blood to each tube, mix gently and leave for 30 minutes at room temperature.",
+        "Centrifuge and read the absorbance of the supernatant at 540 nm, or compare visually.",
+        "The tube with no haemolysis (0.85%) is the 0% standard, and the tube in distilled water is 100%; plot percentage haemolysis against sodium chloride concentration to produce a fragility curve."
+      ]
+    },
+    {
+      "id": "normal-values-and-interpretation",
+      "heading": "Normal Values and Interpretation",
+      "table": {
+        "columnHeaders": [
+          "Value / finding"
+        ],
+        "rows": [
+          [
+            "Start of haemolysis (normal)",
+            "About 0.45–0.50% NaCl"
+          ],
+          [
+            "Complete haemolysis (normal)",
+            "About 0.30–0.35% NaCl"
+          ],
+          [
+            "Increased fragility (curve shifts right)",
+            "Hereditary spherocytosis, autoimmune haemolytic anaemia, some burns"
+          ],
+          [
+            "Decreased fragility (curve shifts left)",
+            "Thalassaemia, iron deficiency, sickle cell disease, obstructive jaundice, post-splenectomy"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "principle-and-additional-tests",
+      "heading": "Principle and Additional Tests",
+      "bullets": [
+        "Red cells in a hypotonic solution take up water, swell and eventually rupture because of their limited ability to expand.",
+        "Cells with a low surface-area-to-volume ratio (spherocytes) lyse sooner.",
+        "Incubated fragility test (24 hours at 37 °C) increases the sensitivity for mild spherocytosis.",
+        "Newer tests include the eosin-5-maleimide (EMA) binding test by flow cytometry and the acidified glycerol lysis test."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Spherocytes are fragile; target cells and flat cells are resistant.",
+        "Use fresh blood (within 2 hours) and heparin or defibrinated blood — EDTA is not recommended because it alters the cell.",
+        "Hereditary spherocytosis is caused by spectrin and ankyrin defects."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "The RBC fragility test measures the resistance of red cells to hypotonic saline.",
     "keyFacts": [
       "Spherocytes lyse earlier because of reduced surface-to-volume ratio.",
-      "Target cells are more resistant."
+      "Target cells are more resistant.",
+      "Normal lysis begins at about 0.45–0.50% NaCl.",
+      "Spherocytes have increased osmotic fragility."
     ],
     "keyTerms": [
       "Osmotic fragility",
       "Spherocyte",
       "Hypotonic saline"
+    ],
+    "commonConfusion": [
+      "Increased vs decreased osmotic fragility.",
+      "Osmotic fragility vs mechanical fragility."
     ]
   },
   "examFocus": {
@@ -52,6 +114,13 @@
     ],
     "mustRemember": [
       "Hypotonic saline series; lyse earlier or later."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Spherocytes",
+        "termB": "Target cells",
+        "distinction": "Spherocytes are small dense round cells with increased fragility; target cells are flat with decreased fragility."
+      }
     ]
   },
   "sources": [

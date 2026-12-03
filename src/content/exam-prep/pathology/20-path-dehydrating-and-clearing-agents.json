@@ -64,19 +64,92 @@
           ]
         ]
       }
+    },
+    {
+      "id": "why-dehydration-and-clearing-are-needed",
+      "heading": "Why Dehydration and Clearing Are Needed",
+      "body": "Paraffin wax is hydrophobic and does not mix with water. After fixation, tissue contains water that must be removed by a dehydrating agent, usually a graded series of alcohols. However, alcohol is not miscible with paraffin either, so a clearing agent (intermediate solvent) that mixes with both alcohol and wax is used. The term 'clearing' reflects the translucent appearance that tissue acquires when saturated with solvents of high refractive index. Finally, the tissue is infiltrated with molten paraffin at 56–60 °C."
+    },
+    {
+      "id": "properties-of-an-ideal-agent",
+      "heading": "Properties of an Ideal Agent",
+      "bullets": [
+        "Dehydrating agent: rapid action without excessive hardening or shrinkage, miscible with water and the clearing agent, inexpensive and non-toxic.",
+        "Clearing agent: miscible with both alcohol and paraffin, rapid, does not harden or damage tissue, easily removed by wax, low flammability and toxicity."
+      ]
+    },
+    {
+      "id": "typical-processing-schedule",
+      "heading": "Typical Processing Schedule",
+      "table": {
+        "columnHeaders": [
+          "Typical time"
+        ],
+        "rows": [
+          [
+            "Fixation (10% neutral buffered formalin)",
+            "12–24 hours"
+          ],
+          [
+            "70% alcohol",
+            "1–2 hours"
+          ],
+          [
+            "90% alcohol",
+            "1–2 hours"
+          ],
+          [
+            "Absolute alcohol (2–3 changes)",
+            "1–2 hours each"
+          ],
+          [
+            "Clearing (xylene, 2 changes)",
+            "1–2 hours each"
+          ],
+          [
+            "Paraffin wax infiltration (2–3 changes)",
+            "1–2 hours each at 58–60 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "common-problems",
+      "heading": "Common Problems",
+      "bullets": [
+        "Too long in alcohol or xylene: brittle, hard tissue that is difficult to cut.",
+        "Incomplete dehydration: soft, mushy tissue; sections tear or have holes.",
+        "Carry-over of clearing agent into wax: soft blocks.",
+        "Starting with absolute alcohol directly causes shrinkage; use graded alcohols."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Sequence: fixation, dehydration, clearing, infiltration (impregnation), embedding.",
+        "Xylene is toxic, flammable and requires fume extraction; substitutes include limonene-based agents and aliphatic hydrocarbons.",
+        "Chloroform clears slowly but causes little shrinkage; it is suitable for large and delicate tissue."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Dehydrating agents remove water; clearing agents remove the dehydrant and make tissue miscible with paraffin.",
     "keyFacts": [
       "Ethanol is used in graded concentrations.",
-      "Clearing agents are miscible with both alcohol and wax."
+      "Clearing agents are miscible with both alcohol and wax.",
+      "Clearing agents are miscible with alcohol and wax.",
+      "Paraffin infiltration is done at 56–60 °C."
     ],
     "keyTerms": [
       "Dehydration",
       "Clearing",
       "Xylene",
       "Ethanol"
+    ],
+    "commonConfusion": [
+      "Dehydration vs clearing vs infiltration.",
+      "Ethanol vs acetone dehydration."
     ]
   },
   "examFocus": {
@@ -88,6 +161,13 @@
     ],
     "mustRemember": [
       "Water out with alcohol, alcohol out with xylene, wax in."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Dehydrating agent",
+        "termB": "Clearing agent",
+        "distinction": "A dehydrating agent removes water; a clearing agent removes the dehydrant and prepares the tissue for wax."
+      }
     ]
   },
   "sources": [

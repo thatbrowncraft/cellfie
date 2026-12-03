@@ -28,19 +28,95 @@
       "bullets": [
         "Men about 13–17 g/dL; women about 12–15 g/dL."
       ]
+    },
+    {
+      "id": "cyanmethaemoglobin-drabkin-method-in-det",
+      "heading": "Cyanmethaemoglobin (Drabkin) Method in Detail",
+      "body": "Drabkin's reagent contains potassium ferricyanide, potassium cyanide and sodium bicarbonate. Ferricyanide oxidises haemoglobin (and nearly all haem pigments except sulphaemoglobin) to methaemoglobin, which combines with cyanide to form stable cyanmethaemoglobin (HiCN). Its absorbance is read at 540 nm and compared with a standard prepared from a certified cyanmethaemoglobin solution. The standard is stable, and the method is the reference (International Committee for Standardisation in Haematology) method.\n\nProcedure: 20 microlitres of well-mixed blood is added to 5 mL of Drabkin's reagent, mixed and allowed to stand for 3–5 minutes; absorbance is read at 540 nm against the reagent blank."
+    },
+    {
+      "id": "sahli-s-acid-haematin-method",
+      "heading": "Sahli's Acid Haematin Method",
+      "bullets": [
+        "Blood is added to 0.1 N HCl in a graduated tube; haemoglobin is converted to brown acid haematin in about 5–10 minutes.",
+        "The colour is diluted with distilled water drop by drop until it matches a brown glass standard; the reading on the scale gives g/dL.",
+        "Limitations: carboxyhaemoglobin, methaemoglobin and sulphaemoglobin are not converted completely; subjective colour matching; standard glass fades; errors up to 10–15%."
+      ]
+    },
+    {
+      "id": "comparison-of-methods",
+      "heading": "Comparison of Methods",
+      "table": {
+        "columnHeaders": [
+          "Principle",
+          "Accuracy"
+        ],
+        "rows": [
+          [
+            "Cyanmethaemoglobin",
+            "Colorimetry at 540 nm",
+            "High (reference)"
+          ],
+          [
+            "Sahli's acid haematin",
+            "Visual colour comparison",
+            "Low"
+          ],
+          [
+            "Automated analysers",
+            "Cyanide-free reagents such as SLS-Hb or direct optical measurement",
+            "High"
+          ],
+          [
+            "Copper sulphate (specific gravity)",
+            "Drop of blood in graded solutions",
+            "Screening of blood donors"
+          ],
+          [
+            "Haemoglobinometer or point-of-care (HemoCue)",
+            "Azidemethaemoglobin",
+            "Good in the field"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reference-ranges-and-interpretation",
+      "heading": "Reference Ranges and Interpretation",
+      "bullets": [
+        "Men 13–17 g/dL; women 12–15 g/dL; newborn 14–20 g/dL.",
+        "WHO defines anaemia as below 13 g/dL in men, 12 g/dL in non-pregnant women and 11 g/dL in pregnancy and in children aged 6 months to 5 years.",
+        "Severity: mild, moderate (8–10.9 g/dL) and severe (below 8 g/dL) in adults.",
+        "High values: polycythaemia, dehydration, high altitude, smoking."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Cyanmethaemoglobin method: read at 540 nm; sulphaemoglobin is not measured.",
+        "Cyanide waste must be treated before disposal.",
+        "Always mix the blood well and avoid turbid samples which falsely raise readings (for example high WBC count or lipaemia)."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Haemoglobin estimation measures the concentration of haemoglobin in blood to detect anaemia.",
     "keyFacts": [
       "Drabkin's solution is the reagent for cyanmethaemoglobin.",
-      "Sahli's method does not measure all Hb forms."
+      "Sahli's method does not measure all Hb forms.",
+      "Cyanmethaemoglobin is read at 540 nm.",
+      "WHO anaemia threshold in pregnancy: below 11 g/dL."
     ],
     "keyTerms": [
       "Drabkin's solution",
       "Cyanmethaemoglobin",
       "Sahli's method",
       "Anaemia"
+    ],
+    "commonConfusion": [
+      "Sahli (visual) vs Drabkin (photometric) method.",
+      "Anaemia thresholds for men, women and pregnancy."
     ]
   },
   "examFocus": {
@@ -52,6 +128,13 @@
     ],
     "mustRemember": [
       "Convert, read at 540 nm, compare to standard."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Drabkin's method",
+        "termB": "Sahli's method",
+        "distinction": "Drabkin's gives stable cyanmethaemoglobin measured photometrically; Sahli's gives unstable acid haematin matched by eye."
+      }
     ]
   },
   "sources": [

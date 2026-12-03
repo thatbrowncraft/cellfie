@@ -30,18 +30,98 @@
         "Pipettes are soaked, rinsed and dried; slides are cleaned with alcohol.",
         "Chromic acid cleaning solution is used cautiously for stubborn residues."
       ]
+    },
+    {
+      "id": "why-cleaning-matters",
+      "heading": "Why Cleaning Matters",
+      "body": "Even a trace of detergent, acid, alkali or old sample can alter the results of a test. A film of grease prevents solutions from draining evenly, so volumes delivered by pipettes and burettes are inaccurate. Residues of anticoagulant or chemical can cause haemolysis, clumping of platelets or interference in colorimetric reactions. Glassware must also be sterile where it is used for culture. Cleansing therefore is the first step of good laboratory practice."
+    },
+    {
+      "id": "steps-for-different-types-of-glassware",
+      "heading": "Steps for Different Types of Glassware",
+      "table": {
+        "columnHeaders": [
+          "Method"
+        ],
+        "rows": [
+          [
+            "New glassware",
+            "Soak overnight in 1–2% hydrochloric acid to neutralise free alkali; rinse repeatedly with tap water and distilled water; dry"
+          ],
+          [
+            "Used glassware (non-infectious)",
+            "Rinse immediately; wash with detergent and brush; tap water rinse (several times); distilled water rinse; dry"
+          ],
+          [
+            "Infectious glassware",
+            "Decontaminate first by autoclaving or soaking in 1% sodium hypochlorite for at least 30 minutes; then wash as above"
+          ],
+          [
+            "Pipettes",
+            "Soak in disinfectant or cleaning solution; rinse in running water (pipette washer); distilled water; dry"
+          ],
+          [
+            "Slides",
+            "Soak in detergent or alcohol; wipe with a lint-free cloth; store in alcohol for blood films"
+          ],
+          [
+            "Volumetric glassware",
+            "Wash with detergent, rinse, drain; dry in air (not in a hot oven) because heat alters volume"
+          ],
+          [
+            "Stubborn stains",
+            "Chromic acid mixture (potassium dichromate with concentrated sulphuric acid); hydrochloric acid; alcohol"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cleaning-agents",
+      "heading": "Cleaning Agents",
+      "bullets": [
+        "Detergents: remove oil and protein; must be rinsed fully.",
+        "Acid solutions: dilute HCl removes alkali, rust, calcium and metal stains.",
+        "Cleaning mixture (chromic acid): powerful oxidiser; toxic and corrosive; being replaced by safer agents.",
+        "Organic solvents (alcohol, acetone): remove grease and dry quickly.",
+        "Sodium hypochlorite: disinfection and blood stain removal."
+      ]
+    },
+    {
+      "id": "drying-and-storage",
+      "heading": "Drying and Storage",
+      "bullets": [
+        "Drain on racks or dry in a hot-air oven at 100–120 °C.",
+        "Cap with cotton or foil if sterilisation is needed.",
+        "Store in closed cupboards to avoid dust.",
+        "Discard cracked, chipped or scratched glassware."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Clean glassware gives a continuous film of water without droplets.",
+        "Never place volumetric glassware in a hot-air oven.",
+        "Wear gloves and goggles when using strong acids or chromic acid."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Cleansing of glassware removes contaminants so that tests are not affected by residues.",
     "keyFacts": [
       "Disinfect before washing infected glassware.",
-      "Distilled water is the final rinse."
+      "Distilled water is the final rinse.",
+      "Infectious glassware is disinfected before washing.",
+      "Chromic acid is a strong oxidising cleaner."
     ],
     "keyTerms": [
       "Detergent",
       "Hot-air oven",
       "Chromic acid"
+    ],
+    "commonConfusion": [
+      "Cleaning vs disinfection vs sterilisation.",
+      "Water break test (clean glass) vs greasy glass."
     ]
   },
   "examFocus": {
@@ -53,6 +133,13 @@
     ],
     "mustRemember": [
       "Disinfect, wash, rinse, dry."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Disinfection",
+        "termB": "Sterilisation",
+        "distinction": "Disinfection kills most microbes; sterilisation destroys all forms of microbial life including spores."
+      }
     ]
   },
   "sources": [
