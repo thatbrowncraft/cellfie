@@ -23,18 +23,123 @@
         "Valproate — neural tube defects and liver toxicity.",
         "Carbamazepine — hyponatraemia."
       ]
+    },
+    {
+      "id": "seizure-types-and-drug-choice",
+      "heading": "Seizure Types and Drug Choice",
+      "table": {
+        "columnHeaders": [
+          "First-line drugs"
+        ],
+        "rows": [
+          [
+            "Generalised tonic-clonic",
+            "Valproate, carbamazepine, phenytoin, lamotrigine, levetiracetam"
+          ],
+          [
+            "Focal (partial)",
+            "Carbamazepine, lamotrigine, levetiracetam"
+          ],
+          [
+            "Absence seizures",
+            "Ethosuximide, valproate"
+          ],
+          [
+            "Myoclonic",
+            "Valproate, levetiracetam"
+          ],
+          [
+            "Status epilepticus",
+            "IV lorazepam or diazepam, then phenytoin or levetiracetam"
+          ],
+          [
+            "Febrile convulsions",
+            "Rectal or IV diazepam"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mechanisms",
+      "heading": "Mechanisms",
+      "bullets": [
+        "Block of voltage-gated sodium channels: phenytoin, carbamazepine, lamotrigine.",
+        "Enhancement of GABA action: benzodiazepines, phenobarbitone, valproate, vigabatrin.",
+        "Block of T-type calcium channels: ethosuximide.",
+        "SV2A binding: levetiracetam."
+      ]
+    },
+    {
+      "id": "adverse-effects-2",
+      "heading": "Adverse Effects",
+      "table": {
+        "columnHeaders": [
+          "Characteristic toxicity"
+        ],
+        "rows": [
+          [
+            "Phenytoin",
+            "Gum hypertrophy, hirsutism, ataxia, nystagmus, megaloblastic anaemia, fetal hydantoin syndrome, saturation (zero-order) kinetics"
+          ],
+          [
+            "Carbamazepine",
+            "Diplopia, hyponatraemia, Stevens–Johnson syndrome, aplastic anaemia; enzyme inducer"
+          ],
+          [
+            "Valproate",
+            "Hepatotoxicity, pancreatitis, weight gain, neural tube defects, hair loss"
+          ],
+          [
+            "Phenobarbitone",
+            "Sedation, enzyme induction"
+          ],
+          [
+            "Lamotrigine",
+            "Rash (Stevens–Johnson syndrome)"
+          ],
+          [
+            "Ethosuximide",
+            "Nausea, drowsiness"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "principles-of-treatment",
+      "heading": "Principles of Treatment",
+      "bullets": [
+        "Start with a single drug at a low dose and increase slowly.",
+        "Never stop antiepileptic drugs suddenly (risk of status epilepticus).",
+        "Folic acid supplementation is advised in pregnancy; valproate is avoided in women of childbearing age.",
+        "Monitor plasma levels of phenytoin, carbamazepine and valproate where needed."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Phenytoin is ineffective in absence seizures and may worsen them.",
+        "Carbamazepine is the drug of choice for trigeminal neuralgia.",
+        "Enzyme inducers reduce the effect of oral contraceptives."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Antiepileptic drugs reduce abnormal neuronal firing to prevent or stop seizures.",
     "keyFacts": [
       "Ethosuximide is for absence seizures.",
-      "Many antiepileptics are teratogenic."
+      "Many antiepileptics are teratogenic.",
+      "Carbamazepine is first-line in trigeminal neuralgia.",
+      "Valproate causes neural tube defects."
     ],
     "keyTerms": [
       "Phenytoin",
       "Valproate",
       "Status epilepticus"
+    ],
+    "commonConfusion": [
+      "Absence (ethosuximide) vs tonic-clonic (phenytoin) seizure treatment.",
+      "Phenobarbitone vs phenytoin."
     ]
   },
   "examFocus": {
@@ -46,6 +151,13 @@
     ],
     "mustRemember": [
       "Drug choice depends on seizure type."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Phenytoin",
+        "termB": "Valproate",
+        "distinction": "Phenytoin causes gum hypertrophy; valproate causes hepatotoxicity and neural tube defects."
+      }
     ]
   },
   "sources": [

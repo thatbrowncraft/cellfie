@@ -21,18 +21,90 @@
       "bullets": [
         "Salbutamol, nifedipine, atosiban — delay preterm labour."
       ]
+    },
+    {
+      "id": "oxytocics-in-detail",
+      "heading": "Oxytocics in Detail",
+      "table": {
+        "columnHeaders": [
+          "Mechanism and uses",
+          "Cautions"
+        ],
+        "rows": [
+          [
+            "Oxytocin",
+            "Acts on oxytocin receptors; induction and augmentation of labour, postpartum haemorrhage, milk let-down",
+            "Water intoxication (ADH-like action), hypotension if IV bolus"
+          ],
+          [
+            "Ergometrine and methylergometrine",
+            "Sustained tonic uterine contraction; postpartum haemorrhage",
+            "Contraindicated before delivery of the baby, hypertension, pre-eclampsia; vasoconstriction"
+          ],
+          [
+            "Carboprost (PGF2-alpha)",
+            "Severe postpartum haemorrhage",
+            "Bronchospasm; avoid in asthma"
+          ],
+          [
+            "Dinoprostone (PGE2) and misoprostol",
+            "Cervical ripening, induction, medical abortion",
+            "Excess uterine stimulation"
+          ],
+          [
+            "Mifepristone",
+            "Progesterone antagonist; medical termination of pregnancy",
+            "Used with misoprostol"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tocolytics-uterine-relaxants",
+      "heading": "Tocolytics (Uterine Relaxants)",
+      "bullets": [
+        "Beta-2 agonists (salbutamol, ritodrine, terbutaline): relax the uterus but cause maternal tachycardia and pulmonary oedema.",
+        "Calcium channel blocker nifedipine: commonly used.",
+        "Oxytocin antagonist atosiban: fewer maternal effects.",
+        "Indomethacin: short-term use; risk of premature closure of the ductus arteriosus.",
+        "Magnesium sulphate: given for eclampsia and neuroprotection, with monitoring of reflexes, respiration and urine output; antidote calcium gluconate."
+      ]
+    },
+    {
+      "id": "clinical-notes",
+      "heading": "Clinical Notes",
+      "bullets": [
+        "Antenatal corticosteroids (betamethasone) accelerate fetal lung maturity when preterm labour is expected.",
+        "Postpartum haemorrhage is managed with uterine massage, oxytocin, ergometrine, carboprost and tranexamic acid.",
+        "Oxytocin should be given by controlled infusion with monitoring of uterine contractions and fetal heart rate."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Ergometrine in pre-eclampsia can cause dangerous hypertension.",
+        "Oxytocin has a short half-life (about 3–5 minutes); ergometrine acts for hours.",
+        "Magnesium toxicity: loss of patellar reflex first, then respiratory depression."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Uterine stimulants increase uterine contractions; relaxants reduce them.",
     "keyFacts": [
       "Ergometrine is contraindicated in hypertension.",
-      "Oxytocin is given by IV infusion."
+      "Oxytocin is given by IV infusion.",
+      "Magnesium sulphate antidote: calcium gluconate.",
+      "Carboprost is avoided in asthma."
     ],
     "keyTerms": [
       "Oxytocin",
       "Ergometrine",
       "Tocolytic"
+    ],
+    "commonConfusion": [
+      "Oxytocic (stimulate) vs tocolytic (relax) drugs.",
+      "Ergometrine vs oxytocin in the third stage of labour."
     ]
   },
   "examFocus": {
@@ -44,6 +116,13 @@
     ],
     "mustRemember": [
       "Oxytocics contract; tocolytics relax."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Oxytocin",
+        "termB": "Ergometrine",
+        "distinction": "Oxytocin causes rhythmic contractions and is used for induction; ergometrine causes sustained contraction and is used only after delivery."
+      }
     ]
   },
   "sources": [

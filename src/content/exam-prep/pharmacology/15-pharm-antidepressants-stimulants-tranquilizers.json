@@ -35,19 +35,94 @@
       "bullets": [
         "Benzodiazepines; buspirone (non-sedating)."
       ]
+    },
+    {
+      "id": "antidepressants-2",
+      "heading": "Antidepressants",
+      "table": {
+        "columnHeaders": [
+          "Mechanism",
+          "Adverse effects"
+        ],
+        "rows": [
+          [
+            "SSRIs (fluoxetine, sertraline, escitalopram)",
+            "Block serotonin reuptake",
+            "Nausea, sexual dysfunction, serotonin syndrome"
+          ],
+          [
+            "TCAs (amitriptyline, imipramine)",
+            "Block reuptake of noradrenaline and serotonin",
+            "Anticholinergic effects, sedation, arrhythmia, danger in overdose"
+          ],
+          [
+            "MAO inhibitors (phenelzine, moclobemide)",
+            "Inhibit monoamine oxidase",
+            "Hypertensive crisis with tyramine-rich foods"
+          ],
+          [
+            "SNRIs (venlafaxine, duloxetine)",
+            "Block both transporters",
+            "Hypertension, nausea"
+          ],
+          [
+            "Mirtazapine",
+            "Alpha-2 antagonist",
+            "Weight gain, sedation"
+          ],
+          [
+            "Lithium",
+            "Mood stabiliser for bipolar disorder",
+            "Narrow therapeutic index, tremor, nephrogenic diabetes insipidus, hypothyroidism"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "antipsychotics-major-tranquilizers",
+      "heading": "Antipsychotics (Major Tranquilizers)",
+      "bullets": [
+        "Typical: chlorpromazine, haloperidol, fluphenazine — block D2 receptors; extrapyramidal side effects (parkinsonism, dystonia, akathisia, tardive dyskinesia), hyperprolactinaemia.",
+        "Atypical: clozapine (agranulocytosis), risperidone, olanzapine (weight gain), quetiapine, aripiprazole — fewer extrapyramidal effects.",
+        "Neuroleptic malignant syndrome: fever, rigidity, autonomic instability; treated with dantrolene or bromocriptine."
+      ]
+    },
+    {
+      "id": "stimulants-and-anxiolytics",
+      "heading": "Stimulants and Anxiolytics",
+      "bullets": [
+        "Caffeine, nicotine, amphetamine and methylphenidate (ADHD, narcolepsy), modafinil.",
+        "Benzodiazepines for acute anxiety; buspirone for generalised anxiety (no sedation or dependence); propranolol for performance anxiety.",
+        "SSRIs are first-line for anxiety disorders and OCD in long-term treatment."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Antidepressant effect appears after 2–4 weeks.",
+        "Serotonin syndrome: agitation, hyperthermia, clonus; stop the drug and give cyproheptadine.",
+        "MAO inhibitors must not be combined with SSRIs or pethidine; avoid cheese, wine (tyramine)."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Psychotropic drugs alter mood, alertness or anxiety by acting on brain neurotransmitters.",
     "keyFacts": [
       "SSRIs increase serotonin by blocking its reuptake.",
-      "Haloperidol is a typical antipsychotic."
+      "Haloperidol is a typical antipsychotic.",
+      "Clozapine can cause agranulocytosis.",
+      "Lithium has a narrow therapeutic index."
     ],
     "keyTerms": [
       "SSRI",
       "Tricyclic antidepressant",
       "Chlorpromazine",
       "Buspirone"
+    ],
+    "commonConfusion": [
+      "Typical vs atypical antipsychotics.",
+      "SSRI vs TCA safety in overdose."
     ]
   },
   "examFocus": {
@@ -59,6 +134,13 @@
     ],
     "mustRemember": [
       "Mood: antidepressants; psychosis: antipsychotics; anxiety: benzodiazepines."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Typical antipsychotics",
+        "termB": "Atypical antipsychotics",
+        "distinction": "Typical drugs mainly block D2 and cause more extrapyramidal effects; atypical drugs also block 5-HT2 and cause metabolic effects."
+      }
     ]
   },
   "sources": [

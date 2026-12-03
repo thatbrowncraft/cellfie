@@ -23,19 +23,94 @@
         "Thalidomide birth defects.",
         "Opioid respiratory depression."
       ]
+    },
+    {
+      "id": "classification-in-detail",
+      "heading": "Classification in Detail",
+      "table": {
+        "columnHeaders": [
+          "Features",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Type A (augmented)",
+            "Predictable, dose-related, common, low mortality",
+            "Bleeding with warfarin, hypoglycaemia with insulin, sedation with antihistamines"
+          ],
+          [
+            "Type B (bizarre)",
+            "Unpredictable, not dose-related, uncommon, high mortality",
+            "Anaphylaxis with penicillin, hepatitis with halothane, malignant hyperthermia"
+          ],
+          [
+            "Type C (chronic)",
+            "Long-term use",
+            "Adrenal suppression with steroids, analgesic nephropathy"
+          ],
+          [
+            "Type D (delayed)",
+            "Appear years later",
+            "Teratogenicity, carcinogenicity"
+          ],
+          [
+            "Type E (end of use)",
+            "Withdrawal",
+            "Rebound hypertension with clonidine, seizures after stopping antiepileptics"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "special-adverse-effects",
+      "heading": "Special Adverse Effects",
+      "bullets": [
+        "Teratogenicity: thalidomide (phocomelia), warfarin, valproate, ACE inhibitors, tetracyclines, isotretinoin.",
+        "Hypersensitivity: types I to IV; skin tests and desensitisation.",
+        "Idiosyncrasy: primaquine haemolysis in G6PD deficiency.",
+        "Drug dependence and withdrawal: opioids, benzodiazepines, alcohol.",
+        "Photosensitivity: tetracyclines, amiodarone, sulphonamides.",
+        "Drug-induced liver injury: paracetamol overdose, isoniazid, rifampicin."
+      ]
+    },
+    {
+      "id": "management-and-prevention",
+      "heading": "Management and Prevention",
+      "bullets": [
+        "Stop or reduce the suspected drug and give symptomatic or specific treatment.",
+        "Take a careful drug and allergy history; carry an allergy card.",
+        "Use the lowest effective dose and avoid unnecessary polypharmacy.",
+        "Monitor high-risk drugs (lithium, aminoglycosides, anticoagulants).",
+        "Report serious reactions to the national pharmacovigilance programme."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "WHO definition: a response that is noxious and unintended, occurring at doses used in humans for prophylaxis, diagnosis or therapy.",
+        "Anaphylaxis: adrenaline intramuscularly is the first drug of choice.",
+        "'Thalidomide = limbs; ACE inhibitors = fetal renal damage; tetracycline = teeth'."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "An adverse drug reaction is a harmful, unintended response to a drug at normal doses.",
     "keyFacts": [
       "Type A reactions are common and preventable; type B are rare.",
-      "Pharmacovigilance monitors ADRs."
+      "Pharmacovigilance monitors ADRs.",
+      "Adrenaline is the first-line drug for anaphylaxis.",
+      "Thalidomide causes phocomelia."
     ],
     "keyTerms": [
       "Side effect",
       "Teratogenic",
       "Idiosyncrasy",
       "Hypersensitivity"
+    ],
+    "commonConfusion": [
+      "Side effect (unavoidable at therapeutic doses) vs toxic effect (excess dose).",
+      "Allergy vs idiosyncrasy."
     ]
   },
   "examFocus": {
@@ -47,6 +122,13 @@
     ],
     "mustRemember": [
       "Type A predictable; type B bizarre."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Side effect",
+        "termB": "Toxic effect",
+        "distinction": "Side effects occur at therapeutic doses; toxic effects result from excess dose or accumulation."
+      }
     ]
   },
   "sources": [

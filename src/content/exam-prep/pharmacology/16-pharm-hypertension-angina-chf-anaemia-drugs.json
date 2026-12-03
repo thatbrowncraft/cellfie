@@ -33,19 +33,98 @@
       "bullets": [
         "Iron for iron deficiency; folic acid and vitamin B12 for megaloblastic anaemia; erythropoietin for renal anaemia."
       ]
+    },
+    {
+      "id": "antihypertensive-drugs",
+      "heading": "Antihypertensive Drugs",
+      "table": {
+        "columnHeaders": [
+          "Mechanism / key adverse effect"
+        ],
+        "rows": [
+          [
+            "Thiazides (hydrochlorothiazide)",
+            "Reduce volume; hypokalaemia, hyperuricaemia, hyperglycaemia"
+          ],
+          [
+            "ACE inhibitors (enalapril, ramipril)",
+            "Block angiotensin II formation; dry cough, hyperkalaemia, angioedema; contraindicated in pregnancy"
+          ],
+          [
+            "ARBs (losartan, telmisartan)",
+            "Block AT1 receptors; no cough"
+          ],
+          [
+            "Calcium-channel blockers (amlodipine, nifedipine)",
+            "Vasodilation; ankle oedema, flushing"
+          ],
+          [
+            "Beta blockers (atenolol, metoprolol)",
+            "Reduce heart rate and renin; bradycardia, bronchospasm"
+          ],
+          [
+            "Methyldopa",
+            "Central alpha-2 agonist; safe in pregnancy"
+          ],
+          [
+            "Labetalol and hydralazine",
+            "Used in pregnancy-induced hypertension"
+          ],
+          [
+            "Sodium nitroprusside",
+            "Hypertensive emergency; cyanide toxicity"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "antianginal-drugs",
+      "heading": "Antianginal Drugs",
+      "bullets": [
+        "Nitrates (glyceryl trinitrate sublingual, isosorbide mononitrate): venodilation lowers preload; adverse effects are headache, hypotension and tolerance.",
+        "Beta blockers: lower oxygen demand; first-line for prevention.",
+        "Calcium channel blockers: verapamil and diltiazem (reduce heart rate), amlodipine; for variant angina.",
+        "Ranolazine and ivabradine: add-on agents.",
+        "Antiplatelet and statin therapy reduce events in coronary disease."
+      ]
+    },
+    {
+      "id": "heart-failure-and-anaemia",
+      "heading": "Heart Failure and Anaemia",
+      "bullets": [
+        "Heart failure: diuretics for congestion; ACE inhibitors or ARBs, beta blockers (carvedilol, bisoprolol), spironolactone and sacubitril–valsartan improve survival; digoxin for symptoms and atrial fibrillation.",
+        "Digoxin toxicity: nausea, visual disturbance (yellow vision), arrhythmias; worsened by hypokalaemia.",
+        "Iron deficiency anaemia: oral ferrous sulphate (200 mg three times daily), parenteral iron (iron sucrose); take with vitamin C; causes black stools and constipation.",
+        "Megaloblastic anaemia: folic acid (5 mg daily) and vitamin B12 (hydroxocobalamin, cyanocobalamin); erythropoietin for anaemia of renal failure."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Sublingual GTN works in 1–3 minutes; nitrates are given with a nitrate-free interval to avoid tolerance.",
+        "ACE inhibitors are contraindicated in pregnancy and bilateral renal artery stenosis.",
+        "Never give folic acid alone in B12 deficiency (neurological damage progresses)."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "These drugs reduce blood pressure, relieve ischaemia, support the failing heart or correct deficiency anaemia.",
     "keyFacts": [
       "ACE inhibitors cause dry cough.",
-      "Sublingual nitroglycerin relieves acute angina."
+      "Sublingual nitroglycerin relieves acute angina.",
+      "ACE inhibitors are contraindicated in pregnancy.",
+      "Methyldopa is safe in pregnancy."
     ],
     "keyTerms": [
       "ACE inhibitor",
       "Nitrate",
       "Digoxin",
       "Ferrous sulphate"
+    ],
+    "commonConfusion": [
+      "ACE inhibitors (cough) vs ARBs (no cough).",
+      "Stable angina vs variant (Prinzmetal) angina."
     ]
   },
   "examFocus": {
@@ -57,6 +136,13 @@
     ],
     "mustRemember": [
       "Match the drug class to the condition."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "ACE inhibitors",
+        "termB": "ARBs",
+        "distinction": "ACE inhibitors raise bradykinin and cause cough; ARBs block AT1 receptors directly without cough."
+      }
     ]
   },
   "sources": [

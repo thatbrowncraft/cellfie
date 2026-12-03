@@ -77,6 +77,115 @@
         "Antivirals: acyclovir, oseltamivir, antiretrovirals.",
         "Anthelmintics: albendazole, praziquantel, ivermectin."
       ]
+    },
+    {
+      "id": "beta-lactam-antibiotics-in-detail",
+      "heading": "Beta-Lactam Antibiotics in Detail",
+      "table": {
+        "columnHeaders": [
+          "Examples",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Natural penicillins",
+            "Penicillin G, penicillin V",
+            "Streptococci, syphilis; destroyed by acid (G) and beta-lactamase"
+          ],
+          [
+            "Penicillinase-resistant",
+            "Cloxacillin, flucloxacillin",
+            "Staphylococcus aureus (not MRSA)"
+          ],
+          [
+            "Aminopenicillins",
+            "Ampicillin, amoxicillin",
+            "Broader spectrum; rash with infectious mononucleosis"
+          ],
+          [
+            "Antipseudomonal",
+            "Piperacillin",
+            "Pseudomonas aeruginosa"
+          ],
+          [
+            "1st-generation cephalosporins",
+            "Cefazolin, cephalexin",
+            "Gram-positive cocci; surgical prophylaxis"
+          ],
+          [
+            "3rd-generation cephalosporins",
+            "Ceftriaxone, cefotaxime, ceftazidime",
+            "Gram-negative bacilli, meningitis, gonorrhoea; ceftazidime for Pseudomonas"
+          ],
+          [
+            "Carbapenems",
+            "Meropenem, imipenem",
+            "Very broad; reserve drugs; seizure risk"
+          ],
+          [
+            "Monobactam",
+            "Aztreonam",
+            "Gram-negative aerobes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "other-antibacterial-drugs",
+      "heading": "Other Antibacterial Drugs",
+      "bullets": [
+        "Vancomycin: MRSA and C. difficile (oral); red man syndrome, nephrotoxicity, ototoxicity.",
+        "Linezolid: resistant gram-positives; myelosuppression.",
+        "Clindamycin: anaerobes; pseudomembranous colitis.",
+        "Chloramphenicol: grey baby syndrome, aplastic anaemia; used in typhoid and meningitis in selected cases.",
+        "Nitrofurantoin: urinary tract infection.",
+        "Colistin: last-resort drug for multidrug-resistant gram-negative infections; nephro- and neurotoxic."
+      ]
+    },
+    {
+      "id": "antituberculosis-therapy",
+      "heading": "Antituberculosis Therapy",
+      "body": "The standard regimen for drug-sensitive tuberculosis has an intensive phase (isoniazid, rifampicin, pyrazinamide and ethambutol for 2 months) followed by a continuation phase (isoniazid, rifampicin and ethambutol for 4 months). Fixed-dose combinations are used. Drug-resistant TB needs second-line drugs such as bedaquiline, delamanid, linezolid and fluoroquinolones. Directly observed treatment improves adherence. Rifampicin colours body fluids orange-red, isoniazid needs pyridoxine to prevent neuropathy, pyrazinamide raises uric acid and ethambutol may cause optic neuritis, so visual acuity and colour vision should be checked."
+    },
+    {
+      "id": "antimalarial-antifungal-antiviral-and-an",
+      "heading": "Antimalarial, Antifungal, Antiviral and Anthelmintic Drugs",
+      "table": {
+        "columnHeaders": [
+          "Examples and notes"
+        ],
+        "rows": [
+          [
+            "Antimalarials",
+            "Chloroquine (resistant P. falciparum widespread), artesunate combinations (ACT) for falciparum, primaquine for radical cure and gametocidal action (check G6PD), quinine for severe malaria"
+          ],
+          [
+            "Antifungals",
+            "Amphotericin B (systemic mycoses; nephrotoxic), fluconazole (candidiasis, cryptococcal meningitis), itraconazole, terbinafine (dermatophytes), nystatin (oral candidiasis), griseofulvin"
+          ],
+          [
+            "Antivirals",
+            "Acyclovir (herpes), oseltamivir (influenza), zidovudine and tenofovir (HIV), sofosbuvir (hepatitis C), remdesivir"
+          ],
+          [
+            "Anthelmintics",
+            "Albendazole and mebendazole (roundworms and hookworms), praziquantel (tapeworms and flukes), ivermectin (strongyloides, filariasis, scabies), diethylcarbamazine (filariasis)"
+          ],
+          [
+            "Antiamoebic",
+            "Metronidazole, tinidazole; diloxanide furoate for cyst carriers"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Penicillin allergy: avoid all penicillins and use caution with cephalosporins.",
+        "Aminoglycosides need renal function monitoring and are ineffective against anaerobes.",
+        "Fluoroquinolones: tendon rupture, QT prolongation; avoid in children and pregnancy."
+      ]
     }
   ],
   "quickRevision": {
@@ -84,7 +193,9 @@
     "keyFacts": [
       "Aminoglycosides are given parenterally and need level monitoring.",
       "Rifampicin induces liver enzymes and reduces the effect of other drugs.",
-      "Primaquine is avoided in G6PD deficiency."
+      "Primaquine is avoided in G6PD deficiency.",
+      "Isoniazid is given with pyridoxine.",
+      "Ethambutol may cause optic neuritis."
     ],
     "keyTerms": [
       "Beta-lactam",
@@ -92,6 +203,10 @@
       "Fluoroquinolone",
       "HRZE",
       "Artemisinin"
+    ],
+    "commonConfusion": [
+      "Narrow vs broad spectrum.",
+      "First-line vs second-line TB drugs."
     ]
   },
   "examFocus": {
@@ -103,6 +218,13 @@
     ],
     "mustRemember": [
       "Class, target, side effect."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Ceftriaxone",
+        "termB": "Ceftazidime",
+        "distinction": "Ceftriaxone is a general third-generation cephalosporin used for meningitis and gonorrhoea; ceftazidime is active against Pseudomonas."
+      }
     ]
   },
   "sources": [

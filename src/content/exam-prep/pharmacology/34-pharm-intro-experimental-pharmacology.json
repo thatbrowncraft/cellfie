@@ -29,19 +29,94 @@
         "Paper is smoked over a burning flame to give an even black layer.",
         "After recording, the tracing is fixed in a shellac varnish solution and dried."
       ]
+    },
+    {
+      "id": "aims-and-scope",
+      "heading": "Aims and Scope",
+      "body": "Experimental pharmacology evaluates the actions of drugs on living systems under controlled conditions. It includes screening of new compounds, determination of potency and toxicity, study of mechanisms, and bioassay. Experiments are done on whole animals (in vivo), isolated organs and tissues (in vitro), cell cultures and computer simulations. Because animals are used, work must follow ethical guidelines (CPCSEA in India, the 3 Rs: replacement, reduction and refinement) and requires approval from the Institutional Animal Ethics Committee."
+    },
+    {
+      "id": "common-laboratory-animals-and-their-uses",
+      "heading": "Common Laboratory Animals and Their Uses",
+      "table": {
+        "columnHeaders": [
+          "Typical use"
+        ],
+        "rows": [
+          [
+            "Mouse",
+            "Toxicity (LD50), anticonvulsant and analgesic screening, antimicrobial studies"
+          ],
+          [
+            "Rat",
+            "Anti-inflammatory (carrageenan paw oedema), uterus, vas deferens, diaphragm, behaviour"
+          ],
+          [
+            "Guinea pig",
+            "Ileum (histamine, acetylcholine), tracheal chain, bronchial asthma models"
+          ],
+          [
+            "Rabbit",
+            "Eye studies, ileum, jejunum, pyrogen testing, blood pressure"
+          ],
+          [
+            "Frog",
+            "Rectus abdominis, heart, nerve–muscle preparation"
+          ],
+          [
+            "Cat and dog",
+            "Blood pressure, respiration and cardiovascular studies (anaesthetised)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "kymograph-and-recording-systems",
+      "heading": "Kymograph and Recording Systems",
+      "bullets": [
+        "The kymograph has a rotating drum covered with smoked paper; a lever writes the response with a stylus, and drum speed can be set.",
+        "Frontal writing lever amplifies small movements; a heavy load gives isotonic recording and a light load gives auxotonic recording.",
+        "Modern labs use force transducers, pressure transducers and data-acquisition software (PowerLab) instead of smoked drums.",
+        "A Dale's organ bath holds an isolated tissue in warm aerated physiological solution."
+      ]
+    },
+    {
+      "id": "smoking-and-fixing-paper",
+      "heading": "Smoking and Fixing Paper",
+      "bullets": [
+        "Wrap glazed paper tightly around the drum with the glaze outward.",
+        "Smoke it evenly over a smoky flame (burning kerosene or camphor) while rotating the drum.",
+        "After the experiment, remove the paper, label it and dip in fixative (shellac varnish in alcohol) and dry.",
+        "Uneven smoke or a loose paper causes faint tracings."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Kymograph = recorder; organ bath = tissue home.",
+        "LD50 uses mice: the dose that kills 50% of animals.",
+        "Thin smoke layer gives a clear tracing."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Experimental pharmacology studies drug effects on animals and isolated tissues using recording instruments such as the kymograph.",
     "keyFacts": [
       "Kymograph records on smoked paper.",
-      "Even soot and correct drum speed matter for a clean tracing."
+      "Even soot and correct drum speed matter for a clean tracing.",
+      "CPCSEA regulates animal experiments in India.",
+      "Guinea pig ileum is used for histamine bioassay."
     ],
     "keyTerms": [
       "Kymograph",
       "Smoked paper",
       "Organ bath",
       "Writing lever"
+    ],
+    "commonConfusion": [
+      "Isotonic vs isometric recording.",
+      "In vivo vs in vitro experiments."
     ]
   },
   "examFocus": {
@@ -53,6 +128,13 @@
     ],
     "mustRemember": [
       "Animal, tissue, lever, drum."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Isotonic lever",
+        "termB": "Isometric recording",
+        "distinction": "Isotonic records length change at constant load; isometric records tension without length change."
+      }
     ]
   },
   "sources": [

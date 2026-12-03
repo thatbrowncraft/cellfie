@@ -29,18 +29,95 @@
         "Combination therapy prevents resistance.",
         "Avoid unnecessary antibiotic use."
       ]
+    },
+    {
+      "id": "core-principles",
+      "heading": "Core Principles",
+      "bullets": [
+        "Selective toxicity: the drug should act on a target present in the microbe or tumour but not in the host (for example bacterial cell wall).",
+        "Spectrum: narrow (penicillin G) vs broad (tetracycline, ciprofloxacin).",
+        "Bactericidal (penicillins, aminoglycosides, quinolones) vs bacteriostatic (tetracyclines, macrolides, chloramphenicol).",
+        "Minimum inhibitory concentration (MIC) is the lowest concentration that prevents visible growth; minimum bactericidal concentration (MBC) kills 99.9%.",
+        "Therapeutic index is the ratio of toxic to effective dose."
+      ]
+    },
+    {
+      "id": "mechanisms-of-antibacterial-action",
+      "heading": "Mechanisms of Antibacterial Action",
+      "table": {
+        "columnHeaders": [
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Cell wall synthesis inhibition",
+            "Penicillins, cephalosporins, vancomycin, bacitracin"
+          ],
+          [
+            "Protein synthesis inhibition (30S)",
+            "Aminoglycosides, tetracyclines"
+          ],
+          [
+            "Protein synthesis inhibition (50S)",
+            "Macrolides, chloramphenicol, clindamycin, linezolid"
+          ],
+          [
+            "Nucleic acid synthesis inhibition",
+            "Fluoroquinolones (DNA gyrase), rifampicin (RNA polymerase)"
+          ],
+          [
+            "Folate antagonism",
+            "Sulphonamides, trimethoprim"
+          ],
+          [
+            "Cell membrane damage",
+            "Polymyxins, amphotericin B (fungi)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "antimicrobial-resistance",
+      "heading": "Antimicrobial Resistance",
+      "body": "Resistance arises by mutation or acquisition of resistance genes through plasmids (conjugation), transformation or transduction. Mechanisms include enzyme inactivation (beta-lactamase), altered target (MRSA with PBP2a), reduced uptake, efflux pumps and altered metabolic pathways. Misuse such as incomplete courses, unnecessary antibiotics and over-the-counter sale accelerates resistance. Antimicrobial stewardship programmes promote rational use."
+    },
+    {
+      "id": "rules-of-rational-chemotherapy",
+      "heading": "Rules of Rational Chemotherapy",
+      "bullets": [
+        "Make a clinical and, where possible, microbiological diagnosis before starting.",
+        "Choose the narrowest effective drug and an adequate dose by an appropriate route.",
+        "Continue for an adequate duration; combination therapy for tuberculosis, HIV and some serious infections to prevent resistance.",
+        "Chemoprophylaxis only when indicated (rheumatic fever, surgical prophylaxis, malaria in travellers).",
+        "Be aware of superinfection (candidiasis, Clostridioides difficile colitis) and drug interactions."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Bacteriostatic drugs should not be combined with bactericidal drugs in most cases (antagonism).",
+        "Synergistic combinations: penicillin plus aminoglycoside, sulfamethoxazole plus trimethoprim.",
+        "Beta-lactamase inhibitors: clavulanic acid, sulbactam, tazobactam."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Chemotherapy is the treatment of infection or cancer with drugs that selectively damage the target cells.",
     "keyFacts": [
       "Resistance develops with incomplete or inappropriate therapy.",
-      "TB is treated with multiple drugs."
+      "TB is treated with multiple drugs.",
+      "Clavulanic acid is a beta-lactamase inhibitor.",
+      "MRSA resistance is due to PBP2a."
     ],
     "keyTerms": [
       "Selective toxicity",
       "Resistance",
       "Combination therapy"
+    ],
+    "commonConfusion": [
+      "Bactericidal vs bacteriostatic drugs.",
+      "MIC vs MBC."
     ]
   },
   "examFocus": {
@@ -52,6 +129,13 @@
     ],
     "mustRemember": [
       "Select, dose, complete the course."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "MIC",
+        "termB": "MBC",
+        "distinction": "MIC prevents visible growth; MBC kills most of the bacteria."
+      }
     ]
   },
   "sources": [

@@ -22,18 +22,95 @@
         "Report patient details, drug, reaction and outcome.",
         "Reports go to the national pharmacovigilance programme."
       ]
+    },
+    {
+      "id": "pharmacovigilance-in-india",
+      "heading": "Pharmacovigilance in India",
+      "body": "Pharmacovigilance is the science of detecting, assessing, understanding and preventing adverse effects of medicines. In India the Pharmacovigilance Programme of India (PvPI) is coordinated by the Indian Pharmacopoeia Commission (Ghaziabad) under the Ministry of Health, with the national coordination centre linked to the WHO Uppsala Monitoring Centre in Sweden. Adverse drug reaction monitoring centres (AMCs) in medical colleges and hospitals collect reports from doctors, pharmacists, nurses and now patients. Healthcare professionals are encouraged to report through the suspected ADR reporting form, a helpline or the mobile app."
+    },
+    {
+      "id": "what-should-be-reported",
+      "heading": "What Should Be Reported",
+      "bullets": [
+        "All serious reactions (death, hospitalisation, disability, congenital anomaly, life-threatening events).",
+        "Reactions to new drugs (those marketed for less than 5 years), even if mild.",
+        "Unexpected reactions and reactions to vaccines.",
+        "Drug interactions, medication errors and therapeutic failure where relevant.",
+        "Reactions in special groups: children, pregnant women and the elderly."
+      ]
+    },
+    {
+      "id": "information-on-the-report-form",
+      "heading": "Information on the Report Form",
+      "table": {
+        "columnHeaders": [
+          "Details required"
+        ],
+        "rows": [
+          [
+            "Patient",
+            "Initials or identifier, age, sex, weight"
+          ],
+          [
+            "Suspected reaction",
+            "Description, date of onset, date of recovery, outcome"
+          ],
+          [
+            "Suspected drug",
+            "Name, batch number, dose, route, dates of start and stop, indication"
+          ],
+          [
+            "Other drugs",
+            "Concomitant medicines"
+          ],
+          [
+            "Management",
+            "Action taken (drug withdrawn, dose reduced) and rechallenge result if any"
+          ],
+          [
+            "Reporter",
+            "Name, contact details, signature"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "causality-assessment",
+      "heading": "Causality Assessment",
+      "bullets": [
+        "Certain: clear time relationship, improves on stopping the drug (dechallenge) and recurs on re-exposure (rechallenge).",
+        "Probable or likely: plausible time relationship, dechallenge positive, no other explanation.",
+        "Possible: other explanations exist.",
+        "Unlikely and unclassifiable: little evidence or insufficient information.",
+        "Naranjo scale and WHO-UMC criteria are commonly used."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Reports are voluntary and confidential; a report does not mean the reporter admits the drug caused the harm.",
+        "Signal detection from many reports can lead to label changes, restriction or withdrawal of a drug.",
+        "Under-reporting is the main limitation of spontaneous reporting."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "ADR reporting is the formal notification of suspected adverse drug reactions to a pharmacovigilance system.",
     "keyFacts": [
       "Pharmacovigilance Programme of India monitors ADRs.",
-      "Any suspected serious reaction should be reported."
+      "Any suspected serious reaction should be reported.",
+      "PvPI is coordinated by the Indian Pharmacopoeia Commission.",
+      "WHO Uppsala Monitoring Centre is the global centre."
     ],
     "keyTerms": [
       "Pharmacovigilance",
       "ADR form",
       "Causality"
+    ],
+    "commonConfusion": [
+      "Adverse event (any untoward event) vs adverse drug reaction (causally related).",
+      "Dechallenge (stopping) vs rechallenge (restarting)."
     ]
   },
   "examFocus": {
@@ -45,6 +122,13 @@
     ],
     "mustRemember": [
       "Observe, document, report."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Adverse event",
+        "termB": "Adverse drug reaction",
+        "distinction": "An adverse event occurs during treatment whether or not the drug caused it; an ADR is judged to be caused by the drug."
+      }
     ]
   },
   "sources": [

@@ -25,13 +25,83 @@
         "ED50 — dose that produces effect in half of subjects.",
         "Therapeutic index = LD50 ÷ ED50."
       ]
+    },
+    {
+      "id": "factors-modifying-drug-response",
+      "heading": "Factors Modifying Drug Response",
+      "table": {
+        "columnHeaders": [
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Age",
+            "Neonates and elderly are more sensitive; reduced renal function and metabolism"
+          ],
+          [
+            "Body weight",
+            "Dose per kg (children); obesity alters Vd"
+          ],
+          [
+            "Sex",
+            "Pregnancy, menstruation and hormonal effects"
+          ],
+          [
+            "Genetics (pharmacogenetics)",
+            "G6PD deficiency with primaquine; slow acetylators with isoniazid; pseudocholinesterase deficiency with succinylcholine"
+          ],
+          [
+            "Disease",
+            "Renal and hepatic failure alter clearance"
+          ],
+          [
+            "Environmental",
+            "Smoking induces enzymes"
+          ],
+          [
+            "Psychological",
+            "Placebo and nocebo effects"
+          ],
+          [
+            "Drug interactions",
+            "Additive, synergistic, antagonistic"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dose-response-curve-in-detail",
+      "heading": "Dose–Response Curve in Detail",
+      "body": "When response is plotted against dose it forms a rectangular hyperbola; plotted against the log of the dose it gives a sigmoid (S-shaped) curve with a linear central part that is easier to compare. The position of the curve on the dose axis shows potency: a curve to the left means a more potent drug. The height of the curve shows maximal efficacy.\n\nA quantal dose–response curve records the percentage of subjects responding at each dose, providing ED50 (effective in 50%), TD50 (toxic in 50%) and LD50 (lethal in 50% of animals). The therapeutic index (TD50 or LD50 divided by ED50) indicates safety; digoxin, lithium, warfarin and phenytoin have a narrow therapeutic index."
+    },
+    {
+      "id": "types-of-drug-interaction",
+      "heading": "Types of Drug Interaction",
+      "bullets": [
+        "Synergism: combined effect greater than the sum (sulfamethoxazole + trimethoprim).",
+        "Additive effect: equal to the sum (two antihypertensives).",
+        "Antagonism: one drug opposes another (naloxone and morphine).",
+        "Potentiation: one drug with no effect increases the action of another (clavulanate with amoxicillin).",
+        "Tolerance: reduced response over time; tachyphylaxis is rapid tolerance on repeated doses."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Potency = position (left is more potent); efficacy = height of the curve.",
+        "Idiosyncrasy is a genetically determined abnormal response to a drug.",
+        "Placebo can produce real changes in subjective symptoms."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Drug response varies with patient and drug factors and is described by the dose–response curve.",
     "keyFacts": [
       "Larger therapeutic index means a safer drug.",
-      "Potency is not the same as efficacy."
+      "Potency is not the same as efficacy.",
+      "Narrow therapeutic index drugs: digoxin, lithium, warfarin, phenytoin.",
+      "Dose–response curves are sigmoid on a log-dose scale."
     ],
     "keyTerms": [
       "ED50",
@@ -39,6 +109,10 @@
       "Efficacy",
       "Therapeutic index",
       "Tolerance"
+    ],
+    "commonConfusion": [
+      "Potency vs efficacy.",
+      "Tolerance vs tachyphylaxis."
     ]
   },
   "examFocus": {
@@ -50,6 +124,13 @@
     ],
     "mustRemember": [
       "Dose up, response up — until the ceiling."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Potency",
+        "termB": "Efficacy",
+        "distinction": "Potency is the dose required for an effect; efficacy is the maximum effect obtainable."
+      }
     ]
   },
   "sources": [

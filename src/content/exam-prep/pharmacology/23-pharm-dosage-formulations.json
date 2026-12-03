@@ -40,19 +40,120 @@
         "Syrups are sugar-based; suspensions need shaking before use.",
         "Parenteral products must be sterile."
       ]
+    },
+    {
+      "id": "solid-oral-forms",
+      "heading": "Solid Oral Forms",
+      "table": {
+        "columnHeaders": [
+          "Description",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Tablets",
+            "Compressed powder with excipients",
+            "Coated, enteric-coated, sustained-release, chewable, dispersible, sublingual"
+          ],
+          [
+            "Capsules",
+            "Gelatin shell (hard or soft)",
+            "Masks taste; soft gel for oils"
+          ],
+          [
+            "Powders and granules",
+            "Dry powders for reconstitution or direct use",
+            "ORS powder, dusting powder"
+          ],
+          [
+            "Lozenges",
+            "Dissolve in mouth",
+            "Local effect on throat"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "liquid-oral-forms",
+      "heading": "Liquid Oral Forms",
+      "table": {
+        "columnHeaders": [
+          "Description"
+        ],
+        "rows": [
+          [
+            "Syrup",
+            "Concentrated sugar solution; palatable"
+          ],
+          [
+            "Elixir",
+            "Hydro-alcoholic sweetened solution"
+          ],
+          [
+            "Suspension",
+            "Insoluble drug dispersed in liquid; shake well before use"
+          ],
+          [
+            "Emulsion",
+            "Two immiscible liquids stabilised by an emulsifier (oil in water for oral use)"
+          ],
+          [
+            "Drops and solution",
+            "Clear liquid with dissolved drug"
+          ],
+          [
+            "Mixture and linctus",
+            "Combined liquid preparations"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "parenteral-and-topical-forms",
+      "heading": "Parenteral and Topical Forms",
+      "bullets": [
+        "Parenteral: sterile and pyrogen-free solutions, suspensions or emulsions in ampoules, vials or prefilled syringes; large-volume infusions in bags or bottles; single-dose containers have no preservative.",
+        "Topical: creams (oil-in-water emulsions, vanishing), ointments (greasy, no water, occlusive), gels, lotions, pastes (stiff; protective), powders, patches and sprays.",
+        "Other routes: suppositories and pessaries, eye and ear drops (sterile), inhalers and nebulisers, nasal sprays."
+      ]
+    },
+    {
+      "id": "choosing-a-dosage-form",
+      "heading": "Choosing a Dosage Form",
+      "bullets": [
+        "Patient factors: age (liquids for children), swallowing ability, convenience.",
+        "Drug factors: stability, taste, solubility, absorption.",
+        "Clinical factors: speed of action (injection or sublingual for urgent needs), local vs systemic effect.",
+        "Sustained-release tablets must not be crushed because they would release the dose at once."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Enteric-coated tablets resist stomach acid (aspirin, diclofenac) to protect the drug or the stomach.",
+        "Ointments are better for dry lesions and creams for moist lesions.",
+        "Parenteral preparations must be sterile, free of particles and pyrogens."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Dosage forms are the physical forms in which a drug is prepared for administration.",
     "keyFacts": [
       "Parenteral products must be sterile and pyrogen-free.",
-      "Ointments are oil-based; creams are emulsions."
+      "Ointments are oil-based; creams are emulsions.",
+      "Suspensions need shaking before use.",
+      "Sustained-release tablets must not be crushed."
     ],
     "keyTerms": [
       "Tablet",
       "Capsule",
       "Suspension",
       "Ointment"
+    ],
+    "commonConfusion": [
+      "Syrup vs elixir vs suspension.",
+      "Cream vs ointment."
     ]
   },
   "examFocus": {
@@ -64,6 +165,13 @@
     ],
     "mustRemember": [
       "Solid, liquid, injectable, topical."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Cream",
+        "termB": "Ointment",
+        "distinction": "Cream is a water-containing emulsion that spreads easily; ointment is greasy and occlusive."
+      }
     ]
   },
   "sources": [

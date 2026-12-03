@@ -21,18 +21,89 @@
         "WHO Model List of Essential Medicines.",
         "India's National List of Essential Medicines (NLEM)."
       ]
+    },
+    {
+      "id": "concept-and-history",
+      "heading": "Concept and History",
+      "body": "The WHO Model List of Essential Medicines was first published in 1977 and is updated every two years by the Expert Committee. The idea is that a limited list of carefully chosen medicines, available at all times in adequate amounts and affordable prices, serves the priority health needs of most people better than thousands of brands. Selection is based on public health relevance, evidence of efficacy and safety, comparative cost-effectiveness and suitability for the setting."
+    },
+    {
+      "id": "selection-criteria",
+      "heading": "Selection Criteria",
+      "bullets": [
+        "Prevalence of the disease and public health relevance.",
+        "Sufficient evidence of efficacy and safety from clinical studies.",
+        "Comparative cost-effectiveness; single compounds are preferred over fixed-dose combinations unless they offer clear advantages.",
+        "Availability of dosage forms with adequate quality and stability.",
+        "Favourable pharmacokinetics and local capacity for storage and handling."
+      ]
+    },
+    {
+      "id": "national-and-related-lists",
+      "heading": "National and Related Lists",
+      "table": {
+        "columnHeaders": [
+          "Role"
+        ],
+        "rows": [
+          [
+            "WHO Model List",
+            "Global guide updated every two years; core and complementary lists"
+          ],
+          [
+            "National List of Essential Medicines (NLEM), India",
+            "Released by the Ministry of Health (latest 2022); the basis for price control by the National Pharmaceutical Pricing Authority"
+          ],
+          [
+            "State essential drug lists",
+            "Guide state procurement and hospital formularies"
+          ],
+          [
+            "Jan Aushadhi scheme",
+            "Supplies quality generic medicines at low prices through dedicated stores"
+          ],
+          [
+            "Hospital formulary",
+            "List of medicines approved for use in a hospital"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "related-concepts",
+      "heading": "Related Concepts",
+      "bullets": [
+        "Generic name (international non-proprietary name) is the preferred way to prescribe.",
+        "Rational use of medicines: right drug, right dose, right duration, right patient and low cost.",
+        "Orphan drugs are medicines for rare diseases.",
+        "Drug schedules under the Drugs and Cosmetics Act control sale (Schedule H, H1 and X for prescription-only drugs)."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Essential medicines are 'priority', not 'cheapest' or 'only'.",
+        "WHO list has a core list (minimum needs) and a complementary list (needs specialised facilities)."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Essential medicines are those that meet the priority health care needs of a population.",
     "keyFacts": [
       "Essential medicines should be available at affordable prices.",
-      "NLEM guides price control in India."
+      "NLEM guides price control in India.",
+      "WHO list first published in 1977.",
+      "NLEM 2022 is India's current list."
     ],
     "keyTerms": [
       "NLEM",
       "WHO Model List",
       "Essential medicine"
+    ],
+    "commonConfusion": [
+      "Essential medicines list vs hospital formulary.",
+      "Generic vs brand name."
     ]
   },
   "examFocus": {
@@ -44,6 +115,13 @@
     ],
     "mustRemember": [
       "Priority needs, safe, effective, affordable."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Core list",
+        "termB": "Complementary list",
+        "distinction": "Core list covers the minimum needs of a basic health system; complementary list needs specialised care or diagnostics."
+      }
     ]
   },
   "sources": [

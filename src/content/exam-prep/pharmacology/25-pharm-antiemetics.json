@@ -15,19 +15,101 @@
         "Antihistamines — promethazine, cyclizine (motion sickness).",
         "Anticholinergic — hyoscine."
       ]
+    },
+    {
+      "id": "physiology-of-vomiting",
+      "heading": "Physiology of Vomiting",
+      "body": "Vomiting is coordinated by the vomiting centre in the medulla, which receives input from the chemoreceptor trigger zone (area postrema; outside the blood–brain barrier, rich in D2 and 5-HT3 receptors), the vestibular system (histamine H1 and muscarinic receptors), the cortex (anticipatory nausea), and the gastrointestinal tract through vagal afferents (5-HT3). Antiemetics are chosen according to the cause."
+    },
+    {
+      "id": "classes-and-uses",
+      "heading": "Classes and Uses",
+      "table": {
+        "columnHeaders": [
+          "Mechanism",
+          "Main use and notes"
+        ],
+        "rows": [
+          [
+            "Ondansetron, granisetron",
+            "5-HT3 antagonists",
+            "Chemotherapy and postoperative vomiting; QT prolongation, constipation"
+          ],
+          [
+            "Metoclopramide",
+            "D2 blocker and prokinetic",
+            "Gastroparesis, reflux; extrapyramidal effects"
+          ],
+          [
+            "Domperidone",
+            "Peripheral D2 blocker (does not cross BBB)",
+            "Nausea; QT risk"
+          ],
+          [
+            "Promethazine, cyclizine, dimenhydrinate",
+            "H1 antihistamines",
+            "Motion sickness, vertigo; sedation"
+          ],
+          [
+            "Hyoscine",
+            "Muscarinic antagonist",
+            "Motion sickness (patch)"
+          ],
+          [
+            "Dexamethasone",
+            "Steroid",
+            "Adjunct in chemotherapy"
+          ],
+          [
+            "Aprepitant",
+            "NK1 antagonist",
+            "Chemotherapy-induced vomiting (delayed phase)"
+          ],
+          [
+            "Doxylamine plus pyridoxine",
+            "Antihistamine plus vitamin",
+            "Nausea in pregnancy"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "choosing-the-right-antiemetic",
+      "heading": "Choosing the Right Antiemetic",
+      "bullets": [
+        "Motion sickness: hyoscine or antihistamine.",
+        "Chemotherapy: 5-HT3 antagonist plus dexamethasone, plus aprepitant for highly emetogenic regimens.",
+        "Postoperative: ondansetron, dexamethasone, droperidol.",
+        "Gastroparesis: metoclopramide or domperidone.",
+        "Pregnancy: vitamin B6 first, doxylamine-pyridoxine, then others if needed."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Metoclopramide crosses the blood–brain barrier; domperidone does not, so it has fewer central side effects.",
+        "Ondansetron is the drug of choice for cisplatin-induced vomiting."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Antiemetics block pathways in the vomiting centre, chemoreceptor trigger zone or gut.",
     "keyFacts": [
       "Ondansetron is the drug of choice for chemotherapy-induced vomiting.",
-      "Metoclopramide is also a prokinetic."
+      "Metoclopramide is also a prokinetic.",
+      "Chemoreceptor trigger zone is in the area postrema.",
+      "Aprepitant blocks NK1 receptors."
     ],
     "keyTerms": [
       "Ondansetron",
       "Metoclopramide",
       "Domperidone",
       "Hyoscine"
+    ],
+    "commonConfusion": [
+      "Central (CTZ) vs peripheral (gut) antiemetic action.",
+      "Prokinetic (metoclopramide) vs antiemetic only (ondansetron)."
     ]
   },
   "examFocus": {
@@ -39,6 +121,13 @@
     ],
     "mustRemember": [
       "Match antiemetic to trigger."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Metoclopramide",
+        "termB": "Domperidone",
+        "distinction": "Metoclopramide crosses the blood–brain barrier and can cause extrapyramidal effects; domperidone does not."
+      }
     ]
   },
   "sources": [

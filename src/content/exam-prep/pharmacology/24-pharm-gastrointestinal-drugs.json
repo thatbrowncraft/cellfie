@@ -28,19 +28,87 @@
       "bullets": [
         "ORS first; loperamide; racecadotril."
       ]
+    },
+    {
+      "id": "peptic-ulcer-drugs-in-detail",
+      "heading": "Peptic Ulcer Drugs in Detail",
+      "table": {
+        "columnHeaders": [
+          "Mechanism",
+          "Key points"
+        ],
+        "rows": [
+          [
+            "Antacids",
+            "Neutralise gastric acid",
+            "Aluminium hydroxide (constipation), magnesium hydroxide (diarrhoea), calcium carbonate, sodium bicarbonate (systemic alkalosis)"
+          ],
+          [
+            "H2 blockers (famotidine)",
+            "Block histamine receptors on parietal cells",
+            "Cimetidine inhibits enzymes and has anti-androgenic effects"
+          ],
+          [
+            "Proton pump inhibitors (omeprazole, pantoprazole)",
+            "Irreversibly inhibit H+/K+ ATPase",
+            "Most effective; take before meals; long-term use reduces B12 and calcium absorption"
+          ],
+          [
+            "Sucralfate",
+            "Forms a protective layer on the ulcer",
+            "Needs acid; give on an empty stomach"
+          ],
+          [
+            "Misoprostol",
+            "Prostaglandin E1 analogue",
+            "Protects against NSAID ulcers; contraindicated in pregnancy"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h-pylori-eradication-and-laxatives",
+      "heading": "H. pylori Eradication and Laxatives",
+      "body": "Standard triple therapy for 14 days includes a PPI with clarithromycin and amoxicillin (or metronidazole); bismuth quadruple therapy is used where resistance is high. Laxatives are classified as bulk-forming (ispaghula, psyllium), osmotic (lactulose, magnesium sulphate, polyethylene glycol), stimulant (bisacodyl, senna) and stool softeners or lubricants (docusate, liquid paraffin). Lactulose is also used in hepatic encephalopathy to reduce ammonia absorption."
+    },
+    {
+      "id": "antidiarrhoeals-and-others",
+      "heading": "Antidiarrhoeals and Others",
+      "bullets": [
+        "ORS and zinc are the foundation of diarrhoea management.",
+        "Loperamide: opioid that reduces motility; avoid in invasive or bloody diarrhoea and in young children.",
+        "Racecadotril (enkephalinase inhibitor), bismuth subsalicylate and probiotics.",
+        "Antibiotics are used selectively (for example in cholera and shigellosis).",
+        "Mesalazine and sulfasalazine are used for ulcerative colitis."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "PPIs: 'prazole' drugs — omeprazole, pantoprazole, esomeprazole.",
+        "Aluminium causes constipation and magnesium causes diarrhoea; many antacids combine both.",
+        "Take antacids one hour after meals and avoid taking them together with other drugs that need acid for absorption."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "GI drugs treat acid-related disease, constipation and diarrhoea.",
     "keyFacts": [
       "PPIs are the most effective acid suppressants.",
-      "Lactulose is an osmotic laxative."
+      "Lactulose is an osmotic laxative.",
+      "H. pylori triple therapy lasts 14 days.",
+      "Lactulose lowers ammonia in hepatic encephalopathy."
     ],
     "keyTerms": [
       "Proton-pump inhibitor",
       "Antacid",
       "Laxative",
       "Loperamide"
+    ],
+    "commonConfusion": [
+      "Osmotic vs stimulant laxatives.",
+      "H2 blockers vs PPIs."
     ]
   },
   "examFocus": {
@@ -52,6 +120,13 @@
     ],
     "mustRemember": [
       "Neutralise, suppress, move, stop."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "H2 blockers",
+        "termB": "Proton pump inhibitors",
+        "distinction": "H2 blockers block histamine receptors; PPIs block the final acid-secreting pump and are more potent."
+      }
     ]
   },
   "sources": [

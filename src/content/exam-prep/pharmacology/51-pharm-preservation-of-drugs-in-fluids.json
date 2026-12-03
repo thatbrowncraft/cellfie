@@ -14,18 +14,94 @@
         "Correct pH and storage temperature.",
         "Sterile filtration and aseptic filling for injectables."
       ]
+    },
+    {
+      "id": "types-of-preservatives",
+      "heading": "Types of Preservatives",
+      "table": {
+        "columnHeaders": [
+          "Used in"
+        ],
+        "rows": [
+          [
+            "Benzoic acid and sodium benzoate",
+            "Oral liquids, syrups (acidic pH)"
+          ],
+          [
+            "Parabens (methyl, propyl)",
+            "Oral and topical liquids"
+          ],
+          [
+            "Benzalkonium chloride",
+            "Eye drops"
+          ],
+          [
+            "Phenol, cresol, chlorocresol",
+            "Injections (multi-dose vials)"
+          ],
+          [
+            "Benzyl alcohol",
+            "Injections"
+          ],
+          [
+            "Thiomersal",
+            "Vaccines (multi-dose)"
+          ],
+          [
+            "Sodium metabisulphite",
+            "Antioxidant for adrenaline and other drugs"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ways-to-prevent-deterioration-of-solutio",
+      "heading": "Ways to Prevent Deterioration of Solutions",
+      "bullets": [
+        "Adjust pH to the zone of maximum stability and use buffers.",
+        "Add antioxidants (ascorbic acid, metabisulphite) and chelating agents (EDTA).",
+        "Protect from light using amber or opaque containers.",
+        "Use airtight, well-filled containers to limit oxygen.",
+        "Keep in a cool place or refrigerate when required.",
+        "Filter sterilisation or autoclaving followed by aseptic packing for injections and eye drops."
+      ]
+    },
+    {
+      "id": "shelf-life-and-in-use-stability",
+      "heading": "Shelf Life and In-Use Stability",
+      "bullets": [
+        "Multi-dose containers contain preservatives to reduce contamination during repeated use; single-dose containers do not.",
+        "Oral suspensions after reconstitution are discarded after 7–14 days.",
+        "Insulin vials in use may be kept at room temperature for about 28 days.",
+        "Discard solutions that are cloudy, discoloured or contain particles."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Preservatives are not allowed in intrathecal injections and large-volume infusions.",
+        "An ideal preservative is effective at low concentrations, stable and non-toxic.",
+        "Sterilisation techniques in the laboratory are covered separately in microbiology."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Fluid preservation keeps drug solutions stable and free from microbial growth.",
     "keyFacts": [
       "Multi-dose vials contain preservatives.",
-      "Opened liquids have limited shelf life."
+      "Opened liquids have limited shelf life.",
+      "Benzalkonium chloride is used in eye drops.",
+      "Preservatives are avoided in intrathecal injections."
     ],
     "keyTerms": [
       "Preservative",
       "Paraben",
       "Shelf life"
+    ],
+    "commonConfusion": [
+      "Preservative (inhibits microbes) vs antioxidant (prevents oxidation).",
+      "Single-dose vs multi-dose container."
     ]
   },
   "examFocus": {
@@ -37,6 +113,13 @@
     ],
     "mustRemember": [
       "Preserve, protect, discard on time."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Preservative",
+        "termB": "Antioxidant",
+        "distinction": "A preservative prevents microbial growth; an antioxidant prevents chemical oxidation of the drug."
+      }
     ]
   },
   "sources": [

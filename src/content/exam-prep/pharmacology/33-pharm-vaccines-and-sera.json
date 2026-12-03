@@ -31,19 +31,127 @@
       "bullets": [
         "Vaccines give active immunity; sera give immediate passive immunity."
       ]
+    },
+    {
+      "id": "types-of-vaccines-in-detail",
+      "heading": "Types of Vaccines in Detail",
+      "table": {
+        "columnHeaders": [
+          "Examples",
+          "Features"
+        ],
+        "rows": [
+          [
+            "Live attenuated",
+            "BCG, oral polio (OPV), measles, MMR, rotavirus, varicella, yellow fever",
+            "Strong long-lasting immunity; avoid in pregnancy and immunosuppression; rare reversion"
+          ],
+          [
+            "Killed or inactivated",
+            "Injectable polio (IPV), rabies, hepatitis A, influenza, cholera",
+            "Safe but need boosters"
+          ],
+          [
+            "Toxoid",
+            "Tetanus, diphtheria",
+            "Neutralise toxins"
+          ],
+          [
+            "Subunit and conjugate",
+            "Hepatitis B (recombinant), pneumococcal, Hib, typhoid Vi conjugate, HPV",
+            "Safe; conjugation helps infants respond"
+          ],
+          [
+            "mRNA and viral vector",
+            "COVID-19 vaccines",
+            "Newer platforms"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "immunisation-schedule-basics",
+      "heading": "Immunisation Schedule Basics",
+      "bullets": [
+        "BCG at birth against TB; OPV and hepatitis B at birth.",
+        "Pentavalent (DPT, hepatitis B, Hib) at 6, 10 and 14 weeks; IPV, rotavirus and PCV with them.",
+        "Measles-rubella vaccine at 9–12 months and 16–24 months.",
+        "Vitamin A supplementation from 9 months.",
+        "Td in adolescents and pregnant women."
+      ]
+    },
+    {
+      "id": "sera-and-immunoglobulins-2",
+      "heading": "Sera and Immunoglobulins",
+      "table": {
+        "columnHeaders": [
+          "Use"
+        ],
+        "rows": [
+          [
+            "Anti-tetanus serum and tetanus immunoglobulin (TIG)",
+            "Post-exposure prophylaxis and treatment of tetanus"
+          ],
+          [
+            "Anti-diphtheria serum",
+            "Treatment of diphtheria"
+          ],
+          [
+            "Antisnake venom",
+            "Polyvalent for common Indian snakes (cobra, krait, Russell's viper, saw-scaled viper)"
+          ],
+          [
+            "Rabies immunoglobulin",
+            "Infiltrated around wounds in category III exposure along with vaccine"
+          ],
+          [
+            "Hepatitis B immunoglobulin",
+            "Newborns of HBsAg-positive mothers; needle-stick exposure"
+          ],
+          [
+            "Anti-D immunoglobulin",
+            "Prevents Rh sensitisation in Rh-negative mothers"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cold-chain-and-safety",
+      "heading": "Cold Chain and Safety",
+      "bullets": [
+        "Most vaccines are stored at +2 to +8 °C; OPV and measles vaccines can be frozen but must be kept cold; hepatitis B and DPT must not be frozen.",
+        "Check expiry and vaccine vial monitor before use.",
+        "Adverse events following immunisation (AEFI) must be reported.",
+        "Anaphylaxis is a rare but serious reaction; adrenaline must be available at the site."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Active immunity (vaccine) builds memory and lasts long; passive immunity (serum) works immediately but fades.",
+        "Serum sickness (type III hypersensitivity) can follow animal-derived antisera.",
+        "Never inject BCG intramuscularly: it is intradermal."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Vaccines stimulate the immune system for long-term protection; sera provide ready-made antibodies.",
     "keyFacts": [
       "Live vaccines are avoided in pregnancy and immunosuppression.",
-      "Antivenom is a passive immunity product."
+      "Antivenom is a passive immunity product.",
+      "BCG is given intradermally.",
+      "Anti-D prevents Rh sensitisation."
     ],
     "keyTerms": [
       "Vaccine",
       "Toxoid",
       "Antiserum",
       "Passive immunity"
+    ],
+    "commonConfusion": [
+      "Live vs killed vaccines.",
+      "Vaccine (antigen) vs immunoglobulin (antibody)."
     ]
   },
   "examFocus": {
@@ -55,6 +163,13 @@
     ],
     "mustRemember": [
       "Active builds memory; passive is immediate."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Vaccine",
+        "termB": "Antiserum",
+        "distinction": "A vaccine stimulates your own immunity (active); antiserum gives ready-made antibodies (passive)."
+      }
     ]
   },
   "sources": [

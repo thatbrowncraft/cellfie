@@ -41,19 +41,94 @@
         "Temperature kept at about 37 °C (32 °C for some tissues) with aeration by air or oxygen.",
         "One end is tied to the writing lever; the tissue is allowed to equilibrate before drugs are added."
       ]
+    },
+    {
+      "id": "in-vitro-organ-bath-set-up-step-by-step",
+      "heading": "In Vitro Organ Bath Set-up Step by Step",
+      "bullets": [
+        "Prepare physiological salt solution and warm to 37 °C (mammalian tissue) in the water jacket.",
+        "Fix the isolated tissue at the bottom hook and tie the other end with a thread to the lever.",
+        "Apply an appropriate resting tension (about 0.5–1 g) and bubble air or carbogen (95% oxygen plus 5% carbon dioxide).",
+        "Allow 30–60 minutes of equilibration with changes of solution every 15 minutes.",
+        "Record a baseline, add drug dose in a small volume (0.1–1 mL), allow contact time, record the response and wash out.",
+        "Allow 5 minutes between doses to avoid tachyphylaxis."
+      ]
+    },
+    {
+      "id": "advantages-and-limitations",
+      "heading": "Advantages and Limitations",
+      "table": {
+        "columnHeaders": [
+          "In vivo",
+          "In vitro"
+        ],
+        "rows": [
+          [
+            "Reflects pharmacokinetics and whole-body response",
+            "Yes",
+            "No"
+          ],
+          [
+            "Controlled environment",
+            "Less",
+            "More"
+          ],
+          [
+            "Number of animals",
+            "Many",
+            "Few (one animal gives many tissues)"
+          ],
+          [
+            "Ethical concern",
+            "Greater",
+            "Less"
+          ],
+          [
+            "Examples",
+            "BP in anaesthetised dog, analgesic tail-flick",
+            "Guinea pig ileum, rat uterus, frog rectus"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "types-of-experimental-preparations",
+      "heading": "Types of Experimental Preparations",
+      "bullets": [
+        "Isolated tissue (ileum, uterus, vas deferens).",
+        "Isolated organ (perfused heart).",
+        "Nerve–muscle preparations (sciatic nerve–gastrocnemius, phrenic nerve–diaphragm).",
+        "Cell and tissue cultures and receptor-binding assays.",
+        "Computer simulation and ex vivo models as alternatives to animals."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Carbogen keeps the pH stable because of the CO2 content.",
+        "Temperature for frog tissue is room temperature, for mammalian tissue 37 °C; for rat uterus about 32 °C.",
+        "Do not allow the tissue to dry or the lever to stick to the bath."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "In vivo experiments use living animals; in vitro experiments use isolated tissues in controlled conditions.",
     "keyFacts": [
       "Aeration provides oxygen to the tissue.",
-      "Equilibration period stabilises the baseline."
+      "Equilibration period stabilises the baseline.",
+      "Carbogen is 95% O2 and 5% CO2.",
+      "Mammalian tissue is kept at about 37 °C."
     ],
     "keyTerms": [
       "In vivo",
       "In vitro",
       "Organ bath",
       "Equilibration"
+    ],
+    "commonConfusion": [
+      "Equilibration vs washout.",
+      "In vitro vs ex vivo."
     ]
   },
   "examFocus": {
@@ -65,6 +140,13 @@
     ],
     "mustRemember": [
       "Tissue, solution, temperature, oxygen."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "In vivo",
+        "termB": "In vitro",
+        "distinction": "In vivo uses the living animal; in vitro uses isolated tissues in a bath."
+      }
     ]
   },
   "sources": [

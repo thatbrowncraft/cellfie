@@ -22,19 +22,111 @@
         "Flumazenil reverses benzodiazepines.",
         "Risk of dependence and respiratory depression, especially with alcohol."
       ]
+    },
+    {
+      "id": "benzodiazepines-in-detail",
+      "heading": "Benzodiazepines in Detail",
+      "body": "Benzodiazepines bind to a site on the GABA-A receptor and increase the frequency of chloride channel opening in the presence of GABA, causing neuronal hyperpolarisation. They produce anxiolysis, sedation, hypnosis, anticonvulsant action, muscle relaxation and anterograde amnesia. Duration varies: short-acting (midazolam, triazolam), intermediate (alprazolam, lorazepam, temazepam) and long-acting (diazepam, clonazepam, nitrazepam). Adverse effects are drowsiness, confusion, ataxia, falls in the elderly, dependence and withdrawal syndrome; overdose is rarely fatal unless combined with alcohol or opioids, and flumazenil is the antidote."
+    },
+    {
+      "id": "barbiturates-and-others",
+      "heading": "Barbiturates and Others",
+      "table": {
+        "columnHeaders": [
+          "Use / note"
+        ],
+        "rows": [
+          [
+            "Phenobarbitone",
+            "Long-acting; epilepsy; enzyme inducer"
+          ],
+          [
+            "Thiopentone",
+            "Ultrashort-acting; intravenous induction"
+          ],
+          [
+            "Zolpidem and zopiclone (Z-drugs)",
+            "Hypnotics; short action; less dependence"
+          ],
+          [
+            "Melatonin agonist (ramelteon)",
+            "Sleep onset"
+          ],
+          [
+            "Chloral hydrate",
+            "Paediatric sedation"
+          ],
+          [
+            "Buspirone",
+            "Non-sedating anxiolytic; works on 5-HT1A"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "barbiturates-vs-benzodiazepines",
+      "heading": "Barbiturates vs Benzodiazepines",
+      "table": {
+        "columnHeaders": [
+          "Barbiturates",
+          "Benzodiazepines"
+        ],
+        "rows": [
+          [
+            "Mechanism on GABA-A",
+            "Increase the duration of channel opening; direct action at high doses",
+            "Increase the frequency of opening; need GABA"
+          ],
+          [
+            "Safety margin",
+            "Narrow; fatal in overdose",
+            "Wide"
+          ],
+          [
+            "Enzyme induction",
+            "Yes",
+            "No"
+          ],
+          [
+            "Dependence",
+            "High",
+            "Moderate"
+          ],
+          [
+            "Antidote",
+            "None",
+            "Flumazenil"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Lorazepam is the preferred benzodiazepine for status epilepticus; midazolam for premedication.",
+        "Ethanol and barbiturates cross-tolerate.",
+        "Chronic benzodiazepine use should be tapered to avoid withdrawal (anxiety, insomnia, seizures)."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Sedatives reduce anxiety and excitement; hypnotics induce and maintain sleep.",
     "keyFacts": [
       "Benzodiazepines increase GABA-A channel opening frequency.",
-      "Flumazenil is the benzodiazepine antidote."
+      "Flumazenil is the benzodiazepine antidote.",
+      "Flumazenil is a benzodiazepine antagonist.",
+      "Barbiturates are potent enzyme inducers."
     ],
     "keyTerms": [
       "Benzodiazepine",
       "GABA",
       "Flumazenil",
       "Barbiturate"
+    ],
+    "commonConfusion": [
+      "Sedative (calming) vs hypnotic (sleep-inducing) dose.",
+      "Frequency vs duration of chloride channel opening."
     ]
   },
   "examFocus": {
@@ -46,6 +138,13 @@
     ],
     "mustRemember": [
       "Sedative: calm; hypnotic: sleep."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Barbiturates",
+        "termB": "Benzodiazepines",
+        "distinction": "Barbiturates prolong the duration of channel opening and are more dangerous in overdose; benzodiazepines increase the frequency of opening."
+      }
     ]
   },
   "sources": [

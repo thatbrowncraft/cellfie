@@ -28,19 +28,94 @@
       "bullets": [
         "Local anaesthetics abolish the corneal reflex."
       ]
+    },
+    {
+      "id": "pupil-and-eye-effects-of-drugs",
+      "heading": "Pupil and Eye Effects of Drugs",
+      "table": {
+        "columnHeaders": [
+          "Pupil",
+          "Mechanism"
+        ],
+        "rows": [
+          [
+            "Atropine",
+            "Dilates (mydriasis); cycloplegia",
+            "Blocks M3 receptors of the sphincter pupillae and ciliary muscle"
+          ],
+          [
+            "Homatropine, tropicamide",
+            "Mydriasis (short-acting)",
+            "Used for fundus examination"
+          ],
+          [
+            "Pilocarpine",
+            "Constricts (miosis)",
+            "Activates M3 receptors; lowers intraocular pressure in glaucoma"
+          ],
+          [
+            "Physostigmine",
+            "Miosis",
+            "Inhibits cholinesterase"
+          ],
+          [
+            "Phenylephrine",
+            "Mydriasis (no cycloplegia)",
+            "Alpha-1 stimulation of dilator pupillae"
+          ],
+          [
+            "Timolol",
+            "Reduces aqueous production",
+            "Beta blocker for glaucoma"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rabbit-eye-experiment",
+      "heading": "Rabbit Eye Experiment",
+      "bullets": [
+        "Select a healthy albino rabbit and restrain it; observe the normal pupil diameter and light reflex in dim light with a millimetre scale.",
+        "Instil one drop of the test drug (for example atropine 1%) in the conjunctival sac of one eye; the other eye serves as control.",
+        "Record pupil diameter every 10–15 minutes and note the light reflex.",
+        "Repeat with pilocarpine or physostigmine on another day or after washout."
+      ]
+    },
+    {
+      "id": "corneal-reflex",
+      "heading": "Corneal Reflex",
+      "bullets": [
+        "Touch the cornea with a cotton wisp; normal rabbit blinks.",
+        "Instil local anaesthetic (lignocaine 4%); the reflex disappears.",
+        "This experiment demonstrates surface anaesthesia."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Atropine in the eye: wide pupil, loss of accommodation and photophobia, with rise in intraocular pressure — avoid in narrow-angle glaucoma.",
+        "Pilocarpine lowers intraocular pressure by opening the trabecular meshwork."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Eye experiments show drug effects on pupil size, light reflex and corneal reflex.",
     "keyFacts": [
       "Atropine dilates the pupil.",
-      "Pilocarpine constricts the pupil."
+      "Pilocarpine constricts the pupil.",
+      "Pilocarpine is used in glaucoma.",
+      "Rabbit eye experiments use the opposite eye as control."
     ],
     "keyTerms": [
       "Mydriasis",
       "Miosis",
       "Corneal reflex",
       "Cycloplegia"
+    ],
+    "commonConfusion": [
+      "Mydriasis (dilation) vs miosis (constriction).",
+      "Cycloplegia (loss of accommodation) vs mydriasis."
     ]
   },
   "examFocus": {
@@ -52,6 +127,13 @@
     ],
     "mustRemember": [
       "Dilate, constrict, reflex."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Atropine",
+        "termB": "Pilocarpine",
+        "distinction": "Atropine dilates the pupil and blocks accommodation; pilocarpine constricts the pupil and lowers eye pressure."
+      }
     ]
   },
   "sources": [

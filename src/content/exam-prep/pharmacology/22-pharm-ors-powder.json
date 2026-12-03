@@ -24,19 +24,114 @@
         "Use within 24 hours.",
         "Zinc supplementation is added in children with diarrhoea."
       ]
+    },
+    {
+      "id": "why-ors-works",
+      "heading": "Why ORS Works",
+      "body": "In diarrhoea, loss of fluid and electrolytes causes dehydration, but sodium-coupled glucose transport (SGLT1) in the small intestine remains intact even during cholera. Glucose and sodium are absorbed together, and water follows by osmosis. ORS therefore replaces fluid and electrolytes orally, and it prevents the need for intravenous fluids in most patients. It is considered one of the most important medical advances of the 20th century."
+    },
+    {
+      "id": "composition-of-who-low-osmolarity-ors",
+      "heading": "Composition of WHO Low-Osmolarity ORS",
+      "table": {
+        "columnHeaders": [
+          "Per litre",
+          "mmol/L"
+        ],
+        "rows": [
+          [
+            "Sodium chloride",
+            "2.6 g",
+            "Na 75, Cl 65"
+          ],
+          [
+            "Glucose (anhydrous)",
+            "13.5 g",
+            "75"
+          ],
+          [
+            "Potassium chloride",
+            "1.5 g",
+            "K 20"
+          ],
+          [
+            "Trisodium citrate dihydrate",
+            "2.9 g",
+            "Citrate 10"
+          ],
+          [
+            "Total osmolarity",
+            "—",
+            "245 mOsm/L"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparation-and-use",
+      "heading": "Preparation and Use",
+      "bullets": [
+        "Wash hands; use a clean container and one litre of clean drinking water (boiled and cooled if the water is unsafe).",
+        "Add the entire sachet and stir until dissolved; do not boil the solution after mixing.",
+        "Give small frequent sips with a spoon or cup; continue if the child vomits after a 10-minute pause.",
+        "Use or discard within 24 hours.",
+        "Add zinc 20 mg daily for 10–14 days in children over 6 months (10 mg under 6 months)."
+      ]
+    },
+    {
+      "id": "dehydration-and-plans",
+      "heading": "Dehydration and Plans",
+      "table": {
+        "columnHeaders": [
+          "Signs",
+          "Management"
+        ],
+        "rows": [
+          [
+            "No dehydration",
+            "Alert, normal thirst, normal skin pinch",
+            "Plan A: ORS after each loose stool, continue feeding"
+          ],
+          [
+            "Some dehydration",
+            "Restless, sunken eyes, drinks eagerly, slow skin pinch",
+            "Plan B: ORS about 75 mL/kg over 4 hours"
+          ],
+          [
+            "Severe dehydration",
+            "Lethargic, unable to drink, very slow skin pinch",
+            "Plan C: IV Ringer's lactate or saline urgently"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Homemade solution: 6 level teaspoons of sugar and half a teaspoon of salt in one litre of water.",
+        "Reduced-osmolarity ORS (245) lowers stool output and vomiting compared with the older 311 mOsm/L formulation.",
+        "Continue breastfeeding and normal feeding during diarrhoea."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "ORS is a glucose–electrolyte mixture that corrects dehydration through sodium–glucose co-transport.",
     "keyFacts": [
       "Glucose helps sodium and water absorption.",
-      "Do not add extra sugar or salt."
+      "Do not add extra sugar or salt.",
+      "Zinc 20 mg/day for 10–14 days.",
+      "ORS is discarded after 24 hours."
     ],
     "keyTerms": [
       "ORS",
       "Co-transport",
       "Dehydration",
       "Zinc"
+    ],
+    "commonConfusion": [
+      "Standard (311 mOsm/L) vs low-osmolarity (245 mOsm/L) ORS.",
+      "Dehydration (fluid loss) vs malnutrition."
     ]
   },
   "examFocus": {
@@ -48,6 +143,13 @@
     ],
     "mustRemember": [
       "Sachet, one litre, clean water, within 24 hours."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Plan B",
+        "termB": "Plan C",
+        "distinction": "Plan B treats some dehydration orally; Plan C treats severe dehydration with intravenous fluids."
+      }
     ]
   },
   "sources": [

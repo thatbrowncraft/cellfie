@@ -22,19 +22,91 @@
         "Directly acting: dantrolene (malignant hyperthermia).",
         "Neostigmine reverses non-depolarising blockers."
       ]
+    },
+    {
+      "id": "neuromuscular-blockers-compared",
+      "heading": "Neuromuscular Blockers Compared",
+      "table": {
+        "columnHeaders": [
+          "Non-depolarising (competitive)",
+          "Depolarising"
+        ],
+        "rows": [
+          [
+            "Examples",
+            "Tubocurarine, atracurium, vecuronium, rocuronium",
+            "Succinylcholine (suxamethonium)"
+          ],
+          [
+            "Mechanism",
+            "Block nicotinic receptor competitively",
+            "Persistent depolarisation (phase I block)"
+          ],
+          [
+            "Initial effect",
+            "Flaccid paralysis",
+            "Fasciculations then paralysis"
+          ],
+          [
+            "Effect of neostigmine",
+            "Reverses block",
+            "Increases block"
+          ],
+          [
+            "Duration",
+            "Longer (20–60 minutes or more)",
+            "Short (5–10 minutes)"
+          ],
+          [
+            "Adverse effects",
+            "Histamine release (tubocurarine), hypotension",
+            "Hyperkalaemia, malignant hyperthermia, muscle pains, prolonged apnoea in pseudocholinesterase deficiency"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clinical-use-and-reversal",
+      "heading": "Clinical Use and Reversal",
+      "body": "Neuromuscular blockers are used with general anaesthesia to relax muscles for surgery and facilitate intubation; they have no sedative or analgesic effect, so the patient must be properly anaesthetised. Muscles paralyse in the order small (eyes and fingers), then limbs, trunk and finally the diaphragm; recovery is in the reverse order. Reversal of non-depolarising blockers is done with neostigmine plus atropine (or glycopyrrolate to block muscarinic effects), or with sugammadex for rocuronium."
+    },
+    {
+      "id": "centrally-acting-and-direct-muscle-relax",
+      "heading": "Centrally Acting and Direct Muscle Relaxants",
+      "bullets": [
+        "Baclofen: GABA-B agonist; spasticity in multiple sclerosis and spinal injury.",
+        "Diazepam: acts on GABA-A; muscle spasm and tetanus.",
+        "Tizanidine and eperisone: central relaxants for painful spasm.",
+        "Dantrolene: acts on the ryanodine receptor to reduce calcium release from the sarcoplasmic reticulum; used for malignant hyperthermia and neuroleptic malignant syndrome."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Succinylcholine is the shortest-acting; metabolised by plasma pseudocholinesterase.",
+        "Aminoglycosides and magnesium potentiate neuromuscular block.",
+        "Malignant hyperthermia follows halothane and succinylcholine; dantrolene is the treatment."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Skeletal muscle relaxants reduce muscle tone or cause paralysis, mainly for surgery or spasticity.",
     "keyFacts": [
       "Succinylcholine has a rapid onset and short duration.",
-      "Dantrolene is used for malignant hyperthermia."
+      "Dantrolene is used for malignant hyperthermia.",
+      "Dantrolene treats malignant hyperthermia.",
+      "Sugammadex reverses rocuronium."
     ],
     "keyTerms": [
       "Tubocurarine",
       "Succinylcholine",
       "Baclofen",
       "Dantrolene"
+    ],
+    "commonConfusion": [
+      "Depolarising vs non-depolarising blockers.",
+      "Neuromuscular blockers (peripheral) vs centrally acting relaxants."
     ]
   },
   "examFocus": {
@@ -46,6 +118,13 @@
     ],
     "mustRemember": [
       "Peripheral blockers vs central relaxants."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Succinylcholine",
+        "termB": "Tubocurarine",
+        "distinction": "Succinylcholine depolarises and is not reversed by neostigmine; tubocurarine competitively blocks and is reversed by neostigmine."
+      }
     ]
   },
   "sources": [

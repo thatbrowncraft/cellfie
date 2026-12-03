@@ -47,19 +47,112 @@
           ]
         ]
       }
+    },
+    {
+      "id": "enteral-routes",
+      "heading": "Enteral Routes",
+      "table": {
+        "columnHeaders": [
+          "Advantages",
+          "Limitations"
+        ],
+        "rows": [
+          [
+            "Oral",
+            "Safe, convenient, economical",
+            "Slow, first-pass effect, vomiting, unconscious patients"
+          ],
+          [
+            "Sublingual",
+            "Fast, avoids first-pass (glyceryl trinitrate)",
+            "Only for small potent drugs"
+          ],
+          [
+            "Rectal",
+            "Used in vomiting or children (diazepam)",
+            "Irritation, incomplete absorption"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "parenteral-routes",
+      "heading": "Parenteral Routes",
+      "table": {
+        "columnHeaders": [
+          "Details"
+        ],
+        "rows": [
+          [
+            "Intravenous",
+            "Fastest; 100% bioavailability; irritant drugs and large volumes possible; risk of phlebitis, embolism and overdose"
+          ],
+          [
+            "Intramuscular",
+            "Absorbed in 10–30 minutes; suitable for oily and depot preparations; avoid in anticoagulated patients"
+          ],
+          [
+            "Subcutaneous",
+            "Slower and smaller volume (insulin, heparin, adrenaline)"
+          ],
+          [
+            "Intradermal",
+            "Skin tests and vaccines (BCG)"
+          ],
+          [
+            "Intrathecal",
+            "Into subarachnoid space; direct CNS effect"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "other-routes",
+      "heading": "Other Routes",
+      "bullets": [
+        "Inhalation: gases, vapours and aerosols (salbutamol, general anaesthetics); rapid action on the lungs.",
+        "Transdermal patches: nitroglycerin, nicotine, fentanyl; steady levels and avoid first-pass.",
+        "Topical: skin, eye, ear and nose for local action.",
+        "Intranasal: desmopressin, nasal sprays."
+      ]
+    },
+    {
+      "id": "choosing-the-route",
+      "heading": "Choosing the Route",
+      "bullets": [
+        "Emergency: IV.",
+        "Vomiting or unconscious patient: parenteral or rectal.",
+        "Drug destroyed by gut or liver (insulin, heparin): injection.",
+        "Chronic therapy: oral where possible.",
+        "Local disease: topical or inhaled to limit systemic side effects."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Drugs with high first-pass metabolism: GTN, lignocaine, propranolol, morphine.",
+        "Z-track IM technique prevents leakage of irritant drugs into subcutaneous tissue."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "A route of administration is the path by which a drug enters the body.",
     "keyFacts": [
       "Sublingual route avoids first-pass metabolism.",
-      "IV route gives immediate effect."
+      "IV route gives immediate effect.",
+      "Insulin and heparin cannot be given orally.",
+      "GTN is given sublingually to avoid first-pass."
     ],
     "keyTerms": [
       "Oral",
       "Sublingual",
       "Parenteral",
       "Transdermal"
+    ],
+    "commonConfusion": [
+      "Parenteral (any non-enteral injection) vs intravenous.",
+      "Sublingual vs buccal route."
     ]
   },
   "examFocus": {
@@ -71,6 +164,13 @@
     ],
     "mustRemember": [
       "Choose route by speed, site and patient."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Intramuscular",
+        "termB": "Subcutaneous",
+        "distinction": "IM gives faster absorption in large muscles; subcutaneous is slower and used for small volumes."
+      }
     ]
   },
   "sources": [

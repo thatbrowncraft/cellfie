@@ -29,19 +29,127 @@
         "Crystalloids: normal saline, Ringer's lactate, 5% dextrose.",
         "Colloids: dextran, albumin, gelatin."
       ]
+    },
+    {
+      "id": "anticoagulants-compared",
+      "heading": "Anticoagulants Compared",
+      "table": {
+        "columnHeaders": [
+          "Heparin",
+          "Warfarin"
+        ],
+        "rows": [
+          [
+            "Route",
+            "IV or subcutaneous",
+            "Oral"
+          ],
+          [
+            "Onset",
+            "Immediate",
+            "Delayed 2–3 days"
+          ],
+          [
+            "Mechanism",
+            "Activates antithrombin III",
+            "Inhibits vitamin K epoxide reductase (factors II, VII, IX, X, proteins C and S)"
+          ],
+          [
+            "Monitoring",
+            "aPTT (LMWH: anti-Xa)",
+            "PT/INR (target 2–3)"
+          ],
+          [
+            "Antidote",
+            "Protamine sulphate",
+            "Vitamin K, fresh frozen plasma, prothrombin complex"
+          ],
+          [
+            "Pregnancy",
+            "Safe",
+            "Teratogenic; avoid"
+          ],
+          [
+            "Adverse effects",
+            "Bleeding, thrombocytopenia (HIT), osteoporosis",
+            "Bleeding, skin necrosis"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "other-antithrombotic-and-haemostatic-dru",
+      "heading": "Other Antithrombotic and Haemostatic Drugs",
+      "bullets": [
+        "Low molecular weight heparin (enoxaparin): once-daily dosing, less monitoring.",
+        "Direct oral anticoagulants (rivaroxaban, apixaban, dabigatran): fixed doses without INR monitoring.",
+        "Antiplatelets: aspirin (COX), clopidogrel (P2Y12 blocker), abciximab.",
+        "Fibrinolytics: streptokinase, alteplase for acute MI, stroke and pulmonary embolism.",
+        "Haemostatics: vitamin K (phytomenadione), tranexamic acid (antifibrinolytic), desmopressin, factor concentrates."
+      ]
+    },
+    {
+      "id": "parenteral-fluids-2",
+      "heading": "Parenteral Fluids",
+      "table": {
+        "columnHeaders": [
+          "Composition / use"
+        ],
+        "rows": [
+          [
+            "0.9% sodium chloride (normal saline)",
+            "Isotonic; volume replacement, hyponatraemia, shock, hyperchloraemic acidosis with large volumes"
+          ],
+          [
+            "Ringer's lactate",
+            "Contains Na, K, Ca and lactate; hypovolaemia, burns and surgery; avoid with blood in the same line (calcium)"
+          ],
+          [
+            "5% dextrose",
+            "Isotonic in the bag but provides water after glucose is metabolised; maintenance and hypernatraemia"
+          ],
+          [
+            "Dextrose saline",
+            "Maintenance fluid"
+          ],
+          [
+            "Colloids (dextran, gelatin, albumin, hydroxyethyl starch)",
+            "Remain in the intravascular space; volume expansion in shock"
+          ],
+          [
+            "Blood and blood products",
+            "Packed red cells, fresh frozen plasma, platelets"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Heparin-induced thrombocytopenia is an immune reaction; stop heparin.",
+        "Warfarin interacts with many drugs: potentiated by cimetidine, aspirin and antibiotics; reduced by rifampicin and phenytoin.",
+        "Fluid choice in dehydration with diabetes: normal saline first."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "These agents control clotting and replace body fluids when oral intake is not enough.",
     "keyFacts": [
       "Protamine neutralises heparin.",
-      "Warfarin needs INR monitoring."
+      "Warfarin needs INR monitoring.",
+      "Warfarin INR target is 2–3.",
+      "Protamine reverses heparin."
     ],
     "keyTerms": [
       "Heparin",
       "Warfarin",
       "Protamine",
       "Normal saline"
+    ],
+    "commonConfusion": [
+      "Heparin (rapid, parenteral) vs warfarin (delayed, oral).",
+      "Crystalloids vs colloids."
     ]
   },
   "examFocus": {
@@ -53,6 +161,13 @@
     ],
     "mustRemember": [
       "Heparin acts fast; warfarin takes days."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "aPTT",
+        "termB": "PT/INR",
+        "distinction": "aPTT monitors heparin; PT/INR monitors warfarin."
+      }
     ]
   },
   "sources": [

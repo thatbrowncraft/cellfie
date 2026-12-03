@@ -21,18 +21,86 @@
         "Oxytocin and ergometrine increase contractions.",
         "Salbutamol relaxes the uterus."
       ]
+    },
+    {
+      "id": "isolated-rat-uterus-preparation",
+      "heading": "Isolated Rat Uterus Preparation",
+      "bullets": [
+        "Pretreat a virgin rat with stilboestrol (oestrogen) 24 hours before to bring it into oestrus; the uterus becomes sensitive and is quiet.",
+        "Sacrifice the rat, remove the uterine horns and mount in an organ bath with De Jalon's solution at about 32 °C with aeration.",
+        "Apply a light tension (0.5 g) and equilibrate for 30–60 minutes.",
+        "Record the effects of oxytocin, acetylcholine, adrenaline and other drugs."
+      ]
+    },
+    {
+      "id": "expected-responses",
+      "heading": "Expected Responses",
+      "table": {
+        "columnHeaders": [
+          "Response"
+        ],
+        "rows": [
+          [
+            "Oxytocin",
+            "Rhythmic contractions increase (dose-dependent); basis of oxytocin bioassay"
+          ],
+          [
+            "Ergometrine",
+            "Sustained contraction"
+          ],
+          [
+            "Acetylcholine",
+            "Contraction (muscarinic)"
+          ],
+          [
+            "Prostaglandin F2-alpha",
+            "Contraction"
+          ],
+          [
+            "Adrenaline, salbutamol",
+            "Relaxation (beta-2)"
+          ],
+          [
+            "Papaverine",
+            "Relaxation (direct)"
+          ],
+          [
+            "Atropine",
+            "Blocks acetylcholine"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "why-low-calcium-solution-is-used",
+      "heading": "Why Low Calcium Solution Is Used",
+      "body": "De Jalon's solution has low calcium and glucose, which reduces spontaneous activity of the oestrus uterus so that responses to drugs can be seen clearly. The uterus is sensitive to temperature, and the optimum is about 32 °C; at higher temperatures spontaneous activity increases."
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Oestrogen priming sensitises the uterus to oxytocin; progesterone dominance reduces sensitivity.",
+        "Oxytocin assay is performed on the isolated rat uterus by the matching method or three-point method."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Isolated uterus experiments show how oxytocics and relaxants affect uterine muscle.",
     "keyFacts": [
       "De Jalon's solution has low calcium.",
-      "Oxytocin assay uses the rat uterus."
+      "Oxytocin assay uses the rat uterus.",
+      "Rat uterus is kept in De Jalon's solution at about 32 °C.",
+      "Salbutamol relaxes the uterus."
     ],
     "keyTerms": [
       "Isolated uterus",
       "De Jalon's solution",
       "Oxytocin"
+    ],
+    "commonConfusion": [
+      "Oxytocin (rhythmic) vs ergometrine (sustained) contraction.",
+      "Oestrus vs dioestrus uterus."
     ]
   },
   "examFocus": {
@@ -44,6 +112,13 @@
     ],
     "mustRemember": [
       "Prepare, bathe, add drug, record."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Oxytocin",
+        "termB": "Ergometrine",
+        "distinction": "Oxytocin gives rhythmic contractions; ergometrine gives sustained tonic contraction."
+      }
     ]
   },
   "sources": [

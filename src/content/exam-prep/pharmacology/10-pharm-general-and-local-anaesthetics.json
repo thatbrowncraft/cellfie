@@ -31,19 +31,124 @@
       "bullets": [
         "Ketamine and xylazine are used in veterinary practice."
       ]
+    },
+    {
+      "id": "general-anaesthetics-compared",
+      "heading": "General Anaesthetics Compared",
+      "table": {
+        "columnHeaders": [
+          "Key features"
+        ],
+        "rows": [
+          [
+            "Halothane",
+            "Potent, non-irritant; hepatotoxic ('halothane hepatitis'), arrhythmias; malignant hyperthermia"
+          ],
+          [
+            "Isoflurane and sevoflurane",
+            "Rapid recovery; sevoflurane is pleasant for inhalation induction in children"
+          ],
+          [
+            "Nitrous oxide",
+            "Weak anaesthetic but good analgesic; second gas effect; diffusion hypoxia on recovery"
+          ],
+          [
+            "Propofol",
+            "IV; rapid onset and recovery; antiemetic; pain on injection; used for induction and sedation"
+          ],
+          [
+            "Thiopentone",
+            "IV barbiturate; rapid induction; redistribution; no analgesia; contraindicated in porphyria"
+          ],
+          [
+            "Ketamine",
+            "IV dissociative anaesthetic; analgesia; raises BP and heart rate; emergence hallucinations"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stages-of-anaesthesia-guedel",
+      "heading": "Stages of Anaesthesia (Guedel)",
+      "bullets": [
+        "Stage I (analgesia): conscious, reduced pain perception.",
+        "Stage II (delirium or excitement): loss of consciousness, irregular breathing and risk of laryngospasm.",
+        "Stage III (surgical anaesthesia): regular breathing and muscle relaxation; planes 1 to 4.",
+        "Stage IV (medullary paralysis): respiratory and circulatory failure.",
+        "Minimum alveolar concentration (MAC) is the alveolar concentration that prevents movement in 50% of patients; lower MAC means higher potency."
+      ]
+    },
+    {
+      "id": "local-anaesthetics-2",
+      "heading": "Local Anaesthetics",
+      "table": {
+        "columnHeaders": [
+          "Details"
+        ],
+        "rows": [
+          [
+            "Mechanism",
+            "Block voltage-gated sodium channels from inside the cell; prevent depolarisation"
+          ],
+          [
+            "Esters",
+            "Procaine, cocaine, tetracaine; metabolised by plasma esterases; more allergic reactions"
+          ],
+          [
+            "Amides",
+            "Lignocaine, bupivacaine, ropivacaine; metabolised in the liver; safer"
+          ],
+          [
+            "Adrenaline",
+            "Prolongs effect and reduces toxicity; avoid in fingers, toes, ears and penis"
+          ],
+          [
+            "Techniques",
+            "Surface, infiltration, nerve block, spinal (subarachnoid), epidural"
+          ],
+          [
+            "Toxicity",
+            "CNS excitation then depression, arrhythmias; bupivacaine is cardiotoxic"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "veterinary-use",
+      "heading": "Veterinary Use",
+      "bullets": [
+        "Ketamine plus xylazine is commonly used for anaesthesia in animals.",
+        "Pentobarbitone and thiopentone are used in laboratory and large animals.",
+        "Halothane and isoflurane are used for inhalational anaesthesia in dogs and cats."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Local anaesthetics work less well in infected (acidic) tissue because less drug is in the un-ionised form.",
+        "Spinal anaesthesia can cause hypotension and post-dural puncture headache.",
+        "Ketamine is preferred in shock or asthma because it supports blood pressure and bronchodilates."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Anaesthetics produce loss of sensation — general agents cause loss of consciousness, local agents numb one area.",
     "keyFacts": [
       "Ketamine gives dissociative anaesthesia.",
-      "Local anaesthetics block voltage-gated sodium channels."
+      "Local anaesthetics block voltage-gated sodium channels.",
+      "Bupivacaine is cardiotoxic.",
+      "MAC measures potency of inhalational anaesthetics."
     ],
     "keyTerms": [
       "Propofol",
       "Ketamine",
       "Lignocaine",
       "Spinal anaesthesia"
+    ],
+    "commonConfusion": [
+      "Ester vs amide local anaesthetics.",
+      "Spinal vs epidural anaesthesia."
     ]
   },
   "examFocus": {
@@ -55,6 +160,13 @@
     ],
     "mustRemember": [
       "General: consciousness lost; local: only sensation."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Spinal anaesthesia",
+        "termB": "Epidural anaesthesia",
+        "distinction": "Spinal is injected into the subarachnoid space (small dose, rapid); epidural is injected outside the dura (larger dose, slower)."
+      }
     ]
   },
   "sources": [

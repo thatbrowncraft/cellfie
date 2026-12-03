@@ -23,19 +23,128 @@
         "Androgens — testosterone replacement.",
         "Antagonists — tamoxifen, finasteride."
       ]
+    },
+    {
+      "id": "corticosteroids-compared",
+      "heading": "Corticosteroids Compared",
+      "table": {
+        "columnHeaders": [
+          "Anti-inflammatory potency",
+          "Mineralocorticoid activity",
+          "Duration"
+        ],
+        "rows": [
+          [
+            "Hydrocortisone",
+            "1",
+            "1",
+            "Short (8–12 h)"
+          ],
+          [
+            "Prednisolone",
+            "4",
+            "0.8",
+            "Intermediate (12–36 h)"
+          ],
+          [
+            "Dexamethasone",
+            "25–30",
+            "0",
+            "Long (36–72 h)"
+          ],
+          [
+            "Betamethasone",
+            "25–30",
+            "0",
+            "Long"
+          ],
+          [
+            "Fludrocortisone",
+            "10",
+            "125",
+            "Mineralocorticoid replacement"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "uses-and-adverse-effects-of-glucocortico",
+      "heading": "Uses and Adverse Effects of Glucocorticoids",
+      "bullets": [
+        "Uses: replacement in Addison's disease, asthma, allergic and autoimmune diseases, organ transplant, cerebral oedema, nephrotic syndrome, antiemetic regimens and fetal lung maturation.",
+        "Adverse effects: Cushingoid features, hyperglycaemia, hypertension, osteoporosis, peptic ulcer, muscle wasting, cataract, glaucoma, infection and delayed healing, mood changes, growth suppression in children, adrenal suppression.",
+        "Minimise by using the lowest dose for the shortest time, alternate-day dosing and inhaled or topical routes."
+      ]
+    },
+    {
+      "id": "sex-hormones-2",
+      "heading": "Sex Hormones",
+      "table": {
+        "columnHeaders": [
+          "Main uses",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Oestrogens (ethinyloestradiol)",
+            "Contraception, menopausal therapy, hypogonadism",
+            "Thromboembolism, breast and endometrial risk with unopposed use"
+          ],
+          [
+            "Progestins (norethisterone, levonorgestrel, medroxyprogesterone)",
+            "Contraception, endometriosis, menstrual disorders, HRT with oestrogen",
+            "Weight gain, mood changes"
+          ],
+          [
+            "Combined oral contraceptives",
+            "Suppress ovulation; thicken cervical mucus",
+            "Missed pills reduce effectiveness; enzyme inducers reduce efficacy"
+          ],
+          [
+            "Emergency contraception (levonorgestrel)",
+            "Prevent pregnancy within 72 hours",
+            "Delay of next period"
+          ],
+          [
+            "Androgens (testosterone)",
+            "Hypogonadism, delayed puberty",
+            "Virilisation, polycythaemia"
+          ],
+          [
+            "Antagonists",
+            "Tamoxifen (breast cancer), finasteride (BPH), flutamide, spironolactone",
+            "Specific adverse effects"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Steroid withdrawal after long-term use must be gradual to avoid adrenal crisis.",
+        "Anabolic steroids are abused and cause liver damage and infertility.",
+        "Oestrogen–progestin pills are contraindicated in smokers over 35, thromboembolism and oestrogen-dependent tumours."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Corticosteroids suppress inflammation; sex hormones are used for contraception, replacement and cancer therapy.",
     "keyFacts": [
       "Abrupt stopping of long-term steroids can cause adrenal crisis.",
-      "Combined oral pills contain oestrogen and progestin."
+      "Combined oral pills contain oestrogen and progestin.",
+      "Dexamethasone has no mineralocorticoid activity.",
+      "Fludrocortisone is a mineralocorticoid."
     ],
     "keyTerms": [
       "Prednisolone",
       "Cushing's syndrome",
       "Oestrogen",
       "Tamoxifen"
+    ],
+    "commonConfusion": [
+      "Glucocorticoid vs mineralocorticoid effects.",
+      "Combined pill vs progestin-only pill."
     ]
   },
   "examFocus": {
@@ -47,6 +156,13 @@
     ],
     "mustRemember": [
       "Steroids: anti-inflammatory but with metabolic cost."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Hydrocortisone",
+        "termB": "Dexamethasone",
+        "distinction": "Hydrocortisone is short-acting with mineralocorticoid effect; dexamethasone is long-acting and purely glucocorticoid."
+      }
     ]
   },
   "sources": [

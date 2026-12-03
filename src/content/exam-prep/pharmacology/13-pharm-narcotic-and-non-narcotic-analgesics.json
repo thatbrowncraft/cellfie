@@ -22,19 +22,117 @@
         "Aspirin, ibuprofen, diclofenac — inhibit COX; analgesic, antipyretic and anti-inflammatory.",
         "Paracetamol — analgesic and antipyretic; overdose damages the liver (antidote N-acetylcysteine)."
       ]
+    },
+    {
+      "id": "opioid-analgesics-in-detail",
+      "heading": "Opioid Analgesics in Detail",
+      "table": {
+        "columnHeaders": [
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Morphine",
+            "Prototype; mu agonist; severe pain, MI pain, pulmonary oedema; avoid in head injury and biliary colic"
+          ],
+          [
+            "Codeine",
+            "Weak opioid; cough suppressant; mild-moderate pain"
+          ],
+          [
+            "Pethidine (meperidine)",
+            "Short action; used in labour; anticholinergic effects; toxic metabolite norpethidine"
+          ],
+          [
+            "Fentanyl",
+            "Potent; anaesthesia and transdermal patch"
+          ],
+          [
+            "Tramadol",
+            "Weak agonist plus serotonin and noradrenaline reuptake inhibition; seizure risk"
+          ],
+          [
+            "Methadone",
+            "Opioid dependence maintenance"
+          ],
+          [
+            "Buprenorphine",
+            "Partial agonist"
+          ],
+          [
+            "Naloxone and naltrexone",
+            "Pure antagonists (naloxone for overdose; naltrexone for dependence)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "morphine-effects-and-toxicity",
+      "heading": "Morphine Effects and Toxicity",
+      "bullets": [
+        "Analgesia, euphoria, sedation, respiratory depression, miosis (no tolerance to miosis), nausea and vomiting, constipation (no tolerance), urinary retention, biliary spasm, histamine release, cough suppression.",
+        "Acute poisoning triad: coma, pinpoint pupils and respiratory depression; give naloxone and support ventilation.",
+        "Chronic use causes tolerance, physical and psychological dependence; withdrawal features include yawning, sweating, lacrimation, diarrhoea and muscle pain."
+      ]
+    },
+    {
+      "id": "nsaids-and-paracetamol",
+      "heading": "NSAIDs and Paracetamol",
+      "table": {
+        "columnHeaders": [
+          "Key points"
+        ],
+        "rows": [
+          [
+            "Aspirin",
+            "Irreversible COX inhibitor; antiplatelet at low dose; Reye's syndrome in children; gastric irritation"
+          ],
+          [
+            "Ibuprofen and diclofenac",
+            "Reversible COX inhibitors; gastric and renal side effects"
+          ],
+          [
+            "Celecoxib",
+            "Selective COX-2 inhibitor; less gastric injury but cardiovascular risk"
+          ],
+          [
+            "Paracetamol",
+            "Analgesic and antipyretic with minimal anti-inflammatory action; overdose causes hepatic necrosis; antidote N-acetylcysteine"
+          ],
+          [
+            "Indomethacin",
+            "Potent; gout and closure of patent ductus arteriosus"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Opioids act on mu, kappa and delta receptors; endogenous ligands are endorphins and enkephalins.",
+        "Aspirin is the only NSAID that irreversibly inhibits COX; low dose is antiplatelet.",
+        "NSAIDs are avoided in peptic ulcer, renal impairment and in the last trimester of pregnancy."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Analgesics relieve pain — opioids act centrally on opioid receptors; non-narcotic analgesics mostly inhibit prostaglandin synthesis.",
     "keyFacts": [
       "Pinpoint pupils suggest opioid poisoning.",
-      "Paracetamol has weak anti-inflammatory action."
+      "Paracetamol has weak anti-inflammatory action.",
+      "Paracetamol antidote: N-acetylcysteine.",
+      "Aspirin irreversibly inhibits COX."
     ],
     "keyTerms": [
       "Morphine",
       "Naloxone",
       "NSAID",
       "Paracetamol"
+    ],
+    "commonConfusion": [
+      "Opioid antagonists: naloxone (acute overdose) vs naltrexone (long-term).",
+      "COX-1 (protective) vs COX-2 (inflammatory)."
     ]
   },
   "examFocus": {
@@ -46,6 +144,13 @@
     ],
     "mustRemember": [
       "Opioids: central; NSAIDs: COX."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Aspirin",
+        "termB": "Paracetamol",
+        "distinction": "Aspirin has anti-inflammatory and antiplatelet effects but irritates the stomach; paracetamol lacks anti-inflammatory action and is hepatotoxic in overdose."
+      }
     ]
   },
   "sources": [

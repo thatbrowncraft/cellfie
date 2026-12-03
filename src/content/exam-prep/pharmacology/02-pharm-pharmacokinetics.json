@@ -24,6 +24,76 @@
         "Half-life — time for plasma level to fall by half.",
         "Steady state is reached in about 4–5 half-lives."
       ]
+    },
+    {
+      "id": "absorption-and-bioavailability",
+      "heading": "Absorption and Bioavailability",
+      "body": "Absorption is the movement of a drug from the site of administration into the blood. Most drugs cross membranes by passive diffusion, which favours lipid-soluble, non-ionised molecules. Weak acids (aspirin, phenobarbitone) are better absorbed in the acidic stomach, while weak bases (morphine) are better absorbed in the alkaline intestine. Bioavailability (F) is the fraction of the administered dose that reaches the systemic circulation unchanged; it is 100% for IV drugs and lower for oral drugs because of incomplete absorption and first-pass metabolism in the gut wall and liver."
+    },
+    {
+      "id": "distribution",
+      "heading": "Distribution",
+      "bullets": [
+        "Volume of distribution (Vd) = amount of drug in body ÷ plasma concentration; a large Vd means extensive tissue binding (chloroquine).",
+        "Plasma protein binding (mainly albumin for acidic drugs): only the free drug is active; displacement of warfarin by another drug can cause bleeding.",
+        "Blood–brain barrier limits entry of polar drugs; placental transfer matters for drugs in pregnancy.",
+        "Redistribution explains the short action of thiopentone: it moves from brain to muscle and fat."
+      ]
+    },
+    {
+      "id": "metabolism-and-excretion",
+      "heading": "Metabolism and Excretion",
+      "table": {
+        "columnHeaders": [
+          "Details"
+        ],
+        "rows": [
+          [
+            "Phase I (oxidation, reduction, hydrolysis)",
+            "Mostly CYP450 enzymes in the liver; products may be active or inactive"
+          ],
+          [
+            "Phase II (conjugation)",
+            "Glucuronidation, acetylation, sulphation; produces water-soluble compounds"
+          ],
+          [
+            "Enzyme inducers",
+            "Rifampicin, phenytoin, carbamazepine, phenobarbitone, alcohol (chronic), smoking"
+          ],
+          [
+            "Enzyme inhibitors",
+            "Cimetidine, erythromycin, ketoconazole, grapefruit juice"
+          ],
+          [
+            "Renal excretion",
+            "Glomerular filtration, tubular secretion and reabsorption; alkalinising urine hastens excretion of weak acids"
+          ],
+          [
+            "Other routes",
+            "Bile (enterohepatic circulation), lungs, milk, sweat"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "important-kinetic-concepts",
+      "heading": "Important Kinetic Concepts",
+      "bullets": [
+        "First-order kinetics: a constant fraction is eliminated per unit time; most drugs.",
+        "Zero-order kinetics: a constant amount is eliminated per unit time (saturation); alcohol, high-dose phenytoin and aspirin.",
+        "Half-life (t½): time for the plasma concentration to fall by 50%; steady state after about 4–5 half-lives.",
+        "Clearance: volume of plasma cleared of drug per unit time.",
+        "Loading dose is given to reach the target concentration quickly; maintenance dose keeps it constant."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Pro-drugs (enalapril, levodopa) are inactive until metabolised.",
+        "Enterohepatic circulation prolongs drug action.",
+        "In neonates, glucuronidation is immature (grey baby syndrome with chloramphenicol)."
+      ]
     }
   ],
   "quickRevision": {
@@ -31,7 +101,9 @@
     "keyFacts": [
       "IV drugs have 100% bioavailability.",
       "Liver is the major site of drug metabolism.",
-      "Kidney is the major site of excretion."
+      "Kidney is the major site of excretion.",
+      "Steady state is reached after 4–5 half-lives.",
+      "Alcohol shows zero-order kinetics at high doses."
     ],
     "keyTerms": [
       "Bioavailability",
@@ -39,6 +111,10 @@
       "Half-life",
       "Volume of distribution",
       "CYP450"
+    ],
+    "commonConfusion": [
+      "First-order vs zero-order kinetics.",
+      "Bioavailability vs bioequivalence."
     ]
   },
   "examFocus": {
@@ -50,6 +126,13 @@
     ],
     "mustRemember": [
       "ADME."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Enzyme inducer",
+        "termB": "Enzyme inhibitor",
+        "distinction": "Inducers speed up metabolism and lower drug levels; inhibitors slow metabolism and raise drug levels."
+      }
     ]
   },
   "sources": [

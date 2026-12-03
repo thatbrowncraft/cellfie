@@ -21,18 +21,79 @@
       "bullets": [
         "Many hormones act through feedback loops that drugs can alter."
       ]
+    },
+    {
+      "id": "approaches-to-endocrine-therapy",
+      "heading": "Approaches to Endocrine Therapy",
+      "table": {
+        "columnHeaders": [
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Replacement therapy",
+            "Insulin in type 1 diabetes, levothyroxine in hypothyroidism, hydrocortisone in Addison's disease, oestrogen after menopause, testosterone in hypogonadism"
+          ],
+          [
+            "Suppression of excess",
+            "Carbimazole (thyroid), cabergoline (prolactin), octreotide (growth hormone), spironolactone (aldosterone)"
+          ],
+          [
+            "Receptor antagonists",
+            "Tamoxifen (oestrogen), flutamide and finasteride (androgen), mifepristone (progesterone)"
+          ],
+          [
+            "Diagnostic use",
+            "TRH test, ACTH stimulation test, dexamethasone suppression test"
+          ],
+          [
+            "Pharmacological use of hormones",
+            "Glucocorticoids as anti-inflammatory and immunosuppressant"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hypothalamic-pituitary-hormones",
+      "heading": "Hypothalamic–Pituitary Hormones",
+      "bullets": [
+        "GnRH analogues (leuprolide) used continuously suppress sex hormones in prostate cancer and endometriosis.",
+        "Growth hormone for deficiency; octreotide (somatostatin analogue) for acromegaly.",
+        "Desmopressin for diabetes insipidus.",
+        "Bromocriptine and cabergoline (dopamine agonists) reduce prolactin.",
+        "Clomiphene induces ovulation."
+      ]
+    },
+    {
+      "id": "feedback-and-withdrawal",
+      "heading": "Feedback and Withdrawal",
+      "body": "Many hormones are controlled by negative feedback. Giving a hormone suppresses the natural gland: long-term steroids cause adrenal atrophy, so abrupt withdrawal can precipitate an adrenal crisis. This is why steroid doses are tapered, and why patients on long-term steroids need extra doses during stress such as surgery or infection.\n\nHormone therapy usually requires monitoring by laboratory tests: TSH for levothyroxine dose, HbA1c and glucose for diabetes, and electrolytes for mineralocorticoid therapy."
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Pulsatile GnRH stimulates; continuous GnRH suppresses gonadotropins.",
+        "Hormone antagonists and aromatase inhibitors (letrozole) are used in hormone-sensitive breast cancer."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Endocrine drugs replace, block or modulate hormone action.",
     "keyFacts": [
       "Hormone replacement is lifelong in many deficiencies.",
-      "Feedback inhibition can suppress natural production."
+      "Feedback inhibition can suppress natural production.",
+      "Continuous GnRH analogue therapy suppresses sex hormones.",
+      "Long-term steroids suppress the adrenal axis."
     ],
     "keyTerms": [
       "Replacement therapy",
       "Feedback",
       "Hormone antagonist"
+    ],
+    "commonConfusion": [
+      "Replacement vs suppression therapy.",
+      "Agonist (stimulates) vs antagonist (blocks)."
     ]
   },
   "examFocus": {
@@ -44,6 +105,13 @@
     ],
     "mustRemember": [
       "Replace, inhibit, antagonise."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Replacement therapy",
+        "termB": "Suppression therapy",
+        "distinction": "Replacement supplies a missing hormone; suppression reduces hormone excess."
+      }
     ]
   },
   "sources": [

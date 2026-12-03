@@ -22,18 +22,105 @@
       "bullets": [
         "Wear a lab coat and gloves; handle chemicals as per safety rules."
       ]
+    },
+    {
+      "id": "common-operations-and-their-purpose",
+      "heading": "Common Operations and Their Purpose",
+      "table": {
+        "columnHeaders": [
+          "Purpose",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Dissolution",
+            "Get solute into solution",
+            "Stir; warm if solubility is low and the drug is stable"
+          ],
+          [
+            "Filtration",
+            "Separate solid from liquid",
+            "Use filter paper or a sintered glass funnel; vacuum speeds filtration"
+          ],
+          [
+            "Decantation",
+            "Pour off clear liquid from a sediment",
+            "Used for coarse precipitates"
+          ],
+          [
+            "Centrifugation",
+            "Separate by density",
+            "Balance tubes opposite each other"
+          ],
+          [
+            "Evaporation",
+            "Concentrate a solution",
+            "Use a water bath for volatile solvents"
+          ],
+          [
+            "Distillation",
+            "Purify solvents",
+            "Distilled water for preparations"
+          ],
+          [
+            "pH measurement",
+            "Check acidity",
+            "Calibrate pH meter with standard buffers"
+          ],
+          [
+            "Sterilisation",
+            "Remove microbes",
+            "Autoclave or filtration for heat-sensitive solutions"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lab-safety-rules",
+      "heading": "Lab Safety Rules",
+      "bullets": [
+        "Wear a lab coat, gloves and eye protection; tie long hair.",
+        "Never eat, drink or smoke in the laboratory.",
+        "Add acid slowly to water, never water to acid.",
+        "Use a fume hood for volatile or toxic substances.",
+        "Know the position of fire extinguisher, eyewash and first-aid box.",
+        "Label all containers and dispose of waste as per the guidelines."
+      ]
+    },
+    {
+      "id": "good-laboratory-practice",
+      "heading": "Good Laboratory Practice",
+      "bullets": [
+        "Keep a laboratory notebook with date, aim, method, observations and results.",
+        "Maintain cleanliness, calibrate instruments and follow SOPs.",
+        "Use appropriate controls and repeat experiments for reproducibility."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "'Do as you oughta, add acid to water' — the reverse can cause violent splashing.",
+        "Always balance a centrifuge before starting."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Fundamental operations are the basic physical and chemical steps used in all pharmacology work.",
     "keyFacts": [
       "Filtration separates solid from liquid.",
-      "Safety rules apply to all operations."
+      "Safety rules apply to all operations.",
+      "Acid is added to water.",
+      "pH meter is calibrated with standard buffers."
     ],
     "keyTerms": [
       "Filtration",
       "Decantation",
       "Dissolution"
+    ],
+    "commonConfusion": [
+      "Filtration vs decantation.",
+      "Distillation vs evaporation."
     ]
   },
   "examFocus": {
@@ -45,6 +132,13 @@
     ],
     "mustRemember": [
       "Dissolve, filter, mix, measure."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Filtration",
+        "termB": "Centrifugation",
+        "distinction": "Filtration separates by particle size using a filter; centrifugation separates by density under centrifugal force."
+      }
     ]
   },
   "sources": [

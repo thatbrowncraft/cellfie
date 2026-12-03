@@ -33,6 +33,101 @@
       "bullets": [
         "Receptors, enzymes, ion channels and carrier molecules."
       ]
+    },
+    {
+      "id": "key-definitions",
+      "heading": "Key Definitions",
+      "table": {
+        "columnHeaders": [
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "Pharmacology",
+            "Science of drugs: their actions, uses, adverse effects and fate in the body"
+          ],
+          [
+            "Pharmacodynamics",
+            "What the drug does to the body"
+          ],
+          [
+            "Pharmacokinetics",
+            "What the body does to the drug"
+          ],
+          [
+            "Therapeutics",
+            "Use of drugs to treat disease"
+          ],
+          [
+            "Toxicology",
+            "Study of poisons and harmful effects"
+          ],
+          [
+            "Pharmacovigilance",
+            "Monitoring of adverse drug effects after marketing"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "receptor-concepts",
+      "heading": "Receptor Concepts",
+      "body": "A receptor is a macromolecule, usually a protein, that binds a drug and starts a response. An agonist has both affinity (ability to bind) and intrinsic activity (ability to activate the receptor). An antagonist has affinity but no intrinsic activity, so it blocks agonists; competitive antagonists can be overcome by increasing the agonist dose, whereas non-competitive antagonists cannot. A partial agonist has affinity but only partial activity, and an inverse agonist produces the opposite effect to an agonist.\n\nReceptors are grouped by signalling mechanism: ligand-gated ion channels (nicotinic, GABA-A; response in milliseconds), G-protein-coupled receptors (muscarinic, adrenergic; seconds), enzyme-linked receptors (insulin; minutes) and intracellular nuclear receptors (steroids, thyroid hormones; hours)."
+    },
+    {
+      "id": "non-receptor-mechanisms",
+      "heading": "Non-Receptor Mechanisms",
+      "bullets": [
+        "Enzyme inhibition: ACE inhibitors, aspirin (COX), allopurinol (xanthine oxidase), neostigmine (cholinesterase).",
+        "Ion channel block: local anaesthetics (Na+), calcium channel blockers.",
+        "Carrier (transporter) inhibition: loop diuretics, SSRIs, proton pump inhibitors.",
+        "Physical action: osmotic purgatives, antacids (chemical neutralisation), activated charcoal.",
+        "Metabolic incorporation: antimetabolites such as methotrexate."
+      ]
+    },
+    {
+      "id": "drug-sources-with-examples",
+      "heading": "Drug Sources with Examples",
+      "table": {
+        "columnHeaders": [
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Plant",
+            "Morphine (opium), atropine (belladonna), digoxin (foxglove), quinine (cinchona), reserpine (Rauwolfia)"
+          ],
+          [
+            "Animal",
+            "Insulin, heparin, antivenom, thyroid extract"
+          ],
+          [
+            "Mineral",
+            "Iron, magnesium sulphate, lithium"
+          ],
+          [
+            "Microbial",
+            "Penicillin, streptomycin"
+          ],
+          [
+            "Synthetic",
+            "Paracetamol, aspirin, diazepam"
+          ],
+          [
+            "Biotechnology",
+            "Human insulin, monoclonal antibodies"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Affinity = binding; efficacy (intrinsic activity) = activation.",
+        "Competitive antagonist shifts the dose–response curve to the right without reducing the maximum; non-competitive reduces the maximum.",
+        "Drug names: generic (non-proprietary, e.g. paracetamol) vs brand (proprietary, e.g. Crocin)."
+      ]
     }
   ],
   "quickRevision": {
@@ -40,13 +135,19 @@
     "keyFacts": [
       "Receptors are the commonest drug targets.",
       "An antagonist blocks the receptor without activating it.",
-      "Penicillin was derived from Penicillium mould."
+      "Penicillin was derived from Penicillium mould.",
+      "Nuclear receptor responses take hours.",
+      "Competitive antagonists can be overcome by more agonist."
     ],
     "keyTerms": [
       "Agonist",
       "Antagonist",
       "Receptor",
       "Pharmacodynamics"
+    ],
+    "commonConfusion": [
+      "Pharmacodynamics vs pharmacokinetics.",
+      "Affinity vs efficacy."
     ]
   },
   "examFocus": {
@@ -58,6 +159,13 @@
     ],
     "mustRemember": [
       "Source, action, site."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Competitive antagonist",
+        "termB": "Non-competitive antagonist",
+        "distinction": "Competitive effect can be overcome by raising the agonist dose; non-competitive effect cannot."
+      }
     ]
   },
   "sources": [

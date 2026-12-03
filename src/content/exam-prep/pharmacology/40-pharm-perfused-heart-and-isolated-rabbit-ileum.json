@@ -21,19 +21,92 @@
         "Tissue in an organ bath records spontaneous pendular movements.",
         "Acetylcholine contracts it; atropine blocks the effect; adrenaline relaxes it."
       ]
+    },
+    {
+      "id": "langendorff-perfused-heart",
+      "heading": "Langendorff Perfused Heart",
+      "bullets": [
+        "The heart is removed (frog heart or rabbit heart) and perfused retrogradely through the aorta with warm oxygenated Locke's solution.",
+        "The aortic valve closes, forcing the fluid into the coronary arteries; the heart continues to beat.",
+        "Contractions are recorded with a lever or transducer.",
+        "Adrenaline increases rate and force (positive chronotropic and inotropic); acetylcholine decreases both; atropine blocks acetylcholine's effect; digoxin increases force."
+      ]
+    },
+    {
+      "id": "magnus-isolated-rabbit-ileum",
+      "heading": "Magnus Isolated Rabbit Ileum",
+      "table": {
+        "columnHeaders": [
+          "Effect on ileum"
+        ],
+        "rows": [
+          [
+            "Acetylcholine",
+            "Contracts through muscarinic receptors"
+          ],
+          [
+            "Atropine",
+            "Blocks acetylcholine-induced contraction"
+          ],
+          [
+            "Neostigmine",
+            "Increases tone and contractions"
+          ],
+          [
+            "Adrenaline",
+            "Relaxes the ileum (beta action)"
+          ],
+          [
+            "Histamine",
+            "Contracts (more used in guinea pig ileum)"
+          ],
+          [
+            "Papaverine",
+            "Relaxes smooth muscle directly (musculotropic)"
+          ],
+          [
+            "Barium chloride",
+            "Contracts by direct action"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "procedure-summary-for-ileum",
+      "heading": "Procedure Summary for Ileum",
+      "bullets": [
+        "Sacrifice a fasted rabbit, open the abdomen and remove a 2–3 cm segment of ileum.",
+        "Place in warm Tyrode solution; tie the ends and mount in the organ bath at 37 °C with aeration.",
+        "Record spontaneous pendular movements; add drugs at intervals with washing between doses.",
+        "Plot a dose–response curve for acetylcholine and repeat after atropine to show competitive antagonism."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Ileum preparations show spontaneous rhythmic contractions.",
+        "Acetylcholine contracts the ileum; adrenaline relaxes it, reflecting parasympathetic versus sympathetic effects."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "These isolated-tissue experiments study drug effects on cardiac and intestinal smooth muscle.",
     "keyFacts": [
       "Atropine antagonises acetylcholine on the ileum.",
-      "Adrenaline relaxes intestinal smooth muscle."
+      "Adrenaline relaxes intestinal smooth muscle.",
+      "Langendorff preparation perfuses coronary arteries through the aorta.",
+      "Tyrode solution is used for ileum."
     ],
     "keyTerms": [
       "Langendorff",
       "Rabbit ileum",
       "Acetylcholine",
       "Atropine"
+    ],
+    "commonConfusion": [
+      "Muscarinic (ileum) vs nicotinic receptors.",
+      "Direct (musculotropic) vs receptor-mediated action."
     ]
   },
   "examFocus": {
@@ -45,6 +118,13 @@
     ],
     "mustRemember": [
       "Heart: rate and force; ileum: contract or relax."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Acetylcholine",
+        "termB": "Adrenaline",
+        "distinction": "On the ileum, acetylcholine causes contraction while adrenaline causes relaxation."
+      }
     ]
   },
   "sources": [

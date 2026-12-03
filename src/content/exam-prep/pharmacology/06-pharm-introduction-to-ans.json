@@ -35,19 +35,128 @@
         "Cholinergic: muscarinic (M) and nicotinic (N).",
         "Adrenergic: alpha (α1, α2) and beta (β1, β2)."
       ]
+    },
+    {
+      "id": "organisation-of-the-ans",
+      "heading": "Organisation of the ANS",
+      "table": {
+        "columnHeaders": [
+          "Sympathetic",
+          "Parasympathetic"
+        ],
+        "rows": [
+          [
+            "Outflow",
+            "Thoracolumbar (T1–L2)",
+            "Craniosacral (III, VII, IX, X and S2–S4)"
+          ],
+          [
+            "Ganglia",
+            "Close to spinal cord (paravertebral)",
+            "Near or in the target organ"
+          ],
+          [
+            "Preganglionic fibres",
+            "Short; release ACh",
+            "Long; release ACh"
+          ],
+          [
+            "Postganglionic fibres",
+            "Long; release noradrenaline (sweat glands: ACh)",
+            "Short; release ACh"
+          ],
+          [
+            "General effect",
+            "Fight or flight",
+            "Rest and digest"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "neurotransmitters-and-receptors",
+      "heading": "Neurotransmitters and Receptors",
+      "bullets": [
+        "Acetylcholine acts on nicotinic receptors (ganglia: Nn; neuromuscular junction: Nm) and muscarinic receptors M1–M5.",
+        "Noradrenaline acts on alpha-1, alpha-2, beta-1 and beta-2 receptors; adrenal medulla secretes adrenaline.",
+        "Dopamine acts on D1 receptors (renal vasodilation).",
+        "Synthesis of catecholamines: tyrosine → DOPA → dopamine → noradrenaline → adrenaline; metabolised by MAO and COMT."
+      ]
+    },
+    {
+      "id": "effects-of-autonomic-stimulation",
+      "heading": "Effects of Autonomic Stimulation",
+      "table": {
+        "columnHeaders": [
+          "Sympathetic",
+          "Parasympathetic"
+        ],
+        "rows": [
+          [
+            "Eye",
+            "Mydriasis (alpha-1)",
+            "Miosis and accommodation (M3)"
+          ],
+          [
+            "Heart",
+            "Increased rate and force (beta-1)",
+            "Decreased rate (M2)"
+          ],
+          [
+            "Blood vessels",
+            "Constriction (alpha-1); skeletal muscle dilation (beta-2)",
+            "Little effect (except genital)"
+          ],
+          [
+            "Bronchi",
+            "Dilation (beta-2)",
+            "Constriction (M3)"
+          ],
+          [
+            "GI tract",
+            "Decreased motility",
+            "Increased motility and secretions"
+          ],
+          [
+            "Bladder",
+            "Detrusor relaxes, sphincter contracts",
+            "Detrusor contracts"
+          ],
+          [
+            "Glands",
+            "Sweat (ACh), thick saliva",
+            "Copious watery saliva, lacrimation"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "SLUD (salivation, lacrimation, urination, defecation) summarises parasympathetic effects.",
+        "Alpha-1: Vasoconstriction; Beta-1: Heart; Beta-2: Lungs and relaxation (smooth muscle).",
+        "Sweat glands and adrenal medulla are exceptions: sympathetic yet cholinergic."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "The ANS controls involuntary functions through sympathetic and parasympathetic pathways.",
     "keyFacts": [
       "Sweat glands have sympathetic cholinergic supply.",
-      "β1 acts on heart; β2 on bronchi."
+      "β1 acts on heart; β2 on bronchi.",
+      "Adrenal medulla is supplied by preganglionic sympathetic fibres.",
+      "MAO and COMT metabolise catecholamines."
     ],
     "keyTerms": [
       "Sympathetic",
       "Parasympathetic",
       "Muscarinic",
       "Adrenergic"
+    ],
+    "commonConfusion": [
+      "Muscarinic vs nicotinic cholinergic receptors.",
+      "Alpha vs beta adrenergic receptors."
     ]
   },
   "examFocus": {
@@ -59,6 +168,13 @@
     ],
     "mustRemember": [
       "NA for sympathetic, ACh for parasympathetic."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Muscarinic receptor",
+        "termB": "Nicotinic receptor",
+        "distinction": "Muscarinic receptors (G-protein-coupled) are in target organs; nicotinic (ion channels) are in ganglia and skeletal muscle."
+      }
     ]
   },
   "sources": [

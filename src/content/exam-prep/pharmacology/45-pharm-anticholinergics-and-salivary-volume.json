@@ -21,18 +21,79 @@
       "bullets": [
         "Anticholinergics reduce salivary secretion — dry mouth."
       ]
+    },
+    {
+      "id": "experimental-protocol",
+      "heading": "Experimental Protocol",
+      "bullets": [
+        "Select healthy adult volunteers after informed consent and screening; avoid food and drink for one hour before the study.",
+        "Collect resting saliva for 5 minutes using pre-weighed cotton rolls or by spitting into a graduated tube; this is the baseline.",
+        "Stimulate saliva with a standard stimulus (citric acid or chewing paraffin) and record again.",
+        "Give the anticholinergic (for example hyoscine or atropine) in the study design and collect saliva at 30, 60 and 120 minutes.",
+        "Calculate the volume or weight of saliva (1 g = 1 mL approximately) and compare with baseline or placebo."
+      ]
+    },
+    {
+      "id": "expected-results-and-interpretation",
+      "heading": "Expected Results and Interpretation",
+      "table": {
+        "columnHeaders": [
+          "Effect on saliva"
+        ],
+        "rows": [
+          [
+            "Atropine, hyoscine",
+            "Marked reduction (antisialagogue) with dry mouth"
+          ],
+          [
+            "Pilocarpine, neostigmine",
+            "Increase (sialagogue)"
+          ],
+          [
+            "Antihistamines, antidepressants",
+            "Mild reduction due to anticholinergic effect"
+          ],
+          [
+            "Placebo",
+            "No significant change"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clinical-relevance",
+      "heading": "Clinical Relevance",
+      "bullets": [
+        "Anticholinergics are used pre-operatively to dry secretions and prevent aspiration.",
+        "Dry mouth is a common side effect of tricyclic antidepressants, antihistamines and antiparkinsonian drugs and can cause dental caries.",
+        "Salivary secretion is a sensitive measure because parotid and submandibular glands have mainly muscarinic M3 receptors."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Antisialagogue = reduces saliva; sialagogue = increases saliva.",
+        "Salivary flow is controlled mainly by the parasympathetic system."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Salivary volume is a simple measure of anticholinergic activity in humans.",
     "keyFacts": [
       "Atropine blocks muscarinic receptors on salivary glands.",
-      "Pilocarpine increases salivation."
+      "Pilocarpine increases salivation.",
+      "Atropine causes dry mouth.",
+      "Salivary glands have muscarinic M3 receptors."
     ],
     "keyTerms": [
       "Antisialagogue",
       "Atropine",
       "Saliva"
+    ],
+    "commonConfusion": [
+      "Sialagogue vs antisialagogue.",
+      "Resting vs stimulated saliva."
     ]
   },
   "examFocus": {
@@ -44,6 +105,13 @@
     ],
     "mustRemember": [
       "Baseline, dose, measure."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Sialagogue",
+        "termB": "Antisialagogue",
+        "distinction": "A sialagogue increases saliva (pilocarpine); an antisialagogue decreases it (atropine)."
+      }
     ]
   },
   "sources": [

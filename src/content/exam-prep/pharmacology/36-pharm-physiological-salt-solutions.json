@@ -30,19 +30,105 @@
       "bullets": [
         "Dissolve salts (NaCl, KCl, CaCl2, NaHCO3, glucose) in distilled water; add calcium last to avoid precipitation."
       ]
+    },
+    {
+      "id": "composition-g-per-litre",
+      "heading": "Composition (g per litre)",
+      "table": {
+        "columnHeaders": [
+          "NaCl",
+          "KCl",
+          "CaCl2",
+          "NaHCO3",
+          "Glucose"
+        ],
+        "rows": [
+          [
+            "Frog Ringer",
+            "6.5",
+            "0.14",
+            "0.12",
+            "0.2",
+            "—"
+          ],
+          [
+            "Locke's",
+            "9.0",
+            "0.42",
+            "0.24",
+            "0.5",
+            "1.0"
+          ],
+          [
+            "Tyrode's",
+            "8.0",
+            "0.2",
+            "0.2",
+            "1.0",
+            "1.0"
+          ],
+          [
+            "De Jalon's",
+            "9.0",
+            "0.42",
+            "0.06",
+            "0.5",
+            "0.5"
+          ],
+          [
+            "Krebs–Henseleit",
+            "6.9",
+            "0.35",
+            "0.28",
+            "2.1",
+            "2.0"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "which-solution-for-which-tissue",
+      "heading": "Which Solution for Which Tissue",
+      "bullets": [
+        "Frog Ringer: frog heart and rectus abdominis.",
+        "Locke's: mammalian heart and general use; also rabbit heart.",
+        "Tyrode's: rabbit and guinea pig ileum.",
+        "De Jalon's: rat uterus (low calcium reduces spontaneous activity).",
+        "Krebs: isolated organs, tracheal preparations and blood vessels."
+      ]
+    },
+    {
+      "id": "preparation-guidelines",
+      "heading": "Preparation Guidelines",
+      "body": "Salt solutions are prepared from stock solutions of each salt to avoid weighing errors. Calcium chloride is added last, with the solution stirred, because calcium precipitates as carbonate in the presence of bicarbonate. The solution is made up to volume with distilled water, warmed and gassed with air or carbogen to maintain the pH at about 7.4. Glucose is added fresh because it supports microbial growth and tissue metabolism. Fresh solution should be used on the day of the experiment."
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Mammalian solutions contain higher sodium (about 150 mmol/L) than frog solutions.",
+        "Bicarbonate is the buffer; phosphate is not used with calcium.",
+        "Remember 'Tyrode for the Tummy (gut)'."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Physiological salt solutions are balanced ionic solutions used to maintain isolated tissues.",
     "keyFacts": [
       "Add calcium chloride last.",
-      "Fresh solution is prepared for each experiment."
+      "Fresh solution is prepared for each experiment.",
+      "Calcium chloride is added last.",
+      "De Jalon's solution is used for rat uterus."
     ],
     "keyTerms": [
       "Ringer",
       "Locke",
       "Tyrode",
       "De Jalon"
+    ],
+    "commonConfusion": [
+      "Locke's (mammal) vs Ringer's (frog).",
+      "Isotonic solution vs physiological salt solution."
     ]
   },
   "examFocus": {
@@ -54,6 +140,13 @@
     ],
     "mustRemember": [
       "Right ions, right pH, fresh."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Locke's solution",
+        "termB": "Tyrode's solution",
+        "distinction": "Locke's is for general mammalian tissue and heart; Tyrode's is commonly used for intestinal preparations."
+      }
     ]
   },
   "sources": [

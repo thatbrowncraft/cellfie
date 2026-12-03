@@ -30,19 +30,90 @@
       "bullets": [
         "Follow national animal ethics guidelines (CPCSEA in India) and the 3 Rs: replace, reduce, refine."
       ]
+    },
+    {
+      "id": "set-up-of-the-anaesthetised-dog-experime",
+      "heading": "Set-up of the Anaesthetised Dog Experiment",
+      "bullets": [
+        "Anaesthetise the dog (for example with pentobarbitone or chloralose–urethane) and fix it on the operating table.",
+        "Cannulate the trachea for artificial respiration and recording of breathing.",
+        "Cannulate the carotid artery and connect it to a mercury manometer or pressure transducer for blood pressure; heparinise to prevent clotting.",
+        "Cannulate the femoral vein for drug injection.",
+        "For organ volume, place the kidney or spleen in a plethysmograph and record volume changes."
+      ]
+    },
+    {
+      "id": "typical-responses",
+      "heading": "Typical Responses",
+      "table": {
+        "columnHeaders": [
+          "Effect"
+        ],
+        "rows": [
+          [
+            "Adrenaline (IV)",
+            "Rise in BP (alpha-1), tachycardia"
+          ],
+          [
+            "Acetylcholine (IV)",
+            "Fall in BP (vasodilation and bradycardia); blocked by atropine"
+          ],
+          [
+            "Histamine (IV)",
+            "Fall in BP through vasodilation; bronchoconstriction"
+          ],
+          [
+            "Noradrenaline",
+            "Rise in BP with reflex bradycardia"
+          ],
+          [
+            "Adrenaline after alpha blocker",
+            "Reversal of pressor response to depressor (vasomotor reversal of Dale)"
+          ],
+          [
+            "Atropine pretreatment",
+            "Blocks the vagal effects of acetylcholine"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ethical-and-practical-considerations",
+      "heading": "Ethical and Practical Considerations",
+      "bullets": [
+        "Experiments must be performed after approval from the Institutional Animal Ethics Committee.",
+        "Surgical-plane anaesthesia must be maintained; euthanasia at the end under anaesthesia.",
+        "Computer-simulated experiments and virtual software are encouraged to reduce animal use.",
+        "Record doses, time and responses in the observation sheet."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Dale's vasomotor reversal: adrenaline causes a fall in BP after alpha blockade.",
+        "Wash out the cannula between drug injections with saline.",
+        "Increase in kidney volume means vasodilation; decrease means vasoconstriction."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "These experiments record the effect of drugs on circulation and breathing in anaesthetised animals.",
     "keyFacts": [
       "Heparin prevents clotting in the cannula.",
-      "Ethics approval is mandatory."
+      "Ethics approval is mandatory.",
+      "Vasomotor reversal of Dale occurs after alpha blockade.",
+      "Heparin prevents clotting in cannulae."
     ],
     "keyTerms": [
       "Cannula",
       "Plethysmograph",
       "CPCSEA",
       "3 Rs"
+    ],
+    "commonConfusion": [
+      "Pressor (BP rising) vs depressor (BP falling) response.",
+      "Alpha vs beta effects of adrenaline."
     ]
   },
   "examFocus": {
@@ -54,6 +125,13 @@
     ],
     "mustRemember": [
       "Cannulate, record, drug, observe."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Adrenaline",
+        "termB": "Acetylcholine",
+        "distinction": "Adrenaline raises BP in this preparation; acetylcholine lowers it."
+      }
     ]
   },
   "sources": [

@@ -21,18 +21,95 @@
       "bullets": [
         "Calibrate instruments; record every step in a notebook."
       ]
+    },
+    {
+      "id": "weighing-and-volume-measurement",
+      "heading": "Weighing and Volume Measurement",
+      "table": {
+        "columnHeaders": [
+          "Instrument",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Analytical balance",
+            "Weighing to 0.1 mg",
+            "Level, tare and keep the draft shield closed; weigh with a clean container"
+          ],
+          [
+            "Volumetric flask",
+            "Prepares solutions to a precise volume",
+            "Fill to the mark at the bottom of the meniscus"
+          ],
+          [
+            "Pipettes",
+            "Transfer exact volumes",
+            "Use a pipette filler; do not mouth pipette"
+          ],
+          [
+            "Burette",
+            "Titration",
+            "Read at eye level; remove air bubbles"
+          ],
+          [
+            "Measuring cylinder",
+            "Approximate volumes",
+            "Not for accurate work"
+          ],
+          [
+            "Micropipette",
+            "Microlitre volumes",
+            "Use correct tip and avoid immersing the barrel"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparing-solutions",
+      "heading": "Preparing Solutions",
+      "bullets": [
+        "Percent solution: w/v (g per 100 mL), v/v (mL per 100 mL).",
+        "Molar solution: moles per litre; normal solution: gram equivalents per litre.",
+        "Dilution formula: C1 × V1 = C2 × V2.",
+        "Stock solutions are diluted to working solutions; label with name, concentration, date and initials."
+      ]
+    },
+    {
+      "id": "units-of-measurement",
+      "heading": "Units of Measurement",
+      "bullets": [
+        "Mass: g, mg (10^-3), microgram (10^-6), nanogram (10^-9).",
+        "Volume: L, mL, microlitre.",
+        "Dose is often expressed in mg/kg; conversion between animal species uses body surface area factors.",
+        "Concentration in plasma: microgram/mL or ng/mL."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Always read the meniscus at eye level.",
+        "Parallax error occurs when the reading is not at eye level.",
+        "Use the correct significant figures and record all raw data in a notebook."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Pharmacology lab measurement is accurate weighing, measuring and dilution of drugs and solutions.",
     "keyFacts": [
       "Dilution errors cause dosing errors.",
-      "Accurate records support reproducibility."
+      "Accurate records support reproducibility.",
+      "C1V1 = C2V2.",
+      "Meniscus is read at eye level."
     ],
     "keyTerms": [
       "Stock solution",
       "Dilution",
       "Calibration"
+    ],
+    "commonConfusion": [
+      "Accuracy vs precision.",
+      "Molarity vs normality."
     ]
   },
   "examFocus": {
@@ -44,6 +121,13 @@
     ],
     "mustRemember": [
       "Weigh, dilute, record."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Molar solution",
+        "termB": "Normal solution",
+        "distinction": "Molar solution contains one mole per litre; normal solution contains one gram equivalent per litre."
+      }
     ]
   },
   "sources": [

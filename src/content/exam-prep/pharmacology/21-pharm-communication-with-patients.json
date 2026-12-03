@@ -22,18 +22,102 @@
       "bullets": [
         "Use simple language, listen, check understanding and keep information confidential."
       ]
+    },
+    {
+      "id": "why-counselling-matters",
+      "heading": "Why Counselling Matters",
+      "body": "Studies show that up to half of patients with chronic diseases do not take medicines as prescribed. Non-adherence leads to treatment failure, complications, resistance (antibiotics) and wasted resources. Counselling at the time of dispensing is one of the most effective ways to improve adherence and safe use. A pharmacist or technician must communicate clearly and respectfully, in the patient's language, and confirm understanding."
+    },
+    {
+      "id": "information-to-provide",
+      "heading": "Information to Provide",
+      "table": {
+        "columnHeaders": [
+          "Content"
+        ],
+        "rows": [
+          [
+            "Name and purpose",
+            "What the medicine is for"
+          ],
+          [
+            "Dose and timing",
+            "How much, how often, before or after food"
+          ],
+          [
+            "Duration",
+            "Complete the full course, especially antibiotics"
+          ],
+          [
+            "Administration",
+            "Special devices: inhalers, eye drops, insulin pens, suspensions to be shaken"
+          ],
+          [
+            "Side effects",
+            "Common ones and when to seek help"
+          ],
+          [
+            "Interactions",
+            "Alcohol, antacids, milk, other medicines"
+          ],
+          [
+            "Storage",
+            "Cool and dry; refrigerate insulin and some vaccines; keep away from children"
+          ],
+          [
+            "Missed dose",
+            "What to do"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "communication-skills",
+      "heading": "Communication Skills",
+      "bullets": [
+        "Use simple, non-technical language and avoid jargon.",
+        "Listen actively, maintain eye contact and allow questions.",
+        "Use the teach-back method: ask the patient to repeat the instructions.",
+        "Use written or pictorial labels for low-literacy patients.",
+        "Respect privacy and confidentiality, especially for sensitive conditions.",
+        "Show empathy and avoid judgement."
+      ]
+    },
+    {
+      "id": "special-situations",
+      "heading": "Special Situations",
+      "bullets": [
+        "Elderly: use large-print labels, pill organisers, reduce the number of daily doses.",
+        "Children: dose by weight; involve caregivers; use measuring spoons or syringes.",
+        "Pregnancy and breastfeeding: check safety before dispensing.",
+        "Antibiotics: never share or keep leftover tablets; do not stop early."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Remember the 5 'rights': right patient, right drug, right dose, right route, right time.",
+        "Before dispensing check the prescription for legibility, patient details, dose and allergy history."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Patient communication ensures people understand how to use their medicines safely and correctly.",
     "keyFacts": [
       "Poor understanding is a major cause of non-adherence.",
-      "Teach-back confirms understanding."
+      "Teach-back confirms understanding.",
+      "Teach-back confirms understanding.",
+      "Antibiotic courses should be completed."
     ],
     "keyTerms": [
       "Counselling",
       "Adherence",
       "Teach-back"
+    ],
+    "commonConfusion": [
+      "Adherence (following the plan) vs compliance (obeying instructions).",
+      "Counselling vs prescribing."
     ]
   },
   "examFocus": {
@@ -45,6 +129,13 @@
     ],
     "mustRemember": [
       "Clear, simple, confidential."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Counselling",
+        "termB": "Prescribing",
+        "distinction": "Counselling explains how to use the medicine; prescribing is the doctor's decision on which medicine to give."
+      }
     ]
   },
   "sources": [

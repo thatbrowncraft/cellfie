@@ -49,19 +49,102 @@
       "bullets": [
         "Vasopressin and desmopressin for diabetes insipidus."
       ]
+    },
+    {
+      "id": "diuretics-in-detail",
+      "heading": "Diuretics in Detail",
+      "table": {
+        "columnHeaders": [
+          "Site / mechanism",
+          "Adverse effects",
+          "Uses"
+        ],
+        "rows": [
+          [
+            "Furosemide (loop)",
+            "Thick ascending limb; blocks Na-K-2Cl cotransporter",
+            "Hypokalaemia, ototoxicity, hyperuricaemia, hypovolaemia",
+            "Pulmonary oedema, heart failure, renal failure"
+          ],
+          [
+            "Hydrochlorothiazide (thiazide)",
+            "Distal tubule; blocks Na-Cl cotransporter",
+            "Hypokalaemia, hyponatraemia, hypercalcaemia, hyperglycaemia",
+            "Hypertension, mild oedema, nephrogenic diabetes insipidus"
+          ],
+          [
+            "Spironolactone",
+            "Collecting duct; aldosterone antagonist",
+            "Hyperkalaemia, gynaecomastia",
+            "Heart failure, ascites, hyperaldosteronism"
+          ],
+          [
+            "Amiloride and triamterene",
+            "Block epithelial Na channel",
+            "Hyperkalaemia",
+            "Combined with thiazides"
+          ],
+          [
+            "Mannitol (osmotic)",
+            "Proximal tubule and loop",
+            "Fluid overload",
+            "Raised intracranial pressure, acute renal failure"
+          ],
+          [
+            "Acetazolamide",
+            "Carbonic anhydrase inhibitor in the proximal tubule",
+            "Metabolic acidosis",
+            "Glaucoma, altitude sickness"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "antidiuretics-2",
+      "heading": "Antidiuretics",
+      "bullets": [
+        "Vasopressin (ADH) and desmopressin act on V2 receptors; used for central diabetes insipidus and nocturnal enuresis.",
+        "Thiazides reduce urine volume in nephrogenic diabetes insipidus (paradoxical antidiuretic effect).",
+        "Vaptans (tolvaptan) are V2 antagonists used for hyponatraemia in SIADH."
+      ]
+    },
+    {
+      "id": "practical-points",
+      "heading": "Practical Points",
+      "bullets": [
+        "Loop diuretics are the most efficacious (high-ceiling) and act even at low GFR.",
+        "Combination of a loop and a potassium-sparing diuretic reduces potassium loss.",
+        "Monitor electrolytes, uric acid and blood glucose.",
+        "Avoid diuretics in dehydration; NSAIDs blunt their action."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Loops lose calcium; thiazides retain calcium.",
+        "Spironolactone is the diuretic of choice in cirrhotic ascites.",
+        "Mannitol is contraindicated in congestive heart failure and active intracranial bleeding."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Diuretics increase urine output; antidiuretics reduce it.",
     "keyFacts": [
       "Loop diuretics are the most powerful.",
-      "Spironolactone spares potassium."
+      "Spironolactone spares potassium.",
+      "Furosemide can cause ototoxicity.",
+      "Desmopressin treats central diabetes insipidus."
     ],
     "keyTerms": [
       "Furosemide",
       "Thiazide",
       "Mannitol",
       "Desmopressin"
+    ],
+    "commonConfusion": [
+      "Loop diuretics (calciuric) vs thiazides (calcium-sparing).",
+      "Central vs nephrogenic diabetes insipidus."
     ]
   },
   "examFocus": {
@@ -73,6 +156,13 @@
     ],
     "mustRemember": [
       "Loop strongest; thiazide for BP; K-sparing spares potassium."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Loop diuretics",
+        "termB": "Thiazide diuretics",
+        "distinction": "Loops are more powerful and increase calcium excretion; thiazides are milder and reduce calcium excretion."
+      }
     ]
   },
   "sources": [

@@ -23,19 +23,97 @@
         "Effects: dry mouth, dilated pupils, tachycardia, urinary retention.",
         "Organophosphate poisoning: atropine plus pralidoxime."
       ]
+    },
+    {
+      "id": "cholinergic-drugs-in-detail",
+      "heading": "Cholinergic Drugs in Detail",
+      "table": {
+        "columnHeaders": [
+          "Examples",
+          "Uses"
+        ],
+        "rows": [
+          [
+            "Direct-acting (choline esters)",
+            "Acetylcholine, carbachol, bethanechol",
+            "Urinary retention, postoperative ileus"
+          ],
+          [
+            "Direct-acting (alkaloids)",
+            "Pilocarpine, muscarine",
+            "Glaucoma, dry mouth (Sjogren's)"
+          ],
+          [
+            "Reversible anticholinesterases",
+            "Neostigmine, physostigmine, pyridostigmine, edrophonium",
+            "Myasthenia gravis, reversal of neuromuscular block"
+          ],
+          [
+            "Irreversible anticholinesterases",
+            "Organophosphates (parathion, malathion), echothiopate, nerve gases",
+            "Insecticides; poisoning"
+          ],
+          [
+            "Alzheimer's disease",
+            "Donepezil, rivastigmine",
+            "Central anticholinesterases"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "organophosphate-poisoning",
+      "heading": "Organophosphate Poisoning",
+      "body": "Organophosphates phosphorylate acetylcholinesterase irreversibly, so acetylcholine accumulates. Features include muscarinic effects (SLUD, miosis, bradycardia, bronchospasm and bronchorrhoea), nicotinic effects (fasciculations, weakness, paralysis) and CNS effects (convulsions, coma). Management: remove contaminated clothing and wash the skin, maintain airway and give oxygen, administer atropine intravenously in large doses until secretions dry (titrate to chest clearing), and give pralidoxime (an enzyme reactivator) early, before 'ageing' of the enzyme occurs."
+    },
+    {
+      "id": "anticholinergic-muscarinic-blocking-drug",
+      "heading": "Anticholinergic (Muscarinic Blocking) Drugs",
+      "bullets": [
+        "Atropine: natural alkaloid from Atropa belladonna; mydriasis, cycloplegia, tachycardia, dry mouth, urinary retention, constipation.",
+        "Hyoscine (scopolamine): motion sickness, pre-anaesthetic sedation.",
+        "Ipratropium and tiotropium: inhaled bronchodilators in COPD and asthma.",
+        "Homatropine and tropicamide: eye examination.",
+        "Oxybutynin and tolterodine: overactive bladder.",
+        "Benzhexol (trihexyphenidyl): Parkinsonism."
+      ]
+    },
+    {
+      "id": "atropine-poisoning-and-uses",
+      "heading": "Atropine Poisoning and Uses",
+      "bullets": [
+        "Features: dry as a bone, red as a beet, hot as a hare, blind as a bat, mad as a hatter.",
+        "Treatment: physostigmine (a central anticholinesterase), supportive care.",
+        "Uses: pre-anaesthetic medication, bradycardia, organophosphate poisoning, ophthalmic examination, antispasmodic."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Edrophonium (Tensilon) is used to diagnose myasthenia gravis because of its short action.",
+        "Atropine antidote: physostigmine; organophosphate antidotes: atropine and pralidoxime.",
+        "Neostigmine does not cross the blood–brain barrier (quaternary ammonium); physostigmine does."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Cholinergic drugs stimulate muscarinic or nicotinic receptors; cholinergic blockers oppose acetylcholine.",
     "keyFacts": [
       "Neostigmine treats myasthenia gravis.",
-      "Atropine is the antidote for organophosphate poisoning."
+      "Atropine is the antidote for organophosphate poisoning.",
+      "Pilocarpine is used in glaucoma.",
+      "Pralidoxime must be given early."
     ],
     "keyTerms": [
       "Pilocarpine",
       "Neostigmine",
       "Atropine",
       "Anticholinesterase"
+    ],
+    "commonConfusion": [
+      "Cholinergic crisis (excess) vs myasthenic crisis (deficient treatment).",
+      "Atropine (antimuscarinic) vs pralidoxime (enzyme reactivator)."
     ]
   },
   "examFocus": {
@@ -47,6 +125,13 @@
     ],
     "mustRemember": [
       "Cholinergic: miosis; atropine: mydriasis."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Neostigmine",
+        "termB": "Physostigmine",
+        "distinction": "Neostigmine is a quaternary compound that does not enter the CNS; physostigmine is a tertiary amine that does."
+      }
     ]
   },
   "sources": [

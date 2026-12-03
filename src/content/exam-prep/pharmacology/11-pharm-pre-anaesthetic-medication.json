@@ -22,18 +22,84 @@
         "Opioids — analgesia.",
         "Antiemetics and H2 blockers or antacids."
       ]
+    },
+    {
+      "id": "aims-of-premedication",
+      "heading": "Aims of Premedication",
+      "bullets": [
+        "Relieve anxiety and apprehension.",
+        "Reduce salivary and bronchial secretions and vagal reflexes.",
+        "Provide analgesia and smooth induction.",
+        "Reduce gastric acidity and volume (aspiration prophylaxis).",
+        "Prevent postoperative nausea and vomiting."
+      ]
+    },
+    {
+      "id": "drugs-used-and-their-purpose",
+      "heading": "Drugs Used and Their Purpose",
+      "table": {
+        "columnHeaders": [
+          "Purpose"
+        ],
+        "rows": [
+          [
+            "Benzodiazepines (midazolam, diazepam, lorazepam)",
+            "Anxiolysis, sedation, amnesia"
+          ],
+          [
+            "Opioids (morphine, fentanyl)",
+            "Analgesia, sedation"
+          ],
+          [
+            "Anticholinergics (atropine, glycopyrrolate)",
+            "Reduce secretions and prevent bradycardia"
+          ],
+          [
+            "H2 blockers or PPIs (ranitidine, pantoprazole) and sodium citrate",
+            "Reduce acid and prevent aspiration pneumonitis"
+          ],
+          [
+            "Antiemetics (ondansetron, metoclopramide)",
+            "Prevent nausea and vomiting"
+          ],
+          [
+            "Alpha-2 agonists (clonidine, dexmedetomidine)",
+            "Sedation and stable haemodynamics"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pre-operative-considerations",
+      "heading": "Pre-operative Considerations",
+      "body": "Patients are usually fasted (about 6 hours for solid food and 2 hours for clear fluids) to reduce the risk of aspiration. Regular medicines such as antihypertensives and beta blockers are continued, while oral hypoglycaemics, anticoagulants and aspirin are reviewed. The anaesthetist assesses the airway, comorbidity and ASA physical status grade, and chooses premedication accordingly. Glycopyrrolate does not cross the blood–brain barrier or placenta, so it is preferred over atropine when central effects are not wanted."
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Hyoscine produces sedation and amnesia in addition to drying secretions.",
+        "Anticholinergics are avoided in glaucoma and tachycardia.",
+        "Ketamine anaesthesia increases secretions; an anticholinergic is useful."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Pre-anaesthetic medication is the set of drugs given before anaesthesia to make it safer and smoother.",
     "keyFacts": [
       "Atropine reduces salivary and bronchial secretions.",
-      "Benzodiazepines provide anxiolysis and amnesia."
+      "Benzodiazepines provide anxiolysis and amnesia.",
+      "Fasting: about 6 hours solids, 2 hours clear fluids.",
+      "Glycopyrrolate does not cross the blood–brain barrier."
     ],
     "keyTerms": [
       "Premedication",
       "Glycopyrrolate",
       "Midazolam"
+    ],
+    "commonConfusion": [
+      "Premedication vs induction agents.",
+      "Atropine (crosses BBB) vs glycopyrrolate (does not)."
     ]
   },
   "examFocus": {
@@ -45,6 +111,13 @@
     ],
     "mustRemember": [
       "Calm, dry, comfortable, no vomiting."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Atropine",
+        "termB": "Glycopyrrolate",
+        "distinction": "Both reduce secretions; atropine crosses the blood–brain barrier while glycopyrrolate does not."
+      }
     ]
   },
   "sources": [

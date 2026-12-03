@@ -21,18 +21,82 @@
         "Tubocurarine reduces twitch height.",
         "Neostigmine reverses non-depolarising block."
       ]
+    },
+    {
+      "id": "b-lbring-preparation-procedure",
+      "heading": "Bülbring Preparation Procedure",
+      "bullets": [
+        "Sacrifice the rat and expose the diaphragm with its phrenic nerve; cut out a strip with the nerve attached.",
+        "Mount in an organ bath with Krebs solution at 37 °C under aeration; the muscle is fixed with a hook and tied to a lever.",
+        "Place the nerve on a pair of electrodes and stimulate with rectangular pulses (about 0.1 Hz) to get twitches.",
+        "Record the baseline twitch height, then add drugs and note the change."
+      ]
+    },
+    {
+      "id": "drug-effects-2",
+      "heading": "Drug Effects",
+      "table": {
+        "columnHeaders": [
+          "Effect on twitch"
+        ],
+        "rows": [
+          [
+            "d-tubocurarine",
+            "Competitive block: reduction in twitch height, reversed by neostigmine"
+          ],
+          [
+            "Succinylcholine",
+            "Depolarising block: initial contracture then block; neostigmine increases the block"
+          ],
+          [
+            "Neostigmine",
+            "Increases twitch height in curarised preparation"
+          ],
+          [
+            "Local anaesthetic",
+            "Block nerve conduction"
+          ],
+          [
+            "Hemicholinium",
+            "Reduces acetylcholine synthesis"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "use-of-the-experiment",
+      "heading": "Use of the Experiment",
+      "bullets": [
+        "Demonstrates neuromuscular transmission and mode of action of muscle relaxants.",
+        "Differentiates competitive and depolarising blockers: a depolarising block is potentiated by anticholinesterases, a competitive block is reversed.",
+        "Evaluates potency of new neuromuscular blockers."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Direct stimulation of the muscle (bypassing the nerve) shows if the drug acts on the junction or the muscle itself.",
+        "The preparation uses the rat because its diaphragm is thin and survives well in vitro."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "The phrenic nerve–diaphragm preparation tests neuromuscular blockers and their reversal.",
     "keyFacts": [
       "Neuromuscular blockers reduce twitch height.",
-      "Neostigmine antagonises tubocurarine."
+      "Neostigmine antagonises tubocurarine.",
+      "Neostigmine reverses d-tubocurarine block.",
+      "Rat phrenic nerve–diaphragm is the Bülbring preparation."
     ],
     "keyTerms": [
       "Phrenic nerve",
       "Twitch",
       "Neuromuscular blocker"
+    ],
+    "commonConfusion": [
+      "Indirect (nerve) vs direct (muscle) stimulation.",
+      "Competitive vs depolarising neuromuscular block."
     ]
   },
   "examFocus": {
@@ -44,6 +108,13 @@
     ],
     "mustRemember": [
       "Stimulate, record, block, reverse."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Competitive block",
+        "termB": "Depolarising block",
+        "distinction": "Competitive block is reversed by neostigmine; depolarising block is not."
+      }
     ]
   },
   "sources": [

@@ -24,19 +24,101 @@
         "Beta blockers: propranolol (non-selective), atenolol and metoprolol (β1 selective).",
         "Beta blockers are avoided in asthma."
       ]
+    },
+    {
+      "id": "sympathomimetic-drugs",
+      "heading": "Sympathomimetic Drugs",
+      "table": {
+        "columnHeaders": [
+          "Receptor action",
+          "Main uses"
+        ],
+        "rows": [
+          [
+            "Adrenaline",
+            "Alpha, beta-1 and beta-2",
+            "Anaphylaxis, cardiac arrest, adjunct to local anaesthetics, severe asthma"
+          ],
+          [
+            "Noradrenaline",
+            "Alpha and beta-1",
+            "Septic or neurogenic shock (vasopressor)"
+          ],
+          [
+            "Dopamine",
+            "D1, beta-1 and alpha at higher doses",
+            "Shock, renal perfusion"
+          ],
+          [
+            "Dobutamine",
+            "Beta-1",
+            "Acute heart failure"
+          ],
+          [
+            "Isoprenaline",
+            "Beta",
+            "Heart block (rarely)"
+          ],
+          [
+            "Salbutamol and terbutaline",
+            "Beta-2",
+            "Asthma; preterm labour"
+          ],
+          [
+            "Phenylephrine",
+            "Alpha-1",
+            "Nasal decongestant, hypotension, mydriatic"
+          ],
+          [
+            "Clonidine and methyldopa",
+            "Alpha-2 (central)",
+            "Hypertension"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "adrenergic-blockers",
+      "heading": "Adrenergic Blockers",
+      "bullets": [
+        "Alpha blockers: prazosin and doxazosin (alpha-1; hypertension and benign prostatic hyperplasia), phentolamine (non-selective; pheochromocytoma), tamsulosin (selective for prostate).",
+        "Beta blockers: propranolol (non-selective), atenolol, metoprolol, bisoprolol (beta-1 selective), carvedilol and labetalol (alpha plus beta).",
+        "Uses of beta blockers: hypertension, angina, arrhythmias, heart failure (selected), post-MI, thyrotoxicosis, migraine prophylaxis and glaucoma (timolol).",
+        "Adverse effects: bradycardia, bronchospasm, fatigue, masking of hypoglycaemia, cold extremities; abrupt withdrawal causes rebound tachycardia and angina."
+      ]
+    },
+    {
+      "id": "adrenaline-actions-in-detail",
+      "heading": "Adrenaline Actions in Detail",
+      "body": "At low doses adrenaline causes vasodilation in skeletal muscle (beta-2) and raised heart rate and force (beta-1), while higher doses cause vasoconstriction (alpha-1). It relaxes bronchial smooth muscle, raises blood glucose by glycogenolysis, and prevents mast cell degranulation. In anaphylaxis it is given intramuscularly in the anterolateral thigh (0.5 mg of 1 in 1000 for adults) because it reverses bronchospasm, hypotension and laryngeal oedema."
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Beta blockers are contraindicated in asthma, severe bradycardia and heart block.",
+        "Dopamine at low dose dilates renal vessels, medium dose stimulates the heart, high dose constricts vessels.",
+        "Non-selective beta blockers can worsen hypoglycaemia in diabetics because they mask tachycardia and tremors."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Adrenergic drugs mimic sympathetic stimulation; adrenergic blockers oppose it.",
     "keyFacts": [
       "Adrenaline is the drug of choice in anaphylaxis.",
-      "Propranolol is a non-selective beta blocker."
+      "Propranolol is a non-selective beta blocker.",
+      "Adrenaline IM dose for anaphylaxis: 0.5 mg (1:1000).",
+      "Timolol is a beta blocker used in glaucoma."
     ],
     "keyTerms": [
       "Adrenaline",
       "Salbutamol",
       "Prazosin",
       "Propranolol"
+    ],
+    "commonConfusion": [
+      "Selective (atenolol, metoprolol) vs non-selective (propranolol) beta blockers.",
+      "Alpha-1 (vasoconstriction) vs alpha-2 (presynaptic inhibition) receptors."
     ]
   },
   "examFocus": {
@@ -48,6 +130,13 @@
     ],
     "mustRemember": [
       "Alpha for vessels; beta1 heart; beta2 lungs."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Noradrenaline",
+        "termB": "Adrenaline",
+        "distinction": "Noradrenaline mainly raises blood pressure by vasoconstriction; adrenaline also has strong beta-2 effects (bronchodilation, vasodilation in muscle)."
+      }
     ]
   },
   "sources": [

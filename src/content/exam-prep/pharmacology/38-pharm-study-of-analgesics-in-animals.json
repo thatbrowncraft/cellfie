@@ -21,18 +21,78 @@
       "bullets": [
         "Measure reaction time or number of writhes against a control group."
       ]
+    },
+    {
+      "id": "central-analgesic-tests",
+      "heading": "Central Analgesic Tests",
+      "table": {
+        "columnHeaders": [
+          "Principle",
+          "Endpoint"
+        ],
+        "rows": [
+          [
+            "Tail-flick (D'Amour and Smith)",
+            "Radiant heat on the tail of a rat or mouse",
+            "Latency to flick the tail; cut-off about 10 seconds to prevent injury"
+          ],
+          [
+            "Hot-plate (Eddy)",
+            "Mouse on a plate at 55 °C",
+            "Time to lick the paws or jump"
+          ],
+          [
+            "Tail immersion",
+            "Tail dipped in warm water at about 50–55 °C",
+            "Withdrawal time"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peripheral-analgesic-tests",
+      "heading": "Peripheral Analgesic Tests",
+      "bullets": [
+        "Acetic acid-induced writhing in mice: intraperitoneal acetic acid causes abdominal constrictions; the number of writhes in 20 minutes is counted; NSAIDs reduce writhes.",
+        "Formalin test: biphasic response (early neurogenic and late inflammatory phase); central analgesics reduce both phases while NSAIDs reduce the late phase.",
+        "Randall–Selitto test: paw pressure in inflamed rat paw."
+      ]
+    },
+    {
+      "id": "interpreting-results",
+      "heading": "Interpreting Results",
+      "bullets": [
+        "Compare control (vehicle), standard drug (morphine or diclofenac) and test groups with at least six animals per group.",
+        "Express as percentage protection (control writhes minus test writhes divided by control) or percentage of maximum possible effect (%MPE).",
+        "Naloxone reversal shows an opioid mechanism."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Hot plate and tail flick = central; writhing = peripheral.",
+        "Cut-off time prevents tissue damage.",
+        "Always include a positive control with a standard drug."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Analgesic screening measures how a drug changes pain responses in animals.",
     "keyFacts": [
       "Hot-plate and tail-flick test central analgesia.",
-      "Writhing test is suited to NSAIDs."
+      "Writhing test is suited to NSAIDs.",
+      "Writhing test uses intraperitoneal acetic acid.",
+      "Hot plate temperature is about 55 °C."
     ],
     "keyTerms": [
       "Tail-flick",
       "Hot plate",
       "Writhing test"
+    ],
+    "commonConfusion": [
+      "Central vs peripheral analgesics.",
+      "Positive vs negative (vehicle) control."
     ]
   },
   "examFocus": {
@@ -44,6 +104,13 @@
     ],
     "mustRemember": [
       "Model, measure, compare."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Tail-flick test",
+        "termB": "Writhing test",
+        "distinction": "Tail flick detects centrally acting analgesics; writhing detects peripherally acting drugs."
+      }
     ]
   },
   "sources": [

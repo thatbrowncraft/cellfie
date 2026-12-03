@@ -21,18 +21,84 @@
         "Informed consent, ethics committee approval and the right to withdraw.",
         "Follow Declaration of Helsinki and national guidelines."
       ]
+    },
+    {
+      "id": "experimental-pain-models-in-volunteers",
+      "heading": "Experimental Pain Models in Volunteers",
+      "table": {
+        "columnHeaders": [
+          "Method"
+        ],
+        "rows": [
+          [
+            "Cold pressor test",
+            "Hand immersed in ice-cold water; time to pain and tolerance recorded"
+          ],
+          [
+            "Pressure algometry",
+            "Pressure applied to a site until pain; pain threshold in kg/cm2"
+          ],
+          [
+            "Radiant heat or thermal stimulation",
+            "Pain threshold to a heat stimulus"
+          ],
+          [
+            "Ischaemic (tourniquet) pain",
+            "Arm exercised under a cuff"
+          ],
+          [
+            "Electrical stimulation",
+            "Transcutaneous electrical pain threshold"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "study-design",
+      "heading": "Study Design",
+      "bullets": [
+        "Randomised, double-blind, placebo-controlled and often cross-over design to reduce bias.",
+        "Use of a standard comparator (for example paracetamol or ibuprofen) as positive control.",
+        "Measure pain intensity with a visual analogue scale (0–10 cm), numeric rating scale or verbal rating scale.",
+        "Define time points for dosing and evaluation, and wash-out between treatment periods."
+      ]
+    },
+    {
+      "id": "ethical-requirements",
+      "heading": "Ethical Requirements",
+      "bullets": [
+        "Approval of the Institutional Ethics Committee and written informed consent with the right to withdraw.",
+        "Follow ICMR guidelines and the Declaration of Helsinki; inclusion and exclusion criteria (healthy adult volunteers).",
+        "Ensure safety monitoring, medical supervision and insurance cover; maintain confidentiality.",
+        "Prepare a case record form to document observations and adverse events."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Double-blind: neither volunteer nor investigator knows the treatment.",
+        "Cross-over: each subject receives all treatments in different periods.",
+        "Placebo reduces bias from expectation."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Human volunteer studies assess analgesic effect under controlled and ethical conditions.",
     "keyFacts": [
       "Informed consent is mandatory.",
-      "Volunteers can withdraw at any time."
+      "Volunteers can withdraw at any time.",
+      "Visual analogue scale measures pain.",
+      "Declaration of Helsinki guides human research ethics."
     ],
     "keyTerms": [
       "Visual analogue scale",
       "Informed consent",
       "Helsinki"
+    ],
+    "commonConfusion": [
+      "Single-blind vs double-blind.",
+      "Randomisation vs blinding."
     ]
   },
   "examFocus": {
@@ -44,6 +110,13 @@
     ],
     "mustRemember": [
       "Consent, safe pain model, scale."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Randomisation",
+        "termB": "Blinding",
+        "distinction": "Randomisation allocates subjects by chance; blinding hides the treatment from participants and investigators."
+      }
     ]
   },
   "sources": [

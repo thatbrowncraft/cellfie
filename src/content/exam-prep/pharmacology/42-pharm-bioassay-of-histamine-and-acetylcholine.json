@@ -29,19 +29,89 @@
         "Guinea pig ileum for histamine.",
         "Frog rectus abdominis or leech muscle for acetylcholine."
       ]
+    },
+    {
+      "id": "principle-and-need",
+      "heading": "Principle and Need",
+      "body": "Bioassay compares the response of a living tissue to an unknown preparation with that to a standard of known strength. It is used when a drug has no accurate chemical assay, when the substance is a mixture of related compounds with different potencies (for example oxytocin, insulin, vitamin D), when chemical and biological activity do not correspond, and for estimating tissue content of autacoids. Results are expressed as the potency ratio or as units of activity."
+    },
+    {
+      "id": "methods-of-assay",
+      "heading": "Methods of Assay",
+      "table": {
+        "columnHeaders": [
+          "Description"
+        ],
+        "rows": [
+          [
+            "Matching (bracketing) method",
+            "The dose of the unknown is adjusted until it gives the same response as a standard dose; simple but less accurate"
+          ],
+          [
+            "Interpolation (graphical) method",
+            "A dose–response curve for the standard is drawn; the response to the unknown is read against it"
+          ],
+          [
+            "Three-point assay (2+1)",
+            "Two standard doses and one unknown dose"
+          ],
+          [
+            "Four-point assay (2+2)",
+            "Two doses of standard and two of unknown in a randomised design; best statistical validity"
+          ],
+          [
+            "Multiple-point assay",
+            "More doses for increased accuracy"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "typical-tissues",
+      "heading": "Typical Tissues",
+      "bullets": [
+        "Histamine: guinea pig ileum (contracts); blocked by antihistamines such as mepyramine.",
+        "Acetylcholine: frog rectus abdominis muscle (contracts), leech dorsal muscle (sensitised with physostigmine), guinea pig ileum, rat blood pressure.",
+        "Oxytocin: rat uterus; adrenaline: rat uterus (relaxes) or rat blood pressure."
+      ]
+    },
+    {
+      "id": "requirements-for-a-valid-assay",
+      "heading": "Requirements for a Valid Assay",
+      "bullets": [
+        "The unknown and standard should act through the same mechanism and give parallel dose–response curves.",
+        "Use the same tissue and conditions, maintain constant contact and washing times.",
+        "The ratio of consecutive doses should be constant (for example 1:2 or 1:1.5).",
+        "Dose responses should fall on the linear part of the log dose–response curve."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Bioassay uses a standard preparation, a living tissue and a dose–response relationship.",
+        "Histamine and acetylcholine are the classical agents for isolated gut assays.",
+        "Sensitised frog rectus (with physostigmine) improves acetylcholine detection."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Bioassay measures the strength of a substance by its effect on living tissue.",
     "keyFacts": [
       "Bioassay is useful when chemical assay is not possible.",
-      "Histamine is classically assayed on guinea pig ileum."
+      "Histamine is classically assayed on guinea pig ileum.",
+      "Guinea pig ileum is used for histamine assay.",
+      "Frog rectus abdominis is used for acetylcholine assay."
     ],
     "keyTerms": [
       "Bioassay",
       "Bracketing",
       "Interpolation",
       "Standard"
+    ],
+    "commonConfusion": [
+      "Bioassay (biological response) vs chemical assay.",
+      "Standard (known) vs test (unknown) preparation."
     ]
   },
   "examFocus": {
@@ -53,6 +123,13 @@
     ],
     "mustRemember": [
       "Standard, unknown, compare."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Matching method",
+        "termB": "Interpolation method",
+        "distinction": "Matching adjusts the unknown to match a standard response; interpolation reads the response from a dose–response curve."
+      }
     ]
   },
   "sources": [

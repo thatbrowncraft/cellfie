@@ -22,19 +22,153 @@
         "Metformin — first-line oral drug.",
         "Sulphonylureas (glibenclamide), glitazones, DPP-4 and SGLT2 inhibitors."
       ]
+    },
+    {
+      "id": "antithyroid-drugs",
+      "heading": "Antithyroid Drugs",
+      "table": {
+        "columnHeaders": [
+          "Mechanism and notes"
+        ],
+        "rows": [
+          [
+            "Carbimazole (converted to methimazole)",
+            "Inhibits thyroid peroxidase; agranulocytosis and rash; first-line in Graves'"
+          ],
+          [
+            "Propylthiouracil",
+            "Also blocks peripheral T4 to T3 conversion; preferred in first-trimester pregnancy; hepatotoxic"
+          ],
+          [
+            "Radioactive iodine (I-131)",
+            "Destroys thyroid tissue; contraindicated in pregnancy"
+          ],
+          [
+            "Propranolol",
+            "Controls palpitations and tremor"
+          ],
+          [
+            "Lugol's iodine",
+            "Inhibits hormone release before surgery"
+          ],
+          [
+            "Levothyroxine",
+            "Replacement in hypothyroidism; take on an empty stomach; adjust by TSH"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "insulin-preparations",
+      "heading": "Insulin Preparations",
+      "table": {
+        "columnHeaders": [
+          "Onset",
+          "Peak",
+          "Duration"
+        ],
+        "rows": [
+          [
+            "Rapid (lispro, aspart)",
+            "10–20 min",
+            "1–2 h",
+            "3–5 h"
+          ],
+          [
+            "Short (regular)",
+            "30–60 min",
+            "2–4 h",
+            "6–8 h"
+          ],
+          [
+            "Intermediate (NPH)",
+            "1–2 h",
+            "4–10 h",
+            "12–18 h"
+          ],
+          [
+            "Long (glargine, detemir)",
+            "1–2 h",
+            "Peakless",
+            "24 h or more"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "oral-antidiabetic-drugs",
+      "heading": "Oral Antidiabetic Drugs",
+      "table": {
+        "columnHeaders": [
+          "Mechanism",
+          "Key adverse effects"
+        ],
+        "rows": [
+          [
+            "Metformin",
+            "Reduces hepatic glucose output; increases insulin sensitivity",
+            "GI upset, lactic acidosis (avoid in renal failure); weight neutral"
+          ],
+          [
+            "Sulphonylureas (glibenclamide, glimepiride)",
+            "Stimulate insulin release from beta cells",
+            "Hypoglycaemia, weight gain"
+          ],
+          [
+            "Thiazolidinediones (pioglitazone)",
+            "PPAR-gamma agonists; insulin sensitisers",
+            "Fluid retention, heart failure, fractures"
+          ],
+          [
+            "DPP-4 inhibitors (sitagliptin)",
+            "Increase incretins",
+            "Pancreatitis (rare)"
+          ],
+          [
+            "SGLT2 inhibitors (empagliflozin)",
+            "Increase urinary glucose excretion",
+            "Genital infections, ketoacidosis"
+          ],
+          [
+            "GLP-1 agonists (liraglutide)",
+            "Incretin mimetics (injection)",
+            "Nausea, weight loss"
+          ],
+          [
+            "Acarbose",
+            "Alpha-glucosidase inhibitor",
+            "Flatulence"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Hypoglycaemia: give glucose orally or IV dextrose, or glucagon IM.",
+        "Diabetic ketoacidosis: IV fluids, regular insulin infusion and potassium replacement.",
+        "Metformin must be stopped before iodinated contrast studies and in severe renal impairment."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "These drugs correct thyroid hormone imbalance and lower blood glucose in diabetes.",
     "keyFacts": [
       "Metformin does not cause hypoglycaemia by itself.",
-      "Sulphonylureas can cause hypoglycaemia."
+      "Sulphonylureas can cause hypoglycaemia.",
+      "Metformin is first-line for type 2 diabetes.",
+      "Propylthiouracil is preferred in first-trimester pregnancy."
     ],
     "keyTerms": [
       "Levothyroxine",
       "Carbimazole",
       "Insulin",
       "Metformin"
+    ],
+    "commonConfusion": [
+      "Carbimazole vs propylthiouracil.",
+      "Insulin sensitisers vs insulin secretagogues."
     ]
   },
   "examFocus": {
@@ -46,6 +180,13 @@
     ],
     "mustRemember": [
       "Thyroid: replace or block; diabetes: insulin or insulin helpers."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Sulphonylureas",
+        "termB": "Metformin",
+        "distinction": "Sulphonylureas increase insulin secretion and may cause hypoglycaemia; metformin lowers hepatic glucose output without causing hypoglycaemia alone."
+      }
     ]
   },
   "sources": [

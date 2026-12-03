@@ -21,18 +21,89 @@
         "Keep thermolabile drugs in the refrigerator.",
         "Observe expiry dates and label clearly."
       ]
+    },
+    {
+      "id": "storage-conditions",
+      "heading": "Storage Conditions",
+      "table": {
+        "columnHeaders": [
+          "Condition"
+        ],
+        "rows": [
+          [
+            "Room temperature",
+            "15–30 °C, protected from moisture and light"
+          ],
+          [
+            "Cool place",
+            "8–15 °C"
+          ],
+          [
+            "Refrigerator",
+            "2–8 °C; insulin, vaccines, some injections, eye drops"
+          ],
+          [
+            "Freezer",
+            "Below −10 °C for selected products"
+          ],
+          [
+            "Protect from light",
+            "Amber bottles for light-sensitive drugs (nifedipine, vitamin B12, silver nitrate)"
+          ],
+          [
+            "Airtight containers",
+            "For hygroscopic drugs and effervescent tablets"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "causes-of-drug-deterioration",
+      "heading": "Causes of Drug Deterioration",
+      "bullets": [
+        "Hydrolysis (aspirin, penicillin) in the presence of moisture.",
+        "Oxidation (adrenaline, ascorbic acid) accelerated by air and light.",
+        "Photolysis by ultraviolet light.",
+        "Microbial contamination of liquids.",
+        "Temperature changes causing loss of potency or physical change."
+      ]
+    },
+    {
+      "id": "labelling-and-records",
+      "heading": "Labelling and Records",
+      "bullets": [
+        "Label with name, strength, batch number, manufacturing and expiry date, storage conditions.",
+        "First-expiry-first-out (FEFO) rule for stock rotation.",
+        "Poisons and controlled drugs are kept locked in separate cupboards under register.",
+        "Expired or damaged drugs are removed and disposed of as per rules."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Hygroscopic substances absorb moisture; store in tightly closed containers with desiccant.",
+        "Opened eye drops are usually discarded after 4 weeks.",
+        "Reconstituted antibiotic suspensions have a short shelf life (often 7–14 days)."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Drug preservation means storage conditions that protect potency until the expiry date.",
     "keyFacts": [
       "Light and moisture degrade many drugs.",
-      "Expired drugs must be removed."
+      "Expired drugs must be removed.",
+      "Refrigeration is 2–8 °C.",
+      "Amber bottles protect light-sensitive drugs."
     ],
     "keyTerms": [
       "Expiry date",
       "Thermolabile",
       "Light-resistant"
+    ],
+    "commonConfusion": [
+      "Expiry date vs shelf life after opening.",
+      "FIFO vs FEFO stock rotation."
     ]
   },
   "examFocus": {
@@ -44,6 +115,13 @@
     ],
     "mustRemember": [
       "Cool, dry, dark, labelled."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Hydrolysis",
+        "termB": "Oxidation",
+        "distinction": "Hydrolysis is breakdown by water; oxidation is breakdown by oxygen."
+      }
     ]
   },
   "sources": [

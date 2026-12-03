@@ -21,18 +21,88 @@
         "Dead stock register for permanent items.",
         "Record of animal feeds and consumables."
       ]
+    },
+    {
+      "id": "care-of-glassware",
+      "heading": "Care of Glassware",
+      "bullets": [
+        "Use borosilicate glass for heating; inspect for cracks and chips before use.",
+        "Wash with detergent and a brush; rinse with tap water and then distilled water; dry in a rack or hot-air oven (not volumetric flasks).",
+        "Remove stubborn residues with chromic acid cleaning mixture (use gloves and eye protection) or alcohol.",
+        "Store pipettes in pipette boxes and cover flasks; discard broken glass into a special container.",
+        "A clean glass surface drains evenly without water droplets."
+      ]
+    },
+    {
+      "id": "stock-registers-and-records",
+      "heading": "Stock Registers and Records",
+      "table": {
+        "columnHeaders": [
+          "Contents"
+        ],
+        "rows": [
+          [
+            "Consumable stock register",
+            "Chemicals, glassware and animal feed: date, quantity received, issued and balance"
+          ],
+          [
+            "Dead stock register",
+            "Permanent equipment such as microscopes, balances and kymographs with serial numbers and cost"
+          ],
+          [
+            "Animal register",
+            "Species, number, source, date of receipt, experiments, death and disposal"
+          ],
+          [
+            "Issue register",
+            "Material issued to students or departments"
+          ],
+          [
+            "Breakage register",
+            "Glassware broken and recovery from students"
+          ],
+          [
+            "Instrument log book",
+            "Maintenance, calibration and repairs"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stock-taking-and-indent",
+      "heading": "Stock-taking and Indent",
+      "bullets": [
+        "Annual stock verification compares physical stock with the register; discrepancies are explained.",
+        "Indents for chemicals and animals are prepared well in advance with specifications.",
+        "Purchases need approval and entries on receipt after quality checks.",
+        "Condemned dead stock is written off with proper authorisation."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Dead stock items last more than a year and are recorded permanently.",
+        "Entries should be made in ink with the date and signature and never erased."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Stock registers track what is available, used and discarded in the laboratory.",
     "keyFacts": [
       "Regular stock-taking prevents shortages.",
-      "Dead stock = long-life equipment."
+      "Dead stock = long-life equipment.",
+      "Chromic acid is a strong cleaning mixture.",
+      "Animal feed is a consumable."
     ],
     "keyTerms": [
       "Stock register",
       "Dead stock",
       "Inventory"
+    ],
+    "commonConfusion": [
+      "Dead stock vs consumable stock.",
+      "Indent vs issue."
     ]
   },
   "examFocus": {
@@ -44,6 +114,13 @@
     ],
     "mustRemember": [
       "Count, record, reconcile."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Dead stock",
+        "termB": "Consumable stock",
+        "distinction": "Dead stock is permanent equipment; consumables like chemicals and feeds are used up."
+      }
     ]
   },
   "sources": [

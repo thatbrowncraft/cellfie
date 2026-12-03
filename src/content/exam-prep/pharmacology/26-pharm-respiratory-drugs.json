@@ -24,19 +24,106 @@
         "Expectorants — guaifenesin.",
         "Mucolytics — bromhexine, acetylcysteine."
       ]
+    },
+    {
+      "id": "asthma-drugs-in-detail",
+      "heading": "Asthma Drugs in Detail",
+      "table": {
+        "columnHeaders": [
+          "Role",
+          "Examples and notes"
+        ],
+        "rows": [
+          [
+            "Short-acting beta-2 agonists (SABA)",
+            "Reliever",
+            "Salbutamol, terbutaline; tremor, tachycardia, hypokalaemia"
+          ],
+          [
+            "Long-acting beta-2 agonists (LABA)",
+            "Controller (always with a steroid)",
+            "Salmeterol, formoterol"
+          ],
+          [
+            "Inhaled corticosteroids",
+            "Preventer; first-line control",
+            "Budesonide, beclomethasone, fluticasone; oral candidiasis (rinse mouth)"
+          ],
+          [
+            "Anticholinergics",
+            "Bronchodilator",
+            "Ipratropium, tiotropium"
+          ],
+          [
+            "Methylxanthines",
+            "Bronchodilator",
+            "Theophylline: narrow therapeutic index, toxicity with convulsions and arrhythmias"
+          ],
+          [
+            "Leukotriene antagonists",
+            "Controller",
+            "Montelukast"
+          ],
+          [
+            "Mast cell stabiliser",
+            "Prophylaxis",
+            "Sodium cromoglycate"
+          ],
+          [
+            "Systemic steroids and magnesium",
+            "Acute severe asthma",
+            "Prednisolone, IV hydrocortisone"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cough-management",
+      "heading": "Cough Management",
+      "bullets": [
+        "Productive cough: expectorants (guaifenesin) and mucolytics (bromhexine, ambroxol, acetylcysteine) help loosen mucus.",
+        "Dry irritant cough: central antitussives (codeine, dextromethorphan, pholcodine) or peripheral (benzonatate); demulcents (honey, syrups) soothe the throat.",
+        "Antihistamines (chlorpheniramine) for allergic cough; ACE inhibitor cough is managed by changing the drug.",
+        "Cough suppressants are avoided when the cough is productive or in young children."
+      ]
+    },
+    {
+      "id": "delivery-devices",
+      "heading": "Delivery Devices",
+      "bullets": [
+        "Metered-dose inhaler (MDI) with spacer improves lung deposition and lowers oral deposition.",
+        "Dry powder inhaler requires adequate inspiratory flow.",
+        "Nebulisers for acute severe asthma and young children.",
+        "Rinse the mouth after inhaled steroids to prevent candidiasis."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Beta blockers, aspirin and NSAIDs can trigger bronchospasm in asthmatics.",
+        "Theophylline levels rise with erythromycin and cimetidine (enzyme inhibitors) and fall in smokers.",
+        "Never use a LABA alone in asthma; always combine with an inhaled steroid."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Respiratory drugs relieve bronchospasm, reduce airway inflammation and manage cough.",
     "keyFacts": [
       "Salbutamol is a rapid-relief reliever.",
-      "Inhaled steroids are preventers."
+      "Inhaled steroids are preventers.",
+      "LABA is never used alone in asthma.",
+      "Rinse mouth after inhaled steroids."
     ],
     "keyTerms": [
       "Salbutamol",
       "Budesonide",
       "Montelukast",
       "Expectorant"
+    ],
+    "commonConfusion": [
+      "Reliever (SABA) vs preventer (inhaled steroid).",
+      "Expectorant vs antitussive."
     ]
   },
   "examFocus": {
@@ -48,6 +135,13 @@
     ],
     "mustRemember": [
       "Relieve, prevent, soothe cough."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Salbutamol",
+        "termB": "Budesonide",
+        "distinction": "Salbutamol gives rapid relief by bronchodilation; budesonide reduces airway inflammation over time."
+      }
     ]
   },
   "sources": [

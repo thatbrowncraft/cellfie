@@ -28,18 +28,97 @@
       "bullets": [
         "Follow national guidelines for animal care."
       ]
+    },
+    {
+      "id": "housing-and-environment",
+      "heading": "Housing and Environment",
+      "table": {
+        "columnHeaders": [
+          "Requirement"
+        ],
+        "rows": [
+          [
+            "Temperature",
+            "20–26 °C for rodents (about 22 ± 3 °C as per CPCSEA)"
+          ],
+          [
+            "Humidity",
+            "30–70%"
+          ],
+          [
+            "Light cycle",
+            "12 hours light and 12 hours dark"
+          ],
+          [
+            "Ventilation",
+            "10–15 air changes per hour"
+          ],
+          [
+            "Cage",
+            "Polypropylene cages with bedding such as rice husk or sawdust; adequate space per animal"
+          ],
+          [
+            "Noise",
+            "Minimise; ultrasonic noise affects rodents"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "feeding-watering-and-hygiene",
+      "heading": "Feeding, Watering and Hygiene",
+      "bullets": [
+        "Standard pellet diet and clean drinking water ad libitum.",
+        "Rabbits and guinea pigs also need fresh green fodder (guinea pigs need vitamin C).",
+        "Clean cages and replace bedding regularly; sanitise water bottles.",
+        "Quarantine new animals and keep healthy animals separate from sick ones; keep records of births, deaths and health."
+      ]
+    },
+    {
+      "id": "handling-and-humane-care",
+      "heading": "Handling and Humane Care",
+      "bullets": [
+        "Handle gently: rats by the base of the tail and supporting the body; mice by the tail base and scruff; rabbits supported by the hindquarters, never by the ears alone.",
+        "Identify animals with markings or ear punching.",
+        "Euthanasia must be humane (anaesthetic overdose, carbon dioxide chamber).",
+        "Use only after approval from the Institutional Animal Ethics Committee and as per CPCSEA guidelines."
+      ]
+    },
+    {
+      "id": "common-strains",
+      "heading": "Common Strains",
+      "bullets": [
+        "Mice: Swiss albino, BALB/c.",
+        "Rats: Wistar, Sprague-Dawley.",
+        "Guinea pigs: Dunkin–Hartley.",
+        "Rabbits: New Zealand white."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Stress changes drug response and experimental results.",
+        "Guinea pigs cannot make vitamin C and need it in their diet."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Laboratory animal maintenance ensures animal welfare and the quality of experimental data.",
     "keyFacts": [
       "Stress alters experimental results.",
-      "Housing and feeding are recorded."
+      "Housing and feeding are recorded.",
+      "12:12 light–dark cycle.",
+      "Guinea pigs need dietary vitamin C."
     ],
     "keyTerms": [
       "Animal house",
       "Bedding",
       "Humane handling"
+    ],
+    "commonConfusion": [
+      "Inbred vs outbred strains.",
+      "Euthanasia vs sacrifice."
     ]
   },
   "examFocus": {
@@ -51,6 +130,13 @@
     ],
     "mustRemember": [
       "Clean, feed, monitor, respect."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Wistar rat",
+        "termB": "Swiss albino mouse",
+        "distinction": "Wistar is a common laboratory rat strain; Swiss albino is a widely used mouse strain."
+      }
     ]
   },
   "sources": [
