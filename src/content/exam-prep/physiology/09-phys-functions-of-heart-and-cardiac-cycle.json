@@ -70,6 +70,84 @@
       "bullets": [
         "Greater filling of the ventricle gives a stronger contraction, up to a limit."
       ]
+    },
+    {
+      "id": "cardiac-muscle-properties",
+      "heading": "Cardiac Muscle Properties",
+      "body": "Cardiac muscle has automaticity (the SA node initiates beats without nerve input), rhythmicity, conductivity, a long refractory period and contractility. The long refractory period (about 0.25–0.3 s) prevents tetanus, which would stop the pumping action. Cardiac muscle fibres are joined end to end by intercalated discs with gap junctions so the heart acts as a functional syncytium."
+    },
+    {
+      "id": "phases-of-the-cardiac-cycle-approximate-",
+      "heading": "Phases of the Cardiac Cycle (approximate durations at 75 beats/min)",
+      "table": {
+        "columnHeaders": [
+          "Duration",
+          "Valves",
+          "Pressure event"
+        ],
+        "rows": [
+          [
+            "Atrial systole",
+            "0.1 s",
+            "AV valves open",
+            "Atria contract; adds about 20–30% of ventricular filling"
+          ],
+          [
+            "Isovolumetric contraction",
+            "0.05 s",
+            "All closed",
+            "Ventricular pressure rises; S1 heard"
+          ],
+          [
+            "Ejection",
+            "0.25 s",
+            "Semilunar open",
+            "Blood leaves; stroke volume about 70 mL"
+          ],
+          [
+            "Isovolumetric relaxation",
+            "0.05 s",
+            "All closed",
+            "Pressure falls; S2 heard"
+          ],
+          [
+            "Rapid and slow filling",
+            "0.4 s",
+            "AV open",
+            "Ventricle fills passively"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "heart-sounds-in-detail",
+      "heading": "Heart Sounds in Detail",
+      "bullets": [
+        "S1 (lub) is long, soft and low-pitched: closure of mitral and tricuspid valves.",
+        "S2 (dup) is short and sharp: closure of aortic and pulmonary valves.",
+        "S3 occurs in early diastole during rapid filling; it is normal in children but pathological in older adults (heart failure).",
+        "S4 occurs with atrial contraction against a stiff ventricle.",
+        "Murmurs result from turbulent flow, for example in valve stenosis or regurgitation."
+      ]
+    },
+    {
+      "id": "cardiac-output-and-its-control",
+      "heading": "Cardiac Output and Its Control",
+      "bullets": [
+        "Cardiac output = stroke volume × heart rate (about 70 mL × 72/min ≈ 5 L/min).",
+        "Stroke volume depends on preload (end-diastolic volume), afterload (resistance) and contractility.",
+        "Sympathetic stimulation increases rate and contractility; vagal stimulation decreases rate.",
+        "Cardiac reserve is the maximum increase possible in output above resting level (can reach 4–5 times in athletes)."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Ventricular systole begins with S1; diastole begins with S2.",
+        "At 75 beats/min the cycle lasts 0.8 s: systole 0.3 s and diastole 0.5 s.",
+        "Ejection fraction below 40% suggests heart failure."
+      ]
     }
   ],
   "quickRevision": {
@@ -77,7 +155,9 @@
     "keyFacts": [
       "Ventricular filling is mostly passive.",
       "Cardiac output is about 5 L/min at rest.",
-      "Ejection fraction is stroke volume divided by end-diastolic volume."
+      "Ejection fraction is stroke volume divided by end-diastolic volume.",
+      "Cardiac cycle: 0.8 s at 75 beats/min.",
+      "S3 is physiological in children."
     ],
     "keyTerms": [
       "Systole",
@@ -86,6 +166,10 @@
       "Cardiac output",
       "Ejection fraction",
       "Frank–Starling law"
+    ],
+    "commonConfusion": [
+      "Preload (filling) vs afterload (resistance the ventricle pumps against).",
+      "Stroke volume vs cardiac output."
     ]
   },
   "examFocus": {
@@ -97,6 +181,13 @@
     ],
     "mustRemember": [
       "CO = SV × HR; S1 AV, S2 semilunar."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Preload",
+        "termB": "Afterload",
+        "distinction": "Preload is the ventricular filling volume; afterload is the pressure against which the ventricle ejects."
+      }
     ]
   },
   "sources": [

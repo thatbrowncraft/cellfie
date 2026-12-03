@@ -60,6 +60,112 @@
         "Haemopoietic stem cells give myeloid and lymphoid lines.",
         "Total WBC count is about 4,000–11,000 per microlitre."
       ]
+    },
+    {
+      "id": "red-blood-cells-in-detail",
+      "heading": "Red Blood Cells in Detail",
+      "body": "Mature red cells (erythrocytes) are biconcave, non-nucleated discs about 7–8 micrometres in diameter. The biconcave shape gives a large surface area for gas exchange and allows the cell to squeeze through narrow capillaries. They contain haemoglobin, a tetramer of four globin chains each with an iron-containing haem group, and the enzyme carbonic anhydrase.\n\nRed cells are produced in the red bone marrow (in adults mainly in the vertebrae, ribs, sternum and pelvis). Erythropoiesis proceeds from the haemopoietic stem cell through proerythroblast, normoblast and reticulocyte stages. The hormone erythropoietin, made mainly by the kidney in response to low oxygen, stimulates this process. Iron, vitamin B12, folic acid and proteins are essential raw materials."
+    },
+    {
+      "id": "normal-values",
+      "heading": "Normal Values",
+      "table": {
+        "columnHeaders": [
+          "Normal range"
+        ],
+        "rows": [
+          [
+            "RBC count (men)",
+            "4.5–5.5 million per microlitre"
+          ],
+          [
+            "RBC count (women)",
+            "3.8–4.8 million per microlitre"
+          ],
+          [
+            "Haemoglobin (men)",
+            "13–17 g/dL"
+          ],
+          [
+            "Haemoglobin (women)",
+            "12–15 g/dL"
+          ],
+          [
+            "Reticulocytes",
+            "0.5–2.5% of red cells"
+          ],
+          [
+            "Total WBC count",
+            "4,000–11,000 per microlitre"
+          ],
+          [
+            "Platelets",
+            "1.5–4.5 lakh per microlitre"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fate-of-red-blood-cells",
+      "heading": "Fate of Red Blood Cells",
+      "bullets": [
+        "Lifespan is about 120 days; old cells become fragile and are removed by macrophages of the spleen, liver and bone marrow.",
+        "Haemoglobin is broken down: globin to amino acids, iron recycled (stored as ferritin or carried by transferrin) and haem converted to bilirubin.",
+        "Bilirubin is conjugated in the liver, excreted in bile and converted to stercobilin (colour of stool) or urobilin (colour of urine)."
+      ]
+    },
+    {
+      "id": "white-blood-cells-in-detail",
+      "heading": "White Blood Cells in Detail",
+      "table": {
+        "columnHeaders": [
+          "Normal %",
+          "Nucleus",
+          "Function"
+        ],
+        "rows": [
+          [
+            "Neutrophil",
+            "40–70",
+            "3–5 lobes",
+            "First responder; phagocytosis of bacteria; increased in bacterial infection"
+          ],
+          [
+            "Lymphocyte",
+            "20–40",
+            "Large round",
+            "B cells make antibodies; T cells provide cell-mediated immunity"
+          ],
+          [
+            "Monocyte",
+            "2–8",
+            "Kidney-shaped",
+            "Becomes tissue macrophage; antigen presentation"
+          ],
+          [
+            "Eosinophil",
+            "1–4",
+            "Bilobed, red granules",
+            "Allergy and parasitic infection"
+          ],
+          [
+            "Basophil",
+            "0–1",
+            "Obscured by granules",
+            "Releases histamine and heparin"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "'Never Let Monkeys Eat Bananas' gives the order of abundance: Neutrophils, Lymphocytes, Monocytes, Eosinophils, Basophils.",
+        "Anaemia = low haemoglobin; polycythaemia = high red cell mass; leucocytosis = high WBC; leucopenia = low WBC.",
+        "Eosinophilia suggests allergy or worm infestation; neutrophilia suggests bacterial infection; lymphocytosis suggests viral infection.",
+        "Reticulocytes rise when the marrow is responding to blood loss or haemolysis."
+      ]
     }
   ],
   "quickRevision": {
@@ -67,7 +173,10 @@
     "keyFacts": [
       "RBC lifespan is about 120 days.",
       "Neutrophils are the commonest WBC.",
-      "Erythropoietin is produced mainly by the kidney."
+      "Erythropoietin is produced mainly by the kidney.",
+      "Granulocytes: neutrophils, eosinophils, basophils.",
+      "Haemoglobin breakdown gives bilirubin.",
+      "EPO is secreted mainly by the kidney."
     ],
     "keyTerms": [
       "Erythropoiesis",
@@ -75,6 +184,10 @@
       "Neutrophil",
       "Lymphocyte",
       "Macrophage"
+    ],
+    "commonConfusion": [
+      "Erythropoiesis (making red cells) vs haemolysis (destroying red cells).",
+      "Granulocytes (neutrophil, eosinophil, basophil) vs agranulocytes (lymphocyte, monocyte)."
     ]
   },
   "examFocus": {
@@ -86,6 +199,13 @@
     ],
     "mustRemember": [
       "120 days for RBC; 4,000–11,000 per µL for WBC."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Erythropoiesis",
+        "termB": "Haemolysis",
+        "distinction": "Erythropoiesis forms red cells; haemolysis is their destruction."
+      }
     ]
   },
   "sources": [

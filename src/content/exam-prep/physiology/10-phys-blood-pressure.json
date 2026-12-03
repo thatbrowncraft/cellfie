@@ -39,13 +39,82 @@
         "Korotkoff sounds: first sound = systolic; disappearance = diastolic.",
         "Hypertension is generally defined as 140/90 mmHg or above."
       ]
+    },
+    {
+      "id": "regulation-in-detail",
+      "heading": "Regulation in Detail",
+      "body": "Blood pressure is regulated by three groups of mechanisms. The nervous mechanism acts within seconds: baroreceptors in the carotid sinus and aortic arch send signals to the vasomotor centre in the medulla; a rise in pressure increases vagal activity and decreases sympathetic activity, lowering rate and resistance.\n\nThe hormonal mechanisms act within minutes to hours: the renin–angiotensin–aldosterone system (renin released from the kidney in response to low pressure converts angiotensinogen to angiotensin I, ACE converts it to angiotensin II, which constricts vessels and stimulates aldosterone), plus ADH, adrenaline and atrial natriuretic peptide. The renal mechanism of pressure natriuresis changes blood volume over days and provides the long-term control."
+    },
+    {
+      "id": "blood-pressure-categories-adult",
+      "heading": "Blood Pressure Categories (adult)",
+      "table": {
+        "columnHeaders": [
+          "Systolic",
+          "Diastolic"
+        ],
+        "rows": [
+          [
+            "Normal",
+            "Below 120",
+            "Below 80"
+          ],
+          [
+            "Elevated / high-normal",
+            "120–139",
+            "80–89"
+          ],
+          [
+            "Hypertension",
+            "140 or more",
+            "90 or more"
+          ],
+          [
+            "Hypotension",
+            "Below 90",
+            "Below 60"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "measurement-method",
+      "heading": "Measurement Method",
+      "bullets": [
+        "Place the cuff around the upper arm at heart level.",
+        "Inflate above the expected systolic pressure, then deflate slowly (2–3 mmHg per second).",
+        "The first tapping sound (Korotkoff phase I) marks systolic pressure.",
+        "Disappearance of sounds (phase V) marks diastolic pressure.",
+        "Using a cuff that is too small gives a falsely high reading."
+      ]
+    },
+    {
+      "id": "factors-that-alter-pressure",
+      "heading": "Factors That Alter Pressure",
+      "bullets": [
+        "Age: systolic pressure tends to rise with age because arteries stiffen.",
+        "Exercise raises systolic pressure; sleep lowers it.",
+        "Posture: standing reduces venous return; orthostatic hypotension is a fall of 20 mmHg systolic on standing.",
+        "Emotion and pain raise pressure via the sympathetic system."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "BP = Cardiac output × Peripheral resistance.",
+        "Hypertension is the commonest modifiable risk factor for stroke.",
+        "Baroreceptors detect a change in pressure; chemoreceptors detect oxygen, carbon dioxide and pH."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Blood pressure is the lateral force exerted by blood on the arterial wall, controlled by nervous and hormonal mechanisms.",
     "keyFacts": [
       "Peripheral resistance mainly raises diastolic pressure.",
-      "Baroreceptors respond to a rise in pressure by slowing the heart."
+      "Baroreceptors respond to a rise in pressure by slowing the heart.",
+      "Normal pulse pressure is about 40 mmHg.",
+      "Orthostatic hypotension: fall of at least 20/10 mmHg on standing."
     ],
     "keyTerms": [
       "Systolic pressure",
@@ -53,6 +122,10 @@
       "Pulse pressure",
       "Baroreceptor",
       "Korotkoff sounds"
+    ],
+    "commonConfusion": [
+      "Systolic vs diastolic pressure.",
+      "Pulse pressure vs mean arterial pressure."
     ]
   },
   "examFocus": {
@@ -64,6 +137,13 @@
     ],
     "mustRemember": [
       "120/80, MAP, baroreceptors, RAAS."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Baroreceptor",
+        "termB": "Chemoreceptor",
+        "distinction": "Baroreceptors sense pressure stretch; chemoreceptors sense blood gases and pH."
+      }
     ]
   },
   "sources": [

@@ -23,6 +23,68 @@
         "Girls: breast development, menarche, widening of hips.",
         "Growth spurt in both sexes."
       ]
+    },
+    {
+      "id": "hormonal-events-of-puberty",
+      "heading": "Hormonal Events of Puberty",
+      "body": "Before puberty the hypothalamic–pituitary–gonadal axis is suppressed. Around ages 8–13 in girls and 9–14 in boys, the hypothalamus increases pulsatile GnRH secretion. The anterior pituitary releases more LH and FSH, which stimulate the gonads to make sex steroids. Adrenarche (maturation of the adrenal androgens) contributes to pubic and axillary hair. Leptin and body fat percentage influence the timing of puberty."
+    },
+    {
+      "id": "changes-in-boys-and-girls",
+      "heading": "Changes in Boys and Girls",
+      "table": {
+        "columnHeaders": [
+          "Boys",
+          "Girls"
+        ],
+        "rows": [
+          [
+            "First sign",
+            "Testicular enlargement",
+            "Breast budding (thelarche)"
+          ],
+          [
+            "Hormone",
+            "Testosterone",
+            "Oestrogen"
+          ],
+          [
+            "Other changes",
+            "Penile growth, pubic hair, voice deepening, facial hair, increased muscle mass",
+            "Pubic hair, widened pelvis, fat distribution, menarche"
+          ],
+          [
+            "Growth spurt",
+            "Later and greater",
+            "Earlier and smaller"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tanner-stages",
+      "heading": "Tanner Stages",
+      "bullets": [
+        "Tanner stages 1 to 5 describe the sequence of pubertal development for breasts, genitalia and pubic hair.",
+        "Stage 1 is prepubertal; stage 5 is adult."
+      ]
+    },
+    {
+      "id": "disorders-of-puberty",
+      "heading": "Disorders of Puberty",
+      "bullets": [
+        "Precocious puberty: before about 8 years in girls and 9 years in boys.",
+        "Delayed puberty: no signs by about 13 in girls or 14 in boys.",
+        "Klinefelter's syndrome (47,XXY) and Turner's syndrome (45,X) affect gonadal function."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Menarche usually occurs about 2 years after thelarche.",
+        "GnRH is released in pulses; continuous administration suppresses the gonadotropins."
+      ]
     }
   ],
   "quickRevision": {
@@ -30,7 +92,9 @@
     "keyFacts": [
       "Menarche is the first menstrual period.",
       "GnRH stimulates FSH and LH release.",
-      "Testosterone drives male secondary sexual characters."
+      "Testosterone drives male secondary sexual characters.",
+      "GnRH is secreted in pulses.",
+      "Menarche is the first menstrual period."
     ],
     "keyTerms": [
       "GnRH",
@@ -38,6 +102,10 @@
       "LH",
       "Menarche",
       "Secondary sexual characters"
+    ],
+    "commonConfusion": [
+      "Thelarche (breast development) vs menarche (first period).",
+      "Adrenarche vs gonadarche."
     ]
   },
   "examFocus": {
@@ -49,6 +117,13 @@
     ],
     "mustRemember": [
       "GnRH, FSH/LH, sex steroids."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Thelarche",
+        "termB": "Menarche",
+        "distinction": "Thelarche is the start of breast development; menarche is the first menstruation."
+      }
     ]
   },
   "sources": [

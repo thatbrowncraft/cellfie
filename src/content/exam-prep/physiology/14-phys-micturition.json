@@ -30,6 +30,61 @@
         "Pontine micturition centre coordinates the reflex.",
         "Bladder capacity about 400–600 mL."
       ]
+    },
+    {
+      "id": "reflex-in-detail",
+      "heading": "Reflex in Detail",
+      "body": "As urine accumulates, the bladder fills with little rise in pressure because of its compliance. At about 150–200 mL the first desire to void is felt; at about 400 mL there is a strong urge. Stretch receptors in the bladder wall send afferent signals through the pelvic nerves to the sacral cord (S2–S4) and to the pontine micturition centre. The efferent parasympathetic fibres cause the detrusor to contract and the internal sphincter to open, while the pudendal nerve inhibition relaxes the external sphincter."
+    },
+    {
+      "id": "nerve-supply",
+      "heading": "Nerve Supply",
+      "table": {
+        "columnHeaders": [
+          "Effect on bladder"
+        ],
+        "rows": [
+          [
+            "Parasympathetic (pelvic nerve, S2–S4)",
+            "Contracts detrusor; empties bladder"
+          ],
+          [
+            "Sympathetic (hypogastric nerve, T11–L2)",
+            "Relaxes detrusor; contracts internal sphincter; promotes storage"
+          ],
+          [
+            "Somatic (pudendal nerve, S2–S4)",
+            "Voluntary control of external sphincter"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cystometrogram",
+      "heading": "Cystometrogram",
+      "bullets": [
+        "Phase 1: initial rise as the first urine enters.",
+        "Phase 2: plateau, with little pressure change as the bladder fills.",
+        "Phase 3: sudden sharp rise during the micturition reflex."
+      ]
+    },
+    {
+      "id": "abnormalities-of-micturition",
+      "heading": "Abnormalities of Micturition",
+      "bullets": [
+        "Atonic bladder: sensory nerve damage; bladder over-fills and overflows.",
+        "Automatic (spinal) bladder: after cord transection above the sacral level; reflex voiding without voluntary control.",
+        "Uninhibited bladder: loss of cortical inhibition; frequent, urgent voiding.",
+        "Retention of urine and incontinence are common clinical problems."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "'Pelvic parasympathetic = Pee; hypogastric sympathetic = Store'.",
+        "Bladder capacity is about 400–600 mL; urine output is about 1–1.5 L per day."
+      ]
     }
   ],
   "quickRevision": {
@@ -37,7 +92,9 @@
     "keyFacts": [
       "Detrusor is the bladder smooth muscle.",
       "External sphincter is under voluntary control.",
-      "Spinal centre is S2–S4."
+      "Spinal centre is S2–S4.",
+      "First urge at about 150–200 mL; strong urge at about 400 mL.",
+      "Pudendal nerve: external sphincter."
     ],
     "keyTerms": [
       "Detrusor",
@@ -45,6 +102,10 @@
       "Pudendal nerve",
       "Internal sphincter",
       "Micturition reflex"
+    ],
+    "commonConfusion": [
+      "Detrusor muscle (smooth) vs external sphincter (skeletal, voluntary).",
+      "Pelvic nerve (empties) vs hypogastric nerve (stores)."
     ]
   },
   "examFocus": {
@@ -56,6 +117,13 @@
     ],
     "mustRemember": [
       "Stretch, sacral reflex, detrusor contracts, sphincters relax."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Internal urethral sphincter",
+        "termB": "External urethral sphincter",
+        "distinction": "Internal is smooth muscle and involuntary; external is skeletal muscle and voluntary."
+      }
     ]
   },
   "sources": [

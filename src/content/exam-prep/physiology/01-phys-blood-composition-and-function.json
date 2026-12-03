@@ -51,6 +51,97 @@
         "Regulation of pH, temperature and fluid balance.",
         "Haemostasis (stopping bleeding)."
       ]
+    },
+    {
+      "id": "blood-in-detail",
+      "heading": "Blood in Detail",
+      "body": "Blood is a specialised fluid connective tissue that makes up about 7–8% of body weight, roughly 5 litres in an adult man and 4.5 litres in an adult woman. It is slightly alkaline (pH 7.35–7.45), about four to five times more viscous than water, and its temperature is about 38 °C, slightly above core body temperature.\n\nIf a sample is centrifuged with an anticoagulant, it separates into three layers: a straw-coloured plasma on top, a thin whitish 'buffy coat' of white cells and platelets in the middle, and red cells at the bottom. The percentage of the sample that is red cells is the haematocrit (packed cell volume): about 40–45% in men and 36–42% in women."
+    },
+    {
+      "id": "plasma-constituents",
+      "heading": "Plasma Constituents",
+      "table": {
+        "columnHeaders": [
+          "Approximate amount / role"
+        ],
+        "rows": [
+          [
+            "Water",
+            "About 90–92% of plasma; the solvent and transport medium"
+          ],
+          [
+            "Total plasma proteins",
+            "6.0–8.0 g/dL"
+          ],
+          [
+            "Albumin",
+            "3.5–5.0 g/dL; produced by the liver; gives most of the colloid osmotic pressure; carries bilirubin, drugs and hormones"
+          ],
+          [
+            "Globulins",
+            "Alpha and beta globulins transport lipids, iron and metals; gamma globulins are antibodies"
+          ],
+          [
+            "Fibrinogen",
+            "0.2–0.4 g/dL; the precursor of fibrin in clotting"
+          ],
+          [
+            "Electrolytes",
+            "Mainly Na+, Cl- and HCO3-; maintain osmolarity and pH"
+          ],
+          [
+            "Other",
+            "Glucose, amino acids, lipids, urea, hormones, enzymes, vitamins and gases"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "functions-of-blood",
+      "heading": "Functions of Blood",
+      "bullets": [
+        "Transport: oxygen from lungs to tissues, carbon dioxide back to lungs, nutrients from the gut, waste to the kidneys and hormones to target organs.",
+        "Defence: white cells, antibodies and complement protect against infection.",
+        "Haemostasis: platelets and clotting factors stop bleeding.",
+        "Regulation of body temperature by distributing heat; regulation of pH through buffers such as bicarbonate and plasma proteins; regulation of water balance through osmotic pressure."
+      ]
+    },
+    {
+      "id": "plasma-vs-serum",
+      "heading": "Plasma vs Serum",
+      "table": {
+        "columnHeaders": [
+          "Plasma",
+          "Serum"
+        ],
+        "rows": [
+          [
+            "Collected in",
+            "Tube with anticoagulant",
+            "Plain tube; blood allowed to clot"
+          ],
+          [
+            "Contains fibrinogen and clotting factors",
+            "Yes",
+            "No (used up in clot)"
+          ],
+          [
+            "Used for",
+            "Coagulation tests, some chemistry",
+            "Most biochemistry and serology tests"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Remember '55 and 45': plasma 55%, cells 45%.",
+        "Albumin is the 'water keeper' (osmotic pressure); fibrinogen is the 'clot maker'; globulins are the 'defenders'.",
+        "Haematocrit is higher in men, in people living at high altitude and in dehydration.",
+        "Blood pH below 7.35 is acidosis; above 7.45 is alkalosis."
+      ]
     }
   ],
   "quickRevision": {
@@ -58,7 +149,10 @@
     "keyFacts": [
       "Adult blood volume is about 5 litres.",
       "Normal blood pH is 7.35–7.45.",
-      "Serum is plasma without clotting factors such as fibrinogen."
+      "Serum is plasma without clotting factors such as fibrinogen.",
+      "Haematocrit: men 40–45%, women 36–42%.",
+      "Plasma proteins: albumin, globulins, fibrinogen.",
+      "Blood is about 7–8% of body weight."
     ],
     "keyTerms": [
       "Plasma",
@@ -66,6 +160,10 @@
       "Albumin",
       "Fibrinogen",
       "Serum"
+    ],
+    "commonConfusion": [
+      "Plasma vs serum: serum is plasma without fibrinogen and other clotting factors.",
+      "Blood volume (about 5 L) is not the same as plasma volume (about 3 L)."
     ]
   },
   "examFocus": {
@@ -78,6 +176,13 @@
     ],
     "mustRemember": [
       "Plasma 55%, cells 45%; pH 7.35–7.45."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Plasma",
+        "termB": "Serum",
+        "distinction": "Plasma contains clotting factors; serum does not."
+      }
     ]
   },
   "sources": [

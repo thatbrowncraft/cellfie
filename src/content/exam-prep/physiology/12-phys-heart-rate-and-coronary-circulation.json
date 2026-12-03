@@ -31,13 +31,75 @@
         "Angina — chest pain due to inadequate coronary flow.",
         "Myocardial infarction — death of heart muscle."
       ]
+    },
+    {
+      "id": "control-of-heart-rate-in-detail",
+      "heading": "Control of Heart Rate in Detail",
+      "body": "The SA node has an intrinsic rate of about 100 per minute, but vagal tone at rest slows it to about 70–72 per minute. The vagus (parasympathetic) releases acetylcholine, which slows the SA node and AV conduction; the sympathetic nerves release noradrenaline, which increases the rate and force. Other influences are the Bainbridge reflex (increased venous return raises the heart rate), baroreceptor reflex, temperature (about 10 beats per minute for each degree Celsius), thyroid hormones, adrenaline and exercise."
+    },
+    {
+      "id": "coronary-arteries",
+      "heading": "Coronary Arteries",
+      "table": {
+        "columnHeaders": [
+          "Supplies"
+        ],
+        "rows": [
+          [
+            "Right coronary artery",
+            "Right atrium, right ventricle, SA and AV nodes in most people; posterior interventricular artery"
+          ],
+          [
+            "Left main coronary artery",
+            "Divides into LAD and circumflex"
+          ],
+          [
+            "Left anterior descending (LAD)",
+            "Anterior wall of left ventricle and anterior two-thirds of septum"
+          ],
+          [
+            "Circumflex artery",
+            "Left atrium and lateral wall of left ventricle"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "special-features-of-coronary-circulation",
+      "heading": "Special Features of Coronary Circulation",
+      "bullets": [
+        "Blood flow is about 250 mL per minute at rest (about 5% of cardiac output) and rises up to five times with exercise.",
+        "The heart extracts about 70% of oxygen from the blood at rest, so it depends on increased flow rather than extraction.",
+        "Left ventricular flow occurs mainly in diastole because systolic contraction compresses the vessels.",
+        "Coronary vessels are end arteries with few anastomoses, so blockage causes infarction.",
+        "Venous drainage is mainly through the coronary sinus."
+      ]
+    },
+    {
+      "id": "clinical-links-2",
+      "heading": "Clinical Links",
+      "bullets": [
+        "Angina pectoris: transient chest pain from reduced coronary flow; relieved by rest and nitrates.",
+        "Myocardial infarction: prolonged ischaemia causes necrosis; diagnosed by ECG changes and raised troponin.",
+        "Tachycardia in exercise shortens diastole but coronary flow is preserved by vasodilation."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "LAD is the 'widow maker' artery: the most commonly blocked.",
+        "Vagal tone dominates at rest; sympathetic dominates in exercise."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Heart rate is the number of beats per minute, and coronary circulation is the blood supply of the myocardium.",
     "keyFacts": [
       "Coronary flow is about 5% of cardiac output.",
-      "Vagus slows the heart; sympathetic speeds it up."
+      "Vagus slows the heart; sympathetic speeds it up.",
+      "Coronary flow is about 5% of cardiac output.",
+      "LAD is the most commonly blocked coronary artery."
     ],
     "keyTerms": [
       "Tachycardia",
@@ -45,6 +107,10 @@
       "Coronary artery",
       "Coronary sinus",
       "Angina"
+    ],
+    "commonConfusion": [
+      "Tachycardia (fast) vs bradycardia (slow).",
+      "Angina (reversible ischaemia) vs infarction (necrosis)."
     ]
   },
   "examFocus": {
@@ -56,6 +122,13 @@
     ],
     "mustRemember": [
       "Heart rate 60–100; coronary flow in diastole."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Angina",
+        "termB": "Myocardial infarction",
+        "distinction": "Angina is reversible ischaemic pain; infarction involves cell death."
+      }
     ]
   },
   "sources": [

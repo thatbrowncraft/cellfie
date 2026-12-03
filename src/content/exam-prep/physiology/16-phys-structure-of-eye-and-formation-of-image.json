@@ -60,6 +60,76 @@
           ]
         ]
       }
+    },
+    {
+      "id": "layers-and-parts-of-the-eye",
+      "heading": "Layers and Parts of the Eye",
+      "body": "The eyeball has three coats. The outer fibrous coat is the sclera (white, protective) and the transparent cornea. The middle vascular coat (uvea) includes the choroid, ciliary body and iris. The inner coat is the retina, containing photoreceptors. The anterior chamber and posterior chamber contain aqueous humour, produced by the ciliary body; the vitreous body fills the space behind the lens. Aqueous humour drains through the canal of Schlemm; blocked drainage raises intraocular pressure and causes glaucoma (normal pressure 10–21 mmHg)."
+    },
+    {
+      "id": "rods-and-cones-compared",
+      "heading": "Rods and Cones Compared",
+      "table": {
+        "columnHeaders": [
+          "Rods",
+          "Cones"
+        ],
+        "rows": [
+          [
+            "Number",
+            "About 120 million",
+            "About 6 million"
+          ],
+          [
+            "Pigment",
+            "Rhodopsin (vitamin A + opsin)",
+            "Three iodopsins (red, green, blue)"
+          ],
+          [
+            "Vision",
+            "Dim light (scotopic), black and white",
+            "Bright light (photopic), colour, high acuity"
+          ],
+          [
+            "Location",
+            "Periphery of retina",
+            "Concentrated at the fovea"
+          ],
+          [
+            "Deficiency",
+            "Night blindness",
+            "Colour blindness"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "light-pathway-and-visual-pathway",
+      "heading": "Light Pathway and Visual Pathway",
+      "bullets": [
+        "Light passes through cornea, aqueous humour, lens and vitreous before reaching the retina.",
+        "Photoreceptors send signals to bipolar cells and then ganglion cells; ganglion cell axons form the optic nerve.",
+        "Fibres from the nasal half of each retina cross at the optic chiasma.",
+        "Impulses relay in the lateral geniculate body and then reach the visual cortex in the occipital lobe."
+      ]
+    },
+    {
+      "id": "pupil-accommodation-and-defects",
+      "heading": "Pupil, Accommodation and Defects",
+      "bullets": [
+        "Pupillary light reflex: bright light causes constriction (parasympathetic via oculomotor nerve).",
+        "Near response: accommodation, convergence and pupil constriction.",
+        "Cataract is opacity of the lens; glaucoma damages the optic nerve; colour blindness is X-linked recessive (red–green)."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Blind spot = optic disc, no photoreceptors.",
+        "Fovea centralis gives the highest acuity; the macula lutea surrounds it.",
+        "Total refractive power of the eye is about 58–60 dioptres, of which the cornea gives about 43."
+      ]
     }
   ],
   "quickRevision": {
@@ -67,7 +137,9 @@
     "keyFacts": [
       "Cornea provides most of the eye's refraction.",
       "Vitamin A deficiency causes night blindness.",
-      "Fovea has only cones and gives the sharpest vision."
+      "Fovea has only cones and gives the sharpest vision.",
+      "Normal intraocular pressure is 10–21 mmHg.",
+      "Optic nerve fibres from the nasal retina cross."
     ],
     "keyTerms": [
       "Accommodation",
@@ -75,6 +147,10 @@
       "Fovea",
       "Myopia",
       "Presbyopia"
+    ],
+    "commonConfusion": [
+      "Rods (dim light) vs cones (colour and acuity).",
+      "Aqueous humour vs vitreous humour."
     ]
   },
   "examFocus": {
@@ -86,6 +162,13 @@
     ],
     "mustRemember": [
       "Cornea, lens, retina, rods and cones."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Blind spot",
+        "termB": "Fovea",
+        "distinction": "Blind spot has no photoreceptors; fovea has the sharpest vision."
+      }
     ]
   },
   "sources": [

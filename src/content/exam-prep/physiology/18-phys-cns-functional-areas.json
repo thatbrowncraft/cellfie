@@ -25,6 +25,83 @@
         "Hypothalamus — temperature, hunger, thirst, hormones, sleep-wake cycle.",
         "Spinal cord — reflexes and conduction of impulses."
       ]
+    },
+    {
+      "id": "cerebral-cortex-areas-in-detail",
+      "heading": "Cerebral Cortex Areas in Detail",
+      "table": {
+        "columnHeaders": [
+          "Function / lesion effect"
+        ],
+        "rows": [
+          [
+            "Primary motor cortex (precentral gyrus)",
+            "Voluntary movement; lesion causes contralateral paralysis"
+          ],
+          [
+            "Premotor and supplementary motor",
+            "Planning of movement"
+          ],
+          [
+            "Broca's area (inferior frontal gyrus)",
+            "Motor speech; lesion gives non-fluent aphasia"
+          ],
+          [
+            "Prefrontal cortex",
+            "Judgement, planning, personality"
+          ],
+          [
+            "Primary somatosensory cortex (postcentral gyrus)",
+            "Touch, pain, temperature, proprioception"
+          ],
+          [
+            "Wernicke's area (temporal lobe)",
+            "Understanding language; lesion gives fluent but meaningless speech"
+          ],
+          [
+            "Primary visual cortex (occipital lobe)",
+            "Vision; lesion gives contralateral visual field loss"
+          ],
+          [
+            "Primary auditory cortex (temporal lobe)",
+            "Hearing"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cerebellum-thalamus-and-hypothalamus",
+      "heading": "Cerebellum, Thalamus and Hypothalamus",
+      "bullets": [
+        "Cerebellum: coordinates voluntary movement, posture and balance; lesion causes ipsilateral ataxia, intention tremor and dysdiadochokinesia.",
+        "Thalamus: relay station for all sensory pathways (except smell) to the cortex; also involved in consciousness and sleep.",
+        "Hypothalamus: regulates body temperature, hunger and satiety, thirst, water balance (ADH), circadian rhythm, emotional behaviour and the pituitary gland; it is the main centre of the autonomic system."
+      ]
+    },
+    {
+      "id": "spinal-cord-functions",
+      "heading": "Spinal Cord Functions",
+      "bullets": [
+        "Conduction of sensory impulses upward and motor impulses downward.",
+        "Centre for spinal reflexes such as the stretch reflex and withdrawal reflex.",
+        "Autonomic centres for bladder, bowel and sexual function."
+      ]
+    },
+    {
+      "id": "limbic-system-and-basal-ganglia",
+      "heading": "Limbic System and Basal Ganglia",
+      "bullets": [
+        "Limbic system (hippocampus, amygdala, cingulate gyrus): memory, emotion and behaviour.",
+        "Basal ganglia: control of movement initiation and muscle tone; degeneration of the substantia nigra causes Parkinson's disease (dopamine deficiency) with tremor, rigidity and bradykinesia."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Hypothalamus controls the 4 Fs: feeding, fighting, fleeing and reproduction, along with temperature.",
+        "Broca = Broken speech; Wernicke = Wordy nonsense."
+      ]
     }
   ],
   "quickRevision": {
@@ -32,7 +109,9 @@
     "keyFacts": [
       "Hypothalamus is the main centre for temperature regulation.",
       "Cerebellum does not start movement; it fine-tunes it.",
-      "Thalamus relays all senses except smell."
+      "Thalamus relays all senses except smell.",
+      "Hippocampus: formation of new memories.",
+      "Parkinson's disease: loss of dopamine in the substantia nigra."
     ],
     "keyTerms": [
       "Cerebral cortex",
@@ -40,6 +119,10 @@
       "Hypothalamus",
       "Cerebellum",
       "Broca's area"
+    ],
+    "commonConfusion": [
+      "Broca's (expressive) vs Wernicke's (receptive) aphasia.",
+      "Thalamus (relay) vs hypothalamus (regulator)."
     ]
   },
   "examFocus": {
@@ -51,6 +134,13 @@
     ],
     "mustRemember": [
       "Cortex thinks, cerebellum coordinates, thalamus relays, hypothalamus regulates."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Broca's area",
+        "termB": "Wernicke's area",
+        "distinction": "Broca's is for producing speech; Wernicke's is for understanding it."
+      }
     ]
   },
   "sources": [

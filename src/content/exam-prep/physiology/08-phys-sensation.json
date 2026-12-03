@@ -41,6 +41,70 @@
         "Primary somatosensory cortex lies in the postcentral gyrus.",
         "Referred pain is felt away from the actual site of the problem."
       ]
+    },
+    {
+      "id": "sensory-pathways-in-detail",
+      "heading": "Sensory Pathways in Detail",
+      "body": "Sensory information reaches the cortex through a chain of three neurons. The first-order neuron carries the impulse from the receptor to the spinal cord or brainstem; the second-order neuron crosses the midline and ascends to the thalamus; the third-order neuron projects from the thalamus to the cortex.\n\nIn the dorsal column–medial lemniscus pathway the first-order fibres ascend in the same side of the cord (gracile and cuneate tracts) and cross in the medulla. In the spinothalamic pathway the first-order fibres synapse in the dorsal horn and the second-order fibres cross within a couple of segments in the spinal cord."
+    },
+    {
+      "id": "tract-summary",
+      "heading": "Tract Summary",
+      "table": {
+        "columnHeaders": [
+          "Modality",
+          "Crossing"
+        ],
+        "rows": [
+          [
+            "Dorsal column (gracile and cuneate)",
+            "Fine touch, vibration, proprioception",
+            "Medulla"
+          ],
+          [
+            "Lateral spinothalamic",
+            "Pain and temperature",
+            "Spinal cord (anterior white commissure)"
+          ],
+          [
+            "Anterior spinothalamic",
+            "Crude touch and pressure",
+            "Spinal cord"
+          ],
+          [
+            "Spinocerebellar",
+            "Unconscious proprioception to cerebellum",
+            "Mostly uncrossed"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pain",
+      "heading": "Pain",
+      "bullets": [
+        "Fast pain (A delta fibres): sharp, well localised.",
+        "Slow pain (C fibres): dull, burning, poorly localised.",
+        "Referred pain: visceral pain felt in a distant skin area because of shared spinal segments — e.g. cardiac pain in the left arm and shoulder; gallbladder pain at the right shoulder tip.",
+        "The gate control theory says that touch stimulation can inhibit pain transmission."
+      ]
+    },
+    {
+      "id": "cortical-representation-and-lesions",
+      "heading": "Cortical Representation and Lesions",
+      "bullets": [
+        "Somatosensory cortex (postcentral gyrus) has a body map (sensory homunculus) with large areas for lips, face and hands.",
+        "Thalamic lesion can cause loss of sensation or thalamic pain syndrome.",
+        "Brown-Séquard syndrome (cord hemisection): ipsilateral loss of fine touch and motor function below the lesion; contralateral loss of pain and temperature."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Dorsal column crosses High (in the medulla); spinothalamic crosses Low (in the cord).",
+        "Phantom limb pain is felt in an amputated limb."
+      ]
     }
   ],
   "quickRevision": {
@@ -48,7 +112,9 @@
     "keyFacts": [
       "Dorsal column pathway crosses in the medulla.",
       "Spinothalamic tract crosses in the spinal cord.",
-      "Somatosensory cortex is the postcentral gyrus."
+      "Somatosensory cortex is the postcentral gyrus.",
+      "Sensory homunculus is in the postcentral gyrus.",
+      "Gate control theory of pain."
     ],
     "keyTerms": [
       "Spinothalamic tract",
@@ -56,6 +122,10 @@
       "Proprioception",
       "Referred pain",
       "Somatosensory cortex"
+    ],
+    "commonConfusion": [
+      "Fast pain (A delta) vs slow pain (C fibres).",
+      "Referred pain vs radiating pain."
     ]
   },
   "examFocus": {
@@ -67,6 +137,13 @@
     ],
     "mustRemember": [
       "Fine touch dorsal column; pain spinothalamic."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Dorsal column pathway",
+        "termB": "Spinothalamic pathway",
+        "distinction": "Dorsal column carries fine touch and proprioception and crosses in the medulla; spinothalamic carries pain and temperature and crosses in the cord."
+      }
     ]
   },
   "sources": [

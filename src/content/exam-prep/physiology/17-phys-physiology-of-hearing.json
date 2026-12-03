@@ -33,13 +33,91 @@
         "Conductive loss — outer or middle ear; sensorineural loss — cochlea or nerve.",
         "Rinne and Weber tuning-fork tests distinguish the types."
       ]
+    },
+    {
+      "id": "ear-parts-and-their-functions",
+      "heading": "Ear Parts and Their Functions",
+      "body": "The external ear (pinna and external auditory canal) collects and funnels sound. The tympanic membrane transforms sound into mechanical vibration. In the middle ear, the three ossicles (malleus, incus and stapes) form a lever system, and the area ratio between the tympanic membrane and the oval window provides amplification of about 20 times; the tensor tympani and stapedius muscles reduce transmission of loud sounds (the attenuation reflex). The inner ear contains the cochlea for hearing and the vestibular apparatus for balance."
+    },
+    {
+      "id": "cochlea-structure",
+      "heading": "Cochlea Structure",
+      "table": {
+        "columnHeaders": [
+          "Fluid / content"
+        ],
+        "rows": [
+          [
+            "Scala vestibuli",
+            "Perilymph (high Na+)"
+          ],
+          [
+            "Scala media (cochlear duct)",
+            "Endolymph (high K+); contains the organ of Corti"
+          ],
+          [
+            "Scala tympani",
+            "Perilymph"
+          ],
+          [
+            "Organ of Corti",
+            "Hair cells on the basilar membrane under the tectorial membrane"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "transduction-and-frequency-coding",
+      "heading": "Transduction and Frequency Coding",
+      "bullets": [
+        "Vibration of the stapes creates waves in the perilymph that move the basilar membrane.",
+        "Bending of the stereocilia opens K+ channels; K+ enters from the endolymph and depolarises the hair cell, releasing neurotransmitter to the cochlear nerve.",
+        "Place principle: high frequencies maximally vibrate the base; low frequencies vibrate the apex.",
+        "Loudness is coded by the number of hair cells activated and the firing rate."
+      ]
+    },
+    {
+      "id": "hearing-tests",
+      "heading": "Hearing Tests",
+      "table": {
+        "columnHeaders": [
+          "Normal",
+          "Conductive loss",
+          "Sensorineural loss"
+        ],
+        "rows": [
+          [
+            "Rinne test",
+            "Air conduction better than bone",
+            "Bone better than air",
+            "Air better than bone (both reduced)"
+          ],
+          [
+            "Weber test",
+            "Centre",
+            "Lateralised to the affected ear",
+            "Lateralised to the better ear"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Sound pathway: Pinna, canal, drum, hammer, anvil, stirrup, oval window, cochlea.",
+        "Presbycusis is age-related high-frequency hearing loss.",
+        "Aminoglycosides such as gentamicin can damage cochlear hair cells."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Hearing is the conversion of sound waves into nerve impulses by the outer, middle and inner ear.",
     "keyFacts": [
       "Organ of Corti contains the auditory receptor hair cells.",
-      "Primary auditory cortex lies in the temporal lobe."
+      "Primary auditory cortex lies in the temporal lobe.",
+      "Ossicles and area ratio amplify sound about 20 times.",
+      "Endolymph is rich in K+."
     ],
     "keyTerms": [
       "Ossicles",
@@ -48,6 +126,10 @@
       "Basilar membrane",
       "Rinne test",
       "Weber test"
+    ],
+    "commonConfusion": [
+      "Conductive vs sensorineural deafness.",
+      "Cochlea (hearing) vs vestibular apparatus (balance)."
     ]
   },
   "examFocus": {
@@ -59,6 +141,13 @@
     ],
     "mustRemember": [
       "Canal, drum, ossicles, oval window, cochlea, nerve."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Rinne test",
+        "termB": "Weber test",
+        "distinction": "Rinne compares air and bone conduction in one ear; Weber compares both ears."
+      }
     ]
   },
   "sources": [

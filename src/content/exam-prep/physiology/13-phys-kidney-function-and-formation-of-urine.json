@@ -52,6 +52,88 @@
         "Volume about 1–1.5 L/day; mostly water with urea, creatinine and salts.",
         "Renal threshold for glucose is about 180 mg/dL — above it glucose appears in urine."
       ]
+    },
+    {
+      "id": "nephron-structure-and-types",
+      "heading": "Nephron Structure and Types",
+      "body": "The nephron is the functional unit of the kidney; each kidney has about one million. It consists of a renal corpuscle (glomerulus and Bowman's capsule) and a tubule: proximal convoluted tubule, loop of Henle, distal convoluted tubule and collecting duct. About 85% of nephrons are cortical (short loops) and 15% are juxtamedullary (long loops that create the medullary concentration gradient)."
+    },
+    {
+      "id": "forces-in-glomerular-filtration",
+      "heading": "Forces in Glomerular Filtration",
+      "table": {
+        "columnHeaders": [
+          "Approx. pressure"
+        ],
+        "rows": [
+          [
+            "Glomerular capillary hydrostatic pressure (favours filtration)",
+            "About 60 mmHg"
+          ],
+          [
+            "Plasma colloid osmotic pressure (opposes)",
+            "About 32 mmHg"
+          ],
+          [
+            "Bowman's capsule hydrostatic pressure (opposes)",
+            "About 18 mmHg"
+          ],
+          [
+            "Net filtration pressure",
+            "About 10 mmHg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reabsorption-and-secretion-in-each-segme",
+      "heading": "Reabsorption and Secretion in Each Segment",
+      "table": {
+        "columnHeaders": [
+          "Main events"
+        ],
+        "rows": [
+          [
+            "Proximal tubule",
+            "Reabsorbs about 65% of Na+ and water, all glucose and amino acids, bicarbonate; secretes organic acids and drugs"
+          ],
+          [
+            "Descending limb",
+            "Permeable to water; not to solutes"
+          ],
+          [
+            "Ascending limb",
+            "Actively reabsorbs Na+, K+, Cl- (impermeable to water)"
+          ],
+          [
+            "Distal tubule",
+            "Aldosterone-controlled Na+ reabsorption and K+ secretion; calcium reabsorption under PTH"
+          ],
+          [
+            "Collecting duct",
+            "ADH-controlled water reabsorption; H+ secretion"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hormonal-control-and-clearance",
+      "heading": "Hormonal Control and Clearance",
+      "bullets": [
+        "ADH (vasopressin) inserts aquaporins and makes concentrated urine; lack of ADH causes diabetes insipidus.",
+        "Aldosterone raises Na+ reabsorption and K+ excretion.",
+        "Atrial natriuretic peptide promotes Na+ and water loss.",
+        "Renal clearance = (urine concentration × urine flow) ÷ plasma concentration; creatinine clearance approximates GFR; inulin clearance measures it exactly."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Urine contains about 95% water and 2% urea.",
+        "Glucose appears in urine when plasma glucose exceeds about 180 mg/dL (renal threshold).",
+        "Diuretics such as furosemide act on the loop of Henle; thiazides act on the distal tubule."
+      ]
     }
   ],
   "quickRevision": {
@@ -59,7 +141,9 @@
     "keyFacts": [
       "ADH increases water reabsorption in the collecting duct.",
       "Aldosterone increases sodium reabsorption and potassium secretion.",
-      "Juxtaglomerular cells secrete renin."
+      "Juxtaglomerular cells secrete renin.",
+      "Net filtration pressure is about 10 mmHg.",
+      "Juxtamedullary nephrons have long loops of Henle."
     ],
     "keyTerms": [
       "GFR",
@@ -68,6 +152,10 @@
       "ADH",
       "Aldosterone",
       "Renal threshold"
+    ],
+    "commonConfusion": [
+      "Filtration (non-selective) vs reabsorption (selective).",
+      "Diabetes insipidus (ADH problem) vs diabetes mellitus (insulin problem)."
     ]
   },
   "examFocus": {
@@ -79,6 +167,13 @@
     ],
     "mustRemember": [
       "Filter, reabsorb, secrete, concentrate."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Diabetes insipidus",
+        "termB": "Diabetes mellitus",
+        "distinction": "Insipidus is lack of ADH action (dilute urine); mellitus is high blood glucose with glucosuria."
+      }
     ]
   },
   "sources": [

@@ -46,6 +46,107 @@
         "QRS duration under 0.12 s.",
         "Einthoven's triangle uses three limb leads."
       ]
+    },
+    {
+      "id": "conduction-pathway-in-detail",
+      "heading": "Conduction Pathway in Detail",
+      "body": "The impulse begins in the sinoatrial (SA) node in the right atrial wall at about 70–80 per minute, spreads across the atria (P wave), reaches the atrioventricular (AV) node where it is delayed by about 0.1 second to allow ventricular filling, then passes through the bundle of His, left and right bundle branches, and Purkinje fibres to depolarise the ventricles from the endocardium outward (QRS complex). If the SA node fails, the AV node can take over at about 40–60 per minute, and the ventricles at about 20–40 per minute."
+    },
+    {
+      "id": "ecg-intervals-and-values",
+      "heading": "ECG Intervals and Values",
+      "table": {
+        "columnHeaders": [
+          "Normal value",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "P wave",
+            "Up to 0.1 s",
+            "Atrial depolarisation"
+          ],
+          [
+            "PR interval",
+            "0.12–0.20 s",
+            "Atrial depolarisation plus AV nodal delay"
+          ],
+          [
+            "QRS complex",
+            "Up to 0.10–0.12 s",
+            "Ventricular depolarisation"
+          ],
+          [
+            "ST segment",
+            "Isoelectric",
+            "Plateau phase of ventricular action potential"
+          ],
+          [
+            "T wave",
+            "Upright in most leads",
+            "Ventricular repolarisation"
+          ],
+          [
+            "QT interval",
+            "Up to about 0.40–0.44 s",
+            "Total ventricular electrical activity"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ecg-leads",
+      "heading": "ECG Leads",
+      "bullets": [
+        "Bipolar limb leads I, II, III (Einthoven's triangle).",
+        "Augmented unipolar limb leads aVR, aVL, aVF.",
+        "Six chest (precordial) leads V1–V6.",
+        "Standard recording speed is 25 mm per second; one small square is 0.04 s."
+      ]
+    },
+    {
+      "id": "common-abnormalities",
+      "heading": "Common Abnormalities",
+      "table": {
+        "columnHeaders": [
+          "ECG feature"
+        ],
+        "rows": [
+          [
+            "Sinus tachycardia",
+            "Rate above 100 with normal P waves"
+          ],
+          [
+            "Atrial fibrillation",
+            "No P waves; irregularly irregular rhythm"
+          ],
+          [
+            "First-degree heart block",
+            "PR interval above 0.20 s"
+          ],
+          [
+            "Complete heart block",
+            "No relation between P waves and QRS"
+          ],
+          [
+            "Myocardial infarction",
+            "ST elevation, Q waves, T wave inversion"
+          ],
+          [
+            "Hyperkalaemia",
+            "Tall peaked T waves"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Heart rate from ECG = 1500 ÷ number of small squares between two R waves.",
+        "The ECG shows electrical, not mechanical, activity.",
+        "Purkinje fibres conduct fastest in the heart."
+      ]
     }
   ],
   "quickRevision": {
@@ -53,7 +154,9 @@
     "keyFacts": [
       "SA node is the natural pacemaker.",
       "AV node delay lets atria empty before ventricles contract.",
-      "Atrial repolarisation is hidden by the QRS complex."
+      "Atrial repolarisation is hidden by the QRS complex.",
+      "Heart rate = 1500 ÷ small squares between R waves.",
+      "Normal PR interval 0.12–0.20 s."
     ],
     "keyTerms": [
       "SA node",
@@ -61,6 +164,10 @@
       "Purkinje fibres",
       "P wave",
       "QRS complex"
+    ],
+    "commonConfusion": [
+      "Depolarisation (P, QRS) vs repolarisation (T).",
+      "SA node (pacemaker) vs AV node (delay)."
     ]
   },
   "examFocus": {
@@ -72,6 +179,13 @@
     ],
     "mustRemember": [
       "SA, AV, His, Purkinje."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "SA node",
+        "termB": "AV node",
+        "distinction": "SA node starts the impulse; AV node delays it by about 0.1 s."
+      }
     ]
   },
   "sources": [

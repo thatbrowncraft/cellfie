@@ -71,6 +71,79 @@
         "Isotonic contraction changes length; isometric contraction changes tension.",
         "Motor unit = one motor neuron plus the fibres it supplies."
       ]
+    },
+    {
+      "id": "skeletal-muscle-structure-in-detail",
+      "heading": "Skeletal Muscle Structure in Detail",
+      "body": "A skeletal muscle is made of bundles (fascicles) of long cylindrical fibres. Each fibre is a single multinucleated cell packed with myofibrils. Under the microscope the myofibril shows alternating light (I) and dark (A) bands. The unit between two Z lines is the sarcomere, about 2 micrometres long at rest. In the centre of the sarcomere lies the H zone, bisected by the M line.\n\nDuring contraction the thin filaments slide over the thick filaments: the I band and H zone shorten while the A band stays the same length. This is the key observation behind the sliding filament theory."
+    },
+    {
+      "id": "neuromuscular-junction-and-excitation-co",
+      "heading": "Neuromuscular Junction and Excitation–Contraction Coupling",
+      "bullets": [
+        "Motor neuron action potential opens calcium channels at the terminal; acetylcholine is released into the synaptic cleft.",
+        "ACh binds nicotinic receptors on the motor end plate, producing an end-plate potential that triggers a muscle action potential.",
+        "The action potential spreads along T-tubules and releases calcium from the sarcoplasmic reticulum.",
+        "Calcium binds troponin C, which moves tropomyosin and exposes the myosin-binding sites on actin.",
+        "Acetylcholinesterase breaks down ACh so the signal ends; calcium is pumped back into the sarcoplasmic reticulum and the muscle relaxes."
+      ]
+    },
+    {
+      "id": "types-of-contraction-and-twitch",
+      "heading": "Types of Contraction and Twitch",
+      "bullets": [
+        "Isotonic: the muscle shortens against a constant load (lifting a weight).",
+        "Isometric: tension rises but length does not change (pushing against a wall).",
+        "A single twitch has a latent period, contraction period and relaxation period.",
+        "Summation of repeated stimuli leads to incomplete tetanus and then complete tetanus; fatigue follows prolonged tetanus.",
+        "Muscle tone is a small continuous partial contraction maintained by spinal reflexes."
+      ]
+    },
+    {
+      "id": "skeletal-vs-cardiac-vs-smooth-extra-poin",
+      "heading": "Skeletal vs Cardiac vs Smooth: Extra Points",
+      "table": {
+        "columnHeaders": [
+          "Skeletal",
+          "Cardiac",
+          "Smooth"
+        ],
+        "rows": [
+          [
+            "Calcium binds",
+            "Troponin",
+            "Troponin",
+            "Calmodulin"
+          ],
+          [
+            "Gap junctions",
+            "Absent",
+            "Present at intercalated discs",
+            "Present in single-unit smooth muscle"
+          ],
+          [
+            "Regeneration",
+            "Limited (satellite cells)",
+            "Very limited",
+            "Good"
+          ],
+          [
+            "Contraction speed",
+            "Fast",
+            "Intermediate",
+            "Slow and sustained"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "A band = Always the same length; I band and H zone shorten during contraction.",
+        "Myasthenia gravis: antibodies against acetylcholine receptors cause weakness; treated with neostigmine.",
+        "Red fibres (type I) are slow, oxidative and fatigue-resistant; white fibres (type II) are fast and glycolytic."
+      ]
     }
   ],
   "quickRevision": {
@@ -78,7 +151,9 @@
     "keyFacts": [
       "Troponin binds calcium; tropomyosin blocks actin at rest.",
       "Rigor mortis occurs because ATP is lost and cross-bridges cannot detach.",
-      "Smooth muscle has no sarcomeres or troponin."
+      "Smooth muscle has no sarcomeres or troponin.",
+      "Troponin C binds calcium; calmodulin in smooth muscle.",
+      "ACh is broken down by acetylcholinesterase."
     ],
     "keyTerms": [
       "Sarcomere",
@@ -87,6 +162,10 @@
       "Troponin",
       "Motor unit",
       "Tetanus"
+    ],
+    "commonConfusion": [
+      "Isotonic (length changes) vs isometric (tension changes).",
+      "Tetanus as a physiological state vs tetanus as a bacterial disease."
     ]
   },
   "examFocus": {
@@ -98,6 +177,13 @@
     ],
     "mustRemember": [
       "Impulse, ACh, calcium, cross-bridge, slide."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Isotonic contraction",
+        "termB": "Isometric contraction",
+        "distinction": "Isotonic shortens the muscle; isometric keeps its length constant."
+      }
     ]
   },
   "sources": [

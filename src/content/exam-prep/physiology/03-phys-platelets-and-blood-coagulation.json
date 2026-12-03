@@ -32,6 +32,114 @@
         "Prothrombin becomes thrombin; thrombin converts fibrinogen to fibrin.",
         "Calcium and vitamin K are needed (vitamin K for factors II, VII, IX, X)."
       ]
+    },
+    {
+      "id": "platelets-in-detail",
+      "heading": "Platelets in Detail",
+      "body": "Platelets (thrombocytes) are small, non-nucleated cell fragments 2–4 micrometres in size, shed from megakaryocytes in the bone marrow under the control of thrombopoietin. They have granules containing ADP, serotonin and clotting factors and a membrane rich in phospholipid. About one-third of platelets are stored in the spleen.\n\nWhen a vessel is injured, platelets adhere to exposed collagen with the help of von Willebrand factor, become activated, release ADP and thromboxane A2, and aggregate to form the platelet plug. This plug alone seals small defects and provides the surface on which coagulation factors assemble."
+    },
+    {
+      "id": "clotting-factors",
+      "heading": "Clotting Factors",
+      "table": {
+        "columnHeaders": [
+          "Name / role"
+        ],
+        "rows": [
+          [
+            "I",
+            "Fibrinogen"
+          ],
+          [
+            "II",
+            "Prothrombin (vitamin K-dependent)"
+          ],
+          [
+            "III",
+            "Tissue factor (thromboplastin)"
+          ],
+          [
+            "IV",
+            "Calcium"
+          ],
+          [
+            "V, VIII",
+            "Cofactors (VIII is deficient in haemophilia A)"
+          ],
+          [
+            "VII",
+            "Extrinsic pathway (vitamin K-dependent)"
+          ],
+          [
+            "IX",
+            "Christmas factor (deficient in haemophilia B; vitamin K-dependent)"
+          ],
+          [
+            "X",
+            "Stuart–Prower factor; common pathway (vitamin K-dependent)"
+          ],
+          [
+            "XIII",
+            "Fibrin-stabilising factor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "coagulation-cascade-2",
+      "heading": "Coagulation Cascade",
+      "bullets": [
+        "Extrinsic pathway: tissue factor and factor VII are activated; it is fast (seconds) and measured by prothrombin time.",
+        "Intrinsic pathway: factors XII, XI, IX and VIII are activated; slower and measured by aPTT.",
+        "Common pathway: factor X activation leads to conversion of prothrombin to thrombin; thrombin converts fibrinogen to fibrin; factor XIII cross-links fibrin to make a stable clot.",
+        "After healing, plasmin dissolves the clot (fibrinolysis)."
+      ]
+    },
+    {
+      "id": "bleeding-disorders-and-anticoagulants",
+      "heading": "Bleeding Disorders and Anticoagulants",
+      "table": {
+        "columnHeaders": [
+          "Defect",
+          "Comment"
+        ],
+        "rows": [
+          [
+            "Haemophilia A",
+            "Factor VIII deficiency",
+            "X-linked recessive; prolonged aPTT"
+          ],
+          [
+            "Haemophilia B",
+            "Factor IX deficiency",
+            "X-linked recessive"
+          ],
+          [
+            "Von Willebrand disease",
+            "Platelet adhesion defect",
+            "Prolonged bleeding time"
+          ],
+          [
+            "Vitamin K deficiency",
+            "Reduced II, VII, IX, X",
+            "Prolonged PT"
+          ],
+          [
+            "Thrombocytopenia",
+            "Low platelets",
+            "Petechiae and purpura"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Vitamin K-dependent factors: 1972 = II, VII, IX, X.",
+        "Extrinsic pathway = PT = warfarin monitoring; intrinsic pathway = aPTT = heparin monitoring.",
+        "In vitro, blood clots faster in glass (contact activation); anticoagulants such as EDTA and citrate work by binding calcium; heparin enhances antithrombin."
+      ]
     }
   ],
   "quickRevision": {
@@ -39,7 +147,10 @@
     "keyFacts": [
       "Haemophilia A is factor VIII deficiency; haemophilia B is factor IX deficiency.",
       "Heparin is a natural anticoagulant.",
-      "Platelets are called thrombocytes."
+      "Platelets are called thrombocytes.",
+      "Intrinsic pathway: aPTT; extrinsic pathway: PT.",
+      "Haemophilia A: factor VIII; haemophilia B: factor IX.",
+      "Calcium is factor IV."
     ],
     "keyTerms": [
       "Thrombocyte",
@@ -47,6 +158,10 @@
       "Thrombin",
       "Fibrin",
       "Vitamin K"
+    ],
+    "commonConfusion": [
+      "Bleeding time tests platelet function; clotting time tests coagulation factors.",
+      "Thrombin (active enzyme) vs prothrombin (inactive precursor)."
     ]
   },
   "examFocus": {
@@ -58,6 +173,13 @@
     ],
     "mustRemember": [
       "Spasm, plug, clot."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Prothrombin",
+        "termB": "Thrombin",
+        "distinction": "Prothrombin is the inactive precursor; thrombin converts fibrinogen to fibrin."
+      }
     ]
   },
   "sources": [

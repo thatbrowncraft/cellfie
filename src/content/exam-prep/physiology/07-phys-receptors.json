@@ -32,6 +32,92 @@
         "Generator potential converts stimulus to a signal.",
         "Adaptation — reduced response to constant stimulus."
       ]
+    },
+    {
+      "id": "receptors-in-detail",
+      "heading": "Receptors in Detail",
+      "body": "A sensory receptor is a transducer: it converts one form of energy (mechanical, thermal, chemical, light) into an electrical signal called a receptor or generator potential. If the generator potential reaches threshold in the afferent fibre, action potentials are produced. The size of the generator potential is graded, but action potentials are all-or-none; intensity is encoded by the frequency of impulses and by the number of receptors activated."
+    },
+    {
+      "id": "cutaneous-receptors",
+      "heading": "Cutaneous Receptors",
+      "table": {
+        "columnHeaders": [
+          "Senses",
+          "Adaptation"
+        ],
+        "rows": [
+          [
+            "Meissner's corpuscle",
+            "Light touch, low-frequency vibration",
+            "Rapid"
+          ],
+          [
+            "Pacinian corpuscle",
+            "Deep pressure, high-frequency vibration",
+            "Rapid"
+          ],
+          [
+            "Merkel's disc",
+            "Sustained touch and pressure",
+            "Slow"
+          ],
+          [
+            "Ruffini's ending",
+            "Skin stretch",
+            "Slow"
+          ],
+          [
+            "Free nerve endings",
+            "Pain, temperature, crude touch",
+            "Slow (pain barely adapts)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "law-of-specific-nerve-energy-and-adaptat",
+      "heading": "Law of Specific Nerve Energy and Adaptation",
+      "bullets": [
+        "Each receptor responds best to its adequate stimulus; the sensation depends on where the pathway ends in the brain, not on the stimulus type (law of specific nerve energies).",
+        "Phasic receptors adapt rapidly and signal change; tonic receptors adapt slowly and signal a continuing stimulus.",
+        "Adaptation explains why we stop noticing clothes or smells but continue to feel pain."
+      ]
+    },
+    {
+      "id": "classification-summary",
+      "heading": "Classification Summary",
+      "table": {
+        "columnHeaders": [
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Exteroceptors",
+            "Skin touch, vision, hearing"
+          ],
+          [
+            "Interoceptors",
+            "Baroreceptors, chemoreceptors, osmoreceptors"
+          ],
+          [
+            "Proprioceptors",
+            "Muscle spindle, Golgi tendon organ, joint receptors"
+          ],
+          [
+            "Special sense receptors",
+            "Rods and cones, hair cells, taste buds, olfactory neurons"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Pacinian = Pressure and vibration (rapid); Merkel = steady touch (slow).",
+        "Pain receptors (nociceptors) do not adapt, which protects the body from damage."
+      ]
     }
   ],
   "quickRevision": {
@@ -39,7 +125,9 @@
     "keyFacts": [
       "Pacinian corpuscles adapt rapidly.",
       "Pain receptors adapt very little.",
-      "Proprioceptors sense position of body parts."
+      "Proprioceptors sense position of body parts.",
+      "Pacinian corpuscles: rapid adaptation, deep pressure.",
+      "Free nerve endings: pain and temperature."
     ],
     "keyTerms": [
       "Mechanoreceptor",
@@ -47,6 +135,10 @@
       "Adaptation",
       "Generator potential",
       "Proprioceptor"
+    ],
+    "commonConfusion": [
+      "Generator potential (graded) vs action potential (all-or-none).",
+      "Phasic vs tonic receptors."
     ]
   },
   "examFocus": {
@@ -58,6 +150,13 @@
     ],
     "mustRemember": [
       "Stimulus, receptor, generator potential, impulse."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Exteroceptor",
+        "termB": "Interoceptor",
+        "distinction": "Exteroceptors sense the external environment; interoceptors sense internal conditions."
+      }
     ]
   },
   "sources": [

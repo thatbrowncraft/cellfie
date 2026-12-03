@@ -66,6 +66,122 @@
         "Spirometry measures volumes and flow.",
         "FEV1/FVC ratio is reduced in obstructive disease."
       ]
+    },
+    {
+      "id": "mechanics-of-breathing-in-detail",
+      "heading": "Mechanics of Breathing in Detail",
+      "body": "During quiet inspiration the diaphragm (phrenic nerve, C3–C5) contracts and flattens, and the external intercostal muscles raise the ribs. This enlarges the thorax, lowering intrapulmonary pressure below atmospheric pressure (Boyle's law), so air flows in. Intrapleural pressure is about −5 cmH2O at rest and −8 cmH2O at inspiration. Expiration at rest is passive recoil of the lungs; forced expiration uses the internal intercostals and abdominal muscles. Surfactant from type II pneumocytes lowers surface tension and prevents alveolar collapse; deficiency causes respiratory distress syndrome in premature babies."
+    },
+    {
+      "id": "control-of-respiration",
+      "heading": "Control of Respiration",
+      "table": {
+        "columnHeaders": [
+          "Role"
+        ],
+        "rows": [
+          [
+            "Dorsal respiratory group (medulla)",
+            "Inspiratory rhythm"
+          ],
+          [
+            "Ventral respiratory group (medulla)",
+            "Forced breathing; expiration"
+          ],
+          [
+            "Pneumotaxic centre (pons)",
+            "Switches off inspiration; controls rate"
+          ],
+          [
+            "Apneustic centre (pons)",
+            "Prolongs inspiration"
+          ],
+          [
+            "Central chemoreceptors",
+            "Respond to H+ (from CO2) in CSF"
+          ],
+          [
+            "Peripheral chemoreceptors (carotid and aortic bodies)",
+            "Respond to low O2, high CO2 and H+"
+          ],
+          [
+            "Hering–Breuer reflex",
+            "Lung stretch inhibits inspiration"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lung-volumes-and-capacities",
+      "heading": "Lung Volumes and Capacities",
+      "table": {
+        "columnHeaders": [
+          "Definition",
+          "Approx. value"
+        ],
+        "rows": [
+          [
+            "Tidal volume",
+            "Air in one quiet breath",
+            "500 mL"
+          ],
+          [
+            "Inspiratory reserve volume",
+            "Extra air that can be inhaled",
+            "3000 mL"
+          ],
+          [
+            "Expiratory reserve volume",
+            "Extra air that can be exhaled",
+            "1100 mL"
+          ],
+          [
+            "Residual volume",
+            "Air left after maximal expiration",
+            "1200 mL"
+          ],
+          [
+            "Inspiratory capacity",
+            "TV + IRV",
+            "3500 mL"
+          ],
+          [
+            "Functional residual capacity",
+            "ERV + RV",
+            "2300 mL"
+          ],
+          [
+            "Vital capacity",
+            "TV + IRV + ERV",
+            "4600 mL"
+          ],
+          [
+            "Total lung capacity",
+            "VC + RV",
+            "5800 mL"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pulmonary-function-tests",
+      "heading": "Pulmonary Function Tests",
+      "bullets": [
+        "FVC: forced vital capacity.",
+        "FEV1: volume exhaled in the first second of forced expiration; normally about 80% of FVC.",
+        "Obstructive disease (asthma, COPD): FEV1/FVC reduced.",
+        "Restrictive disease (fibrosis): FVC reduced but FEV1/FVC normal or high.",
+        "Minute ventilation = tidal volume × respiratory rate (500 × 12 = 6 L/min); dead space is about 150 mL."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Normal respiratory rate: adults 12–16 per minute; newborns 40–60.",
+        "CO2 is the main stimulus for breathing in a healthy person; hypoxic drive matters in chronic CO2 retainers.",
+        "Residual volume and FRC cannot be measured by simple spirometry."
+      ]
     }
   ],
   "quickRevision": {
@@ -73,7 +189,9 @@
     "keyFacts": [
       "Residual volume cannot be measured by simple spirometry.",
       "Vital capacity = TV + IRV + ERV.",
-      "CO2 is the main chemical drive for breathing."
+      "CO2 is the main chemical drive for breathing.",
+      "Surfactant is made by type II pneumocytes.",
+      "Anatomical dead space is about 150 mL."
     ],
     "keyTerms": [
       "Tidal volume",
@@ -81,6 +199,10 @@
       "Residual volume",
       "Spirometer",
       "FEV1"
+    ],
+    "commonConfusion": [
+      "Obstructive vs restrictive lung disease patterns.",
+      "Anatomical dead space vs residual volume."
     ]
   },
   "examFocus": {
@@ -92,6 +214,13 @@
     ],
     "mustRemember": [
       "TV 500, VC 4600, RV 1200, TLC 5800 (approximate)."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Vital capacity",
+        "termB": "Total lung capacity",
+        "distinction": "Vital capacity excludes residual volume; total lung capacity includes it."
+      }
     ]
   },
   "sources": [

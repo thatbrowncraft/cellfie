@@ -58,6 +58,94 @@
         "Myelinated fibres conduct by saltatory conduction (jumping between nodes of Ranvier) — faster.",
         "At the synapse, neurotransmitter release is triggered by Ca2+ entry."
       ]
+    },
+    {
+      "id": "neuron-and-neuroglia-in-detail",
+      "heading": "Neuron and Neuroglia in Detail",
+      "body": "The neuron is the structural and functional unit of the nervous system. The cell body contains the nucleus and Nissl granules (rough endoplasmic reticulum). Dendrites carry impulses toward the cell body, while a single axon carries impulses away. The axon hillock is the site where action potentials are usually initiated.\n\nNeuroglia support neurons: astrocytes (blood–brain barrier and metabolic support), oligodendrocytes (myelin in the CNS), microglia (immune cells of the CNS), ependymal cells (line ventricles and make CSF) and Schwann cells (myelin in the PNS)."
+    },
+    {
+      "id": "ionic-basis-of-the-action-potential",
+      "heading": "Ionic Basis of the Action Potential",
+      "bullets": [
+        "At rest the membrane is more permeable to K+ than Na+; the Na+/K+ ATPase pumps 3 Na+ out and 2 K+ in, keeping the inside negative.",
+        "Stimulus above threshold opens voltage-gated Na+ channels; Na+ influx makes the inside positive (peak about +30 to +40 mV).",
+        "Na+ channels inactivate and voltage-gated K+ channels open; K+ leaves and the membrane repolarises.",
+        "K+ channels close slowly, causing brief hyperpolarisation; the pump restores ionic concentrations."
+      ]
+    },
+    {
+      "id": "refractory-periods-and-conduction",
+      "heading": "Refractory Periods and Conduction",
+      "table": {
+        "columnHeaders": [
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "Absolute refractory period",
+            "No stimulus, however strong, can produce another action potential (Na+ channels inactivated)"
+          ],
+          [
+            "Relative refractory period",
+            "Only a stronger-than-normal stimulus can fire a new impulse"
+          ],
+          [
+            "Saltatory conduction",
+            "Impulse jumps between nodes of Ranvier in myelinated fibres"
+          ],
+          [
+            "Conduction speed",
+            "Faster with larger diameter and myelination"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nerve-fibre-types",
+      "heading": "Nerve Fibre Types",
+      "table": {
+        "columnHeaders": [
+          "Speed",
+          "Function"
+        ],
+        "rows": [
+          [
+            "A alpha",
+            "Up to 120 m/s",
+            "Proprioception, motor to skeletal muscle"
+          ],
+          [
+            "A beta",
+            "About 50 m/s",
+            "Touch, pressure"
+          ],
+          [
+            "A delta",
+            "About 15 m/s",
+            "Sharp pain, cold"
+          ],
+          [
+            "B",
+            "About 10 m/s",
+            "Preganglionic autonomic"
+          ],
+          [
+            "C",
+            "About 1 m/s",
+            "Dull pain, postganglionic autonomic"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Local anaesthetics block voltage-gated Na+ channels and prevent action potentials.",
+        "Multiple sclerosis involves loss of CNS myelin; Guillain–Barré syndrome involves peripheral myelin.",
+        "Small, unmyelinated C fibres conduct slowest; large myelinated A alpha conduct fastest."
+      ]
     }
   ],
   "quickRevision": {
@@ -65,7 +153,9 @@
     "keyFacts": [
       "Na+ influx causes depolarisation; K+ efflux causes repolarisation.",
       "Saltatory conduction is faster and saves energy.",
-      "Larger and myelinated fibres conduct faster."
+      "Larger and myelinated fibres conduct faster.",
+      "Nissl granules are rough ER of neurons.",
+      "Oligodendrocytes myelinate CNS; Schwann cells myelinate PNS."
     ],
     "keyTerms": [
       "Resting potential",
@@ -74,6 +164,10 @@
       "Node of Ranvier",
       "Synapse",
       "Refractory period"
+    ],
+    "commonConfusion": [
+      "Depolarisation (Na+ in) vs repolarisation (K+ out).",
+      "Absolute vs relative refractory period."
     ]
   },
   "examFocus": {
@@ -85,6 +179,13 @@
     ],
     "mustRemember": [
       "Rest, threshold, Na in, K out, recover."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Schwann cell",
+        "termB": "Oligodendrocyte",
+        "distinction": "Schwann cells myelinate peripheral nerves; oligodendrocytes myelinate central nerves."
+      }
     ]
   },
   "sources": [

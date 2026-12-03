@@ -56,13 +56,116 @@
       "bullets": [
         "Babinski sign (upward great toe) in adults suggests an upper motor neuron lesion."
       ]
+    },
+    {
+      "id": "reflex-components-explained",
+      "heading": "Reflex Components Explained",
+      "body": "A reflex arc is the shortest pathway for a response. The receptor converts the stimulus into an impulse; the afferent (sensory) neuron carries it to the spinal cord through the dorsal root; the integrating centre (one or more synapses in the grey matter) processes it; the efferent (motor) neuron leaves through the ventral root; and the effector (usually a muscle or gland) responds. The brain is informed in parallel but is not needed for the response."
+    },
+    {
+      "id": "important-reflexes",
+      "heading": "Important Reflexes",
+      "table": {
+        "columnHeaders": [
+          "Type",
+          "Segment / note"
+        ],
+        "rows": [
+          [
+            "Knee jerk (patellar)",
+            "Deep stretch, monosynaptic",
+            "L2–L4"
+          ],
+          [
+            "Ankle jerk",
+            "Deep stretch",
+            "S1–S2"
+          ],
+          [
+            "Biceps jerk",
+            "Deep stretch",
+            "C5–C6"
+          ],
+          [
+            "Triceps jerk",
+            "Deep stretch",
+            "C7–C8"
+          ],
+          [
+            "Plantar reflex",
+            "Superficial",
+            "S1; normal response is flexion of toes"
+          ],
+          [
+            "Corneal reflex",
+            "Cranial; afferent V, efferent VII",
+            "Blink on touching the cornea"
+          ],
+          [
+            "Pupillary light reflex",
+            "Afferent II, efferent III",
+            "Constriction of pupil to light"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "muscle-spindle-and-golgi-tendon-organ",
+      "heading": "Muscle Spindle and Golgi Tendon Organ",
+      "table": {
+        "columnHeaders": [
+          "Muscle spindle",
+          "Golgi tendon organ"
+        ],
+        "rows": [
+          [
+            "Senses",
+            "Muscle length and rate of change",
+            "Muscle tension"
+          ],
+          [
+            "Location",
+            "Within muscle, parallel to fibres",
+            "In tendons, in series with fibres"
+          ],
+          [
+            "Reflex",
+            "Stretch reflex: contraction",
+            "Inverse stretch reflex: relaxation"
+          ],
+          [
+            "Purpose",
+            "Maintains posture and tone",
+            "Protects against excessive tension"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clinical-importance",
+      "heading": "Clinical Importance",
+      "bullets": [
+        "Hyperreflexia suggests an upper motor neuron lesion; hyporeflexia or areflexia suggests a lower motor neuron lesion or neuropathy.",
+        "Spinal shock after cord injury abolishes reflexes temporarily.",
+        "Babinski sign (dorsiflexion of the great toe with fanning of the other toes) is normal in infants but abnormal in adults."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Reflex properties: adequate stimulus, latency, irradiation, after-discharge, fatigability (polysynaptic only).",
+        "Reciprocal innervation: when the agonist contracts, the antagonist is inhibited."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "A reflex is an involuntary, rapid, stereotyped response to a stimulus mediated through a reflex arc.",
     "keyFacts": [
       "The knee jerk is the simplest monosynaptic reflex.",
-      "The muscle spindle senses stretch; the Golgi tendon organ senses tension."
+      "The muscle spindle senses stretch; the Golgi tendon organ senses tension.",
+      "Knee jerk: L2–L4; ankle jerk: S1–S2.",
+      "Corneal reflex: V afferent, VII efferent."
     ],
     "keyTerms": [
       "Reflex arc",
@@ -70,6 +173,10 @@
       "Stretch reflex",
       "Reciprocal inhibition",
       "Babinski sign"
+    ],
+    "commonConfusion": [
+      "Stretch reflex (spindle) vs inverse stretch reflex (Golgi tendon organ).",
+      "Superficial reflex vs deep tendon reflex."
     ]
   },
   "examFocus": {
@@ -81,6 +188,13 @@
     ],
     "mustRemember": [
       "Receptor, afferent, centre, efferent, effector."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Muscle spindle",
+        "termB": "Golgi tendon organ",
+        "distinction": "Spindle detects length and causes contraction; tendon organ detects tension and causes relaxation."
+      }
     ]
   },
   "sources": [

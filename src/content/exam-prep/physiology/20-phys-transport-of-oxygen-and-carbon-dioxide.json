@@ -54,13 +54,85 @@
         "Haldane effect: deoxygenated blood carries more CO2.",
         "Carbon monoxide binds Hb about 200 times more strongly than oxygen."
       ]
+    },
+    {
+      "id": "oxygen-carriage-in-detail",
+      "heading": "Oxygen Carriage in Detail",
+      "body": "One gram of fully saturated haemoglobin binds 1.34 mL of oxygen. With 15 g/dL of Hb, arterial blood carries about 20 mL O2 per 100 mL. Only about 0.3 mL per 100 mL is dissolved in plasma. The partial pressure of oxygen (PO2) is about 100 mmHg in arterial blood (saturation about 97–98%) and about 40 mmHg in mixed venous blood (saturation about 75%). The sigmoid shape of the dissociation curve reflects cooperative binding: binding of one oxygen increases the affinity for the next."
+    },
+    {
+      "id": "factors-shifting-the-curve",
+      "heading": "Factors Shifting the Curve",
+      "table": {
+        "columnHeaders": [
+          "Right shift (lower affinity)",
+          "Left shift (higher affinity)"
+        ],
+        "rows": [
+          [
+            "CO2",
+            "Increased",
+            "Decreased"
+          ],
+          [
+            "pH",
+            "Decreased (acidic)",
+            "Increased (alkaline)"
+          ],
+          [
+            "Temperature",
+            "Increased",
+            "Decreased"
+          ],
+          [
+            "2,3-BPG",
+            "Increased",
+            "Decreased"
+          ],
+          [
+            "Examples",
+            "Exercise, high altitude",
+            "Fetal Hb, carbon monoxide, stored blood"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "carbon-dioxide-transport-2",
+      "heading": "Carbon Dioxide Transport",
+      "bullets": [
+        "In tissue capillaries CO2 enters red cells; carbonic anhydrase converts CO2 and water to carbonic acid, which dissociates to H+ and bicarbonate.",
+        "Bicarbonate leaves the red cell in exchange for chloride (chloride shift or Hamburger phenomenon).",
+        "In the lungs the reaction reverses and CO2 is exhaled.",
+        "Haemoglobin buffers the H+ produced, and deoxygenated Hb carries more CO2 (Haldane effect)."
+      ]
+    },
+    {
+      "id": "abnormal-forms-and-hypoxia",
+      "heading": "Abnormal Forms and Hypoxia",
+      "bullets": [
+        "Carbon monoxide poisoning: carboxyhaemoglobin; cherry-red colour; treat with 100% oxygen.",
+        "Methaemoglobinaemia: iron is in the ferric state, unable to carry oxygen.",
+        "Types of hypoxia: hypoxic, anaemic, stagnant and histotoxic (cyanide).",
+        "Cyanosis appears when deoxygenated Hb exceeds about 5 g/dL."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Fetal Hb (alpha2 gamma2) has a left-shifted curve to extract oxygen from maternal blood.",
+        "P50 (PO2 at 50% saturation) is about 26–27 mmHg; a higher P50 means a right shift."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "Gas transport is the carriage of O2 mainly by haemoglobin and CO2 mainly as bicarbonate.",
     "keyFacts": [
       "Bohr effect is a right shift caused by CO2 and H+.",
-      "Carbonic anhydrase speeds CO2 + H2O ⇌ H2CO3."
+      "Carbonic anhydrase speeds CO2 + H2O ⇌ H2CO3.",
+      "1 g Hb carries 1.34 mL of O2.",
+      "Venous blood has PO2 of about 40 mmHg."
     ],
     "keyTerms": [
       "Oxyhaemoglobin",
@@ -68,6 +140,10 @@
       "Carbonic anhydrase",
       "Chloride shift",
       "Haldane effect"
+    ],
+    "commonConfusion": [
+      "Bohr effect (CO2 and pH affect oxygen binding) vs Haldane effect (oxygen affects CO2 carriage).",
+      "Hypoxia vs hypoxaemia."
     ]
   },
   "examFocus": {
@@ -79,6 +155,13 @@
     ],
     "mustRemember": [
       "97% Hb for O2; 70% bicarbonate for CO2."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Bohr effect",
+        "termB": "Haldane effect",
+        "distinction": "Bohr: CO2 and H+ reduce O2 affinity; Haldane: deoxygenation increases CO2 carrying capacity."
+      }
     ]
   },
   "sources": [

@@ -29,13 +29,79 @@
       "bullets": [
         "Testes are kept 2–3 °C below body temperature in the scrotum."
       ]
+    },
+    {
+      "id": "structure-and-function-in-detail",
+      "heading": "Structure and Function in Detail",
+      "body": "Each testis contains about 250 lobules filled with seminiferous tubules, where sperm are made, surrounded by interstitial (Leydig) cells which produce testosterone. The blood–testis barrier formed by tight junctions between Sertoli cells protects developing sperm from the immune system. Sperm mature and are stored in the epididymis for about 12 days; the vas deferens, seminal vesicles, prostate and bulbourethral glands contribute to semen."
+    },
+    {
+      "id": "stages-of-spermatogenesis",
+      "heading": "Stages of Spermatogenesis",
+      "table": {
+        "columnHeaders": [
+          "Event"
+        ],
+        "rows": [
+          [
+            "Spermatogonium (2n)",
+            "Divides by mitosis; some become primary spermatocytes"
+          ],
+          [
+            "Primary spermatocyte (2n)",
+            "Meiosis I"
+          ],
+          [
+            "Secondary spermatocyte (n)",
+            "Meiosis II"
+          ],
+          [
+            "Spermatid (n)",
+            "Becomes sperm by spermiogenesis"
+          ],
+          [
+            "Spermatozoon",
+            "Head (acrosome and nucleus), middle piece (mitochondria), tail (flagellum)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hormonal-control",
+      "heading": "Hormonal Control",
+      "bullets": [
+        "GnRH stimulates LH and FSH.",
+        "LH acts on Leydig cells to produce testosterone.",
+        "FSH acts on Sertoli cells to support spermatogenesis and secrete androgen-binding protein and inhibin.",
+        "Testosterone and inhibin exert negative feedback on the hypothalamus and pituitary."
+      ]
+    },
+    {
+      "id": "functions-of-testosterone-and-semen",
+      "heading": "Functions of Testosterone and Semen",
+      "bullets": [
+        "Testosterone: development of male sex organs, secondary sexual characters, libido, protein anabolism, erythropoiesis and bone growth.",
+        "Semen volume is about 2–5 mL with a normal sperm count of at least 15 million per mL and normal motility and morphology.",
+        "Spermatogenesis takes about 64–74 days.",
+        "Cryptorchidism (undescended testis) causes low sperm production due to higher temperature."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Leydig = Lutein (LH) stimulates Leydig; Sertoli = FSH.",
+        "The acrosome contains enzymes (hyaluronidase) needed to penetrate the egg."
+      ]
     }
   ],
   "quickRevision": {
     "oneLineDefinition": "The testis produces sperm and testosterone under FSH and LH control.",
     "keyFacts": [
       "LH acts on Leydig cells; FSH acts on Sertoli cells.",
-      "Spermatogenesis needs a lower temperature than the body core."
+      "Spermatogenesis needs a lower temperature than the body core.",
+      "Blood–testis barrier: Sertoli cell tight junctions.",
+      "Spermatogenesis takes about 64–74 days."
     ],
     "keyTerms": [
       "Spermatogenesis",
@@ -43,6 +109,10 @@
       "Leydig cell",
       "Inhibin",
       "Testosterone"
+    ],
+    "commonConfusion": [
+      "Spermatogenesis (sperm formation) vs spermiogenesis (spermatid to sperm transformation).",
+      "Sertoli vs Leydig cells."
     ]
   },
   "examFocus": {
@@ -54,6 +124,13 @@
     ],
     "mustRemember": [
       "LH → Leydig → testosterone; FSH → Sertoli → sperm."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Sertoli cell",
+        "termB": "Leydig cell",
+        "distinction": "Sertoli cells nourish sperm under FSH; Leydig cells make testosterone under LH."
+      }
     ]
   },
   "sources": [

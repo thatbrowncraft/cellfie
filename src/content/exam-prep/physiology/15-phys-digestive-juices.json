@@ -50,6 +50,88 @@
         "Secretin and CCK stimulate pancreatic and bile flow.",
         "Gastrin stimulates gastric acid."
       ]
+    },
+    {
+      "id": "detailed-description-of-each-juice",
+      "heading": "Detailed Description of Each Juice",
+      "body": "Saliva is secreted by the parotid (serous, mainly amylase), submandibular (mixed) and sublingual (mostly mucous) glands at about 1–1.5 L per day. It is slightly acidic to neutral (pH about 6.8), controlled by the autonomic system; parasympathetic stimulation gives copious watery saliva and sympathetic stimulation gives thick scant saliva. Functions include digestion of starch, lubrication, antibacterial action (lysozyme, lactoferrin, IgA), taste and speech.\n\nGastric juice (about 2 L per day, pH 1–3) contains hydrochloric acid from parietal cells, pepsinogen from chief cells, mucus from mucous neck cells and intrinsic factor, needed for vitamin B12 absorption. Acid activates pepsinogen to pepsin, kills bacteria and denatures proteins."
+    },
+    {
+      "id": "pancreatic-intestinal-juice-and-bile",
+      "heading": "Pancreatic, Intestinal Juice and Bile",
+      "table": {
+        "columnHeaders": [
+          "Key enzymes / components",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Pancreatic juice",
+            "Trypsinogen, chymotrypsinogen, pancreatic amylase, lipase, nucleases; bicarbonate",
+            "About 1–1.5 L per day; pH about 8; secretin stimulates bicarbonate, CCK stimulates enzymes"
+          ],
+          [
+            "Intestinal juice",
+            "Enterokinase, peptidases, maltase, sucrase, lactase",
+            "Enterokinase activates trypsinogen to trypsin"
+          ],
+          [
+            "Bile",
+            "Bile salts, bile pigments, cholesterol, lecithin",
+            "About 500–1000 mL per day; made by liver, stored and concentrated in gallbladder; emulsifies fat and activates lipase"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "phases-of-gastric-secretion",
+      "heading": "Phases of Gastric Secretion",
+      "bullets": [
+        "Cephalic phase: sight, smell, thought of food stimulate secretion via the vagus.",
+        "Gastric phase: distension and peptides release gastrin, which stimulates acid.",
+        "Intestinal phase: chyme entering the duodenum releases secretin and CCK, which inhibit gastric secretion and stimulate pancreatic and bile flow."
+      ]
+    },
+    {
+      "id": "gastrointestinal-hormones",
+      "heading": "Gastrointestinal Hormones",
+      "table": {
+        "columnHeaders": [
+          "Source",
+          "Action"
+        ],
+        "rows": [
+          [
+            "Gastrin",
+            "G cells of stomach",
+            "Stimulates HCl secretion"
+          ],
+          [
+            "Secretin",
+            "Duodenal S cells",
+            "Stimulates pancreatic bicarbonate"
+          ],
+          [
+            "CCK",
+            "Duodenal I cells",
+            "Gallbladder contraction and pancreatic enzymes"
+          ],
+          [
+            "GIP",
+            "Duodenum",
+            "Stimulates insulin release; inhibits gastric acid"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Parietal cells make acid and intrinsic factor; chief cells make pepsinogen.",
+        "Deficiency of intrinsic factor causes pernicious anaemia.",
+        "Bile contains no enzymes, but its salts are essential for fat digestion and absorption of vitamins A, D, E and K."
+      ]
     }
   ],
   "quickRevision": {
@@ -57,7 +139,9 @@
     "keyFacts": [
       "Salivary amylase is also called ptyalin.",
       "Parietal cells secrete HCl and intrinsic factor.",
-      "Bile has no digestive enzymes."
+      "Bile has no digestive enzymes.",
+      "Enterokinase activates trypsinogen.",
+      "Parietal cells secrete intrinsic factor."
     ],
     "keyTerms": [
       "Amylase",
@@ -65,6 +149,10 @@
       "Intrinsic factor",
       "Bile salts",
       "Enterokinase"
+    ],
+    "commonConfusion": [
+      "Pepsinogen (inactive) vs pepsin (active).",
+      "Trypsinogen (inactive) vs trypsin (active)."
     ]
   },
   "examFocus": {
@@ -76,6 +164,13 @@
     ],
     "mustRemember": [
       "Saliva, gastric, pancreatic, intestinal, bile."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Secretin",
+        "termB": "Cholecystokinin",
+        "distinction": "Secretin stimulates bicarbonate-rich pancreatic juice; CCK stimulates enzyme secretion and gallbladder contraction."
+      }
     ]
   },
   "sources": [
