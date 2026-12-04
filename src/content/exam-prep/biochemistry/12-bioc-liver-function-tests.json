@@ -1,0 +1,224 @@
+{
+  "id": "bioc-liver-function-tests",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 12,
+  "title": "Liver Function Tests",
+  "shortDescription": "Bilirubin, liver enzymes, proteins and clotting tests used to assess liver injury, cholestasis and synthetic function.",
+  "genZNote": "The liver does hundreds of jobs — LFTs check a few key ones and tell you what kind of damage it is.",
+  "sections": [
+    {
+      "id": "what-the-liver-does-and-what-lfts-measur",
+      "heading": "What the Liver Does and What LFTs Measure",
+      "table": {
+        "columnHeaders": [
+          "Tests used"
+        ],
+        "rows": [
+          [
+            "Excretory (bile pigment handling)",
+            "Total, direct and indirect bilirubin; urine bilirubin and urobilinogen"
+          ],
+          [
+            "Hepatocyte injury",
+            "ALT (SGPT) and AST (SGOT)"
+          ],
+          [
+            "Cholestasis / bile duct obstruction",
+            "ALP and GGT"
+          ],
+          [
+            "Synthetic function",
+            "Serum albumin, prothrombin time (PT) and INR"
+          ],
+          [
+            "Detoxification",
+            "Blood ammonia"
+          ],
+          [
+            "Metabolic",
+            "Glucose, cholesterol, bile acids"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reference-values-approximate",
+      "heading": "Reference Values (approximate)",
+      "table": {
+        "columnHeaders": [
+          "Normal"
+        ],
+        "rows": [
+          [
+            "Total bilirubin",
+            "0.2–1.2 mg/dL"
+          ],
+          [
+            "Direct (conjugated) bilirubin",
+            "0–0.3 mg/dL"
+          ],
+          [
+            "AST (SGOT)",
+            "5–40 U/L"
+          ],
+          [
+            "ALT (SGPT)",
+            "7–56 U/L"
+          ],
+          [
+            "ALP",
+            "44–147 U/L in adults (higher in children and pregnancy)"
+          ],
+          [
+            "GGT",
+            "9–48 U/L"
+          ],
+          [
+            "Albumin",
+            "3.5–5.0 g/dL"
+          ],
+          [
+            "Total protein",
+            "6.0–8.3 g/dL"
+          ],
+          [
+            "Prothrombin time",
+            "11–13.5 seconds (INR about 1.0)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bilirubin-estimation-van-den-bergh-react",
+      "heading": "Bilirubin Estimation (Van den Bergh Reaction)",
+      "body": "Bilirubin reacts with diazotised sulphanilic acid to form coloured azobilirubin. Conjugated (direct) bilirubin reacts directly in aqueous solution; unconjugated (indirect) bilirubin is water-insoluble and reacts only after an accelerator such as caffeine–benzoate or methanol is added (Jendrassik–Grof method, read at 540–600 nm). Indirect bilirubin = total − direct. Samples should be fresh and protected from light because bilirubin is photosensitive; haemolysis and lipaemia interfere."
+    },
+    {
+      "id": "patterns-of-liver-disease",
+      "heading": "Patterns of Liver Disease",
+      "table": {
+        "columnHeaders": [
+          "Bilirubin",
+          "ALT / AST",
+          "ALP / GGT",
+          "Other"
+        ],
+        "rows": [
+          [
+            "Haemolytic (pre-hepatic) jaundice",
+            "Raised, mostly indirect",
+            "Normal",
+            "Normal",
+            "Urine urobilinogen raised; no bilirubin in urine"
+          ],
+          [
+            "Hepatocellular (viral hepatitis, toxins)",
+            "Raised, both types",
+            "Markedly raised (often hundreds to thousands); ALT is more than AST",
+            "Mild rise",
+            "Low albumin and prolonged PT in severe disease"
+          ],
+          [
+            "Cholestatic (obstructive) jaundice",
+            "Raised, mainly direct",
+            "Mild to moderate rise",
+            "Markedly raised",
+            "Pale stools, dark urine, bile salts in urine, absent urobilinogen"
+          ],
+          [
+            "Alcoholic liver disease",
+            "Variable",
+            "AST:ALT ratio above 2; AST rarely above 300",
+            "GGT raised",
+            "Macrocytosis"
+          ],
+          [
+            "Cirrhosis",
+            "Raised late",
+            "Normal or mild rise",
+            "Variable",
+            "Low albumin, prolonged PT, raised globulins"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tests-of-synthetic-function-and-severity",
+      "heading": "Tests of Synthetic Function and Severity",
+      "bullets": [
+        "Serum albumin has a half-life of about 20 days, so it falls in chronic liver disease, not in acute injury.",
+        "Prothrombin time (INR) reflects clotting factors made by the liver (half-life of factor VII is about 6 hours), so it rises early in acute liver failure; it is corrected by vitamin K in cholestasis but not in hepatocellular failure.",
+        "Blood ammonia is raised in hepatic encephalopathy.",
+        "Child–Pugh score uses bilirubin, albumin, INR, ascites and encephalopathy; MELD score uses bilirubin, INR and creatinine to rank patients for transplantation.",
+        "Viral markers (HBsAg, anti-HCV, anti-HAV IgM), alpha-fetoprotein (hepatocellular carcinoma) and imaging complete the work-up."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "AST:ALT above 2 suggests alcoholic hepatitis; ALT above AST suggests viral hepatitis and fatty liver.",
+        "Gilbert's syndrome: mild isolated unconjugated hyperbilirubinaemia during fasting or illness, benign; Crigler–Najjar: severe UDP-glucuronyl transferase deficiency; Dubin–Johnson and Rotor: conjugated hyperbilirubinaemia.",
+        "Neonatal physiological jaundice is unconjugated; phototherapy converts bilirubin to water-soluble isomers.",
+        "Do not draw conclusions from a single test: interpret the pattern."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Liver function tests are a panel of blood tests that assess liver cell injury, bile flow and the synthetic capacity of the liver.",
+    "keyFacts": [
+      "ALT is more specific for the liver than AST.",
+      "ALP and GGT are raised in cholestasis; GGT confirms that a raised ALP is hepatic and not from bone.",
+      "Direct bilirubin is conjugated, water soluble and appears in urine; indirect bilirubin does not.",
+      "Prolonged PT that does not correct with vitamin K indicates severe hepatocellular failure.",
+      "Child–Pugh and MELD scores grade severity.",
+      "Bilirubin samples must be protected from light."
+    ],
+    "keyTerms": [
+      "ALT",
+      "AST",
+      "ALP",
+      "GGT",
+      "Direct bilirubin",
+      "Van den Bergh reaction",
+      "INR"
+    ],
+    "commonConfusion": [
+      "Direct (conjugated) vs indirect (unconjugated) bilirubin.",
+      "Hepatocellular vs cholestatic enzyme pattern."
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Hepatocellular = transaminases high; cholestatic = ALP and GGT high."
+    ],
+    "commonTraps": [
+      "A raised ALP alone does not prove liver disease — bone disease, pregnancy and childhood growth also raise it."
+    ],
+    "mustRemember": [
+      "Injury (ALT/AST), obstruction (ALP/GGT), function (albumin/PT)."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "ALT",
+        "termB": "AST",
+        "distinction": "ALT is mainly in the liver and more specific; AST is also found in heart, muscle and red cells."
+      },
+      {
+        "termA": "ALP",
+        "termB": "GGT",
+        "distinction": "Both rise in cholestasis; GGT also rises with alcohol and distinguishes liver from bone ALP."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Biochemistry (MN Chatterjea)",
+      "kind": "educational"
+    }
+  ]
+}

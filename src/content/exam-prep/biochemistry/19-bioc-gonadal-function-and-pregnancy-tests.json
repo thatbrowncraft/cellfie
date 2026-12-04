@@ -1,0 +1,172 @@
+{
+  "id": "bioc-gonadal-function-and-pregnancy-tests",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 19,
+  "title": "Gonadal Function and Pregnancy Tests",
+  "shortDescription": "Sex hormone tests, ovulation and fertility assessment, semen analysis and hCG-based pregnancy tests.",
+  "genZNote": "Hormones, eggs, sperm and pregnancy — the reproductive tests in one place.",
+  "sections": [
+    {
+      "id": "hormones-measured",
+      "heading": "Hormones Measured",
+      "table": {
+        "columnHeaders": [
+          "Use"
+        ],
+        "rows": [
+          [
+            "FSH and LH",
+            "Distinguish primary gonadal failure (high) from pituitary failure (low); LH surge (urine kit) predicts ovulation"
+          ],
+          [
+            "Oestradiol",
+            "Ovarian function; follicular development monitoring"
+          ],
+          [
+            "Progesterone (mid-luteal, about day 21)",
+            "Above about 10 ng/mL (30 nmol/L) confirms ovulation"
+          ],
+          [
+            "Testosterone",
+            "Male hypogonadism; raised in PCOS and androgen-secreting tumours"
+          ],
+          [
+            "Prolactin",
+            "Amenorrhoea and infertility"
+          ],
+          [
+            "AMH (anti-Müllerian hormone)",
+            "Ovarian reserve"
+          ],
+          [
+            "SHBG, DHEA-S, 17-OHP",
+            "Hirsutism work-up"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pregnancy-tests-hcg",
+      "heading": "Pregnancy Tests (hCG)",
+      "bullets": [
+        "Human chorionic gonadotropin is produced by the trophoblast from about 8–10 days after conception; blood level doubles every 48–72 hours in early pregnancy and peaks at about 8–10 weeks.",
+        "Urine test (immunochromatographic strip, sensitivity 20–25 mIU/mL) uses monoclonal antibodies to the beta-subunit; first morning urine is most concentrated.",
+        "Serum quantitative beta-hCG is used for early pregnancy, ectopic pregnancy (slow rise) and molar pregnancy or choriocarcinoma (very high).",
+        "False negatives: very early testing, dilute urine, high-dose hook effect; false positives: hCG-secreting tumours, heterophile antibodies and recent miscarriage."
+      ]
+    },
+    {
+      "id": "semen-analysis-who-reference-values-appr",
+      "heading": "Semen Analysis (WHO reference values, approximate)",
+      "table": {
+        "columnHeaders": [
+          "Lower reference limit"
+        ],
+        "rows": [
+          [
+            "Volume",
+            "1.4–1.5 mL"
+          ],
+          [
+            "Sperm concentration",
+            "15–16 million per mL"
+          ],
+          [
+            "Total sperm count",
+            "39–40 million per ejaculate"
+          ],
+          [
+            "Total motility",
+            "40%"
+          ],
+          [
+            "Progressive motility",
+            "30–32%"
+          ],
+          [
+            "Normal morphology",
+            "4%"
+          ],
+          [
+            "Vitality",
+            "54–58% live"
+          ],
+          [
+            "pH",
+            "7.2 or more"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sample-collection-and-interpretation",
+      "heading": "Sample Collection and Interpretation",
+      "bullets": [
+        "Semen: abstinence for 2–7 days, masturbation specimen into a sterile wide-mouth container, deliver to the laboratory within one hour at body temperature.",
+        "Absence of sperm is azoospermia; low count is oligozoospermia; reduced motility is asthenozoospermia; abnormal shape is teratozoospermia.",
+        "In women, day 2–5 FSH, LH and oestradiol are used for fertility work-up; polycystic ovary syndrome often shows a high LH:FSH ratio, raised testosterone and insulin resistance.",
+        "Menopause: high FSH (above 30–40 IU/L) with low oestradiol."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Ectopic pregnancy: lower than expected and slowly rising hCG with an empty uterus on ultrasound.",
+        "Hydatidiform mole: very high hCG with a 'snowstorm' ultrasound.",
+        "Triple or quadruple test in the second trimester (AFP, hCG, oestriol, inhibin A) screens for Down syndrome."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Gonadal function tests measure sex hormones and gametes to evaluate fertility and puberty, and hCG tests detect and monitor pregnancy.",
+    "keyFacts": [
+      "hCG doubles every 48–72 hours in early normal pregnancy.",
+      "Mid-luteal progesterone confirms ovulation.",
+      "High FSH with low sex hormones indicates primary gonadal failure.",
+      "Semen is analysed within one hour of collection.",
+      "Urine pregnancy test sensitivity is about 20–25 mIU/mL.",
+      "Menopause shows high FSH."
+    ],
+    "keyTerms": [
+      "hCG",
+      "FSH",
+      "LH",
+      "Progesterone",
+      "Semen analysis",
+      "Azoospermia"
+    ],
+    "commonConfusion": [
+      "Oligozoospermia vs azoospermia vs asthenozoospermia.",
+      "Primary vs secondary hypogonadism."
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Pregnancy test detects the beta-subunit of hCG."
+    ],
+    "commonTraps": [
+      "A negative test very early in pregnancy may need repeating after a few days."
+    ],
+    "mustRemember": [
+      "hCG for pregnancy, progesterone for ovulation, FSH/LH for gonadal vs pituitary cause."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Primary hypogonadism",
+        "termB": "Secondary hypogonadism",
+        "distinction": "In primary hypogonadism FSH and LH are high; in secondary they are low."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Biochemistry (MN Chatterjea)",
+      "kind": "educational"
+    }
+  ]
+}

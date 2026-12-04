@@ -1,0 +1,197 @@
+{
+  "id": "bioc-renal-function-tests",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 13,
+  "title": "Renal Function Tests",
+  "shortDescription": "Creatinine, urea, clearance, eGFR and urine tests used to assess glomerular and tubular function.",
+  "genZNote": "The kidney filters, reabsorbs and concentrates — RFTs check each of those jobs.",
+  "sections": [
+    {
+      "id": "tests-of-glomerular-function",
+      "heading": "Tests of Glomerular Function",
+      "table": {
+        "columnHeaders": [
+          "Details"
+        ],
+        "rows": [
+          [
+            "Serum creatinine",
+            "Men 0.7–1.3 mg/dL, women 0.6–1.1 mg/dL; rises only after about 50% of nephrons are lost; depends on muscle mass"
+          ],
+          [
+            "Blood urea / BUN",
+            "Urea 15–40 mg/dL (BUN 7–20 mg/dL); affected by diet, hydration, liver function, GI bleeding and catabolic state"
+          ],
+          [
+            "Creatinine clearance",
+            "(Urine creatinine × urine volume per minute) ÷ plasma creatinine; normal about 90–120 mL/min; needs a timed 24-hour urine"
+          ],
+          [
+            "eGFR (CKD-EPI, MDRD)",
+            "Calculated from serum creatinine, age and sex; reported in mL/min/1.73 m2"
+          ],
+          [
+            "Cystatin C",
+            "Not affected by muscle mass; useful in children, elderly and amputees"
+          ],
+          [
+            "Inulin clearance",
+            "Gold standard for GFR but not used routinely"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "creatinine-estimation-jaffe-reaction",
+      "heading": "Creatinine Estimation (Jaffe Reaction)",
+      "body": "Creatinine reacts with picric acid in alkaline medium to form an orange-red creatinine picrate complex read at about 490–520 nm. The method is not fully specific because acetoacetate, glucose, ascorbic acid, cephalosporins and protein-like chromogens interfere (pseudo-creatinine), so enzymatic (creatininase or sarcosine oxidase) methods and rate-blanked kinetic Jaffe methods are preferred. Cockcroft–Gault formula for adults: CrCl = (140 − age) × weight (kg) ÷ (72 × serum creatinine), multiplied by 0.85 in women."
+    },
+    {
+      "id": "staging-of-chronic-kidney-disease-by-gfr",
+      "heading": "Staging of Chronic Kidney Disease by GFR",
+      "table": {
+        "columnHeaders": [
+          "GFR (mL/min/1.73 m2)",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "G1",
+            "90 or more",
+            "Normal or high (kidney damage present)"
+          ],
+          [
+            "G2",
+            "60–89",
+            "Mildly decreased"
+          ],
+          [
+            "G3a / G3b",
+            "45–59 / 30–44",
+            "Moderately decreased"
+          ],
+          [
+            "G4",
+            "15–29",
+            "Severely decreased"
+          ],
+          [
+            "G5",
+            "Below 15",
+            "Kidney failure"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tubular-function-and-urine-tests",
+      "heading": "Tubular Function and Urine Tests",
+      "bullets": [
+        "Urinalysis: protein, glucose, blood, casts, pH and specific gravity.",
+        "Albumin:creatinine ratio (ACR): early diabetic nephropathy (30–300 mg/g is microalbuminuria).",
+        "Urine concentration test: specific gravity or osmolality after overnight water deprivation (should exceed 850 mOsm/kg); fixed at about 1.010 in advanced renal disease.",
+        "Fractional excretion of sodium (below 1% suggests prerenal azotaemia; above 2% suggests acute tubular necrosis).",
+        "Electrolytes, bicarbonate, calcium, phosphate, uric acid, PTH and haemoglobin assess complications."
+      ]
+    },
+    {
+      "id": "interpretation-of-common-patterns",
+      "heading": "Interpretation of Common Patterns",
+      "table": {
+        "columnHeaders": [
+          "Urea",
+          "Creatinine",
+          "BUN:creatinine ratio"
+        ],
+        "rows": [
+          [
+            "Prerenal azotaemia (dehydration, heart failure)",
+            "Raised",
+            "Normal or mildly raised",
+            "Above 20:1"
+          ],
+          [
+            "Intrinsic renal disease",
+            "Raised",
+            "Raised",
+            "About 10–15:1"
+          ],
+          [
+            "Postrenal obstruction",
+            "Raised",
+            "Raised",
+            "Variable"
+          ],
+          [
+            "Low protein diet, liver disease",
+            "Low",
+            "Normal",
+            "Below 10:1"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Creatinine is produced from muscle creatine at a constant rate, so it is higher in muscular men.",
+        "Cockcroft–Gault is used for drug dosing; CKD-EPI is used for staging.",
+        "Nephrotic syndrome: proteinuria above 3.5 g/day, low albumin, oedema, hyperlipidaemia; nephritic syndrome: haematuria, hypertension, red cell casts.",
+        "Acute kidney injury is a rapid rise in creatinine (by 0.3 mg/dL within 48 hours) or a fall in urine output."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Renal function tests are laboratory tests that measure glomerular filtration, tubular function and the effects of kidney disease on the blood and urine.",
+    "keyFacts": [
+      "Creatinine is freely filtered and not reabsorbed, so its clearance approximates GFR.",
+      "Serum creatinine rises late; eGFR detects loss of function earlier.",
+      "A BUN:creatinine ratio above 20 suggests prerenal azotaemia.",
+      "Cystatin C is independent of muscle mass.",
+      "Normal GFR is about 90–120 mL/min/1.73 m2.",
+      "Net clearance of inulin equals GFR."
+    ],
+    "keyTerms": [
+      "Creatinine",
+      "BUN",
+      "GFR",
+      "eGFR",
+      "Cockcroft–Gault",
+      "Jaffe reaction",
+      "Cystatin C"
+    ],
+    "commonConfusion": [
+      "Creatinine clearance vs eGFR.",
+      "Prerenal vs intrinsic vs postrenal azotaemia."
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Creatinine clearance approximates GFR; inulin clearance measures it exactly."
+    ],
+    "commonTraps": [
+      "Normal serum creatinine does not exclude early kidney disease, especially in the elderly or those with low muscle mass."
+    ],
+    "mustRemember": [
+      "Filter (GFR), concentrate (tubules), detect damage (urine protein)."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Urea",
+        "termB": "Creatinine",
+        "distinction": "Urea varies with diet, hydration and liver function; creatinine depends on muscle mass and is a better GFR marker."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Biochemistry (MN Chatterjea)",
+      "kind": "educational"
+    }
+  ]
+}

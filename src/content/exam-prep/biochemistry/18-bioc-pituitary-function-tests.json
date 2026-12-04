@@ -1,0 +1,151 @@
+{
+  "id": "bioc-pituitary-function-tests",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 18,
+  "title": "Pituitary Function Tests",
+  "shortDescription": "Tests of anterior and posterior pituitary hormones, including growth hormone, prolactin and ADH.",
+  "genZNote": "The pituitary is the master gland — so you test it and the glands it controls together.",
+  "sections": [
+    {
+      "id": "anterior-pituitary-hormones-and-tests",
+      "heading": "Anterior Pituitary Hormones and Tests",
+      "table": {
+        "columnHeaders": [
+          "Test and interpretation"
+        ],
+        "rows": [
+          [
+            "Growth hormone (GH)",
+            "Random GH is of little value; IGF-1 reflects average GH; OGTT with GH measurement: failure to suppress below about 1 ng/mL suggests acromegaly; insulin tolerance or glucagon stimulation tests detect deficiency"
+          ],
+          [
+            "Prolactin",
+            "Normal below about 25 ng/mL (women) and 15 ng/mL (men); raised in prolactinoma, pregnancy, hypothyroidism, antipsychotics and stress"
+          ],
+          [
+            "TSH and free T4",
+            "Low or inappropriately normal TSH with low T4 indicates secondary hypothyroidism"
+          ],
+          [
+            "ACTH and cortisol",
+            "Low in hypopituitarism; insulin tolerance test or Synacthen test"
+          ],
+          [
+            "LH, FSH and sex steroids",
+            "Low LH/FSH with low sex hormones suggests pituitary failure; high LH/FSH indicates gonadal failure"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "posterior-pituitary-adh-vasopressin",
+      "heading": "Posterior Pituitary: ADH (Vasopressin)",
+      "bullets": [
+        "Water deprivation test: urine osmolality is measured after fluid restriction and after desmopressin.",
+        "Central diabetes insipidus: urine stays dilute during deprivation but concentrates after desmopressin.",
+        "Nephrogenic diabetes insipidus: urine stays dilute even after desmopressin.",
+        "Primary polydipsia: urine concentrates during water deprivation.",
+        "SIADH: low serum sodium and osmolality with inappropriately concentrated urine."
+      ]
+    },
+    {
+      "id": "combined-pituitary-stimulation-and-imagi",
+      "heading": "Combined Pituitary Stimulation and Imaging",
+      "bullets": [
+        "Insulin tolerance test (the gold standard): hypoglycaemia (glucose below 2.2 mmol/L) should raise GH above about 5 ng/mL and cortisol above about 18 µg/dL; contraindicated in epilepsy and heart disease.",
+        "Combined tests with TRH, GnRH and CRH are used in research or special cases.",
+        "MRI of the pituitary after biochemical diagnosis; visual field testing for macroadenomas."
+      ]
+    },
+    {
+      "id": "clinical-conditions",
+      "heading": "Clinical Conditions",
+      "table": {
+        "columnHeaders": [
+          "Biochemical clue"
+        ],
+        "rows": [
+          [
+            "Acromegaly (GH excess)",
+            "High IGF-1; GH not suppressed by glucose"
+          ],
+          [
+            "Prolactinoma",
+            "Very high prolactin; treated with cabergoline"
+          ],
+          [
+            "Hypopituitarism (Sheehan's syndrome)",
+            "Low hormones of multiple axes after postpartum haemorrhage"
+          ],
+          [
+            "Cushing's disease",
+            "High ACTH and cortisol"
+          ],
+          [
+            "Central diabetes insipidus",
+            "Dilute urine, high serum sodium; responds to desmopressin"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Gigantism is GH excess before epiphyseal closure; acromegaly is GH excess after.",
+        "Cabergoline and bromocriptine (dopamine agonists) lower prolactin.",
+        "ADH is made in the hypothalamus and stored in the posterior pituitary."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Pituitary function tests assess the hormones of the anterior and posterior pituitary using basal measurements and dynamic stimulation or suppression tests.",
+    "keyFacts": [
+      "IGF-1 is the best screening test for acromegaly.",
+      "Failure of GH to suppress during OGTT confirms acromegaly.",
+      "Water deprivation test with desmopressin separates central from nephrogenic diabetes insipidus.",
+      "Prolactin is raised by dopamine antagonists.",
+      "IGF-1 reflects average GH secretion.",
+      "Insulin tolerance test is the gold standard dynamic test."
+    ],
+    "keyTerms": [
+      "Growth hormone",
+      "IGF-1",
+      "Prolactin",
+      "ADH",
+      "Water deprivation test"
+    ],
+    "commonConfusion": [
+      "Gigantism vs acromegaly.",
+      "Central vs nephrogenic diabetes insipidus."
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Pituitary excess: suppression tests; pituitary deficiency: stimulation tests."
+    ],
+    "commonTraps": [
+      "High prolactin does not always mean a pituitary tumour — drugs and hypothyroidism are common causes."
+    ],
+    "mustRemember": [
+      "GH by IGF-1, prolactin by level, ADH by water deprivation."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Central diabetes insipidus",
+        "termB": "Nephrogenic diabetes insipidus",
+        "distinction": "Central responds to desmopressin; nephrogenic does not."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Biochemistry (MN Chatterjea)",
+      "kind": "educational"
+    }
+  ]
+}

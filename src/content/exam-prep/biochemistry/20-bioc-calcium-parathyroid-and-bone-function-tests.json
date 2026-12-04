@@ -1,0 +1,180 @@
+{
+  "id": "bioc-calcium-parathyroid-and-bone-function-tests",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 20,
+  "title": "Calcium, Phosphate, Parathyroid and Bone Tests",
+  "shortDescription": "Serum calcium, corrected calcium, phosphate, PTH, vitamin D and bone markers used in metabolic bone and parathyroid disease.",
+  "genZNote": "Calcium, phosphate, PTH and vitamin D move together — know the pattern for each disease.",
+  "sections": [
+    {
+      "id": "normal-values-approximate",
+      "heading": "Normal Values (approximate)",
+      "table": {
+        "columnHeaders": [
+          "Normal"
+        ],
+        "rows": [
+          [
+            "Total serum calcium",
+            "8.5–10.5 mg/dL (2.1–2.6 mmol/L)"
+          ],
+          [
+            "Ionised calcium",
+            "4.5–5.3 mg/dL (1.1–1.3 mmol/L)"
+          ],
+          [
+            "Phosphate",
+            "2.5–4.5 mg/dL"
+          ],
+          [
+            "Parathyroid hormone (PTH)",
+            "10–65 pg/mL"
+          ],
+          [
+            "25-hydroxy vitamin D",
+            "Above 30 ng/mL is sufficient"
+          ],
+          [
+            "Alkaline phosphatase",
+            "Raised in increased bone formation"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calcium-estimation-and-correction",
+      "heading": "Calcium Estimation and Correction",
+      "bullets": [
+        "Methods: o-cresolphthalein complexone (colorimetric), arsenazo III, atomic absorption and ion-selective electrode for ionised calcium.",
+        "About 45% of calcium is ionised (active), 40% bound to albumin, 15% complexed.",
+        "Corrected calcium (mg/dL) = measured total calcium + 0.8 × (4.0 − albumin in g/dL).",
+        "Sample: avoid prolonged tourniquet; EDTA, oxalate and citrate tubes are unsuitable because they bind calcium; ionised calcium needs anaerobic heparinised samples."
+      ]
+    },
+    {
+      "id": "patterns-in-disease",
+      "heading": "Patterns in Disease",
+      "table": {
+        "columnHeaders": [
+          "Calcium",
+          "Phosphate",
+          "PTH",
+          "Other"
+        ],
+        "rows": [
+          [
+            "Primary hyperparathyroidism",
+            "High",
+            "Low",
+            "High",
+            "Raised ALP in bone disease"
+          ],
+          [
+            "Hypoparathyroidism",
+            "Low",
+            "High",
+            "Low",
+            "Tetany, positive Chvostek's and Trousseau's signs"
+          ],
+          [
+            "Vitamin D deficiency (rickets, osteomalacia)",
+            "Low or normal",
+            "Low",
+            "High (secondary)",
+            "Low 25-OH vitamin D, raised ALP"
+          ],
+          [
+            "Chronic kidney disease",
+            "Low",
+            "High",
+            "High",
+            "Secondary hyperparathyroidism"
+          ],
+          [
+            "Malignancy-related hypercalcaemia",
+            "High",
+            "Low or normal",
+            "Low",
+            "PTHrP"
+          ],
+          [
+            "Paget's disease of bone",
+            "Normal",
+            "Normal",
+            "Normal",
+            "Very high ALP"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bone-turnover-markers-and-clinical-point",
+      "heading": "Bone Turnover Markers and Clinical Points",
+      "bullets": [
+        "Formation markers: bone-specific ALP and P1NP; resorption markers: urinary hydroxyproline, CTX and NTX.",
+        "Osteoporosis is diagnosed by DEXA bone mineral density (T-score of −2.5 or below).",
+        "Hypercalcaemia symptoms: stones, bones, abdominal moans and psychic groans; hypocalcaemia causes tetany, carpopedal spasm and prolonged QT.",
+        "Treatment of acute hypocalcaemia is IV calcium gluconate."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Calcium and phosphate usually move in opposite directions under PTH control.",
+        "Vitamin D deficiency causes rickets in children and osteomalacia in adults.",
+        "Sunlight exposure and fortified food prevent deficiency."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "These tests measure calcium, phosphate, parathyroid hormone, vitamin D and bone markers to diagnose parathyroid and metabolic bone disease.",
+    "keyFacts": [
+      "Ionised calcium is the physiologically active fraction.",
+      "Low albumin lowers total calcium but not ionised calcium, so correct for albumin.",
+      "Primary hyperparathyroidism: high calcium, low phosphate, high PTH.",
+      "Rickets and osteomalacia have raised ALP and low vitamin D.",
+      "Ionised calcium is about 45% of total calcium.",
+      "DEXA T-score of −2.5 or below indicates osteoporosis."
+    ],
+    "keyTerms": [
+      "Ionised calcium",
+      "Corrected calcium",
+      "PTH",
+      "25-hydroxy vitamin D",
+      "Osteomalacia"
+    ],
+    "commonConfusion": [
+      "Primary vs secondary hyperparathyroidism.",
+      "Rickets vs osteomalacia."
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Corrected Ca = measured Ca + 0.8 × (4 − albumin)."
+    ],
+    "commonTraps": [
+      "Never use EDTA plasma for calcium estimation."
+    ],
+    "mustRemember": [
+      "PTH up with calcium up = primary; PTH up with calcium down = secondary."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Total calcium",
+        "termB": "Ionised calcium",
+        "distinction": "Total calcium includes protein-bound calcium; ionised calcium is the active free fraction."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Biochemistry (MN Chatterjea)",
+      "kind": "educational"
+    }
+  ]
+}

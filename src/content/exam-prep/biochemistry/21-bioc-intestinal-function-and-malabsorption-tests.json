@@ -1,0 +1,170 @@
+{
+  "id": "bioc-intestinal-function-and-malabsorption-tests",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 21,
+  "title": "Intestinal Function and Malabsorption Tests",
+  "shortDescription": "Faecal fat, D-xylose, breath tests and other tests used to investigate malabsorption.",
+  "genZNote": "When food goes in but nutrition doesn't, these tests find out where the problem is.",
+  "sections": [
+    {
+      "id": "tests-and-what-they-show",
+      "heading": "Tests and What They Show",
+      "table": {
+        "columnHeaders": [
+          "Principle",
+          "Interpretation"
+        ],
+        "rows": [
+          [
+            "Qualitative faecal fat (Sudan III stain)",
+            "Fat globules stain orange-red in a stool smear",
+            "Excess globules suggest steatorrhoea"
+          ],
+          [
+            "Quantitative faecal fat (van de Kamer)",
+            "72-hour stool collection on a 100 g fat diet; fat extracted and titrated",
+            "Normal below 7 g/day; above that indicates malabsorption or pancreatic insufficiency"
+          ],
+          [
+            "D-xylose test",
+            "25 g D-xylose orally in adults; urine over 5 hours and serum at 1–2 hours",
+            "Low in small-intestinal mucosal disease (coeliac); normal in pancreatic disease; urine below 4 g in 5 hours is abnormal"
+          ],
+          [
+            "Hydrogen breath tests",
+            "Breath hydrogen after lactose or glucose",
+            "Lactose intolerance, bacterial overgrowth"
+          ],
+          [
+            "Schilling test",
+            "Radioactive vitamin B12 absorption with and without intrinsic factor",
+            "Pernicious anaemia vs ileal disease"
+          ],
+          [
+            "Tissue transglutaminase IgA and endomysial antibodies",
+            "Serology for coeliac disease",
+            "Confirm by duodenal biopsy"
+          ],
+          [
+            "Faecal calprotectin",
+            "Marker of intestinal inflammation",
+            "Distinguishes inflammatory bowel disease from irritable bowel syndrome"
+          ],
+          [
+            "Stool reducing substances and pH",
+            "Benedict's test on stool; acid pH",
+            "Carbohydrate malabsorption (for example lactase deficiency in infants)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "blood-tests-in-malabsorption",
+      "heading": "Blood Tests in Malabsorption",
+      "bullets": [
+        "Haemoglobin, MCV, iron, ferritin, vitamin B12 and folate for anaemia.",
+        "Albumin, calcium, magnesium, vitamin D, vitamin A and E, prothrombin time (vitamin K deficiency).",
+        "Serum carotene is low in fat malabsorption."
+      ]
+    },
+    {
+      "id": "causes-and-patterns",
+      "heading": "Causes and Patterns",
+      "table": {
+        "columnHeaders": [
+          "Typical findings"
+        ],
+        "rows": [
+          [
+            "Coeliac disease",
+            "Villous atrophy, positive tTG IgA, abnormal D-xylose"
+          ],
+          [
+            "Chronic pancreatitis",
+            "Steatorrhoea, low faecal elastase, normal D-xylose"
+          ],
+          [
+            "Bacterial overgrowth",
+            "Positive breath test, low B12"
+          ],
+          [
+            "Lactase deficiency",
+            "Positive lactose breath test; acidic stool"
+          ],
+          [
+            "Bile salt deficiency",
+            "Steatorrhoea with normal pancreatic function"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sample-collection-tips",
+      "heading": "Sample Collection Tips",
+      "bullets": [
+        "72-hour stool collections must be complete and kept refrigerated.",
+        "Patient follows a diet with 70–100 g fat per day for 3 days before and during collection.",
+        "Avoid laxatives, mineral oil and barium before testing."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Coeliac disease: gluten (gliadin) intolerance; treatment is a lifelong gluten-free diet.",
+        "Lactose intolerance: osmotic diarrhoea, bloating and flatulence after milk.",
+        "Malabsorption of fat-soluble vitamins (A, D, E, K) leads to night blindness, bone disease, neuropathy and bleeding."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Intestinal function tests assess digestion and absorption of fat, carbohydrate and vitamins in suspected malabsorption.",
+    "keyFacts": [
+      "Normal faecal fat excretion is below 7 g/day.",
+      "D-xylose is absorbed without pancreatic enzymes, so it distinguishes mucosal from pancreatic causes.",
+      "Coeliac disease is confirmed by serology and biopsy.",
+      "Steatorrhoea gives pale, bulky, foul-smelling, floating stools.",
+      "Normal faecal fat is below 7 g/day.",
+      "D-xylose is absorbed without pancreatic enzymes."
+    ],
+    "keyTerms": [
+      "Steatorrhoea",
+      "D-xylose test",
+      "Sudan III",
+      "Coeliac disease",
+      "Breath test"
+    ],
+    "commonConfusion": [
+      "Steatorrhoea vs diarrhoea.",
+      "Mucosal vs pancreatic cause of malabsorption."
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Abnormal D-xylose = mucosal disease; normal D-xylose with steatorrhoea = pancreatic or bile problem."
+    ],
+    "commonTraps": [
+      "Faecal fat tests need a standard fat diet or results are unreliable."
+    ],
+    "mustRemember": [
+      "Fat (van de Kamer), sugar (D-xylose), B12 (Schilling)."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "D-xylose test",
+        "termB": "Faecal fat test",
+        "distinction": "D-xylose tests small-intestinal mucosal absorption of carbohydrate; faecal fat tests fat digestion and absorption."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Biochemistry (MN Chatterjea)",
+      "kind": "educational"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "bioc-thyroid-function-tests",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 14,
+  "title": "Thyroid Function Tests and Thyroid Hormone Estimation",
+  "shortDescription": "TSH, T3 and T4 tests and how to read them.",
+  "genZNote": "Pituitary says TSH, thyroid answers with T3 and T4.",
+  "sections": [
+    {
+      "id": "tests",
+      "heading": "Tests",
+      "bullets": [
+        "TSH — first-line screening test.",
+        "Free T4 and free T3.",
+        "Anti-TPO antibodies where autoimmune disease is suspected."
+      ]
+    },
+    {
+      "id": "interpretation",
+      "heading": "Interpretation",
+      "table": {
+        "columnHeaders": [
+          "TSH",
+          "Free T4"
+        ],
+        "rows": [
+          [
+            "Primary hypothyroidism",
+            "High",
+            "Low"
+          ],
+          [
+            "Primary hyperthyroidism",
+            "Low",
+            "High"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "method",
+      "heading": "Method",
+      "bullets": [
+        "Serum immunoassay (ELISA/chemiluminescence).",
+        "No fasting needed, though some labs prefer morning sampling."
+      ]
+    },
+    {
+      "id": "physiology-behind-the-tests",
+      "heading": "Physiology Behind the Tests",
+      "body": "The hypothalamus releases TRH, the pituitary releases TSH, and the thyroid releases mainly T4 (thyroxine) with some T3. T4 is converted to the active T3 in peripheral tissues. Most hormone in blood is bound to thyroxine-binding globulin (TBG); only the free fraction is active. A negative feedback loop means that falling T4 raises TSH and rising T4 suppresses TSH, which is why TSH is the most sensitive test for primary thyroid disease."
+    },
+    {
+      "id": "interpretation-of-common-patterns",
+      "heading": "Interpretation of Common Patterns",
+      "table": {
+        "columnHeaders": [
+          "TSH",
+          "Free T4",
+          "Free T3"
+        ],
+        "rows": [
+          [
+            "Primary hypothyroidism",
+            "High",
+            "Low",
+            "Low or normal"
+          ],
+          [
+            "Subclinical hypothyroidism",
+            "High",
+            "Normal",
+            "Normal"
+          ],
+          [
+            "Primary hyperthyroidism (Graves')",
+            "Low",
+            "High",
+            "High"
+          ],
+          [
+            "Subclinical hyperthyroidism",
+            "Low",
+            "Normal",
+            "Normal"
+          ],
+          [
+            "Secondary (pituitary) hypothyroidism",
+            "Low or normal",
+            "Low",
+            "Low"
+          ],
+          [
+            "T3 toxicosis",
+            "Low",
+            "Normal",
+            "High"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "other-tests",
+      "heading": "Other Tests",
+      "bullets": [
+        "Anti-TPO and anti-thyroglobulin antibodies: Hashimoto's thyroiditis.",
+        "TSH receptor antibodies: Graves' disease.",
+        "Radioactive iodine uptake and thyroid scan: functional status of nodules.",
+        "Serum thyroglobulin: follow-up of thyroid cancer.",
+        "FNAC: evaluation of nodules."
+      ]
+    },
+    {
+      "id": "pre-analytical-considerations",
+      "heading": "Pre-analytical Considerations",
+      "bullets": [
+        "Fasting is not required; sample at any time (TSH has a diurnal rhythm, highest at night).",
+        "Biotin supplements can interfere with immunoassays.",
+        "Pregnancy and oestrogen raise TBG and total hormone levels but not free hormone levels.",
+        "Drugs such as amiodarone, lithium and steroids alter thyroid tests."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Primary disease: TSH and T4 move in opposite directions.",
+        "Neonatal screening for congenital hypothyroidism uses TSH on a heel-prick blood spot."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Thyroid function tests measure TSH and thyroid hormones in serum to assess thyroid status.",
+    "keyFacts": [
+      "TSH is the most sensitive indicator of primary thyroid disease.",
+      "T4 is the main hormone secreted; T3 is the more active form.",
+      "Neonatal screening uses TSH.",
+      "Graves' disease: TSH-receptor antibodies."
+    ],
+    "keyTerms": [
+      "TSH",
+      "T3",
+      "T4",
+      "Anti-TPO",
+      "Immunoassay"
+    ],
+    "commonConfusion": [
+      "Total T4 (affected by TBG) vs free T4 (active fraction).",
+      "Primary vs secondary hypothyroidism."
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Primary hypothyroidism: high TSH, low T4."
+    ],
+    "commonTraps": [
+      "Pituitary disease can give low TSH with low T4."
+    ],
+    "mustRemember": [
+      "TSH first, then free T4."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Primary hypothyroidism",
+        "termB": "Secondary hypothyroidism",
+        "distinction": "In primary disease TSH is high; in secondary (pituitary) disease TSH is low or inappropriately normal."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

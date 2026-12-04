@@ -1,0 +1,134 @@
+{
+  "id": "bioc-urea-clearance",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 27,
+  "title": "Urea Clearance",
+  "shortDescription": "The urea clearance test, its formula and why it has largely been replaced.",
+  "genZNote": "An old-school kidney test with a simple formula.",
+  "sections": [
+    {
+      "id": "concept",
+      "heading": "Concept",
+      "bullets": [
+        "Clearance is the volume of plasma cleared of urea per minute.",
+        "Formula: C = (U × V) ÷ B, where U is urine urea, V is urine volume per minute and B is blood urea."
+      ]
+    },
+    {
+      "id": "types",
+      "heading": "Types",
+      "bullets": [
+        "Maximum clearance (urine flow 2 mL/min or more).",
+        "Standard clearance (urine flow below 2 mL/min)."
+      ]
+    },
+    {
+      "id": "current-use",
+      "heading": "Current Use",
+      "bullets": [
+        "Creatinine clearance and eGFR have largely replaced urea clearance."
+      ]
+    },
+    {
+      "id": "how-the-test-is-done",
+      "heading": "How the Test Is Done",
+      "body": "The patient empties the bladder and drinks 500 mL water; one hour later, urine is collected and the exact time and volume are noted, and a blood sample is taken at the midpoint of the collection. Urine is collected for a second hour for comparison. Urea in blood and urine is measured, and clearance is calculated as C = (U × V) ÷ B, where U is urine urea concentration, V is urine volume in mL per minute and B is blood urea concentration."
+    },
+    {
+      "id": "maximum-and-standard-clearance",
+      "heading": "Maximum and Standard Clearance",
+      "table": {
+        "columnHeaders": [
+          "Condition",
+          "Normal value"
+        ],
+        "rows": [
+          [
+            "Maximum clearance (Cm)",
+            "Urine flow above 2 mL/min",
+            "About 75 mL/min"
+          ],
+          [
+            "Standard clearance (Cs)",
+            "Urine flow below 2 mL/min",
+            "About 54 mL/min (corrected by the square root of urine flow)"
+          ],
+          [
+            "Percentage of normal",
+            "Observed ÷ normal × 100",
+            "Normal 75% or higher"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "why-it-is-obsolete",
+      "heading": "Why It Is Obsolete",
+      "body": "About 40–60% of filtered urea is reabsorbed passively, and the amount depends on urine flow, diet, liver function and hydration. Therefore urea clearance is not a true measure of glomerular filtration rate. Creatinine clearance (or estimated GFR using creatinine and cystatin C) is simpler and more reliable, and inulin clearance is the gold standard for GFR."
+    },
+    {
+      "id": "related-kidney-function-tests",
+      "heading": "Related Kidney Function Tests",
+      "bullets": [
+        "Serum creatinine and eGFR (CKD-EPI or MDRD equations).",
+        "Blood urea nitrogen (BUN) and the BUN:creatinine ratio (above 20 suggests prerenal azotaemia).",
+        "Urine albumin:creatinine ratio for early diabetic nephropathy.",
+        "Concentration test (specific gravity after water deprivation)."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Clearance of a substance that is only filtered (not reabsorbed or secreted) equals GFR: inulin is the ideal example.",
+        "Clearance values are expressed in mL per minute."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Urea clearance estimates kidney function from the rate at which urea is removed from plasma.",
+    "keyFacts": [
+      "Part of filtered urea is reabsorbed, so urea underestimates GFR.",
+      "Creatinine is a better marker.",
+      "Inulin clearance is the gold standard for GFR.",
+      "Maximum urea clearance about 75 mL/min."
+    ],
+    "keyTerms": [
+      "Clearance",
+      "Maximum clearance",
+      "Standard clearance"
+    ],
+    "commonConfusion": [
+      "Urea clearance (underestimates GFR) vs creatinine clearance (closer to GFR) vs inulin clearance (true GFR).",
+      "Maximum vs standard clearance."
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "C = U × V / B."
+    ],
+    "commonTraps": [
+      "Urea clearance is not a true GFR."
+    ],
+    "mustRemember": [
+      "U times V over B."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Urea clearance",
+        "termB": "Creatinine clearance",
+        "distinction": "Urea is partly reabsorbed so underestimates GFR; creatinine is mostly filtered so it estimates GFR better."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Laboratory Technology (Godkar)",
+      "kind": "educational"
+    }
+  ]
+}

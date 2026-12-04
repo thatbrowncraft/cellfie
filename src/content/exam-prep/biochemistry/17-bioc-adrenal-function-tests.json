@@ -1,0 +1,196 @@
+{
+  "id": "bioc-adrenal-function-tests",
+  "subjectId": "biochemistry",
+  "syllabusOrder": 17,
+  "title": "Adrenal Function Tests",
+  "shortDescription": "Cortisol, ACTH, stimulation and suppression tests, aldosterone and catecholamine tests.",
+  "genZNote": "Too much cortisol is Cushing's, too little is Addison's — and the tests are built around those two stories.",
+  "sections": [
+    {
+      "id": "hormones-measured",
+      "heading": "Hormones Measured",
+      "table": {
+        "columnHeaders": [
+          "Details"
+        ],
+        "rows": [
+          [
+            "Serum cortisol",
+            "Peaks at 6–8 am (about 6–23 µg/dL) and falls to a nadir at midnight; diurnal rhythm is lost in Cushing's syndrome"
+          ],
+          [
+            "Plasma ACTH",
+            "Raised in Addison's disease and in pituitary Cushing's; low in adrenal Cushing's"
+          ],
+          [
+            "24-hour urinary free cortisol",
+            "Screening test for Cushing's syndrome"
+          ],
+          [
+            "Late-night salivary cortisol",
+            "Simple screening test for loss of diurnal rhythm"
+          ],
+          [
+            "Aldosterone and renin",
+            "Aldosterone:renin ratio screens for primary hyperaldosteronism (Conn's syndrome)"
+          ],
+          [
+            "Plasma or urinary metanephrines, urinary VMA",
+            "Phaeochromocytoma"
+          ],
+          [
+            "17-hydroxyprogesterone",
+            "Congenital adrenal hyperplasia (21-hydroxylase deficiency)"
+          ],
+          [
+            "DHEA-S",
+            "Adrenal androgens"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dynamic-tests",
+      "heading": "Dynamic Tests",
+      "table": {
+        "columnHeaders": [
+          "Procedure",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Overnight dexamethasone suppression test",
+            "1 mg dexamethasone at 11 pm; cortisol at 8 am",
+            "Normal: cortisol below 1.8 µg/dL; failure to suppress suggests Cushing's syndrome"
+          ],
+          [
+            "Low-dose (2-day) dexamethasone test",
+            "0.5 mg every 6 hours for 48 hours",
+            "Confirms Cushing's if cortisol is not suppressed"
+          ],
+          [
+            "High-dose dexamethasone test",
+            "8 mg",
+            "Suppresses pituitary Cushing's disease but not ectopic ACTH or adrenal tumours"
+          ],
+          [
+            "ACTH (Synacthen) stimulation test",
+            "250 µg ACTH IM or IV; cortisol at 0, 30 and 60 minutes",
+            "Normal: cortisol above about 18–20 µg/dL; poor rise indicates adrenal insufficiency"
+          ],
+          [
+            "Insulin tolerance test",
+            "Hypoglycaemia stimulates cortisol and GH",
+            "Tests the pituitary–adrenal axis"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "interpretation",
+      "heading": "Interpretation",
+      "table": {
+        "columnHeaders": [
+          "Cortisol",
+          "ACTH"
+        ],
+        "rows": [
+          [
+            "Cushing's disease (pituitary adenoma)",
+            "High",
+            "High or normal"
+          ],
+          [
+            "Adrenal adenoma or carcinoma",
+            "High",
+            "Low"
+          ],
+          [
+            "Ectopic ACTH (small-cell lung cancer)",
+            "Very high",
+            "Very high"
+          ],
+          [
+            "Primary adrenal insufficiency (Addison's)",
+            "Low; poor response to Synacthen",
+            "High"
+          ],
+          [
+            "Secondary adrenal insufficiency",
+            "Low",
+            "Low"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clinical-features-and-sample-handling",
+      "heading": "Clinical Features and Sample Handling",
+      "bullets": [
+        "Cushing's: central obesity, moon face, striae, hypertension, diabetes and osteoporosis; Addison's: weakness, pigmentation, hypotension, hyponatraemia, hyperkalaemia and hypoglycaemia.",
+        "Collect cortisol samples at specified times; stress and drugs (oestrogens, steroids) alter results.",
+        "Collect 24-hour urine without preservative as directed and record the total volume.",
+        "Phaeochromocytoma samples need the patient to avoid caffeine and certain drugs that interfere."
+      ]
+    },
+    {
+      "id": "exam-tips-and-memory-aids",
+      "heading": "Exam Tips and Memory Aids",
+      "bullets": [
+        "Cushing's syndrome = any cause of excess cortisol; Cushing's disease = pituitary ACTH-secreting adenoma.",
+        "Conn's syndrome: hypertension with hypokalaemia, high aldosterone and low renin.",
+        "Phaeochromocytoma follows the 'rule of 10s' (about 10% bilateral, malignant or extra-adrenal)."
+      ]
+    }
+  ],
+  "quickRevision": {
+    "oneLineDefinition": "Adrenal function tests assess the hormones of the adrenal cortex and medulla using basal, suppression and stimulation methods.",
+    "keyFacts": [
+      "Cortisol shows diurnal variation with a morning peak.",
+      "Dexamethasone suppression normally lowers cortisol; failure to suppress suggests Cushing's syndrome.",
+      "Synacthen stimulation is the standard test for adrenal insufficiency.",
+      "Metanephrines screen for phaeochromocytoma.",
+      "Normal overnight dexamethasone result: cortisol below 1.8 µg/dL.",
+      "Synacthen test: normal cortisol rise above about 18–20 µg/dL."
+    ],
+    "keyTerms": [
+      "Cortisol",
+      "ACTH",
+      "Dexamethasone suppression test",
+      "Synacthen test",
+      "Metanephrines"
+    ],
+    "commonConfusion": [
+      "Cushing's syndrome vs Cushing's disease.",
+      "Primary vs secondary adrenal insufficiency."
+    ]
+  },
+  "examFocus": {
+    "highYieldFacts": [
+      "Suppression tests detect excess; stimulation tests detect deficiency."
+    ],
+    "commonTraps": [
+      "Random cortisol is difficult to interpret without the time of day."
+    ],
+    "mustRemember": [
+      "Excess = suppress; deficiency = stimulate."
+    ],
+    "confusedTerms": [
+      {
+        "termA": "Addison's disease",
+        "termB": "Secondary adrenal insufficiency",
+        "distinction": "In Addison's disease ACTH is high; in secondary insufficiency ACTH is low."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tietz Fundamentals of Clinical Chemistry",
+      "kind": "educational"
+    },
+    {
+      "name": "Textbook of Medical Biochemistry (MN Chatterjea)",
+      "kind": "educational"
+    }
+  ]
+}
