@@ -204,7 +204,7 @@ const BIOCHEMISTRY_GROUPS: TopicGroupDef[] = [
   },
   {
     label: 'Unit 06 \u00b7 Function Tests',
-    topicIds: ['bioc-thyroid-function-tests', 'bioc-pancreatic-function-tests', 'bioc-cardiac-function-tests']
+    topicIds: ['bioc-liver-function-tests', 'bioc-renal-function-tests', 'bioc-thyroid-function-tests', 'bioc-pancreatic-function-tests', 'bioc-cardiac-function-tests', 'bioc-adrenal-function-tests', 'bioc-pituitary-function-tests', 'bioc-gonadal-function-and-pregnancy-tests', 'bioc-calcium-parathyroid-and-bone-function-tests', 'bioc-intestinal-function-and-malabsorption-tests']
   },
   {
     label: 'Unit 07 \u00b7 Body Fluids & Gastric Analysis',
